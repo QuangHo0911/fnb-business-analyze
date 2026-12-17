@@ -1,0 +1,2183 @@
+[
+  {
+    "id": "accrual-vs-cash-timing-gap",
+    "path": "claims/accrual-vs-cash-timing-gap.md",
+    "sha256": "8fd3295f435ea0fa910c55bfff04736be222bacbc92a07267a63d65a1cf27585",
+    "ontology_sha256": "c0051fdd88c91ba0e6819aeffc3a37285714593147a6444b9cf45593f8ce37f2",
+    "object_type": "claim",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [
+      {
+        "link_type": "supported-by",
+        "target_id": "pivotal180-com-the-three-key-financial-statements"
+      }
+    ],
+    "links_in": [
+      {
+        "link_type": "cites",
+        "source_id": "how-to-read-fnb-financials"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  },
+  {
+    "id": "annual-report-scope-three-statements",
+    "path": "claims/annual-report-scope-three-statements.md",
+    "sha256": "a9051b410f0d713baa2cb4042d8c37cb9cac558b85bd40fc578fe39e6aedc42a",
+    "ontology_sha256": "c0051fdd88c91ba0e6819aeffc3a37285714593147a6444b9cf45593f8ce37f2",
+    "object_type": "claim",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [
+      {
+        "link_type": "supported-by",
+        "target_id": "online-hbs-edu-blog-post-how-to-read-financial-statements"
+      },
+      {
+        "link_type": "supported-by",
+        "target_id": "www-paperchase-ac-accounting-restaurant-financial-statements"
+      }
+    ],
+    "links_in": [
+      {
+        "link_type": "cites",
+        "source_id": "fnb-annual-financial-statements"
+      }
+    ],
+    "source_count": 2,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  },
+  {
+    "id": "balance-sheet-equation-elements",
+    "path": "claims/balance-sheet-equation-elements.md",
+    "sha256": "9600a4574dd282833cfae8e2435dac5665165bf26a169f6c720327f4d1a3a31a",
+    "ontology_sha256": "c0051fdd88c91ba0e6819aeffc3a37285714593147a6444b9cf45593f8ce37f2",
+    "object_type": "claim",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [
+      {
+        "link_type": "supported-by",
+        "target_id": "online-hbs-edu-blog-post-how-to-read-financial-statements"
+      },
+      {
+        "link_type": "supported-by",
+        "target_id": "www-paperchase-ac-accounting-restaurant-financial-statements"
+      }
+    ],
+    "links_in": [
+      {
+        "link_type": "cites",
+        "source_id": "fnb-financial-line-items-glossary"
+      }
+    ],
+    "source_count": 2,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  },
+  {
+    "id": "calendar-month-vs-445-contradiction",
+    "path": "claims/calendar-month-vs-445-contradiction.md",
+    "sha256": "49b18ccaf696824f68e380d4d1e9c8beaaf33666ee669ef0465155195df2b50e",
+    "ontology_sha256": "c0051fdd88c91ba0e6819aeffc3a37285714593147a6444b9cf45593f8ce37f2",
+    "object_type": "claim",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [
+      {
+        "link_type": "supported-by",
+        "target_id": "www-restaurant-accounting-com-12-calendar-months-vs-4-4-5"
+      },
+      {
+        "link_type": "contradicts",
+        "target_id": "monthly-vs-annual-cadence"
+      }
+    ],
+    "links_in": [
+      {
+        "link_type": "cites",
+        "source_id": "monthly-management-vs-annual-statutory"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  },
+  {
+    "id": "capex-miscoded-as-repairs-failure",
+    "path": "claims/capex-miscoded-as-repairs-failure.md",
+    "sha256": "1549d9a4eac92389f43771bbe890466f03bd693f39377bb797551e03b9e7ccde",
+    "ontology_sha256": "c0051fdd88c91ba0e6819aeffc3a37285714593147a6444b9cf45593f8ce37f2",
+    "object_type": "claim",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [
+      {
+        "link_type": "supported-by",
+        "target_id": "www-paperchase-ac-accounting-restaurant-financial-statements"
+      }
+    ],
+    "links_in": [
+      {
+        "link_type": "cites",
+        "source_id": "fnb-financial-line-items-glossary"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  },
+  {
+    "id": "cash-flow-three-activities",
+    "path": "claims/cash-flow-three-activities.md",
+    "sha256": "c3c251ee864a44b14125ee36a3ca6d3362c5e94bae0119616824cf848f5984a2",
+    "ontology_sha256": "c0051fdd88c91ba0e6819aeffc3a37285714593147a6444b9cf45593f8ce37f2",
+    "object_type": "claim",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [
+      {
+        "link_type": "supported-by",
+        "target_id": "online-hbs-edu-blog-post-how-to-read-financial-statements"
+      },
+      {
+        "link_type": "supported-by",
+        "target_id": "aaronallen-com-blog-restaurant-cash-flow-statement"
+      }
+    ],
+    "links_in": [
+      {
+        "link_type": "cites",
+        "source_id": "fnb-financial-line-items-glossary"
+      }
+    ],
+    "source_count": 2,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  },
+  {
+    "id": "category-matched-sales-cogs-split",
+    "path": "claims/category-matched-sales-cogs-split.md",
+    "sha256": "f679ce485ea6806bb81dbdc1943dbdf8e10abd480e85f5c1416e5243a8a4c485",
+    "ontology_sha256": "c0051fdd88c91ba0e6819aeffc3a37285714593147a6444b9cf45593f8ce37f2",
+    "object_type": "claim",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [
+      {
+        "link_type": "supported-by",
+        "target_id": "www-paperchase-ac-accounting-restaurant-chart-of-accounts"
+      },
+      {
+        "link_type": "supported-by",
+        "target_id": "www-paperchase-ac-accounting-restaurant-financial-statements"
+      }
+    ],
+    "links_in": [
+      {
+        "link_type": "cites",
+        "source_id": "fnb-monthly-pnl-structure"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  },
+  {
+    "id": "cogs-inventory-formula",
+    "path": "claims/cogs-inventory-formula.md",
+    "sha256": "097429d6a3b4bd4334c265775efd4352db19cc74f26eddf642caaabdf59ab250",
+    "ontology_sha256": "c0051fdd88c91ba0e6819aeffc3a37285714593147a6444b9cf45593f8ce37f2",
+    "object_type": "claim",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [
+      {
+        "link_type": "supported-by",
+        "target_id": "www-useforcs-com-blog-restaurant-prime-cost-explained"
+      },
+      {
+        "link_type": "supported-by",
+        "target_id": "ahlbeckcook-com-resources-restaurant-prime-cost"
+      }
+    ],
+    "links_in": [
+      {
+        "link_type": "cites",
+        "source_id": "fnb-financial-line-items-glossary"
+      }
+    ],
+    "source_count": 2,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  },
+  {
+    "id": "contra-revenue-comps-discounts",
+    "path": "claims/contra-revenue-comps-discounts.md",
+    "sha256": "5038bc38d37fa6041218fd739b746b6e881ed922fe7fd070412b525ead2d571f",
+    "ontology_sha256": "c0051fdd88c91ba0e6819aeffc3a37285714593147a6444b9cf45593f8ce37f2",
+    "object_type": "claim",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [
+      {
+        "link_type": "supported-by",
+        "target_id": "www-paperchase-ac-accounting-restaurant-chart-of-accounts"
+      }
+    ],
+    "links_in": [
+      {
+        "link_type": "cites",
+        "source_id": "fnb-monthly-pnl-structure"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  },
+  {
+    "id": "loaded-labor-cost-components",
+    "path": "claims/loaded-labor-cost-components.md",
+    "sha256": "c099b0cc730350d99d2d992026208520984d2498eead4405f63d343b98702a9d",
+    "ontology_sha256": "c0051fdd88c91ba0e6819aeffc3a37285714593147a6444b9cf45593f8ce37f2",
+    "object_type": "claim",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [
+      {
+        "link_type": "supported-by",
+        "target_id": "www-useforcs-com-blog-restaurant-prime-cost-explained"
+      }
+    ],
+    "links_in": [
+      {
+        "link_type": "cites",
+        "source_id": "fnb-monthly-pnl-structure"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  },
+  {
+    "id": "menu-engineering-matrix-quadrants",
+    "path": "claims/menu-engineering-matrix-quadrants.md",
+    "sha256": "15545982d380f46ec1c3d80ab3938c06eb43d0b575232d102b294776ffed3085",
+    "ontology_sha256": "c0051fdd88c91ba0e6819aeffc3a37285714593147a6444b9cf45593f8ce37f2",
+    "object_type": "claim",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [
+      {
+        "link_type": "supported-by",
+        "target_id": "thefoost-com-blog-menu-engineering-restaurant-menu-design"
+      },
+      {
+        "link_type": "supported-by",
+        "target_id": "www-couverte-io-journal-menu-engineering-matrix-explained"
+      }
+    ],
+    "links_in": [
+      {
+        "link_type": "cites",
+        "source_id": "fnb-business-model-frameworks"
+      }
+    ],
+    "source_count": 2,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  },
+  {
+    "id": "menu-engineering-static-trap",
+    "path": "claims/menu-engineering-static-trap.md",
+    "sha256": "ee3185adf8c2a435813658a3bc20cb85444e38aea4234f1132f5585b6779b8ca",
+    "ontology_sha256": "c0051fdd88c91ba0e6819aeffc3a37285714593147a6444b9cf45593f8ce37f2",
+    "object_type": "claim",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [
+      {
+        "link_type": "supported-by",
+        "target_id": "www-couverte-io-journal-menu-engineering-matrix-explained"
+      }
+    ],
+    "links_in": [
+      {
+        "link_type": "cites",
+        "source_id": "fnb-business-model-frameworks"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  },
+  {
+    "id": "monthly-pnl-top-to-bottom-flow",
+    "path": "claims/monthly-pnl-top-to-bottom-flow.md",
+    "sha256": "32e756824eaa6623f6d6f185550982108271df1c38ec3e048050e3d5fa8ed85c",
+    "ontology_sha256": "c0051fdd88c91ba0e6819aeffc3a37285714593147a6444b9cf45593f8ce37f2",
+    "object_type": "claim",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [
+      {
+        "link_type": "supported-by",
+        "target_id": "www-paperchase-ac-accounting-restaurant-financial-statements"
+      },
+      {
+        "link_type": "supported-by",
+        "target_id": "online-hbs-edu-blog-post-how-to-read-financial-statements"
+      }
+    ],
+    "links_in": [
+      {
+        "link_type": "cites",
+        "source_id": "fnb-monthly-pnl-structure"
+      }
+    ],
+    "source_count": 2,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  },
+  {
+    "id": "monthly-vs-annual-cadence",
+    "path": "claims/monthly-vs-annual-cadence.md",
+    "sha256": "5e66aab32066f6fe0afbd2f3aa3b162ab63b93f4ed625c5577d9839116ce5e83",
+    "ontology_sha256": "c0051fdd88c91ba0e6819aeffc3a37285714593147a6444b9cf45593f8ce37f2",
+    "object_type": "claim",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [
+      {
+        "link_type": "supported-by",
+        "target_id": "www-useforcs-com-blog-4-4-5-accounting-restaurant-fiscal"
+      },
+      {
+        "link_type": "supported-by",
+        "target_id": "www-getmyfixe-com-comparing-restaurant-accounting-calendars"
+      }
+    ],
+    "links_in": [
+      {
+        "link_type": "cites",
+        "source_id": "monthly-management-vs-annual-statutory"
+      },
+      {
+        "link_type": "contradicts",
+        "source_id": "calendar-month-vs-445-contradiction"
+      }
+    ],
+    "source_count": 2,
+    "evidence_age_days": 0,
+    "links_in_count": 2
+  },
+  {
+    "id": "ocf-exceeds-net-income-diagnostic",
+    "path": "claims/ocf-exceeds-net-income-diagnostic.md",
+    "sha256": "dcf7a3f1ac1dc8166566d5ad95d095932e62d3e27d2de648f03cda41c07e7ed7",
+    "ontology_sha256": "c0051fdd88c91ba0e6819aeffc3a37285714593147a6444b9cf45593f8ce37f2",
+    "object_type": "claim",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [
+      {
+        "link_type": "supported-by",
+        "target_id": "online-hbs-edu-blog-post-how-to-read-financial-statements"
+      },
+      {
+        "link_type": "supported-by",
+        "target_id": "aaronallen-com-blog-restaurant-cash-flow-statement"
+      }
+    ],
+    "links_in": [
+      {
+        "link_type": "cites",
+        "source_id": "how-to-read-fnb-financials"
+      }
+    ],
+    "source_count": 2,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  },
+  {
+    "id": "omitting-payroll-taxes-failure",
+    "path": "claims/omitting-payroll-taxes-failure.md",
+    "sha256": "d02ac21bc18dc8870f699dd9fccc2e9cbde24bc493dd7d61ef20a77e4a1b4c94",
+    "ontology_sha256": "c0051fdd88c91ba0e6819aeffc3a37285714593147a6444b9cf45593f8ce37f2",
+    "object_type": "claim",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [
+      {
+        "link_type": "supported-by",
+        "target_id": "ahlbeckcook-com-resources-restaurant-prime-cost"
+      }
+    ],
+    "links_in": [
+      {
+        "link_type": "cites",
+        "source_id": "fnb-monthly-pnl-structure"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  },
+  {
+    "id": "pnl-only-blindspot-failure",
+    "path": "claims/pnl-only-blindspot-failure.md",
+    "sha256": "9a6ebd274a09c068ae7224b523d4ca37536e461a93aee0ed9034c0d7f92a9a08",
+    "ontology_sha256": "c0051fdd88c91ba0e6819aeffc3a37285714593147a6444b9cf45593f8ce37f2",
+    "object_type": "claim",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [
+      {
+        "link_type": "supported-by",
+        "target_id": "www-paperchase-ac-accounting-restaurant-financial-statements"
+      },
+      {
+        "link_type": "supported-by",
+        "target_id": "www-vastcfo-com-restaurant-working-capital-explained"
+      }
+    ],
+    "links_in": [
+      {
+        "link_type": "cites",
+        "source_id": "how-to-read-fnb-financials"
+      }
+    ],
+    "source_count": 2,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  },
+  {
+    "id": "pnl-profit-tiers-ebitda",
+    "path": "claims/pnl-profit-tiers-ebitda.md",
+    "sha256": "fcf62f844446329646d86f36dc751873380e8373571d918cbdce3fd2a045c8a2",
+    "ontology_sha256": "c0051fdd88c91ba0e6819aeffc3a37285714593147a6444b9cf45593f8ce37f2",
+    "object_type": "claim",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [
+      {
+        "link_type": "supported-by",
+        "target_id": "online-hbs-edu-blog-post-how-to-read-financial-statements"
+      }
+    ],
+    "links_in": [
+      {
+        "link_type": "cites",
+        "source_id": "fnb-financial-line-items-glossary"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  },
+  {
+    "id": "prime-cost-danger-zone-70",
+    "path": "claims/prime-cost-danger-zone-70.md",
+    "sha256": "f9448f81cf6d6c7a0c5cf90ba23674b4d930a82194e9a2e4fed0077b4f956827",
+    "ontology_sha256": "c0051fdd88c91ba0e6819aeffc3a37285714593147a6444b9cf45593f8ce37f2",
+    "object_type": "claim",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [
+      {
+        "link_type": "supported-by",
+        "target_id": "www-useforcs-com-blog-restaurant-prime-cost-explained"
+      }
+    ],
+    "links_in": [
+      {
+        "link_type": "cites",
+        "source_id": "fnb-business-model-frameworks"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  },
+  {
+    "id": "prime-cost-formula-benchmark",
+    "path": "claims/prime-cost-formula-benchmark.md",
+    "sha256": "bd5ea126ccf47c976de36d5a723aa14251934e49da234778b573ccd162e83320",
+    "ontology_sha256": "c0051fdd88c91ba0e6819aeffc3a37285714593147a6444b9cf45593f8ce37f2",
+    "object_type": "claim",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [
+      {
+        "link_type": "supported-by",
+        "target_id": "www-useforcs-com-blog-restaurant-prime-cost-explained"
+      },
+      {
+        "link_type": "supported-by",
+        "target_id": "ahlbeckcook-com-resources-restaurant-prime-cost"
+      }
+    ],
+    "links_in": [
+      {
+        "link_type": "cites",
+        "source_id": "fnb-business-model-frameworks"
+      }
+    ],
+    "source_count": 2,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  },
+  {
+    "id": "profit-vs-cash-flow-trap",
+    "path": "claims/profit-vs-cash-flow-trap.md",
+    "sha256": "2b76215dc31c55ecd2b0a047cd158076893dfd918899f67765f4c89c492eea84",
+    "ontology_sha256": "c0051fdd88c91ba0e6819aeffc3a37285714593147a6444b9cf45593f8ce37f2",
+    "object_type": "claim",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [
+      {
+        "link_type": "supported-by",
+        "target_id": "www-paperchase-ac-accounting-restaurant-financial-statements"
+      },
+      {
+        "link_type": "supported-by",
+        "target_id": "www-vastcfo-com-restaurant-working-capital-explained"
+      }
+    ],
+    "links_in": [
+      {
+        "link_type": "cites",
+        "source_id": "how-to-read-fnb-financials"
+      }
+    ],
+    "source_count": 2,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  },
+  {
+    "id": "revpash-formula-capacity",
+    "path": "claims/revpash-formula-capacity.md",
+    "sha256": "1a15f46e6d749af313928b3f827a230ebb4d8b78fef6796d2e9d8198c372f7b7",
+    "ontology_sha256": "c0051fdd88c91ba0e6819aeffc3a37285714593147a6444b9cf45593f8ce37f2",
+    "object_type": "claim",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [
+      {
+        "link_type": "supported-by",
+        "target_id": "sevenrooms-com-blog-restaurant-revpash"
+      }
+    ],
+    "links_in": [
+      {
+        "link_type": "cites",
+        "source_id": "fnb-business-model-frameworks"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  },
+  {
+    "id": "revpash-occupancy-myth",
+    "path": "claims/revpash-occupancy-myth.md",
+    "sha256": "9be87ed0c9873e1bfdc147edfa92f7d3c32251afe4b63787f6f00dd04f6d57dc",
+    "ontology_sha256": "c0051fdd88c91ba0e6819aeffc3a37285714593147a6444b9cf45593f8ce37f2",
+    "object_type": "claim",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [
+      {
+        "link_type": "supported-by",
+        "target_id": "sevenrooms-com-blog-restaurant-revpash"
+      }
+    ],
+    "links_in": [
+      {
+        "link_type": "cites",
+        "source_id": "fnb-business-model-frameworks"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  },
+  {
+    "id": "three-financial-statements-link",
+    "path": "claims/three-financial-statements-link.md",
+    "sha256": "176ffd47fa14864178822dbb3fa4984fb7c42bfe6accdd3ce5153465210fd73c",
+    "ontology_sha256": "c0051fdd88c91ba0e6819aeffc3a37285714593147a6444b9cf45593f8ce37f2",
+    "object_type": "claim",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [
+      {
+        "link_type": "supported-by",
+        "target_id": "www-paperchase-ac-accounting-restaurant-financial-statements"
+      },
+      {
+        "link_type": "supported-by",
+        "target_id": "pivotal180-com-the-three-key-financial-statements"
+      }
+    ],
+    "links_in": [
+      {
+        "link_type": "cites",
+        "source_id": "fnb-annual-financial-statements"
+      }
+    ],
+    "source_count": 2,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  },
+  {
+    "id": "usar-coa-prime-cost-formula",
+    "path": "claims/usar-coa-prime-cost-formula.md",
+    "sha256": "d7a346e0d98216924c32e16f336eda02048d3808f0894c9da6f0d06d4e9f60d3",
+    "ontology_sha256": "c0051fdd88c91ba0e6819aeffc3a37285714593147a6444b9cf45593f8ce37f2",
+    "object_type": "claim",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [
+      {
+        "link_type": "supported-by",
+        "target_id": "www-paperchase-ac-accounting-restaurant-chart-of-accounts"
+      }
+    ],
+    "links_in": [
+      {
+        "link_type": "cites",
+        "source_id": "fnb-business-model-frameworks"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  },
+  {
+    "id": "usar-standard-structure",
+    "path": "claims/usar-standard-structure.md",
+    "sha256": "c5651c6d21eb1304306ca6fc9a5a1c3a06844d59d0c5a8e1b903e852560e5763",
+    "ontology_sha256": "c0051fdd88c91ba0e6819aeffc3a37285714593147a6444b9cf45593f8ce37f2",
+    "object_type": "claim",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [
+      {
+        "link_type": "supported-by",
+        "target_id": "www-paperchase-ac-accounting-restaurant-chart-of-accounts"
+      }
+    ],
+    "links_in": [
+      {
+        "link_type": "cites",
+        "source_id": "fnb-business-model-frameworks"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  },
+  {
+    "id": "vn-vas-tt99-coa-autonomy",
+    "path": "claims/vn-vas-tt99-coa-autonomy.md",
+    "sha256": "80a2ace484aefca4673ec0d5fab255f298b9368975268901403b82d0b112d0c3",
+    "ontology_sha256": "c0051fdd88c91ba0e6819aeffc3a37285714593147a6444b9cf45593f8ce37f2",
+    "object_type": "claim",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [
+      {
+        "link_type": "supported-by",
+        "target_id": "www-vietnam-briefing-com-news-circular-99-vietnam-accounting"
+      },
+      {
+        "link_type": "supported-by",
+        "target_id": "www-forvismazars-com-vn-en-insights-vietnam-updates-thought"
+      },
+      {
+        "link_type": "supported-by",
+        "target_id": "vietnam-acclime-com-news-insights-circular-99-2025-key"
+      }
+    ],
+    "links_in": [
+      {
+        "link_type": "cites",
+        "source_id": "fnb-annual-financial-statements"
+      }
+    ],
+    "source_count": 3,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  },
+  {
+    "id": "vn-vas-tt99-statement-rename",
+    "path": "claims/vn-vas-tt99-statement-rename.md",
+    "sha256": "6503f41b24013cc643a55b30a82f81ee3185e1eb929c62970aa1d2831860888f",
+    "ontology_sha256": "c0051fdd88c91ba0e6819aeffc3a37285714593147a6444b9cf45593f8ce37f2",
+    "object_type": "claim",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [
+      {
+        "link_type": "supported-by",
+        "target_id": "www-forvismazars-com-vn-en-insights-vietnam-updates-thought"
+      },
+      {
+        "link_type": "supported-by",
+        "target_id": "www-vietnam-briefing-com-news-circular-99-vietnam-accounting"
+      },
+      {
+        "link_type": "supported-by",
+        "target_id": "vietnam-acclime-com-news-insights-circular-99-2025-key"
+      },
+      {
+        "link_type": "supported-by",
+        "target_id": "expertis-vn-en-circular-99-corporate-accounting-vietnam"
+      }
+    ],
+    "links_in": [
+      {
+        "link_type": "cites",
+        "source_id": "fnb-annual-financial-statements"
+      }
+    ],
+    "source_count": 4,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  },
+  {
+    "id": "weekly-prime-cost-tracking",
+    "path": "claims/weekly-prime-cost-tracking.md",
+    "sha256": "f7976e47804e931ba9a2b1175395bf7c27ccca7ebb518eb120696681ebc796bd",
+    "ontology_sha256": "c0051fdd88c91ba0e6819aeffc3a37285714593147a6444b9cf45593f8ce37f2",
+    "object_type": "claim",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [
+      {
+        "link_type": "supported-by",
+        "target_id": "ahlbeckcook-com-resources-restaurant-prime-cost"
+      },
+      {
+        "link_type": "supported-by",
+        "target_id": "www-paperchase-ac-accounting-restaurant-financial-statements"
+      }
+    ],
+    "links_in": [
+      {
+        "link_type": "cites",
+        "source_id": "fnb-monthly-pnl-structure"
+      }
+    ],
+    "source_count": 2,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  },
+  {
+    "id": "working-capital-and-fcf-formulas",
+    "path": "claims/working-capital-and-fcf-formulas.md",
+    "sha256": "269144ce3d4b7a459ac19533368368fabce0ab58c43ff36018aff319d8145bef",
+    "ontology_sha256": "c0051fdd88c91ba0e6819aeffc3a37285714593147a6444b9cf45593f8ce37f2",
+    "object_type": "claim",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [
+      {
+        "link_type": "supported-by",
+        "target_id": "www-vastcfo-com-restaurant-working-capital-explained"
+      },
+      {
+        "link_type": "supported-by",
+        "target_id": "aaronallen-com-blog-restaurant-cash-flow-statement"
+      }
+    ],
+    "links_in": [
+      {
+        "link_type": "cites",
+        "source_id": "fnb-financial-line-items-glossary"
+      }
+    ],
+    "source_count": 2,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  },
+  {
+    "id": "working-capital-liquidity-benchmarks",
+    "path": "claims/working-capital-liquidity-benchmarks.md",
+    "sha256": "490f4070c2e75fcf8fc0b3de59b028e8a4caa1a5ce54ae33e6e44f3927b72f69",
+    "ontology_sha256": "c0051fdd88c91ba0e6819aeffc3a37285714593147a6444b9cf45593f8ce37f2",
+    "object_type": "claim",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [
+      {
+        "link_type": "supported-by",
+        "target_id": "www-vastcfo-com-restaurant-working-capital-explained"
+      }
+    ],
+    "links_in": [
+      {
+        "link_type": "cites",
+        "source_id": "how-to-read-fnb-financials"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  },
+  {
+    "id": "balance-sheet-sofp",
+    "path": "entities/balance-sheet-sofp.md",
+    "sha256": "1d4679e3e811371777bd293352c4f9ffcf34ba2ec5830bf8ba3e5fdf6fad6496",
+    "ontology_sha256": "c0051fdd88c91ba0e6819aeffc3a37285714593147a6444b9cf45593f8ce37f2",
+    "object_type": "statement",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [],
+    "links_in": [
+      {
+        "link_type": "about",
+        "source_id": "fnb-annual-financial-statements"
+      },
+      {
+        "link_type": "about",
+        "source_id": "fnb-financial-line-items-glossary"
+      },
+      {
+        "link_type": "about",
+        "source_id": "how-to-read-fnb-financials"
+      },
+      {
+        "link_type": "about",
+        "source_id": "monthly-management-vs-annual-statutory"
+      }
+    ],
+    "source_count": 0,
+    "evidence_age_days": null,
+    "links_in_count": 4
+  },
+  {
+    "id": "cash-flow-statement",
+    "path": "entities/cash-flow-statement.md",
+    "sha256": "70726c3e20f1c4005ee30cd24494c8ac6826ee287551177fe3fa67d990a8e86b",
+    "ontology_sha256": "c0051fdd88c91ba0e6819aeffc3a37285714593147a6444b9cf45593f8ce37f2",
+    "object_type": "statement",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [],
+    "links_in": [
+      {
+        "link_type": "about",
+        "source_id": "fnb-annual-financial-statements"
+      },
+      {
+        "link_type": "about",
+        "source_id": "fnb-financial-line-items-glossary"
+      },
+      {
+        "link_type": "about",
+        "source_id": "how-to-read-fnb-financials"
+      },
+      {
+        "link_type": "about",
+        "source_id": "monthly-management-vs-annual-statutory"
+      }
+    ],
+    "source_count": 0,
+    "evidence_age_days": null,
+    "links_in_count": 4
+  },
+  {
+    "id": "income-statement-pnl",
+    "path": "entities/income-statement-pnl.md",
+    "sha256": "7603e1f6d625d6eea96f0f846d1cb5954692952aaa6bc87772963b706dda525c",
+    "ontology_sha256": "c0051fdd88c91ba0e6819aeffc3a37285714593147a6444b9cf45593f8ce37f2",
+    "object_type": "statement",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [],
+    "links_in": [
+      {
+        "link_type": "about",
+        "source_id": "fnb-annual-financial-statements"
+      },
+      {
+        "link_type": "about",
+        "source_id": "fnb-financial-line-items-glossary"
+      },
+      {
+        "link_type": "about",
+        "source_id": "fnb-monthly-pnl-structure"
+      },
+      {
+        "link_type": "about",
+        "source_id": "how-to-read-fnb-financials"
+      },
+      {
+        "link_type": "about",
+        "source_id": "monthly-management-vs-annual-statutory"
+      }
+    ],
+    "source_count": 0,
+    "evidence_age_days": null,
+    "links_in_count": 5
+  },
+  {
+    "id": "menu-engineering-matrix",
+    "path": "entities/menu-engineering-matrix.md",
+    "sha256": "93c5d72a623710431171cbc84de9a9e440f078e2c70d7f5830c9be9c0be68e64",
+    "ontology_sha256": "c0051fdd88c91ba0e6819aeffc3a37285714593147a6444b9cf45593f8ce37f2",
+    "object_type": "framework",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [],
+    "links_in": [
+      {
+        "link_type": "about",
+        "source_id": "fnb-business-model-frameworks"
+      }
+    ],
+    "source_count": 0,
+    "evidence_age_days": null,
+    "links_in_count": 1
+  },
+  {
+    "id": "period-accounting-445",
+    "path": "entities/period-accounting-445.md",
+    "sha256": "eff49a3d6a074751746cd26e1ab896dd962ae8e5d806a539dfcc6fe7994c29f4",
+    "ontology_sha256": "c0051fdd88c91ba0e6819aeffc3a37285714593147a6444b9cf45593f8ce37f2",
+    "object_type": "framework",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [],
+    "links_in": [
+      {
+        "link_type": "about",
+        "source_id": "monthly-management-vs-annual-statutory"
+      }
+    ],
+    "source_count": 0,
+    "evidence_age_days": null,
+    "links_in_count": 1
+  },
+  {
+    "id": "prime-cost-model",
+    "path": "entities/prime-cost-model.md",
+    "sha256": "238a85a1d7bdfb19913acba3831c760dd8bbec91d704e05d2a977c7540d4b7b6",
+    "ontology_sha256": "c0051fdd88c91ba0e6819aeffc3a37285714593147a6444b9cf45593f8ce37f2",
+    "object_type": "framework",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [],
+    "links_in": [
+      {
+        "link_type": "about",
+        "source_id": "fnb-business-model-frameworks"
+      },
+      {
+        "link_type": "about",
+        "source_id": "fnb-monthly-pnl-structure"
+      },
+      {
+        "link_type": "about",
+        "source_id": "how-to-read-fnb-financials"
+      }
+    ],
+    "source_count": 0,
+    "evidence_age_days": null,
+    "links_in_count": 3
+  },
+  {
+    "id": "revpash-framework",
+    "path": "entities/revpash-framework.md",
+    "sha256": "0710fe1e9e9c84d44c4ee361616c3c60aeb54be569a4d4ed435ccc342d88aa78",
+    "ontology_sha256": "c0051fdd88c91ba0e6819aeffc3a37285714593147a6444b9cf45593f8ce37f2",
+    "object_type": "framework",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [],
+    "links_in": [
+      {
+        "link_type": "about",
+        "source_id": "fnb-business-model-frameworks"
+      }
+    ],
+    "source_count": 0,
+    "evidence_age_days": null,
+    "links_in_count": 1
+  },
+  {
+    "id": "usar",
+    "path": "entities/usar.md",
+    "sha256": "82a6171482ead50b43c59642776c890c060a175d4a6120e039d1c47f0f130ad5",
+    "ontology_sha256": "c0051fdd88c91ba0e6819aeffc3a37285714593147a6444b9cf45593f8ce37f2",
+    "object_type": "framework",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [],
+    "links_in": [
+      {
+        "link_type": "about",
+        "source_id": "fnb-business-model-frameworks"
+      },
+      {
+        "link_type": "about",
+        "source_id": "fnb-financial-line-items-glossary"
+      },
+      {
+        "link_type": "about",
+        "source_id": "fnb-monthly-pnl-structure"
+      }
+    ],
+    "source_count": 0,
+    "evidence_age_days": null,
+    "links_in_count": 3
+  },
+  {
+    "id": "vas-circular-99-2025",
+    "path": "entities/vas-circular-99-2025.md",
+    "sha256": "aac3ccb24cd609dc03848568a551ed201940645e9c1b9b5d3f051cc6c2819d9e",
+    "ontology_sha256": "c0051fdd88c91ba0e6819aeffc3a37285714593147a6444b9cf45593f8ce37f2",
+    "object_type": "framework",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [],
+    "links_in": [
+      {
+        "link_type": "about",
+        "source_id": "fnb-annual-financial-statements"
+      },
+      {
+        "link_type": "about",
+        "source_id": "monthly-management-vs-annual-statutory"
+      }
+    ],
+    "source_count": 0,
+    "evidence_age_days": null,
+    "links_in_count": 2
+  },
+  {
+    "id": "fnb-annual-financial-statements",
+    "path": "fnb-annual-financial-statements.md",
+    "sha256": "4d5cf9fe6ba5ee9d837af77446b34bfc5b497fdabb8f0e909a9b20b5707751de",
+    "ontology_sha256": "c0051fdd88c91ba0e6819aeffc3a37285714593147a6444b9cf45593f8ce37f2",
+    "object_type": "guide",
+    "superseded_by": null,
+    "domain": "fnb-business-finance",
+    "trust_tier": "draft",
+    "when": [
+      "l\u1eadp ho\u1eb7c \u0111\u1ecdc b\u1ed9 b\u00e1o c\u00e1o t\u00e0i ch\u00ednh cu\u1ed1i n\u0103m chu\u1ea9n m\u1ef1c cho doanh nghi\u1ec7p F&B",
+      "\u0111\u1ed1i chi\u1ebfu chu\u1ea9n qu\u1ea3n tr\u1ecb F&B qu\u1ed1c t\u1ebf (USAR/IFRS) v\u1edbi ch\u1ebf \u0111\u1ed9 k\u1ebf to\u00e1n Vi\u1ec7t Nam (Th\u00f4ng t\u01b0 99/2025 thay Th\u00f4ng t\u01b0 200)"
+    ],
+    "description": "C\u1ea5u tr\u00fac b\u1ed9 3 b\u00e1o c\u00e1o t\u00e0i ch\u00ednh n\u0103m (P&L, B\u00e1o c\u00e1o t\u00ecnh h\u00ecnh t\u00e0i ch\u00ednh, L\u01b0u chuy\u1ec3n ti\u1ec1n t\u1ec7), c\u01a1 ch\u1ebf li\u00ean k\u1ebft 3 chi\u1ec1u v\u00e0 c\u1eadp nh\u1eadt Th\u00f4ng t\u01b0 99/2025/TT-BTC t\u1ea1i Vi\u1ec7t Nam.",
+    "status": "experimental",
+    "links_out": [
+      {
+        "link_type": "cites",
+        "target_id": "annual-report-scope-three-statements"
+      },
+      {
+        "link_type": "cites",
+        "target_id": "three-financial-statements-link"
+      },
+      {
+        "link_type": "cites",
+        "target_id": "vn-vas-tt99-coa-autonomy"
+      },
+      {
+        "link_type": "cites",
+        "target_id": "vn-vas-tt99-statement-rename"
+      },
+      {
+        "link_type": "about",
+        "target_id": "vas-circular-99-2025"
+      },
+      {
+        "link_type": "about",
+        "target_id": "income-statement-pnl"
+      },
+      {
+        "link_type": "about",
+        "target_id": "balance-sheet-sofp"
+      },
+      {
+        "link_type": "about",
+        "target_id": "cash-flow-statement"
+      },
+      {
+        "link_type": "depends-on",
+        "target_id": "fnb-financial-line-items-glossary"
+      }
+    ],
+    "links_in": [
+      {
+        "link_type": "compares",
+        "source_id": "monthly-management-vs-annual-statutory"
+      },
+      {
+        "link_type": "depends-on",
+        "source_id": "how-to-read-fnb-financials"
+      }
+    ],
+    "source_count": 7,
+    "evidence_age_days": 0,
+    "links_in_count": 2
+  },
+  {
+    "id": "fnb-business-model-frameworks",
+    "path": "fnb-business-model-frameworks.md",
+    "sha256": "1a6ae5f732b3da702c319378c1e856668e55667235336d313994fa56bc14263f",
+    "ontology_sha256": "c0051fdd88c91ba0e6819aeffc3a37285714593147a6444b9cf45593f8ce37f2",
+    "object_type": "concept",
+    "superseded_by": null,
+    "domain": "fnb-business-finance",
+    "trust_tier": "draft",
+    "when": [
+      "thi\u1ebft k\u1ebf m\u00f4 h\u00ecnh kinh doanh qu\u00e1n cafe, tr\u00e0 s\u1eefa, QSR ho\u1eb7c nh\u00e0 h\u00e0ng m\u1edbi",
+      "t\u1ed1i \u01b0u bi\u00ean l\u1ee3i nhu\u1eadn th\u1ef1c \u0111\u01a1n, n\u0103ng su\u1ea5t ch\u1ed7 ng\u1ed3i v\u00e0 c\u1ea5u tr\u00fac chi ph\u00ed nguy\u00ean v\u1eadt li\u1ec7u - nh\u00e2n s\u1ef1"
+    ],
+    "description": "T\u1ed5ng h\u1ee3p c\u00e1c framework qu\u1ea3n tr\u1ecb v\u00e0 kinh t\u1ebf h\u1ecdc \u0111\u01a1n v\u1ecb c\u1ed1t l\u00f5i gi\u00fap x\u00e2y d\u1ef1ng v\u00e0 v\u1eadn h\u00e0nh m\u00f4 h\u00ecnh F&B c\u00f3 l\u1ee3i nhu\u1eadn b\u1ec1n v\u1eefng.",
+    "status": "experimental",
+    "links_out": [
+      {
+        "link_type": "cites",
+        "target_id": "menu-engineering-matrix-quadrants"
+      },
+      {
+        "link_type": "cites",
+        "target_id": "menu-engineering-static-trap"
+      },
+      {
+        "link_type": "cites",
+        "target_id": "prime-cost-danger-zone-70"
+      },
+      {
+        "link_type": "cites",
+        "target_id": "prime-cost-formula-benchmark"
+      },
+      {
+        "link_type": "cites",
+        "target_id": "revpash-formula-capacity"
+      },
+      {
+        "link_type": "cites",
+        "target_id": "revpash-occupancy-myth"
+      },
+      {
+        "link_type": "cites",
+        "target_id": "usar-coa-prime-cost-formula"
+      },
+      {
+        "link_type": "cites",
+        "target_id": "usar-standard-structure"
+      },
+      {
+        "link_type": "about",
+        "target_id": "usar"
+      },
+      {
+        "link_type": "about",
+        "target_id": "prime-cost-model"
+      },
+      {
+        "link_type": "about",
+        "target_id": "menu-engineering-matrix"
+      },
+      {
+        "link_type": "about",
+        "target_id": "revpash-framework"
+      }
+    ],
+    "links_in": [
+      {
+        "link_type": "depends-on",
+        "source_id": "fnb-monthly-pnl-structure"
+      }
+    ],
+    "source_count": 6,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  },
+  {
+    "id": "fnb-financial-line-items-glossary",
+    "path": "fnb-financial-line-items-glossary.md",
+    "sha256": "a51f3760759548a435ce0cdbc0ab826730a7b1196ad63d0ca5bdae3a12b78f88",
+    "ontology_sha256": "c0051fdd88c91ba0e6819aeffc3a37285714593147a6444b9cf45593f8ce37f2",
+    "object_type": "guide",
+    "superseded_by": null,
+    "domain": "fnb-business-finance",
+    "trust_tier": "draft",
+    "when": [
+      "tra c\u1ee9u \u0111\u1ecbnh ngh\u0129a v\u00e0 c\u00f4ng th\u1ee9c c\u1ee7a t\u1eebng d\u00f2ng s\u1ed1 li\u1ec7u trong b\u00e1o c\u00e1o t\u00e0i ch\u00ednh F&B",
+      "ph\u00e2n bi\u1ec7t \u0111\u00fang COGS, Gross Profit, Prime Cost, EBITDA, Depreciation, Working Capital v\u00e0 Free Cash Flow"
+    ],
+    "description": "\u0110\u1ecbnh ngh\u0129a chu\u1ea9n x\u00e1c, c\u00f4ng th\u1ee9c t\u00ednh v\u00e0 \u00fd ngh\u0129a v\u1eadn h\u00e0nh c\u1ee7a t\u1eebng d\u00f2ng ch\u1ec9 ti\u00eau tr\u00ean P&L, Balance Sheet / Statement of Financial Position v\u00e0 Cash Flow Statement.",
+    "status": "experimental",
+    "links_out": [
+      {
+        "link_type": "cites",
+        "target_id": "balance-sheet-equation-elements"
+      },
+      {
+        "link_type": "cites",
+        "target_id": "capex-miscoded-as-repairs-failure"
+      },
+      {
+        "link_type": "cites",
+        "target_id": "cash-flow-three-activities"
+      },
+      {
+        "link_type": "cites",
+        "target_id": "cogs-inventory-formula"
+      },
+      {
+        "link_type": "cites",
+        "target_id": "pnl-profit-tiers-ebitda"
+      },
+      {
+        "link_type": "cites",
+        "target_id": "working-capital-and-fcf-formulas"
+      },
+      {
+        "link_type": "about",
+        "target_id": "usar"
+      },
+      {
+        "link_type": "about",
+        "target_id": "income-statement-pnl"
+      },
+      {
+        "link_type": "about",
+        "target_id": "balance-sheet-sofp"
+      },
+      {
+        "link_type": "about",
+        "target_id": "cash-flow-statement"
+      }
+    ],
+    "links_in": [
+      {
+        "link_type": "depends-on",
+        "source_id": "fnb-annual-financial-statements"
+      },
+      {
+        "link_type": "depends-on",
+        "source_id": "how-to-read-fnb-financials"
+      }
+    ],
+    "source_count": 6,
+    "evidence_age_days": 0,
+    "links_in_count": 2
+  },
+  {
+    "id": "fnb-monthly-pnl-structure",
+    "path": "fnb-monthly-pnl-structure.md",
+    "sha256": "ab90869a931fcab10ab5749d3f97b33e08f82fa9e2a85dce431efcbec71081cf",
+    "ontology_sha256": "c0051fdd88c91ba0e6819aeffc3a37285714593147a6444b9cf45593f8ce37f2",
+    "object_type": "guide",
+    "superseded_by": null,
+    "domain": "fnb-business-finance",
+    "trust_tier": "draft",
+    "when": [
+      "x\u00e2y d\u1ef1ng m\u1eabu b\u00e1o c\u00e1o P&L qu\u1ea3n tr\u1ecb h\u00e0ng th\u00e1ng cho qu\u00e1n cafe, QSR ho\u1eb7c nh\u00e0 h\u00e0ng",
+      "thi\u1ebft l\u1eadp h\u1ec7 th\u1ed1ng t\u00e0i kho\u1ea3n k\u1ebf to\u00e1n (Chart of Accounts) \u0111\u1ec3 \u0111\u1ecdc th\u1eb3ng Prime Cost v\u00e0 bi\u00ean g\u1ed9p"
+    ],
+    "description": "H\u01b0\u1edbng d\u1eabn c\u1ea5u tr\u00fac t\u1eebng t\u1ea7ng c\u1ee7a b\u00e1o c\u00e1o P&L theo th\u00e1ng chu\u1ea9n USAR, c\u00e1ch t\u00e1ch doanh thu/COGS/nh\u00e2n s\u1ef1 v\u00e0 nh\u1ecbp theo d\u00f5i tu\u1ea7n-th\u00e1ng.",
+    "status": "experimental",
+    "links_out": [
+      {
+        "link_type": "cites",
+        "target_id": "category-matched-sales-cogs-split"
+      },
+      {
+        "link_type": "cites",
+        "target_id": "contra-revenue-comps-discounts"
+      },
+      {
+        "link_type": "cites",
+        "target_id": "loaded-labor-cost-components"
+      },
+      {
+        "link_type": "cites",
+        "target_id": "monthly-pnl-top-to-bottom-flow"
+      },
+      {
+        "link_type": "cites",
+        "target_id": "omitting-payroll-taxes-failure"
+      },
+      {
+        "link_type": "cites",
+        "target_id": "weekly-prime-cost-tracking"
+      },
+      {
+        "link_type": "about",
+        "target_id": "usar"
+      },
+      {
+        "link_type": "about",
+        "target_id": "prime-cost-model"
+      },
+      {
+        "link_type": "about",
+        "target_id": "income-statement-pnl"
+      },
+      {
+        "link_type": "depends-on",
+        "target_id": "fnb-business-model-frameworks"
+      }
+    ],
+    "links_in": [
+      {
+        "link_type": "compares",
+        "source_id": "monthly-management-vs-annual-statutory"
+      },
+      {
+        "link_type": "depends-on",
+        "source_id": "how-to-read-fnb-financials"
+      }
+    ],
+    "source_count": 4,
+    "evidence_age_days": 0,
+    "links_in_count": 2
+  },
+  {
+    "id": "how-to-read-fnb-financials",
+    "path": "how-to-read-fnb-financials.md",
+    "sha256": "df0477c216cc9fd94cf521cf90f3a78a6727c9647907cac4e1a81672c9b97986",
+    "ontology_sha256": "c0051fdd88c91ba0e6819aeffc3a37285714593147a6444b9cf45593f8ce37f2",
+    "object_type": "guide",
+    "superseded_by": null,
+    "domain": "fnb-business-finance",
+    "trust_tier": "draft",
+    "when": [
+      "\u0111\u1ecdc b\u00e1o c\u00e1o t\u00e0i ch\u00ednh h\u00e0ng th\u00e1ng ho\u1eb7c h\u00e0ng n\u0103m \u0111\u1ec3 ki\u1ec3m tra qu\u00e1n \u0111ang kh\u1ecfe hay g\u1eb7p r\u1ee7i ro \u1ea9n",
+      "gi\u1ea3i th\u00edch v\u00ec sao P&L b\u00e1o l\u00e3i nh\u01b0ng s\u1ed1 d\u01b0 t\u00e0i kho\u1ea3n ng\u00e2n h\u00e0ng l\u1ea1i gi\u1ea3m"
+    ],
+    "description": "Quy tr\u00ecnh \u0111\u1ecdc ch\u00e9o b\u1ed9 3 b\u00e1o c\u00e1o t\u00e0i ch\u00ednh, nh\u1eadn di\u1ec7n b\u1eaby l\u00e3i tr\u00ean gi\u1ea5y - h\u1ebft ti\u1ec1n m\u1eb7t v\u00e0 d\u00f9ng c\u00e1c ng\u01b0\u1ee1ng chu\u1ea9n thanh kho\u1ea3n/d\u00f2ng ti\u1ec1n \u0111\u1ec3 ch\u1ea9n \u0111o\u00e1n s\u1ee9c kh\u1ecfe qu\u00e1n.",
+    "status": "experimental",
+    "links_out": [
+      {
+        "link_type": "cites",
+        "target_id": "accrual-vs-cash-timing-gap"
+      },
+      {
+        "link_type": "cites",
+        "target_id": "ocf-exceeds-net-income-diagnostic"
+      },
+      {
+        "link_type": "cites",
+        "target_id": "pnl-only-blindspot-failure"
+      },
+      {
+        "link_type": "cites",
+        "target_id": "profit-vs-cash-flow-trap"
+      },
+      {
+        "link_type": "cites",
+        "target_id": "working-capital-liquidity-benchmarks"
+      },
+      {
+        "link_type": "about",
+        "target_id": "prime-cost-model"
+      },
+      {
+        "link_type": "about",
+        "target_id": "income-statement-pnl"
+      },
+      {
+        "link_type": "about",
+        "target_id": "balance-sheet-sofp"
+      },
+      {
+        "link_type": "about",
+        "target_id": "cash-flow-statement"
+      },
+      {
+        "link_type": "depends-on",
+        "target_id": "fnb-financial-line-items-glossary"
+      },
+      {
+        "link_type": "depends-on",
+        "target_id": "fnb-monthly-pnl-structure"
+      },
+      {
+        "link_type": "depends-on",
+        "target_id": "fnb-annual-financial-statements"
+      }
+    ],
+    "links_in": [],
+    "source_count": 5,
+    "evidence_age_days": 0,
+    "links_in_count": 0
+  },
+  {
+    "id": "monthly-management-vs-annual-statutory",
+    "path": "monthly-management-vs-annual-statutory.md",
+    "sha256": "440071c167e3d8288ada6783877a043f779b87a0eed7ac3f1aa5a7d2898b03e4",
+    "ontology_sha256": "c0051fdd88c91ba0e6819aeffc3a37285714593147a6444b9cf45593f8ce37f2",
+    "object_type": "comparison",
+    "superseded_by": null,
+    "domain": "fnb-business-finance",
+    "trust_tier": "draft",
+    "when": [
+      "quy\u1ebft \u0111\u1ecbnh ch\u1ecdn l\u1ecbch b\u00e1o c\u00e1o 12 th\u00e1ng d\u01b0\u01a1ng l\u1ecbch hay l\u1ecbch 4-4-5 / 13 k\u1ef3 cho m\u00f4 h\u00ecnh F&B",
+      "ph\u00e2n t\u00e1ch m\u1ee5c ti\u00eau s\u1eed d\u1ee5ng gi\u1eefa b\u00e1o c\u00e1o qu\u1ea3n tr\u1ecb th\u00e1ng v\u00e0 b\u00e1o c\u00e1o t\u00e0i ch\u00ednh n\u0103m"
+    ],
+    "description": "So s\u00e1nh c\u1ea5u tr\u00fac, chu k\u1ef3 k\u1ebf to\u00e1n (l\u1ecbch 12 th\u00e1ng vs 4-4-5/13 k\u1ef3), m\u1ee5c \u0111\u00edch ra quy\u1ebft \u0111\u1ecbnh v\u00e0 chi ph\u00ed v\u1eadn h\u00e0nh gi\u1eefa b\u00e1o c\u00e1o th\u00e1ng n\u1ed9i b\u1ed9 v\u00e0 b\u00e1o c\u00e1o n\u0103m ph\u00e1p \u0111\u1ecbnh.",
+    "status": "experimental",
+    "links_out": [
+      {
+        "link_type": "cites",
+        "target_id": "calendar-month-vs-445-contradiction"
+      },
+      {
+        "link_type": "cites",
+        "target_id": "monthly-vs-annual-cadence"
+      },
+      {
+        "link_type": "about",
+        "target_id": "period-accounting-445"
+      },
+      {
+        "link_type": "about",
+        "target_id": "vas-circular-99-2025"
+      },
+      {
+        "link_type": "about",
+        "target_id": "income-statement-pnl"
+      },
+      {
+        "link_type": "about",
+        "target_id": "balance-sheet-sofp"
+      },
+      {
+        "link_type": "about",
+        "target_id": "cash-flow-statement"
+      },
+      {
+        "link_type": "compares",
+        "target_id": "fnb-monthly-pnl-structure"
+      },
+      {
+        "link_type": "compares",
+        "target_id": "fnb-annual-financial-statements"
+      }
+    ],
+    "links_in": [],
+    "source_count": 3,
+    "evidence_age_days": 0,
+    "links_in_count": 0
+  },
+  {
+    "id": "aaronallen-com-blog-restaurant-cash-flow-statement",
+    "path": "sources/aaronallen-com-blog-restaurant-cash-flow-statement.md",
+    "sha256": "3062c393dbb67e17dbccdfb8fe1499fc9302661a3c45045fb89feef203bd3f4b",
+    "ontology_sha256": "c0051fdd88c91ba0e6819aeffc3a37285714593147a6444b9cf45593f8ce37f2",
+    "object_type": "source",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "experimental",
+    "links_out": [],
+    "links_in": [
+      {
+        "link_type": "supported-by",
+        "source_id": "cash-flow-three-activities"
+      },
+      {
+        "link_type": "supported-by",
+        "source_id": "ocf-exceeds-net-income-diagnostic"
+      },
+      {
+        "link_type": "supported-by",
+        "source_id": "working-capital-and-fcf-formulas"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 3
+  },
+  {
+    "id": "ahlbeckcook-com-resources-restaurant-prime-cost",
+    "path": "sources/ahlbeckcook-com-resources-restaurant-prime-cost.md",
+    "sha256": "e3a4416e4440cf44b0ec89388b4840678ddded0c5edd0a12001b5a35f69a4350",
+    "ontology_sha256": "c0051fdd88c91ba0e6819aeffc3a37285714593147a6444b9cf45593f8ce37f2",
+    "object_type": "source",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "experimental",
+    "links_out": [],
+    "links_in": [
+      {
+        "link_type": "supported-by",
+        "source_id": "cogs-inventory-formula"
+      },
+      {
+        "link_type": "supported-by",
+        "source_id": "omitting-payroll-taxes-failure"
+      },
+      {
+        "link_type": "supported-by",
+        "source_id": "prime-cost-formula-benchmark"
+      },
+      {
+        "link_type": "supported-by",
+        "source_id": "weekly-prime-cost-tracking"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 4
+  },
+  {
+    "id": "expertis-vn-en-circular-99-corporate-accounting-vietnam",
+    "path": "sources/expertis-vn-en-circular-99-corporate-accounting-vietnam.md",
+    "sha256": "56b0c4aaff26a0c2e1d78ae94725bc2be7123127372bce235f35345e3d57ce05",
+    "ontology_sha256": "c0051fdd88c91ba0e6819aeffc3a37285714593147a6444b9cf45593f8ce37f2",
+    "object_type": "source",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "experimental",
+    "links_out": [],
+    "links_in": [
+      {
+        "link_type": "supported-by",
+        "source_id": "vn-vas-tt99-statement-rename"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  },
+  {
+    "id": "online-hbs-edu-blog-post-how-to-read-financial-statements",
+    "path": "sources/online-hbs-edu-blog-post-how-to-read-financial-statements.md",
+    "sha256": "bf87103ed156a44ea0f52ba7a038a20153718a42a2831a7acf1a7a6280d28d51",
+    "ontology_sha256": "c0051fdd88c91ba0e6819aeffc3a37285714593147a6444b9cf45593f8ce37f2",
+    "object_type": "source",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "experimental",
+    "links_out": [],
+    "links_in": [
+      {
+        "link_type": "supported-by",
+        "source_id": "annual-report-scope-three-statements"
+      },
+      {
+        "link_type": "supported-by",
+        "source_id": "balance-sheet-equation-elements"
+      },
+      {
+        "link_type": "supported-by",
+        "source_id": "cash-flow-three-activities"
+      },
+      {
+        "link_type": "supported-by",
+        "source_id": "monthly-pnl-top-to-bottom-flow"
+      },
+      {
+        "link_type": "supported-by",
+        "source_id": "ocf-exceeds-net-income-diagnostic"
+      },
+      {
+        "link_type": "supported-by",
+        "source_id": "pnl-profit-tiers-ebitda"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 6
+  },
+  {
+    "id": "pivotal180-com-the-three-key-financial-statements",
+    "path": "sources/pivotal180-com-the-three-key-financial-statements.md",
+    "sha256": "5933ae239d922c2271203fbd1bcc7800d49a853bce838e8f146bcdd312ae97f0",
+    "ontology_sha256": "c0051fdd88c91ba0e6819aeffc3a37285714593147a6444b9cf45593f8ce37f2",
+    "object_type": "source",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "experimental",
+    "links_out": [],
+    "links_in": [
+      {
+        "link_type": "supported-by",
+        "source_id": "accrual-vs-cash-timing-gap"
+      },
+      {
+        "link_type": "supported-by",
+        "source_id": "three-financial-statements-link"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 2
+  },
+  {
+    "id": "sevenrooms-com-blog-restaurant-revpash",
+    "path": "sources/sevenrooms-com-blog-restaurant-revpash.md",
+    "sha256": "399577fbe22aa610c539012401a7f585f462aa2c10687a39e950a1488be3c2d6",
+    "ontology_sha256": "c0051fdd88c91ba0e6819aeffc3a37285714593147a6444b9cf45593f8ce37f2",
+    "object_type": "source",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "experimental",
+    "links_out": [],
+    "links_in": [
+      {
+        "link_type": "supported-by",
+        "source_id": "revpash-formula-capacity"
+      },
+      {
+        "link_type": "supported-by",
+        "source_id": "revpash-occupancy-myth"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 2
+  },
+  {
+    "id": "thefoost-com-blog-menu-engineering-restaurant-menu-design",
+    "path": "sources/thefoost-com-blog-menu-engineering-restaurant-menu-design.md",
+    "sha256": "67f4bc801d4611003e99d43e5c52527dd714666d92431c9114f519d56e69f1c4",
+    "ontology_sha256": "c0051fdd88c91ba0e6819aeffc3a37285714593147a6444b9cf45593f8ce37f2",
+    "object_type": "source",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "experimental",
+    "links_out": [],
+    "links_in": [
+      {
+        "link_type": "supported-by",
+        "source_id": "menu-engineering-matrix-quadrants"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  },
+  {
+    "id": "vietnam-acclime-com-news-insights-circular-99-2025-key",
+    "path": "sources/vietnam-acclime-com-news-insights-circular-99-2025-key.md",
+    "sha256": "634d9d3614c8ef7ec58b5650a6c8f0c2b68bcd32b4704a3b5472533fdea5d38f",
+    "ontology_sha256": "c0051fdd88c91ba0e6819aeffc3a37285714593147a6444b9cf45593f8ce37f2",
+    "object_type": "source",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "experimental",
+    "links_out": [],
+    "links_in": [
+      {
+        "link_type": "supported-by",
+        "source_id": "vn-vas-tt99-coa-autonomy"
+      },
+      {
+        "link_type": "supported-by",
+        "source_id": "vn-vas-tt99-statement-rename"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 2
+  },
+  {
+    "id": "www-couverte-io-journal-menu-engineering-matrix-explained",
+    "path": "sources/www-couverte-io-journal-menu-engineering-matrix-explained.md",
+    "sha256": "c9e0ea4ed24dc6f42493cc4bd36a8a32c2105ab4ee233420d8bb1ba09bddc757",
+    "ontology_sha256": "c0051fdd88c91ba0e6819aeffc3a37285714593147a6444b9cf45593f8ce37f2",
+    "object_type": "source",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "experimental",
+    "links_out": [],
+    "links_in": [
+      {
+        "link_type": "supported-by",
+        "source_id": "menu-engineering-matrix-quadrants"
+      },
+      {
+        "link_type": "supported-by",
+        "source_id": "menu-engineering-static-trap"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 2
+  },
+  {
+    "id": "www-forvismazars-com-vn-en-insights-vietnam-updates-thought",
+    "path": "sources/www-forvismazars-com-vn-en-insights-vietnam-updates-thought.md",
+    "sha256": "d86bda6bec772a07a5d2d5a889ee61e50fb359432338513866cdd7385246ff58",
+    "ontology_sha256": "c0051fdd88c91ba0e6819aeffc3a37285714593147a6444b9cf45593f8ce37f2",
+    "object_type": "source",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "experimental",
+    "links_out": [],
+    "links_in": [
+      {
+        "link_type": "supported-by",
+        "source_id": "vn-vas-tt99-coa-autonomy"
+      },
+      {
+        "link_type": "supported-by",
+        "source_id": "vn-vas-tt99-statement-rename"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 2
+  },
+  {
+    "id": "www-getmyfixe-com-comparing-restaurant-accounting-calendars",
+    "path": "sources/www-getmyfixe-com-comparing-restaurant-accounting-calendars.md",
+    "sha256": "ac169444a5ad39d7e7521b22c2d7902877ce9abb164a70597d71c09a637a6280",
+    "ontology_sha256": "c0051fdd88c91ba0e6819aeffc3a37285714593147a6444b9cf45593f8ce37f2",
+    "object_type": "source",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "experimental",
+    "links_out": [],
+    "links_in": [
+      {
+        "link_type": "supported-by",
+        "source_id": "monthly-vs-annual-cadence"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  },
+  {
+    "id": "www-paperchase-ac-accounting-restaurant-chart-of-accounts",
+    "path": "sources/www-paperchase-ac-accounting-restaurant-chart-of-accounts.md",
+    "sha256": "d72e6f908e643f632a1fd328c2066faef0effff637372413bd5b90e47b497c28",
+    "ontology_sha256": "c0051fdd88c91ba0e6819aeffc3a37285714593147a6444b9cf45593f8ce37f2",
+    "object_type": "source",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "experimental",
+    "links_out": [],
+    "links_in": [
+      {
+        "link_type": "supported-by",
+        "source_id": "category-matched-sales-cogs-split"
+      },
+      {
+        "link_type": "supported-by",
+        "source_id": "contra-revenue-comps-discounts"
+      },
+      {
+        "link_type": "supported-by",
+        "source_id": "usar-coa-prime-cost-formula"
+      },
+      {
+        "link_type": "supported-by",
+        "source_id": "usar-standard-structure"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 4
+  },
+  {
+    "id": "www-paperchase-ac-accounting-restaurant-financial-statements",
+    "path": "sources/www-paperchase-ac-accounting-restaurant-financial-statements.md",
+    "sha256": "731ced4b8b983693983dedfbf946780b3f9db0dbb8b04747696152d485820926",
+    "ontology_sha256": "c0051fdd88c91ba0e6819aeffc3a37285714593147a6444b9cf45593f8ce37f2",
+    "object_type": "source",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "experimental",
+    "links_out": [],
+    "links_in": [
+      {
+        "link_type": "supported-by",
+        "source_id": "annual-report-scope-three-statements"
+      },
+      {
+        "link_type": "supported-by",
+        "source_id": "balance-sheet-equation-elements"
+      },
+      {
+        "link_type": "supported-by",
+        "source_id": "capex-miscoded-as-repairs-failure"
+      },
+      {
+        "link_type": "supported-by",
+        "source_id": "category-matched-sales-cogs-split"
+      },
+      {
+        "link_type": "supported-by",
+        "source_id": "monthly-pnl-top-to-bottom-flow"
+      },
+      {
+        "link_type": "supported-by",
+        "source_id": "pnl-only-blindspot-failure"
+      },
+      {
+        "link_type": "supported-by",
+        "source_id": "profit-vs-cash-flow-trap"
+      },
+      {
+        "link_type": "supported-by",
+        "source_id": "three-financial-statements-link"
+      },
+      {
+        "link_type": "supported-by",
+        "source_id": "weekly-prime-cost-tracking"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 9
+  },
+  {
+    "id": "www-restaurant-accounting-com-12-calendar-months-vs-4-4-5",
+    "path": "sources/www-restaurant-accounting-com-12-calendar-months-vs-4-4-5.md",
+    "sha256": "60eccb561cfc41d14c94258d7f5b41050ae58936e5603d38f5c57157c6f73aa2",
+    "ontology_sha256": "c0051fdd88c91ba0e6819aeffc3a37285714593147a6444b9cf45593f8ce37f2",
+    "object_type": "source",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "experimental",
+    "links_out": [],
+    "links_in": [
+      {
+        "link_type": "supported-by",
+        "source_id": "calendar-month-vs-445-contradiction"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  },
+  {
+    "id": "www-useforcs-com-blog-4-4-5-accounting-restaurant-fiscal",
+    "path": "sources/www-useforcs-com-blog-4-4-5-accounting-restaurant-fiscal.md",
+    "sha256": "db1c9257548fa8725b4444d513cd0bae27a9de2b72f227f1d21cc006f3aeaefe",
+    "ontology_sha256": "c0051fdd88c91ba0e6819aeffc3a37285714593147a6444b9cf45593f8ce37f2",
+    "object_type": "source",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "experimental",
+    "links_out": [],
+    "links_in": [
+      {
+        "link_type": "supported-by",
+        "source_id": "monthly-vs-annual-cadence"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  },
+  {
+    "id": "www-useforcs-com-blog-restaurant-prime-cost-explained",
+    "path": "sources/www-useforcs-com-blog-restaurant-prime-cost-explained.md",
+    "sha256": "87862ef8c27dc2202e3398e385ee7224002f02cdab6a61a951c20cb34f20f9dd",
+    "ontology_sha256": "c0051fdd88c91ba0e6819aeffc3a37285714593147a6444b9cf45593f8ce37f2",
+    "object_type": "source",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "experimental",
+    "links_out": [],
+    "links_in": [
+      {
+        "link_type": "supported-by",
+        "source_id": "cogs-inventory-formula"
+      },
+      {
+        "link_type": "supported-by",
+        "source_id": "loaded-labor-cost-components"
+      },
+      {
+        "link_type": "supported-by",
+        "source_id": "prime-cost-danger-zone-70"
+      },
+      {
+        "link_type": "supported-by",
+        "source_id": "prime-cost-formula-benchmark"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 4
+  },
+  {
+    "id": "www-vastcfo-com-restaurant-working-capital-explained",
+    "path": "sources/www-vastcfo-com-restaurant-working-capital-explained.md",
+    "sha256": "83fbf454f0cc9d69058c7a63cae71ef4b5ce91ad2e575d26a5abeb41b7d37a38",
+    "ontology_sha256": "c0051fdd88c91ba0e6819aeffc3a37285714593147a6444b9cf45593f8ce37f2",
+    "object_type": "source",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "experimental",
+    "links_out": [],
+    "links_in": [
+      {
+        "link_type": "supported-by",
+        "source_id": "pnl-only-blindspot-failure"
+      },
+      {
+        "link_type": "supported-by",
+        "source_id": "profit-vs-cash-flow-trap"
+      },
+      {
+        "link_type": "supported-by",
+        "source_id": "working-capital-and-fcf-formulas"
+      },
+      {
+        "link_type": "supported-by",
+        "source_id": "working-capital-liquidity-benchmarks"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 4
+  },
+  {
+    "id": "www-vietnam-briefing-com-news-circular-99-vietnam-accounting",
+    "path": "sources/www-vietnam-briefing-com-news-circular-99-vietnam-accounting.md",
+    "sha256": "88545ab95ec2ed9ba2ee1069c0ea229b2406d32bdc438717e5d2731254e35b07",
+    "ontology_sha256": "c0051fdd88c91ba0e6819aeffc3a37285714593147a6444b9cf45593f8ce37f2",
+    "object_type": "source",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "experimental",
+    "links_out": [],
+    "links_in": [
+      {
+        "link_type": "supported-by",
+        "source_id": "vn-vas-tt99-coa-autonomy"
+      },
+      {
+        "link_type": "supported-by",
+        "source_id": "vn-vas-tt99-statement-rename"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 2
+  }
+]

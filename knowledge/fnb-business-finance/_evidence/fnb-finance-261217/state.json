@@ -1,0 +1,27 @@
+{
+  "run_id": "fnb-finance-261217",
+  "round": 0,
+  "status": "RUNNING",
+  "budget_used": 18,
+  "budget_total": 120,
+  "remaining_budget_calls": 102,
+  "gaps": [],
+  "resolved": [],
+  "required_claim_ids": [
+    "usar-standard-structure",
+    "prime-cost-formula-benchmark",
+    "monthly-vs-annual-cadence",
+    "three-financial-statements-link",
+    "cogs-inventory-formula",
+    "vn-vas-tt99-statement-rename"
+  ],
+  "minimum_independent_sources": 2,
+  "last_weighted_delta": 0.5,
+  "researcher_runtime": "gemini-4-neon",
+  "version_applicability": "not_applicable",
+  "version_reason": "Domain and financial accounting knowledge pack (USAR, IFRS/GAAP, Vietnam VAS Circular 99/2025); no software library version.",
+  "execution_applicability": "not_applicable",
+  "execution_reason": "Conceptual F&B business model and financial accounting knowledge pack; no executable codebase.",
+  "has_viable_probe_remaining": false,
+  "consecutive_low_delta_rounds": 0
+}

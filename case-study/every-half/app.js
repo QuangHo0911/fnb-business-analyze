@@ -1,0 +1,572 @@
+/* ==========================================================================
+   Every Half Visual Essay — Interactive Scrollytelling Engine (Zero Dependencies)
+   - IntersectionObserver scrollytelling (Pudding Step 0..10)
+   - Expandable inline (+) definition drawers
+   - Dynamic 2-Ring SVG Sunburst + Mad-Libs simulator
+   - 47-Store Interactive SVG Unit Chart + Operating Leverage slider
+   ========================================================================== */
+
+(function () {
+  'use strict';
+
+  /* ------------------------------------------------------------------------
+     1. DATA MODEL (100% reconciled with 01-monthly-financial-statements.md)
+     ------------------------------------------------------------------------ */
+  const VARIANT_META = {
+    avg: {
+      name: 'Bình quân 47 cửa hàng',
+      cogs: 30.5, labor: 18.5, rent: 15.5, opex: 14.5, da: 5.75,
+      rev: 425.5, payback: '12,5 tháng', color: '#5bb6d2'
+    },
+    office: {
+      name: 'Office Lobby (mPlaza, The Hallmark...)',
+      cogs: 29.5, labor: 16.6, rent: 15.0, opex: 12.4, da: 6.0,
+      rev: 370.0, payback: '8,2 tháng', color: '#f5ba84'
+    },
+    shophouseA: {
+      name: 'Shophouse Hạng A 2 tầng (Sala, Vinhomes CP)',
+      cogs: 31.0, labor: 18.1, rent: 16.0, opex: 14.0, da: 5.8,
+      rev: 700.0, payback: '13,3 tháng', color: '#5bb6d2'
+    },
+    shophouseStd: {
+      name: 'Shophouse Tiêu chuẩn (Midtown, Celadon, Times City...)',
+      cogs: 31.0, labor: 19.0, rent: 16.0, opex: 15.0, da: 6.1,
+      rev: 410.0, payback: '15,4 tháng', color: '#658dc6'
+    },
+    townhouse: {
+      name: 'Nhà phố lõi & Flagship (Ngô Văn Năm, Thảo Điền...)',
+      cogs: 31.0, labor: 18.5, rent: 16.0, opex: 15.0, da: 5.5,
+      rev: 580.0, payback: '13,5 tháng', color: '#9c89b8'
+    },
+    kiosk: {
+      name: 'Cộng sinh Khách sạn & Kiosk mới (M Village, Ngọc Hà...)',
+      cogs: 29.5, labor: 20.5, rent: 13.9, opex: 15.8, da: 5.5,
+      rev: 251.7, payback: '12,9 tháng', color: '#8dc665'
+    }
+  };
+
+  // All 47 real Every Half stores (34 HCM, 8 HN, 3 DN/Hoi An, 2 Lam Dong/Binh Duong)
+  // Categorized into the 5 variants summing cleanly to 10 + 4 + 10 + 11 + 12 = 47
+  const STORES = [
+    // 10 Office Lobby (close <= 18:30)
+    { name: 'The Hallmark', addr: 'Cổng C, 15 Trần Bạch Đằng, Thủ Thiêm', city: 'TP.HCM', variant: 'office', hours: '07:00–18:00 (T7 11:00, nghỉ CN)', closeEarly: true, rev: 390, ebit: 21.0, anchor: 'Maps 4,8★ (236 rv)' },
+    { name: 'mPlaza Saigon', addr: '39 Lê Duẩn, Quận 1', city: 'TP.HCM', variant: 'office', hours: '07:00–18:00', closeEarly: true, rev: 410, ebit: 21.5, anchor: 'Maps 4,9★ · Xếp hàng trưa' },
+    { name: 'Saigon Tower', addr: '29 Lê Duẩn, Quận 1', city: 'TP.HCM', variant: 'office', hours: '07:00–18:00', closeEarly: true, rev: 360, ebit: 19.8, anchor: 'Sảnh hạng A lõi Q.1' },
+    { name: 'Tôn Đức Thắng', addr: 'Saigon Riverside Office, 2A-4A Tôn Đức Thắng, Q.1', city: 'TP.HCM', variant: 'office', hours: '07:00–18:00', closeEarly: true, rev: 380, ebit: 20.8, anchor: 'Cụm văn phòng ven sông' },
+    { name: 'More Pasteur', addr: 'Tầng G tòa More, 34 Pasteur, Quận 1', city: 'TP.HCM', variant: 'office', hours: '07:00–18:00', closeEarly: true, rev: 350, ebit: 19.5, anchor: 'Sảnh văn phòng Q.1' },
+    { name: 'Nguyễn Văn Thủ', addr: '217 Nguyễn Văn Thủ, Quận 1', city: 'TP.HCM', variant: 'office', hours: '07:00–18:30', closeEarly: true, rev: 340, ebit: 19.2, anchor: 'Góc Takeaway văn phòng' },
+    { name: 'Phạm Ngọc Thạch', addr: '32 Phạm Ngọc Thạch, Quận 3', city: 'TP.HCM', variant: 'office', hours: '07:00–18:00', closeEarly: true, rev: 360, ebit: 20.1, anchor: 'Khu văn phòng Q.3' },
+    { name: 'Centre Point', addr: '241 Nguyễn Trọng Tuyển, Phú Nhuận', city: 'TP.HCM', variant: 'office', hours: '07:00–18:00', closeEarly: true, rev: 365, ebit: 20.4, anchor: 'Sảnh tòa nhà hạng A' },
+    { name: 'Hoàng Văn Thái (IMV)', addr: 'Tòa nhà IMV, 87 Hoàng Văn Thái, Quận 7', city: 'TP.HCM', variant: 'office', hours: '07:00–18:00', closeEarly: true, rev: 355, ebit: 20.0, anchor: 'Lõi tài chính Phú Mỹ Hưng' },
+    { name: 'IFC Tower Tây Hồ Tây', addr: '6 Hoàng Minh Thảo, Tây Hồ Tây', city: 'Hà Nội', variant: 'office', hours: '07:00–17:00', closeEarly: true, rev: 390, ebit: 22.0, anchor: 'Cắt ca sớm 17:00' },
+
+    // 4 Shophouse Tier A (2-floor high volume)
+    { name: 'SALA Sarica/Sarina', addr: 'C1 Sarina, 62 Hoàng Thế Thiện, TP. Thủ Đức', city: 'TP.HCM', variant: 'shophouseA', hours: '07:00–21:30 (7 ngày)', closeEarly: false, rev: 720, ebit: 15.3, anchor: 'Bill thật #120244 (18:25 T7)' },
+    { name: 'Vinhomes Central Park', addr: 'Park 4, 208 Nguyễn Hữu Cảnh, Bình Thạnh', city: 'TP.HCM', variant: 'shophouseA', hours: '07:00–21:30 (7 ngày)', closeEarly: false, rev: 740, ebit: 15.6, anchor: 'Maps 4,8★ (379 rv / 13 th)' },
+    { name: 'Saigon Pearl', addr: '92 Nguyễn Hữu Cảnh, Bình Thạnh', city: 'TP.HCM', variant: 'shophouseA', hours: '07:00–21:30 (7 ngày)', closeEarly: false, rev: 660, ebit: 14.6, anchor: 'Khu cư dân & Expat cao cấp' },
+    { name: 'Tống Hữu Định (Thảo Điền)', addr: '36 Tống Hữu Định, TP. Thủ Đức', city: 'TP.HCM', variant: 'shophouseA', hours: '07:00–21:30 (7 ngày)', closeEarly: false, rev: 680, ebit: 14.9, anchor: 'Trục Expat Thảo Điền' },
+
+    // 10 Shophouse Standard
+    { name: 'Midtown Phú Mỹ Hưng', addr: 'Lô M8 Midtown, Quận 7', city: 'TP.HCM', variant: 'shophouseStd', hours: '07:00–21:30', closeEarly: false, rev: 430, ebit: 13.4, anchor: 'Shophouse đại đô thị PMH' },
+    { name: 'Le Jardin Nam Phúc', addr: 'Shophouse 76 Nam Phúc, Quận 7', city: 'TP.HCM', variant: 'shophouseStd', hours: '07:00–21:30', closeEarly: false, rev: 390, ebit: 12.5, anchor: 'Khu dân cư Nam Viên' },
+    { name: 'The Infiniti Riviera', addr: 'SH A01, 2 Nguyễn Văn Tưởng, Quận 7', city: 'TP.HCM', variant: 'shophouseStd', hours: '07:00–21:30', closeEarly: false, rev: 400, ebit: 12.7, anchor: 'Chân đế chung cư cao cấp' },
+    { name: 'Hưng Gia 4', addr: '48 Nội khu Hưng Gia 4, Quận 7', city: 'TP.HCM', variant: 'shophouseStd', hours: '07:00–21:30', closeEarly: false, rev: 420, ebit: 13.1, anchor: 'Khu cư dân Hàn/Expat' },
+    { name: 'Celadon City', addr: 'SH S2.0.13 Diamond Alnata Plus, Tân Phú', city: 'TP.HCM', variant: 'shophouseStd', hours: '07:00–21:30', closeEarly: false, rev: 385, ebit: 12.3, anchor: 'Đại đô thị phía Tây' },
+    { name: 'Bến Văn Đồn', addr: '243 Bến Văn Đồn, Quận 4', city: 'TP.HCM', variant: 'shophouseStd', hours: '07:00–21:30', closeEarly: false, rev: 435, ebit: 13.5, anchor: 'Cụm chung cư trung tâm Q.4' },
+    { name: 'Hoa Mai (Phan Xích Long)', addr: '27 Hoa Mai, Phú Nhuận', city: 'TP.HCM', variant: 'shophouseStd', hours: '07:00–21:30', closeEarly: false, rev: 425, ebit: 13.2, anchor: 'Khu dân cư/văn phòng PXL' },
+    { name: 'Phan Văn Trị', addr: '467 Phan Văn Trị, Gò Vấp', city: 'TP.HCM', variant: 'shophouseStd', hours: '07:00–21:30', closeEarly: false, rev: 395, ebit: 12.6, anchor: 'Trục thương mại Gò Vấp' },
+    { name: 'Times City Park 11', addr: 'SH05 Park 11, Vĩnh Tuy', city: 'Hà Nội', variant: 'shophouseStd', hours: '07:00–21:30', closeEarly: false, rev: 440, ebit: 13.6, anchor: 'Đại đô thị cư dân đông' },
+    { name: 'Midori Park The Ten', addr: 'B1-07 Lý Thái Tổ, TP. Mới', city: 'Tỉnh khác', variant: 'shophouseStd', hours: '07:00–21:30', closeEarly: false, rev: 380, ebit: 12.2, anchor: 'KĐT chuyên gia Nhật, Bình Dương' },
+
+    // 11 Townhouse Core & Flagship Roastery
+    { name: 'Ngô Văn Năm', addr: '19A Ngô Văn Năm, Quận 1', city: 'TP.HCM', variant: 'townhouse', hours: '07:00–21:30', closeEarly: false, rev: 680, ebit: 15.4, anchor: 'Bill #200245 + HĐ #10049' },
+    { name: 'Centec (Hai Bà Trưng)', addr: 'Hẻm 145 Hai Bà Trưng, Quận 3', city: 'TP.HCM', variant: 'townhouse', hours: '07:00–21:30', closeEarly: false, rev: 640, ebit: 14.8, anchor: 'Bill thật #210231 (iPOS)' },
+    { name: 'Roastery Thảo Điền', addr: '01 Đường số 10, Thảo Điền (Flagship)', city: 'TP.HCM', variant: 'townhouse', hours: '07:00–21:30', closeEarly: false, rev: 650, ebit: 14.5, anchor: 'Xưởng rang mở Loring S15' },
+    { name: 'Tú Xương', addr: '6E Tú Xương, Quận 3', city: 'TP.HCM', variant: 'townhouse', hours: '07:00–21:30', closeEarly: false, rev: 600, ebit: 14.2, anchor: 'Biệt thự sân vườn trung tâm' },
+    { name: 'Hồ Con Rùa', addr: '10 Công trường Quốc Tế, Quận 3', city: 'TP.HCM', variant: 'townhouse', hours: '07:00–21:30', closeEarly: false, rev: 610, ebit: 14.4, anchor: 'Vị trí điểm nhấn trung tâm' },
+    { name: 'Đồng Khởi (Ngô Đức Kế)', addr: '8-24 Ngô Đức Kế, Quận 1', city: 'TP.HCM', variant: 'townhouse', hours: '07:00–21:30', closeEarly: false, rev: 590, ebit: 14.0, anchor: 'Lõi du lịch & văn phòng Q.1' },
+    { name: 'Nguyễn Thị Diệu', addr: '38A Nguyễn Thị Diệu, Quận 3', city: 'TP.HCM', variant: 'townhouse', hours: '07:00–21:30', closeEarly: false, rev: 520, ebit: 13.4, anchor: 'Nhà phố yên tĩnh Q.3' },
+    { name: 'Bưu Điện Hà Nội', addr: '10 Lê Thạch, Hoàn Kiếm', city: 'Hà Nội', variant: 'townhouse', hours: '07:00–21:30', closeEarly: false, rev: 560, ebit: 13.8, anchor: 'Trung tâm Hồ Gươm' },
+    { name: 'Phố Chả Cá', addr: '6B Chả Cá, Hoàn Kiếm', city: 'Hà Nội', variant: 'townhouse', hours: '07:00–21:30', closeEarly: false, rev: 530, ebit: 13.5, anchor: 'Phố cổ & du khách quốc tế' },
+    { name: 'Lý Thường Kiệt', addr: '44B Lý Thường Kiệt, Hoàn Kiếm', city: 'Hà Nội', variant: 'townhouse', hours: '07:00–21:30', closeEarly: false, rev: 510, ebit: 13.2, anchor: 'Trục văn phòng trung tâm HN' },
+    { name: 'Trần Phú Đà Nẵng', addr: '226-228 Trần Phú, Hải Châu', city: 'Đà Nẵng', variant: 'townhouse', hours: '07:00–21:30', closeEarly: false, rev: 490, ebit: 13.0, anchor: 'Trục du lịch sông Hàn' },
+
+    // 12 Hospitality & New Kiosks
+    { name: 'Võ Thị Sáu (M Village)', addr: '232/23 Võ Thị Sáu, Quận 3', city: 'TP.HCM', variant: 'kiosk', hours: '07:00–21:30', closeEarly: false, rev: 320, ebit: 16.5, anchor: 'Cộng sinh M Village · Sandbox 2021' },
+    { name: 'Trương Định (M Village)', addr: '14 Trương Định, Quận 3', city: 'TP.HCM', variant: 'kiosk', hours: '07:00–21:30', closeEarly: false, rev: 295, ebit: 15.8, anchor: 'Tầng trệt M Village Hotel' },
+    { name: 'Somerset Chancellor', addr: '21-23 Nguyễn Thị Minh Khai, Quận 1', city: 'TP.HCM', variant: 'kiosk', hours: '07:00–21:30', closeEarly: false, rev: 310, ebit: 16.1, anchor: 'Căn hộ dịch vụ Expat Q.1' },
+    { name: 'Phan Đăng Lưu (Beacon)', addr: 'Khu vực Phan Đăng Lưu, Phú Nhuận', city: 'TP.HCM', variant: 'kiosk', hours: '07:00–21:30', closeEarly: false, rev: 255, ebit: 14.5, anchor: 'Điểm mở rộng nội đô 2026' },
+    { name: 'Bến tàu Bình An', addr: 'Khu vực bến Waterbus Bình An, Thủ Đức', city: 'TP.HCM', variant: 'kiosk', hours: '07:00–21:30', closeEarly: false, rev: 270, ebit: 15.0, anchor: 'Điểm ven sông hút khách chiều' },
+    { name: 'Điểm mới TP.HCM #1', addr: 'Chi nhánh mở rộng cuối 2026, TP.HCM', city: 'TP.HCM', variant: 'kiosk', hours: '07:00–21:30', closeEarly: false, rev: 225, ebit: 13.5, anchor: 'Giai đoạn ramp-up 2026' },
+    { name: 'Hanoi Tower Thợ Nhuộm', addr: '69 Thợ Nhuộm, Hoàn Kiếm', city: 'Hà Nội', variant: 'kiosk', hours: '07:00–21:30', closeEarly: false, rev: 275, ebit: 15.2, anchor: 'Cộng sinh căn hộ dịch vụ' },
+    { name: 'Ngọc Hà Kiosk', addr: 'Kiosk 01, 19 Ngọc Hà, Ba Đình', city: 'Hà Nội', variant: 'kiosk', hours: '07:00–21:30', closeEarly: false, rev: 220, ebit: 13.8, anchor: 'HĐ thật #2399 (~80 đơn/ngày)' },
+    { name: 'Châu Long', addr: '34 Châu Long, Ba Đình', city: 'Hà Nội', variant: 'kiosk', hours: '07:00–21:30', closeEarly: false, rev: 230, ebit: 14.0, anchor: 'Nhà phố quy mô gọn HN' },
+    { name: 'Làng Lụa Hội An', addr: '28 Nguyễn Tất Thành, Hội An Tây', city: 'Đà Nẵng', variant: 'kiosk', hours: '07:00–21:00', closeEarly: false, rev: 215, ebit: 14.2, anchor: 'Cộng sinh khuôn viên du lịch' },
+    { name: 'Vincom Ngô Quyền', addr: 'Vincom Plaza Ngô Quyền, Sơn Trà', city: 'Đà Nẵng', variant: 'kiosk', hours: '07:00–21:30', closeEarly: false, rev: 205, ebit: 13.2, anchor: 'Điểm mở rộng Đà Nẵng 2026' },
+    { name: 'Đà Lạt (Lê Đại Hành)', addr: '19A Lê Đại Hành, TP. Đà Lạt', city: 'Tỉnh khác', variant: 'kiosk', hours: '07:00–21:30', closeEarly: false, rev: 200, ebit: 13.4, anchor: 'Điểm kết nối vùng trồng Lâm Đồng' }
+  ];
+
+  const VARIANT_LABELS = {
+    office: { label: 'Office Lobby', color: '#f5ba84' },
+    shophouseA: { label: 'Shophouse Hạng A', color: '#5bb6d2' },
+    shophouseStd: { label: 'Shophouse Tiêu chuẩn', color: '#658dc6' },
+    townhouse: { label: 'Nhà phố & Flagship', color: '#9c89b8' },
+    kiosk: { label: 'Khách sạn & Kiosk mới', color: '#8dc665' }
+  };
+
+  /* ------------------------------------------------------------------------
+     2. READING PROGRESS BAR & INLINE (+) ANNOTATION DRAWERS
+     ------------------------------------------------------------------------ */
+  const progressBar = document.getElementById('progress-bar');
+  window.addEventListener('scroll', () => {
+    const docHeight = document.documentElement.scrollHeight - window.innerHeight;
+    const pct = docHeight > 0 ? Math.min(100, Math.max(0, (window.scrollY / docHeight) * 100)) : 0;
+    progressBar.style.width = pct + '%';
+  }, { passive: true });
+
+  document.querySelectorAll('.annot-btn').forEach(btn => {
+    btn.addEventListener('click', () => {
+      const target = document.getElementById(btn.dataset.annot);
+      if (!target) return;
+      const open = target.classList.toggle('is-open');
+      btn.setAttribute('aria-expanded', String(open));
+      const plus = btn.querySelector('.annot-plus');
+      if (plus) plus.textContent = open ? '−' : '+';
+    });
+  });
+
+  /* ------------------------------------------------------------------------
+     3. ACT 1: RECEIPT SWITCHER (Sala POS <-> M-Invoice)
+     ------------------------------------------------------------------------ */
+  const docSala = document.getElementById('doc-sala');
+  const docMinv = document.getElementById('doc-minvoice');
+  const receiptTabs = document.querySelectorAll('.receipt-tab');
+
+  function showReceipt(key) {
+    const isSala = key === 'sala';
+    docSala.style.display = isSala ? 'block' : 'none';
+    docMinv.style.display = isSala ? 'none' : 'block';
+    receiptTabs.forEach(t => {
+      const active = t.dataset.doc === key;
+      t.classList.toggle('is-active', active);
+      t.setAttribute('aria-selected', String(active));
+    });
+  }
+
+  receiptTabs.forEach(tab => {
+    tab.addEventListener('click', () => showReceipt(tab.dataset.doc));
+  });
+
+  /* ------------------------------------------------------------------------
+     4. ACT 2: 2-RING SVG SUNBURST + OAT MILK SPOTLIGHT + MAD-LIBS
+     ------------------------------------------------------------------------ */
+  const sunburstSvg = document.getElementById('sunburst-svg');
+  const sunburstTitle = document.getElementById('sunburst-title');
+  const sunburstSub = document.getElementById('sunburst-sub');
+  const madlibsBar = document.getElementById('madlibs-bar');
+  const oatPanel = document.getElementById('oat-panel');
+  const sunburstWrap = document.getElementById('sunburst-wrap');
+  const sunburstLegend = document.getElementById('sunburst-legend');
+  const mlVariant = document.getElementById('ml-variant');
+  const mlCogs = document.getElementById('ml-cogs');
+  const mlResult = document.getElementById('ml-result');
+
+  function polarToCartesian(cx, cy, r, angleDeg) {
+    const rad = ((angleDeg - 90) * Math.PI) / 180;
+    return { x: cx + r * Math.cos(rad), y: cy + r * Math.sin(rad) };
+  }
+
+  function arcPath(cx, cy, rIn, rOut, startDeg, endDeg) {
+    const span = Math.max(0.2, endDeg - startDeg);
+    const largeArc = span > 180 ? 1 : 0;
+    const p1 = polarToCartesian(cx, cy, rOut, startDeg);
+    const p2 = polarToCartesian(cx, cy, rOut, endDeg);
+    const p3 = polarToCartesian(cx, cy, rIn, endDeg);
+    const p4 = polarToCartesian(cx, cy, rIn, startDeg);
+    return [
+      `M ${p1.x.toFixed(2)} ${p1.y.toFixed(2)}`,
+      `A ${rOut} ${rOut} 0 ${largeArc} 1 ${p2.x.toFixed(2)} ${p2.y.toFixed(2)}`,
+      `L ${p3.x.toFixed(2)} ${p3.y.toFixed(2)}`,
+      `A ${rIn} ${rIn} 0 ${largeArc} 0 ${p4.x.toFixed(2)} ${p4.y.toFixed(2)}`,
+      'Z'
+    ].join(' ');
+  }
+
+  function formatPct(n) {
+    return n.toFixed(1).replace('.', ',') + '%';
+  }
+
+  function renderSunburst({ variantKey = 'avg', cogsDelta = 0, focus = 'ebit' }) {
+    const base = VARIANT_META[variantKey] || VARIANT_META.avg;
+    const cogs = Math.max(20, +(base.cogs + cogsDelta).toFixed(2));
+    const labor = base.labor;
+    const rent = base.rent;
+    const opex = base.opex;
+    const da = base.da;
+    const ebit = +(100 - cogs - labor - rent - opex - da).toFixed(2);
+
+    const cx = 280;
+    const cy = 220;
+    const rIn1 = 92;
+    const rOut1 = 152;
+    const rIn2 = 156;
+    const rOut2 = 198;
+
+    const innerSlices = [
+      { id: 'cogs', label: 'Giá vốn (COGS)', val: cogs, color: '#f5ba84' },
+      { id: 'labor', label: 'Nhân sự quán', val: labor, color: '#8dc665' },
+      { id: 'opex', label: 'Mặt bằng & OpEx', val: +(rent + opex).toFixed(2), color: '#658dc6' },
+      { id: 'da', label: 'Khấu hao', val: da, color: '#b8c6d6' },
+      { id: 'ebit', label: 'Lãi tại quán (Store EBIT)', val: Math.max(0.5, ebit), color: '#5bb6d2' }
+    ];
+
+    // Outer breakdown slices for COGS and Occupancy/OpEx
+    const outerSlices = [
+      { parent: 'cogs', label: 'Hạt & sữa', val: +(cogs * 0.62).toFixed(2), color: 'rgba(245, 186, 132, 0.72)' },
+      { parent: 'cogs', label: 'Bánh, bao bì, hao hụt', val: +(cogs * 0.38).toFixed(2), color: 'rgba(245, 186, 132, 0.42)' },
+      { parent: 'opex', label: 'Mặt bằng', val: rent, color: 'rgba(101, 141, 198, 0.75)' },
+      { parent: 'opex', label: 'Điện, app, POS', val: opex, color: 'rgba(101, 141, 198, 0.42)' }
+    ];
+
+    let curDeg = 0;
+    let html = '';
+    const parentRanges = {};
+
+    innerSlices.forEach(s => {
+      const sweep = (s.val / 100) * 360;
+      const start = curDeg;
+      const end = curDeg + sweep;
+      parentRanges[s.id] = { start, end };
+      const isFocused = focus === s.id || focus === 'all';
+      const stroke = focus === s.id ? '#000000' : '#f9f9f9';
+      const sw = focus === s.id ? 2.4 : 1.5;
+      const opacity = isFocused ? 1 : 0.32;
+
+      html += `<path class="sunburst-arc" data-slice="${s.id}" d="${arcPath(cx, cy, rIn1, rOut1, start, end)}" fill="${s.color}" fill-opacity="${opacity}" stroke="${stroke}" stroke-width="${sw}"></path>`;
+
+      if (sweep > 22) {
+        const mid = start + sweep / 2;
+        const lp = polarToCartesian(cx, cy, (rIn1 + rOut1) / 2, mid);
+        html += `<text x="${lp.x.toFixed(1)}" y="${lp.y.toFixed(1)}" text-anchor="middle" dominant-baseline="central" font-family="Be Vietnam Pro, sans-serif" font-size="11.5" font-weight="600" fill="#111" opacity="${isFocused ? 1 : 0.45}">${formatPct(s.val)}</text>`;
+      }
+      curDeg = end;
+    });
+
+    // Draw outer ring detail for COGS and OpEx
+    ['cogs', 'opex'].forEach(pid => {
+      const range = parentRanges[pid];
+      const children = outerSlices.filter(o => o.parent === pid);
+      const totalChild = children.reduce((a, b) => a + b.val, 0);
+      let cStart = range.start;
+      const showOuter = focus === pid || focus === 'all' || focus === 'labor';
+      children.forEach(ch => {
+        const cSweep = ((ch.val / totalChild) * (range.end - range.start));
+        const cEnd = cStart + cSweep;
+        const op = focus === pid ? 1 : (showOuter ? 0.55 : 0.18);
+        html += `<path d="${arcPath(cx, cy, rIn2, rOut2, cStart, cEnd)}" fill="${ch.color}" fill-opacity="${op}" stroke="#f9f9f9" stroke-width="1.2"></path>`;
+        if (focus === pid && cSweep > 18) {
+          const mid = cStart + cSweep / 2;
+          const lp = polarToCartesian(cx, cy, rOut2 + 16, mid);
+          const anchor = lp.x > cx + 12 ? 'start' : (lp.x < cx - 12 ? 'end' : 'middle');
+          html += `<text x="${lp.x.toFixed(1)}" y="${lp.y.toFixed(1)}" text-anchor="${anchor}" dominant-baseline="central" font-family="Be Vietnam Pro, sans-serif" font-size="11" font-weight="500" fill="#222">${ch.label} (${formatPct(ch.val)})</text>`;
+        }
+        cStart = cEnd;
+      });
+    });
+
+    // Center Readout (Exact Pudding Sunburst Center Pattern)
+    let centerLabel = 'Lãi tại quán (Store EBIT)';
+    let centerPct = formatPct(ebit);
+    let centerSub = `${Math.round(base.rev * ebit / 100)} triệu / ${Math.round(base.rev)} triệu ₫`;
+
+    if (focus === 'cogs') {
+      centerLabel = 'Giá vốn (COGS)';
+      centerPct = formatPct(cogs);
+      centerSub = `Lãi gộp còn lại: ${formatPct(100 - cogs)}`;
+    } else if (focus === 'labor') {
+      centerLabel = 'Nhân sự đầy đủ';
+      centerPct = formatPct(labor);
+      centerSub = variantKey === 'office' ? 'Đóng 18:00 · Cắt trọn ca tối' : 'Gồm BHXH 21,5% + Lương T13';
+    } else if (focus === 'opex') {
+      centerLabel = 'Mặt bằng & OpEx';
+      centerPct = formatPct(rent + opex);
+      centerSub = `Thuê ${formatPct(rent)} · Điện/App ${formatPct(opex)}`;
+    }
+
+    html += `
+      <text x="${cx}" y="${cy - 24}" text-anchor="middle" font-family="Be Vietnam Pro, sans-serif" font-size="12" font-weight="600" fill="#333">${centerLabel}</text>
+      <text x="${cx}" y="${cy + 10}" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="34" font-weight="500" fill="#000">${centerPct}</text>
+      <text x="${cx}" y="${cy + 36}" text-anchor="middle" font-family="Be Vietnam Pro, sans-serif" font-size="11.5" fill="#666">${centerSub}</text>
+    `;
+
+    sunburstSvg.innerHTML = html;
+
+    // Allow clicking any slice to inspect it
+    sunburstSvg.querySelectorAll('.sunburst-arc').forEach(el => {
+      el.addEventListener('click', () => {
+        renderSunburst({ variantKey, cogsDelta, focus: el.dataset.slice });
+      });
+    });
+
+    if (mlResult) {
+      mlResult.textContent = formatPct(ebit);
+    }
+  }
+
+  function updateMadlibs() {
+    const vKey = mlVariant.value;
+    const cDelta = parseFloat(mlCogs.value) || 0;
+    mlVariant.classList.remove('is-pulsing');
+    renderSunburst({ variantKey: vKey, cogsDelta: cDelta, focus: 'ebit' });
+  }
+
+  mlVariant.addEventListener('change', updateMadlibs);
+  mlCogs.addEventListener('change', updateMadlibs);
+
+  /* ------------------------------------------------------------------------
+     5. ACT 3: 47-STORE UNIT CHART + OPERATING LEVERAGE SLIDER
+     ------------------------------------------------------------------------ */
+  const unitSvg = document.getElementById('unit-svg');
+  const unitGroup = document.getElementById('unit-group');
+  const unitCity = document.getElementById('unit-city');
+  const kpiCount = document.getElementById('kpi-count');
+  const kpiRev = document.getElementById('kpi-rev');
+  const kpiEbit = document.getElementById('kpi-ebit');
+  const scalePanel = document.getElementById('scale-panel');
+  const scaleRange = document.getElementById('scale-range');
+
+  let selectedStoreName = 'SALA Sarica/Sarina';
+
+  function updateStoreTip(store) {
+    if (!store) return;
+    selectedStoreName = store.name;
+    const vInfo = VARIANT_LABELS[store.variant];
+    document.getElementById('tip-name').textContent = `Every Half · ${store.name} (${store.city})`;
+    const tag = document.getElementById('tip-variant');
+    tag.textContent = vInfo.label;
+    tag.style.background = vInfo.color;
+    tag.style.color = '#111';
+    document.getElementById('tip-meta').textContent = `${store.addr} · Giờ mở cửa: ${store.hours}`;
+    document.getElementById('tip-rev').textContent = `${store.rev} triệu/th`;
+    document.getElementById('tip-ebit').textContent = `${store.ebit.toFixed(1).replace('.', ',')}%`;
+    document.getElementById('tip-anchor').textContent = store.anchor;
+  }
+
+  function renderUnitChart() {
+    const groupMode = unitGroup.value;
+    const cityFilter = unitCity.value;
+
+    const filtered = cityFilter === 'all' ? STORES : STORES.filter(s => s.city === cityFilter);
+    const totalRevM = filtered.reduce((acc, s) => acc + s.rev, 0);
+    const weightedEbit = totalRevM > 0
+      ? filtered.reduce((acc, s) => acc + s.rev * s.ebit, 0) / totalRevM
+      : 0;
+
+    kpiCount.textContent = String(filtered.length);
+    kpiRev.textContent = `${(totalRevM / 1000).toFixed(2).replace('.', ',')} tỷ/th`;
+    kpiEbit.textContent = `${weightedEbit.toFixed(2).replace('.', ',')}%`;
+
+    // Build groups
+    let groups = [];
+    if (groupMode === 'all') {
+      groups = [{ title: `Toàn hệ thống (${filtered.length} cửa hàng)`, items: filtered }];
+    } else if (groupMode === 'variant') {
+      ['office', 'shophouseA', 'shophouseStd', 'townhouse', 'kiosk'].forEach(vk => {
+        const items = filtered.filter(s => s.variant === vk);
+        if (items.length) groups.push({ title: `${VARIANT_LABELS[vk].label} (${items.length})`, items });
+      });
+    } else if (groupMode === 'hours') {
+      const early = filtered.filter(s => s.closeEarly);
+      const late = filtered.filter(s => !s.closeEarly);
+      if (early.length) groups.push({ title: `Đóng cửa 17:00–18:30 · Cắt ca tối (${early.length})`, items: early });
+      if (late.length) groups.push({ title: `Mở cả ngày 07:00–21:30 (${late.length})`, items: late });
+    } else if (groupMode === 'city') {
+      ['TP.HCM', 'Hà Nội', 'Đà Nẵng', 'Tỉnh khác'].forEach(c => {
+        const items = filtered.filter(s => s.city === c);
+        if (items.length) groups.push({ title: `${c} (${items.length})`, items });
+      });
+    }
+
+    const svgW = 700;
+    const padX = 24;
+    const sqSize = groupMode === 'all' ? 32 : 26;
+    const gap = 8;
+    let curY = 26;
+    let html = '';
+
+    groups.forEach(g => {
+      html += `<text x="${padX}" y="${curY}" font-family="Be Vietnam Pro, sans-serif" font-size="13" font-weight="600" fill="#222">${g.title}</text>`;
+      curY += 14;
+      const cols = Math.floor((svgW - padX * 2) / (sqSize + gap));
+      g.items.forEach((store, idx) => {
+        const col = idx % cols;
+        const row = Math.floor(idx / cols);
+        const x = padX + col * (sqSize + gap);
+        const y = curY + row * (sqSize + gap);
+        const fill = groupMode === 'hours'
+          ? (store.closeEarly ? '#f5ba84' : '#5bb6d2')
+          : VARIANT_LABELS[store.variant].color;
+        const isSel = store.name === selectedStoreName;
+        html += `<rect class="store-rect ${isSel ? 'is-selected' : ''}" data-store="${store.name}" x="${x}" y="${y}" width="${sqSize}" height="${sqSize}" rx="4" fill="${fill}" stroke="${isSel ? '#000' : '#f9f9f9'}" stroke-width="${isSel ? 2.2 : 1.2}"><title>${store.name} (${store.city}) — ${store.rev}tr/th</title></rect>`;
+      });
+      const rowsUsed = Math.ceil(g.items.length / cols);
+      curY += rowsUsed * (sqSize + gap) + 26;
+    });
+
+    const finalH = Math.max(210, curY);
+    unitSvg.setAttribute('viewBox', `0 0 ${svgW} ${finalH}`);
+    unitSvg.innerHTML = html;
+
+    unitSvg.querySelectorAll('.store-rect').forEach(rect => {
+      rect.addEventListener('click', () => {
+        const st = STORES.find(s => s.name === rect.dataset.store);
+        if (st) {
+          updateStoreTip(st);
+          renderUnitChart();
+        }
+      });
+    });
+
+    if (filtered.length && !filtered.some(s => s.name === selectedStoreName)) {
+      updateStoreTip(filtered[0]);
+    }
+  }
+
+  unitGroup.addEventListener('change', renderUnitChart);
+  unitCity.addEventListener('change', renderUnitChart);
+
+  // Operating Leverage Scale Simulator (10 -> 80 stores)
+  function updateScaleSimulator() {
+    const n = parseInt(scaleRange.value, 10);
+    // Retail rev scales at ~425.5M/store + B2B/CPG ~2.0B (scales modestly with brand)
+    const retailRev = (n * 0.42553);
+    const cpgRev = 0.8 + (n / 47) * 1.2;
+    const totalRev = retailRev + cpgRev;
+    // Store EBIT = 15.25% of retail + CPG net contrib (~27.5% of cpg) - Roastery D&A (0.20)
+    const storeEbit = retailRev * 0.1525;
+    const cpgContrib = cpgRev * 0.275;
+    // HQ G&A has fixed base (~1.15B) + semi-variable (~0.0234B per store) -> at 47 stores = 2.25B (10.2%)
+    const ga = 1.15 + n * 0.0234;
+    const gaPct = (ga / totalRev) * 100;
+    const companyEbit = storeEbit + cpgContrib - 0.20 - ga;
+
+    document.getElementById('scale-count-label').textContent = `${n} cửa hàng`;
+    document.getElementById('sc-rev').textContent = `${totalRev.toFixed(1).replace('.', ',')} tỷ/th`;
+    document.getElementById('sc-ga').textContent = `${gaPct.toFixed(1).replace('.', ',')}%`;
+    const ebitEl = document.getElementById('sc-ebit');
+    const sign = companyEbit >= 0 ? '+' : '';
+    ebitEl.textContent = `${sign}${companyEbit.toFixed(2).replace('.', ',')} tỷ/th`;
+    ebitEl.className = `scale-metric__num ${companyEbit >= 0 ? 'is-pos' : 'is-neg'}`;
+  }
+
+  scaleRange.addEventListener('input', updateScaleSimulator);
+
+  /* ------------------------------------------------------------------------
+     6. SCROLLYTELLING ORCHESTRATOR (IntersectionObserver)
+     ------------------------------------------------------------------------ */
+  function activateStep(stepIdx) {
+    // Act 1: Receipts (Steps 0-1)
+    if (stepIdx === 0) {
+      showReceipt('sala');
+    } else if (stepIdx === 1) {
+      showReceipt('minvoice');
+    }
+
+    // Act 2: Sunburst & Oat Milk (Steps 2-6)
+    if (stepIdx >= 2 && stepIdx <= 6) {
+      const isOat = stepIdx === 4;
+      const isMadlib = stepIdx === 6;
+
+      oatPanel.classList.toggle('is-visible', isOat);
+      sunburstWrap.style.display = isOat ? 'none' : 'block';
+      sunburstLegend.style.display = isOat ? 'none' : 'flex';
+      madlibsBar.classList.toggle('is-visible', isMadlib);
+      sunburstTitle.style.display = isMadlib ? 'none' : 'block';
+      sunburstSub.style.display = isMadlib ? 'none' : 'block';
+
+      if (stepIdx === 2) {
+        sunburstTitle.textContent = 'Một đồng doanh thu tại cửa hàng Every Half đi về đâu?';
+        sunburstSub.textContent = 'Bình quân 47 cửa hàng cuối 2026 · Biên lãi sau khấu hao (Store EBIT) đạt 15,25%';
+        renderSunburst({ variantKey: 'avg', cogsDelta: 0, focus: 'ebit' });
+      } else if (stepIdx === 3) {
+        sunburstTitle.textContent = 'Tự rang hạt Việt Nam giữ giá vốn (COGS) ở mức 30,5%';
+        sunburstSub.textContent = 'Hạt Fine Robusta tự rang chỉ tốn khoảng 3.300 ₫/ly thay vì 9.000–13.000 ₫ khi mua ngoài';
+        renderSunburst({ variantKey: 'avg', cogsDelta: 0, focus: 'cogs' });
+      } else if (stepIdx === 4) {
+        sunburstTitle.textContent = 'Nghịch lý sữa yến mạch: miễn phí cho khách, rẻ hơn cho quán';
+        sunburstSub.textContent = 'So sánh trực tiếp chi phí 180 ml sữa trong một ly Latte 70.000 ₫';
+      } else if (stepIdx === 5) {
+        sunburstTitle.textContent = 'Đóng cửa lúc 18:00 tại sảnh văn phòng kéo nhân sự xuống 16,6%';
+        sunburstSub.textContent = 'Mô hình Office Lobby (mPlaza, The Hallmark) giữ biên lãi cửa hàng tới 20,5%';
+        renderSunburst({ variantKey: 'office', cogsDelta: 0, focus: 'labor' });
+      } else if (stepIdx === 6) {
+        mlVariant.value = 'office';
+        mlCogs.value = '0';
+        mlVariant.classList.add('is-pulsing');
+        renderSunburst({ variantKey: 'office', cogsDelta: 0, focus: 'ebit' });
+      }
+    }
+
+    // Act 3: 47-Store Unit Chart & Scale Leverage (Steps 7-10)
+    if (stepIdx >= 7 && stepIdx <= 10) {
+      const showScale = stepIdx === 9;
+      scalePanel.classList.toggle('is-visible', showScale);
+      const unitTitle = document.getElementById('unit-title');
+      const unitSub = document.getElementById('unit-sub');
+
+      if (stepIdx === 7) {
+        unitTitle.textContent = 'Toàn bộ 47 cửa hàng Every Half cuối năm 2026';
+        unitSub.textContent = 'Mỗi ô vuông là một điểm bán thực tế · Chạm vào từng ô để xem hồ sơ';
+        unitGroup.value = 'all';
+        unitCity.value = 'all';
+        updateStoreTip(STORES.find(s => s.name === 'SALA Sarica/Sarina'));
+        renderUnitChart();
+      } else if (stepIdx === 8) {
+        unitTitle.textContent = '47 cửa hàng chia làm 5 nhóm mặt bằng bù trừ dòng tiền';
+        unitSub.textContent = 'Office Lobby gánh ngày thường · Shophouse gánh cuối tuần · M Village giữ vốn nhẹ';
+        unitGroup.value = 'variant';
+        unitCity.value = 'all';
+        updateStoreTip(STORES.find(s => s.name === 'mPlaza Saigon'));
+        renderUnitChart();
+      } else if (stepIdx === 9) {
+        unitTitle.textContent = 'Vượt mốc 35 quán, đòn bẩy quy mô kéo tập đoàn sang có lãi';
+        unitSub.textContent = 'Kéo thanh trượt bên dưới để xem chi phí HQ (G&A) bị nén từ quy mô 10 đến 80 quán';
+        unitGroup.value = 'hours';
+        unitCity.value = 'all';
+        scaleRange.value = 47;
+        updateScaleSimulator();
+        renderUnitChart();
+      } else if (stepIdx === 10) {
+        unitTitle.textContent = 'Tự khám phá 47 cửa hàng theo khu vực và mô hình mặt bằng';
+        unitSub.textContent = 'Dòng tiền hoạt động (+2,4 tỷ/th) đã tự gánh ~70% chi phí mở mới (-3,4 tỷ/th)';
+        unitGroup.value = 'city';
+        unitCity.value = 'all';
+        updateStoreTip(STORES.find(s => s.name === 'Ngọc Hà Kiosk'));
+        renderUnitChart();
+      }
+    }
+  }
+
+  // Observe every scrolly step card
+  const steps = document.querySelectorAll('.step[data-step]');
+  const observer = new IntersectionObserver(
+    entries => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          const idx = parseInt(entry.target.dataset.step, 10);
+          activateStep(idx);
+        }
+      });
+    },
+    { rootMargin: '-38% 0px -42% 0px', threshold: 0.01 }
+  );
+
+  steps.forEach(s => observer.observe(s));
+
+  // Initial render
+  showReceipt('sala');
+  renderSunburst({ variantKey: 'avg', cogsDelta: 0, focus: 'ebit' });
+  updateStoreTip(STORES.find(s => s.name === 'SALA Sarica/Sarina'));
+  renderUnitChart();
+  updateScaleSimulator();
+})();

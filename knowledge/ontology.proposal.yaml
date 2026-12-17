@@ -1,0 +1,83 @@
+# ontology.proposal.yaml: copy to <pack-root>/ontology.yaml only after the owner approves (Rule R1)
+# Proposed pack: fnb-business-finance
+# Question answered: How do you design a financially viable F&B business model, structure monthly
+# and annual F&B financial statements, and read every line item and benchmark to diagnose F&B health?
+version: "1"
+interfaces:
+  sourced-document:
+    properties: [title, description, when, source_attribution]
+    sections: ["## Purpose", "## When to Use / When NOT", "## Core Knowledge Content", "## Failure Modes (Mandatory)"]
+    rules: [anchors-match-cited-claims]
+  evidence-claim:
+    properties: [title, statement, claim_type, confidence, atom_ids, evidence]
+    sections: ["## Statement", "## Evidence"]
+  frozen-source:
+    properties: [title, url, kind, publisher, captures]
+    sections: ["## Capture"]
+object_types:
+  concept:
+    implements: [sourced-document]
+    properties:
+      - {name: domain, type: string}
+  guide:
+    implements: [sourced-document]
+    properties:
+      - {name: domain, type: string}
+  comparison:
+    implements: [sourced-document]
+    properties:
+      - {name: domain, type: string}
+  decision-record:
+    implements: [sourced-document]
+    properties:
+      - {name: domain, type: string}
+  claim:
+    implements: [evidence-claim]
+    folder: claims
+    properties:
+      - {name: claim_type, type: enum, values: [FACT, FAILURE_MODE, BENCHMARK, CONTRADICTION, INFERENCE]}
+      - {name: confidence, type: enum, values: [HIGH, MEDIUM, LOW]}
+      - {name: resolution, type: string}
+  source:
+    implements: [frozen-source]
+    folder: sources
+    properties:
+      - {name: kind, type: enum, values: [official, academic, vendor, practitioner, community, first-party]}
+  entity:
+    folder: entities
+  framework:
+    folder: entities
+    properties:
+      - {name: category, type: enum, values: [business-model, accounting-standard, operational-metric, pricing-menu]}
+  statement:
+    folder: entities
+    properties:
+      - {name: cadence, type: enum, values: [monthly-and-annual, annual-primary, periodic-snapshot]}
+link_types:
+  - {link_type: cites, from: sourced-document, to: claim, cardinality: many-to-many}
+  - {link_type: supported-by, from: claim, to: source, cardinality: many-to-many}
+  - {link_type: contradicts, from: claim, to: claim, cardinality: many-to-many}
+  - {link_type: compares, from: sourced-document, to: sourced-document, cardinality: many-to-many}
+  - {link_type: depends-on, from: sourced-document, to: sourced-document, cardinality: many-to-many}
+  - {link_type: about, from: [sourced-document, claim], to: [entity, framework, statement], cardinality: many-to-many}
+extra_keys: []
+
+# Rationale & Cost (stripped when copied to ontology.yaml after approval):
+# 1. framework (folder: entities, property category enum):
+#    - Why: F&B management & accounting frameworks (USAR, Prime Cost 30/30/30/10, Menu Engineering Matrix,
+#      RevPASH, VAS TT200 & TT99/2025) are shared across multiple documents and claims.
+#    - Cost: Every framework entity must declare a valid `category` enum value and be linked via `about`.
+# 2. statement (folder: entities, property cadence enum):
+#    - Why: The 3 core financial statements (Income Statement / P&L, Balance Sheet, Cash Flow Statement)
+#      anchor the monthly, annual, glossary, reading-guide, and comparison documents.
+#    - Cost: Every statement entity must declare a valid `cadence` enum value and be linked via `about`.
+# 3. Proposed 6 documents (kebab-case):
+#    - fnb-business-model-frameworks (concept)
+#    - fnb-monthly-pnl-structure (guide)
+#    - fnb-annual-financial-statements (guide)
+#    - fnb-financial-line-items-glossary (guide)
+#    - how-to-read-fnb-financials (guide)
+#    - monthly-management-vs-annual-statutory (comparison)
+# 4. Target library / code applicability (Rule R13):
+#    - version_applicability: not_applicable (domain & financial accounting knowledge pack, no software library)
+#    - execution_applicability: not_applicable (conceptual & accounting knowledge pack, no executable codebase)

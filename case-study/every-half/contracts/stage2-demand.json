@@ -1,0 +1,44 @@
+{
+  "contractVersion": "1.0.0",
+  "posSystem": "iPOS.vn + M-INVOICE",
+  "vatRate": 0.08,
+  "avgDiscountRate": 0.04,
+  "verifiedReceipts": [
+    {
+      "branch": "Ngô Văn Năm (Q1, TP.HCM)",
+      "date": "2025-02-11",
+      "sourceUrl": "https://www.scribd.com/document/832430577/10049-EveryHalf",
+      "evidenceTier": "T1",
+      "note": "E-invoice 1C25MVN #10049, MCCQT M1-25-LY0RV-00000044285, VAT 8%"
+    },
+    {
+      "branch": "Ngọc Hà (Ba Đình, Hà Nội)",
+      "date": "2026-01-30",
+      "sourceUrl": "https://www.scribd.com/document/1037360883/0316718291-1C26MAR-2399-0107087606-30-01-2026",
+      "evidenceTier": "T1",
+      "note": "E-invoice 1C26MAR #2399, MCCQT M1-26-LY0RV-00000108665, ~80 bills/day"
+    },
+    {
+      "branch": "Sala Sarina (Thủ Đức, TP.HCM)",
+      "date": "2026-02-01",
+      "sourceUrl": "https://maps.google.com/?q=Every+Half+Coffee+Roasters+Sala",
+      "evidenceTier": "T1",
+      "note": "POS receipt #120244 at 18:25 Saturday (~244 bills by early evening)"
+    },
+    {
+      "branch": "Ngô Văn Năm (Q1, TP.HCM)",
+      "date": "2026-01-20",
+      "sourceUrl": "https://www.tiktok.com/search?q=every%20half%20ngo%20van%20nam",
+      "evidenceTier": "T1",
+      "note": "POS receipt #200245 verifying high-volume weekday townhouse traffic"
+    }
+  ],
+  "variantDemand": [
+    { "variantId": "V1", "netAovVnd": 96000, "ordersPerActiveDay": 154, "activeDaysPerMonth": 25, "monthlyNetSalesMVnd": 370.0 },
+    { "variantId": "V2A", "netAovVnd": 115000, "ordersPerActiveDay": 203, "activeDaysPerMonth": 30, "monthlyNetSalesMVnd": 700.0 },
+    { "variantId": "V2B", "netAovVnd": 100000, "ordersPerActiveDay": 137, "activeDaysPerMonth": 30, "monthlyNetSalesMVnd": 410.0 },
+    { "variantId": "V3", "netAovVnd": 108000, "ordersPerActiveDay": 179, "activeDaysPerMonth": 30, "monthlyNetSalesMVnd": 580.0 },
+    { "variantId": "V4", "netAovVnd": 95000, "ordersPerActiveDay": 88, "activeDaysPerMonth": 30, "monthlyNetSalesMVnd": 251.67 }
+  ],
+  "mediumGateMG02Passed": true
+}

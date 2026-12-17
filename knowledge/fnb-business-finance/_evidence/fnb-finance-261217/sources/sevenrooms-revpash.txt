@@ -1,0 +1,166 @@
+Source-URL: https://sevenrooms.com/blog/restaurant-revpash/
+Fetched: 2026-12-17T04:39:16+00:00
+
+Platform
+Resources
+About
+Contact Us
+Pricing
+Login
+Get a Demo
+HomeBlogRestaurant Revpash
+Operations
+The Capacity Myth: Why RevPASH Matters More Than a Full Dining Room
+6 min read
+Jan 16, 2026
+A packed dining room feels like success. The energy is high, the floor is moving and the team is working hard. But here’s the uncomfortable truth many restaurant operators learn the hard way: busy doesn’t always mean profitable.
+As revenue management expert and Emeritus Professor of Operations Management at Cornell University, Sherri Kimes, puts it, “What if you were fully booked and everyone just ordered one cup of tea? You’d be full and losing money.”
+This is the capacity myth: the belief that maximizing seating capacity automatically maximizes restaurant revenue. In reality, true performance comes from how well you use your seats over time, not just how many are filled at once during peak hours.
+In this guide, Sherri is breaking down why “full” can be misleading, how the RevPASH metric reframes the problem and what restaurants can do to maximize revenue without sacrificing the dining experience.
+Why “full” became the wrong success metric
+Occupancy is visible. It’s emotional. It feels good to see every seat filled and a line at the door. For teams, busy nights feel like wins.
+But occupancy only tells you how many seats are taken, not how well those seats are performing as a revenue management key performance indicator (KPI).
+Sherri has seen this mindset play out across decades of work in the hospitality industry, from hotels to restaurants. “In the hotel industry, it’s the same thing,” she explains. “Oh, my hotel’s completely full. Well, yeah, I could sell your whole hotel if I charge $5 a night.”
+The same logic applies to restaurants. You can fill every seat at the wrong price, with the wrong guests, for the wrong length of time and quietly erode revenue generation in the process.
+The hidden inefficiencies behind a packed dining room
+A full dining room can hide more than it reveals. Behind the buzz are often structural issues operators don’t see in real time across the dining area:
+Long dwell times that block additional table turnover
+Low average check size during peak hours
+Prime tables occupied by low-spend guests
+Tables with too many empty seats around them
+Kitchens stretched beyond sustainable capacity
+Sherri has seen how these issues surface when occupancy rises without balancing the entire operation. In one restaurant she worked with, the dining room went from about 60% to nearly 80% full. In a 200-seat dining room, that meant jumping from roughly 120 guests to 160 guests in the same dining window.
+The kitchen couldn’t keep up with the increased volume. Orders backed up, ticket times stretched and pressure spilled back onto the floor. This is when service starts to break down: food quality suffers, mistakes happen, servers rush, items get forgotten and the guest experience deteriorates.
+That’s the risk of chasing “full” without balance. Operationally busy doesn’t always mean operationally efficient.
+Introducing RevPASH: the metric that changes how you see your dining room
+RevPASH, a metric coined by Professor Sherri Kimes, stands for Revenue Per Available Seat Hour. It measures how effectively your restaurant turns seat capacity into revenue over time.
+Instead of asking, How many seats are filled? RevPASH asks the more important question:
+How much revenue is each seat actually generating per hour during operating hours?
+As Sherri explains, “RevPASH, like RevPAR in hotels, is a way to measure how well you’re using your inventory to generate revenue. Being full matters, but only if the seats are working.”
+RevPASH in action
+RevPASH combines two things operators already track: how full the dining room is and how much guests spend.
+RevPASH = Seat Occupancy % × Average Spend per Cover ÷ Dining Duration (hours)
+For simplicity, this example looks at a one-hour peak dining window.
+Imagine two similar restaurants. Same peak hour. Same number of seats.
+Restaurant A
+85% seat occupancy
+$55 average spend per cover
+0.85 × $55 = $47 per available seat hour
+Restaurant B
+60% seat occupancy
+$85 average spend per cover
+0.60 × $85 = $51 per available seat hour
+On the surface, Restaurant A looks more successful. More people. More motion. More noise. But when you look at the restaurant RevPASH, Restaurant B is actually generating more value from its dining room, even though it’s less full.
+That’s why RevPASH matters. It shows when a full dining room is masking lower revenue efficiency.
+What does a “good” RevPASH look like?
+There isn’t a single “good” RevPASH number that applies to every restaurant. Instead, RevPASH is best used as a diagnostic tool.
+As Sherri Kimes explains, “In an ideal world, RevPASH would equal the average spend per cover. That would mean every seat was filled for the entire hour.”
+That scenario represents a theoretical ceiling, not a realistic daily target.
+In practice, the gap between your average spend per cover and your RevPASH represents revenue you didn’t capture during that dining window — the dollars left on the table due to empty seats, slow turns or table mismatches. A higher RevPASH indicates stronger revenue productivity in a given dining window.
+What RevPASH reveals that occupancy hides
+When operators start looking at RevPASH data, patterns emerge quickly:
+The busiest hour isn’t always the most profitable
+Certain tables consistently underperform
+Some guests generate outsized value during peak times
+Extending meals at the wrong time hurts throughput more than it helps checks
+A bar Sherri worked with learned this firsthand. When it was packed wall-to-wall, bartenders couldn’t keep up and guests stopped reordering. After limiting capacity, service improved and increased revenue followed.
+More people doesn’t always mean more money. Better flow does.
+5 Tips for maximizing RevPASH without rushing guests
+Optimizing RevPASH isn’t about turning tables aggressively or nickel-and-diming diners. It’s about designing smarter systems that support dine-in service and long-term performance.
+Here’s where operators see the biggest gains:
+1. Train your host like a revenue manager
+“If there’s one place to start,” Sherri says, “train your host.”
+Hosts control table mix, party placement, pacing and priority seating. Small decisions, like seating a two-top at a four-top, compound quickly on busy nights. Clear rules and training protect revenue without hurting hospitality.
+SevenRooms’ table management software helps automate those decisions at the host stand. From a single tablet, teams can manage reservations, walk-ins, guest lists and table statuses while tracking real-time pacing across the floor. Predictive waitlists reduce friction and support streamlining front-of-house operations.
+Behind the scenes, SevenRooms’ AI-driven seating algorithm evaluates thousands of table combinations every second to recommend best-fit placements based on party size, pacing and availability. That means fewer bottlenecks, more consistent turns and a floor plan that works harder without feeling rushed.
+2. Seat the right guests at the right times
+When demand exceeds supply, choice matters. Identify guests who consistently spend more, order premium menu items or celebrate special occasions and prioritize them during peak periods. This isn’t favoritism, it’s sustainability.
+With an integrated Reservations, CRM and Marketing platform like SevenRooms, operators can see detailed guest profiles that combine booking behavior with POS-backed spend data. That visibility makes it possible to recognize high-value guests and regulars before they arrive and intentionally prioritize them when demand is highest.
+Using automated email and text campaigns, restaurants can invite these guests to book during high-demand periods, helping optimize seat usage and drive more predictable revenue generation.
+3. Optimize table mix for real demand
+Most restaurants aren’t designed for their actual party-size distribution. Valentine’s Day is the classic example: nearly all two-tops, very few singles and a dining room built for fours.
+Your everyday restaurant floor plan should reflect typical demand, with flexible strategies for peak anomalies and holidays. Table mix only becomes critical when you’re busy, which is exactly when mismatches cost the most.
+SevenRooms’ revenue management reporting helps operators identify which tables are most frequently underseated. By combining this with party-size data, restaurants can make smarter floor plan decisions that maximize RevPASH and improve turnover rate.
+4. Use add-ons, minimums and premium seating strategically
+Not all seats are equal. Window tables, patios and chef’s counters are premium inventory, especially on high-demand nights. When demand outpaces supply, RevPASH improves when that premium inventory is matched with appropriate spend.
+One of the most effective ways to do this is before guests arrive.
+Darwin Brasserie in London provides a clear example. Using SevenRooms, the team introduced paid window-seat upgrades directly in the booking flow and limited how much premium inventory was released. In just two months, digital revenue from window seats increased by 626%, and the upgraded seats consistently sold out before standard tables.
+For peak periods, minimum spends can play an important role. Charging a minimum for high-demand reservations helps ensure that scarce tables are generating the right revenue per check, particularly for larger parties or premium seating. When clearly communicated upfront, minimums set expectations without creating friction or surprising guests.
+Reservation upgrades build on that same principle. Guests who prepay for experiences like tasting menus, wine pairings, beer flights or celebratory add-ons spend an average of 36% more than guests who don’t.
+As Sherri explains, “When these options are selected during booking, they feel intentional and celebratory rather than transactional, setting expectations early and increasing revenue without adding pressure during service.”
+5. Use menu design as a lever for better flow and higher checks
+Menu design strategy is one of the most underused levers in restaurant performance.
+Sherri’s research shows that what guests order and how quickly they order directly affects both check size and meal duration. The opportunity isn’t to add more items, it’s to guide better ordering behavior in ways that support the kitchen and the guest experience.
+A few practical ways to do that:
+Highlight items that are profitable and easy for the kitchen to execute: During peak periods, dishes with strong margins and fast prep help protect flow and consistency. When low-margin or prep-heavy items dominate orders, service slows and quality can suffer.
+Encourage early ordering without extending the meal: Sherri has found that getting the first drink or appetizer ordered quickly increases overall spend without meaningfully increasing meal length. Clear starters sections or simple pairings help make that decision easy.
+Reduce complexity during peak demand: De-emphasizing items that slow the kitchen during busy windows helps maintain pace, food quality and service consistency when it matters most.
+When menu design aligns with kitchen capacity and seating strategy, restaurants see smoother service, stronger checks and better overall performance, without rushing guests.
+The new definition of “full”
+A truly full restaurant isn’t one where every seat is occupied, it’s one where every seat is maximized.
+The best operators design a dining room that balances flow, experience and revenue. They don’t chase chaos. They choreograph it.
+As Sherri explains, “The goal isn’t to be busy for the sake of being busy. It’s to balance demand, spend and flow so the entire system works better.”
+RevPASH FAQs
+What is RevPASH and why does it matter for restaurants?
+RevPASH stands for Revenue Per Available Seat Hour. It helps restaurants understand how much revenue their seats are generating, not just how busy the dining room looks. Unlike covers or occupancy, RevPASH shows whether seats are actually working during peak demand.
+What’s the difference between RevPASH and table turns?
+Table turns focus on speed. RevPASH focuses on value. Turning a table faster doesn’t always increase restaurant sales if spend drops or guest experience suffers. RevPASH helps operators balance pace and spend instead of optimizing one at the expense of the other.
+Should I try to maximize RevPASH during every shift?
+No. RevPASH matters most during peak demand, when seats are scarce and decisions have the biggest impact. During slower periods, the goal may be to drive incremental traffic. RevPASH helps you know when to optimize for volume and when to optimize for value.
+14 Valentine’s Day Restaurant Marketing Ideas That Fill TablesWhy Restaurants Are Searching for OpenTable Alternatives in 2026
+Share this Post
+Real restaurant business advice delivered straight to your inbox. Sign up for the Heard! newsletter.
+Get news and product updates
+Marketing Hub
+CRM & Segmentation
+Marketing Automation
+Email Marketing
+Text Marketing
+Search, Social & Discovery
+Guest Experience Hub
+Reservations & Waitlist
+Events, Experiences & Add-ons
+Private Line
+Loyalty & Perks
+Reputation Management
+Operations Hub
+Table Management
+Revenue Management
+Online Ordering
+Reporting & Group Reporting
+Event Management
+Voice AI
+Channel Connect
+API & Integrations
+Who We Serve
+Restaurants
+Restaurant Groups
+Hotels
+Membership Clubs
+Nightclubs & Bars
+Sports & Entertainment
+Breweries & Wineries
+Resources
+Global blog
+Australian blog
+UK blog
+Playbook & guides
+Research
+2026 Restaurant Industry Trends
+Success stories
+Webinars
+Company
+Our Story
+Executive Team
+Careers
+News & Press
+Contact Us
+Trust Portal
+Marketing Hub
+Guest Experience Hub
+Operations Hub
+Who We Serve
+Resources
+Company
+© 2026 SevenRoomsa DoorDash company
+TermsPrivacy

@@ -1,0 +1,119 @@
+Source-URL: https://ahlbeckcook.com/resources/restaurant-prime-cost/
+Fetched: 2026-12-17T04:39:27+00:00
+
+Skip to main content
+Skip to footer
+MENU
+Services
+Who We Serve
+Restaurant Accounting
+Construction Accounting
+About Us
+Resources
+The Restaurant Owner’s Guide to the OBBBA
+Contact Us
+Services
+Who We Serve
+Restaurant Accounting
+Construction Accounting
+About Us
+Resources
+The Restaurant Owner’s Guide to the OBBBA
+Contact Us
+(847) 334-9798Pay Invoice
+Restaurant Prime Cost: What It Is and How to Calculate It
+Bruce Cook·March 5, 2026·0 comments
+Key Takeaways
+Prime cost — your food and beverage costs combined with your total labor costs — is the single most important number on your restaurant’s P&L, because it captures your two largest and most controllable expenses in one metric.
+A well-run restaurant typically targets a prime cost between 60% and 65% of total sales, though the right benchmark varies by concept, service model, and price point. What matters most is whether your number is stable or moving in the wrong direction.
+Tracking prime cost weekly rather than monthly gives you the lead time to act before a creeping problem becomes a margin crisis. Small, consistent reviews compound into real operational advantage.
+Restaurant margins are thin. Most operators earn somewhere between 3% and 9% on every dollar of revenue, which means there’s very little room for costs to drift before profitability disappears entirely.
+What separates operators who manage that reality well from those who don’t usually isn’t effort. It’s visibility. Specifically, it’s knowing which numbers to watch — and prime cost is at the top of that list.
+Unlike rent or equipment leases, food and labor costs can actually be managed. That’s what makes prime cost such a powerful operational tool: it combines your two biggest levers into a single, trackable figure. This article explains what prime cost is, how to calculate it correctly, what a healthy number looks like, and what to do when yours starts to move in the wrong direction.
+What Is Restaurant Prime Cost?
+Prime cost is the sum of two things: your Cost of Goods Sold (food and beverage costs) and your total labor costs. Together, these two categories represent the core cost of producing and serving every meal that leaves your kitchen. More importantly, they are the expenses most directly within your control.
+Cost of Goods Sold includes all food and beverage purchases, adjusted for changes in inventory. It is not simply what you bought this month — it’s what you actually used.
+Total labor costs include all hourly wages, salaried staff compensation, payroll taxes, and benefits. This is a broader category than many operators initially assume, and underestimating it is one of the most common mistakes in prime cost tracking (more on that below).
+The reason these two expenses are grouped together isn’t arbitrary. Rent, insurance, and equipment leases are real costs, but you generally can’t do much about them in the short run. Food and labor costs respond directly to the decisions you make every week: what’s on the menu, how you schedule your team, how you manage portions, how often you take inventory. Prime cost holds those decisions accountable.
+Key Takeaway: Prime cost is COGS plus total labor — the two largest, most controllable line items on your P&L. Getting both components right is essential before the number means anything.
+How to Calculate Restaurant Prime Cost
+The formula is straightforward:
+Prime Cost = Cost of Goods Sold + Total Labor Costs
+Prime Cost % = Prime Cost ÷ Total Sales × 100
+The math is simple. The accuracy depends on what you feed into it.
+Worked Example: Lakeview Tavern
+Metric
+Amount
+% of Sales
+Monthly Sales
+$120,000
+—
+Food & Beverage Costs (COGS)
+$42,000
+35%
+Total Labor (wages, taxes, benefits)
+$33,600
+28%
+Prime Cost
+$75,600
+63%
+At 63%, Lakeview Tavern is operating within a healthy range. But that number is only meaningful if the inputs are accurate.
+Two Mistakes That Distort the Number
+Understating labor cost. Many operators calculate labor using gross wages alone, leaving out payroll taxes and benefits. These can add 15% to 20% on top of gross wages, depending on your benefit structure. A restaurant paying $28,000 in gross wages might have a true labor cost closer to $33,000 once taxes and benefits are included. That gap matters: using the lower number makes prime cost look better than it actually is, and can lead to decisions made on inaccurate data.
+Using purchases instead of COGS. What you purchased this month is not the same as what you used. True Cost of Goods Sold accounts for inventory movement:
+COGS = Beginning Inventory + Purchases − Ending Inventory
+Skipping this step (or taking inventory inconsistently) inflates or deflates your food cost figure and makes prime cost unreliable.
+What Is a Healthy Prime Cost Percentage?
+A commonly cited benchmark is 60% to 65% of total sales, and for many full-service restaurants, that range holds up well. But it’s not a universal rule, and applying it rigidly without considering your concept can lead you astray.
+Full-service restaurants with higher front-of-house labor needs often run toward the higher end of that range: sometimes 63% to 66%.
+Quick-service and counter concepts with leaner staffing models may target 55% to 60%, with lower labor offsetting the food cost structure.
+Fine dining concepts may carry a higher food cost percentage — premium ingredients are a deliberate part of the value proposition — but offset it with higher check averages and, sometimes, lower hourly labor as a percentage of sales.
+The benchmark gives you a starting point. What matters more is whether your prime cost is stable over time, or quietly moving in the wrong direction. A restaurant running 63% for six consecutive months is in a very different position than one that was at 61% in January and is now at 66% in June.
+Key Takeaway: 60%–65% is a reasonable benchmark for many full-service restaurants, but the concept and service model affect what “good” looks like. The more important question is: which direction is yours moving?
+Why You Should Track Prime Cost Weekly
+Monthly P&Ls are useful, but they catch problems after the fact. By the time a creeping food cost shows up in your monthly financials, you’ve already absorbed four or five weeks of margin erosion.
+Weekly prime cost tracking — even using rough numbers pulled from your POS and payroll system — gives you enough lead time to act. It doesn’t have to be a formal accounting exercise. A consistent weekly check on total sales, estimated COGS, and labor hours and wages is enough to spot movement before it compounds.
+Here’s what weekly tracking catches early:
+A supplier price increase on proteins that hasn’t been reflected in your menu pricing
+A scheduling miscommunication that added 15 unplanned labor hours in a slow week
+Portion creep in the kitchen — proteins running a half-ounce heavy adds up across hundreds of covers
+A new employee still learning recipe standards, running food cost 2 to 3 points above normal
+Restaurant management platforms like Restaurant365 can automate much of this by integrating POS data with your accounting records. But you don’t need software to start. A simple weekly tracking template is enough to establish the habit, and the habit is what matters most.
+How to Improve Your Prime Cost
+Prime cost improvement generally comes from operational discipline, not dramatic cuts. There are two levers: food cost and labor cost.
+On the Food Cost Side
+Portion control standards — written, trained, and enforced — are often the highest-return improvement available. An ounce of over-portioning on a filet mignon that’s served 200 times a week compounds quickly. Consistent inventory counts, ideally weekly, reveal variance before it becomes a pattern. Menu engineering helps you make smarter decisions about where to focus pricing and promotion.
+Supplier relationships also matter. Regular competitive bids and clear communication about volume commitments can create pricing leverage that many smaller operators don’t think to use.
+On the Labor Side
+Schedule to projected sales, not habit. Staffing based on “what we usually do on Fridays” rather than actual forecasted covers is one of the most common sources of unnecessary labor cost. Track labor hours by day-part, and review overtime proactively rather than discovering it on the payroll report.
+It’s also worth evaluating whether your management-to-hourly ratio makes sense for your current volume. As concepts scale, this ratio can drift in ways that are hard to see until you look at the data directly.
+One important caveat: cutting prime cost too aggressively carries its own risks. Reducing portion sizes beyond what the menu promises damages the guest experience. Understaffing creates service failures that affect repeat business. The goal is efficiency, not austerity.
+Stop Guessing at Your Margins — Start Managing Them
+Prime cost is the most actionable metric on your restaurant’s P&L. Understanding what goes into it, calculating it correctly, and reviewing it consistently gives you a level of financial visibility that most operators simply don’t have. In a business where margins are in the single digits, that visibility is a genuine competitive advantage.
+At Ahlbeck & Cook, we work with restaurant operators across Chicago and the Midwest who want to run tighter operations and make better decisions with their financial data. We understand restaurant accounting — the real kind, with tip reporting, sales tax, inventory reconciliation, and the labor complexities that come with food service — not just general bookkeeping.
+If you want help establishing a prime cost tracking process, cleaning up your chart of accounts, or simply making sense of what your numbers are trying to tell you, we’d welcome the conversation. Contact Ahlbeck & Cook today to get started.
+Bruce Cook
+Related posts
+Your 2025 Tax Strategy Playbook Under the One Big Beautiful Bill Act
+August 22, 2025
+Illinois Business Tax Deadlines and Filing Requirements [2025-26 Edition]
+September 3, 2025
+Financial Statements for Restaurants: A Strategic Guide for Growth-Minded Operators
+September 17, 2025
+Previous post
+New Chicago Business Taxes for 2026: What Local Business Owners Need to Know
+Next post
+Illinois S Corporation Replacement Tax Explained
+(847) 334-9798
+Menu
+Services
+Who We Serve
+Restaurant Accounting
+Construction Accounting
+About Us
+Resources
+The Restaurant Owner’s Guide to the OBBBA
+Contact Us
+© 2025-2026
+Ahlbeck & Cook - All rights reserved.
+Privacy Policy

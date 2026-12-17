@@ -1,0 +1,33 @@
+{
+  "contractVersion": "1.0.0",
+  "slug": "every-half",
+  "brandName": "Every Half Coffee Roasters",
+  "projectDir": "/Users/apple/fnb-business-analyze/case-study/every-half",
+  "createdAt": "2026-12-17T09:30:00Z",
+  "pipelineConfig": {
+    "mode": "full_staged",
+    "approvalMode": "human_gate",
+    "illustrationStyle": "japanese-ink-warm-watercolor",
+    "webArchitecture": "the-pudding-mobile-first"
+  },
+  "humanGates": {
+    "HUM-01": { "status": "approved", "approvedAt": "2026-12-17T07:00:00Z", "notes": "Approved Every Half 47-store profile & 5 variants" },
+    "HUM-02": { "status": "approved", "approvedAt": "2026-12-17T07:30:00Z", "notes": "Approved 5 public receipts & bottom-up demand model" },
+    "HUM-03": { "status": "approved", "approvedAt": "2026-12-17T08:00:00Z", "notes": "Approved 3-statement model (22.0B/mo, 15.25% Store EBIT)" },
+    "HUM-04": { "status": "approved", "approvedAt": "2026-12-17T09:15:00Z", "notes": "Approved Brand Visual DNA & v2 watercolor artwork" },
+    "HUM-05": { "status": "approved", "approvedAt": "2026-12-17T09:16:00Z", "notes": "Approved Pudding-style Vietnamese visual essay narrative" },
+    "HUM-06": { "status": "approved", "approvedAt": "2026-12-17T09:20:00Z", "notes": "Approved Desktop + Mobile QA visual essay bundle" }
+  },
+  "stages": {
+    "stage1": { "status": "completed", "contractPath": "contracts/stage1-profile.json" },
+    "stage2": { "status": "completed", "contractPath": "contracts/stage2-demand.json" },
+    "stage3": { "status": "completed", "contractPath": "contracts/stage3-finance.json" },
+    "stage4": { "status": "completed", "contractPath": "contracts/stage4-art.json" },
+    "stage5": { "status": "completed", "contractPath": "contracts/stage5-copy.json" },
+    "stage6": { "status": "completed", "contractPath": "contracts/stage6-web-qa.json" }
+  },
+  "handoffReadiness": {
+    "readyToPublish": true,
+    "blockingReasons": []
+  }
+}

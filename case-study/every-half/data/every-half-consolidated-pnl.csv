@@ -1,0 +1,24 @@
+Line_Code,Line_Item_VI,Line_Item_EN,Monthly_VND_Billion,Annualized_VND_Billion,Pct_of_Total_Net_Revenue,Starbucks_FY2024_Pct,Evidence_Tier,Notes
+1,Tổng Doanh thu thuần,Total Net Revenues,22.00,264.00,100.0%,100.0%,T1+T2+T3,Sau VAT 8% và ~4% chiết khấu bình quân
+1a,  Doanh thu bán lẻ 47 cửa hàng,  Company-Operated Stores Revenue,20.00,240.00,90.9%,82.0%,T1+T2,Bình quân 425.5 triệu VNĐ/quán/tháng x 47 quán
+1b,  Doanh thu B2B và CPG đóng gói,  B2B & CPG Packaged Revenue,2.00,24.00,9.1%,18.0%,T3,Hạt rang/drip bag/TMĐT/siêu thị/xuất khẩu (Starbucks gồm nhượng quyền)
+2,Giá vốn và Phân phối (COGS),Product and Distribution Costs,-7.20,-86.40,-32.7%,-30.9%,T2,Tổng giá vốn hợp nhất
+2a,  COGS Bán lẻ cửa hàng (30.5% DT quán),  Retail Store COGS,-6.10,-73.20,-27.7%,,T2,Gồm hao hụt thực tế ~3.9% và chi phí vận hành 2 xưởng rang
+2b,  COGS B2B và CPG (55.0% DT B2B/CPG),  B2B & CPG COGS,-1.10,-13.20,-5.0%,,T3,Bao bì đóng gói và chiết khấu kênh TMĐT/Modern Trade
+3,Lợi nhuận gộp hợp nhất,Gross Profit,14.80,177.60,67.3%,69.1%,T1/T2,Biên gộp riêng mảng bán lẻ 47 quán đạt 69.5%
+4,Chi phí vận hành cửa hàng,Store Operating Expenses,-9.70,-116.40,-44.1%,-42.0%,T2,Bằng 48.5% doanh thu bán lẻ 47 quán
+4a,  Nhân sự cửa hàng (Total Loaded Labor),  Store Loaded Labor,-3.70,-44.40,-16.8%,,T1+T2,18.5% DT bán lẻ (đã gồm BHXH 21.5% và trích trước lương T13)
+4b,  Tiền thuê mặt bằng và CAM (Occupancy),  Store Occupancy & Rent,-3.10,-37.20,-14.1%,,T2,15.5% DT bán lẻ (né mặt tiền ngã tư)
+4c,  OpEx kiểm soát được tại quán,  Store Controllable OpEx,-2.90,-34.80,-13.2%,,T2+T3,14.5% DT bán lẻ (điện nước/phí app giao hàng/POS/bảo trì)
+5,Chi phí vận hành khác (B2B/CPG),Other Operating Expenses,-0.35,-4.20,-1.6%,-1.5%,T3,Logistics và chi phí hỗ trợ bán hàng B2B/CPG
+5_SUB,TỔNG PHỤ: Contribution EBITDA,Contribution EBITDA (Pre-D&A & Pre-HQ),4.75,57.00,21.6%,25.6%,Derived,Riêng 47 quán tạo Store EBITDA = 4.20 tỷ/tháng (21.0% DT quán)
+6,Khấu hao tài sản cố định,Depreciation and Amortization,-1.35,-16.20,-6.1%,-4.2%,T1+T2,Tỷ lệ cao hơn Starbucks do mở rộng nhanh 2024-2026
+6a,  Khấu hao 47 cửa hàng,  Store Depreciation,-1.15,-13.80,-5.2%,,T1+T2,Store EBIT sau khấu hao = 3.05 tỷ (15.25% DT quán - khớp mỏ neo DSG 14-16%)
+6b,  Khấu hao 2 xưởng rang và HQ,  Roastery & HQ Depreciation,-0.20,-2.40,-0.9%,,T1+T2,Gồm Loring S15/Giesen W6A/W1A và hạ tầng HQ/IT
+7,Chi phí Quản lý chung (G&A / HQ),General and Administrative Expenses,-2.25,-27.00,-10.2%,-7.0%,T1+T2/T3,Quỹ lương ~45 nhân sự HQ (1.45 tỷ) + MKT/VP/IT/Kiểm toán (0.80 tỷ)
+8,LỢI NHUẬN HOẠT ĐỘNG (EBIT),Operating Income (EBIT),1.15,13.80,5.2%,15.0%,Derived,Đã vượt điểm hòa vốn cấp tập đoàn
+8_MEMO,Chỉ tiêu bổ sung: Company EBITDA,Company EBITDA (EBIT + D&A),2.50,30.00,11.4%,19.2%,Derived,Dòng tiền vận hành trước đầu tư mở mới
+9,Thu nhập tài chính ròng,Net Interest Income,0.55,6.60,2.5%,,T2/T3,Lãi tiền gửi ~4.5%/năm trên lượng tiền mặt dư ~155 tỷ sau Series A
+10,Lợi nhuận trước thuế (EBT),Earnings Before Tax (EBT),1.70,20.40,7.7%,,Derived,
+11,Thuế TNDN (CIT 20%),Corporate Income Tax (20%),-0.34,-4.08,-1.5%,,T2,Thực tế có thể = 0 nếu bù trừ lỗ lũy kế 2021-2025
+12,LỢI NHUẬN RÒNG (Net Income),Net Income,1.36,16.32,6.2%,10.4%,Derived,Đạt 1.70 tỷ (7.7%) nếu còn chuyển lỗ lũy kế

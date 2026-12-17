@@ -1,0 +1,47 @@
+{
+  "contractVersion": "1.0.0",
+  "slug": "every-half",
+  "brandName": "Every Half Coffee Roasters",
+  "legalEntity": {
+    "companyName": "CÔNG TY CỔ PHẦN EVERY HALF BEAN",
+    "taxCode": "0316718291",
+    "foundedYear": 2021
+  },
+  "storeFootprint": {
+    "totalStores": 47,
+    "asOfDate": "2026-12-17",
+    "sourceUrl": "https://everyhalf.vn",
+    "regions": {
+      "TP.HCM": 34,
+      "Hà Nội": 8,
+      "Đà Nẵng & Hội An": 3,
+      "Đà Lạt & Bình Dương": 2
+    }
+  },
+  "storeVariants": [
+    { "variantId": "V1", "name": "Office Lobby & Takeaway", "estimatedStoreCount": 10 },
+    { "variantId": "V2A", "name": "Shophouse Tier A 2-Floor", "estimatedStoreCount": 4 },
+    { "variantId": "V2B", "name": "Shophouse Standard", "estimatedStoreCount": 10 },
+    { "variantId": "V3", "name": "Townhouse Core & Flagship", "estimatedStoreCount": 11 },
+    { "variantId": "V4", "name": "Hospitality & New Kiosks", "estimatedStoreCount": 12 }
+  ],
+  "coreThesis": "Every Half solves the Specialty Coffee unit-economics paradox via Farm-to-Cup Vietnamese Fine Robusta/Arabica sourcing, hybrid real-estate portfolio avoiding expensive street corners, and chain SOP standardization.",
+  "publicAnchors": [
+    {
+      "metric": "Total Disclosed Funding",
+      "value": "11M USD (Pre-Series A 3M + Series A 8M, Openspace & DSG)",
+      "source": "DSG Consumer Partners / Openspace Capital / VIR (2025-2026)"
+    },
+    {
+      "metric": "Mature Store Operating Margin",
+      "value": "Mid-teens (14%-16%)",
+      "source": "DSG Consumer Partners Series A announcement (07/2026)"
+    },
+    {
+      "metric": "Active Store Footprint",
+      "value": "47 stores across Vietnam",
+      "source": "https://everyhalf.vn"
+    }
+  ],
+  "mediumGateMG01Passed": true
+}

@@ -1,0 +1,183 @@
+Source-URL: https://www.useforcs.com/blog/restaurant-prime-cost-explained/
+Fetched: 2026-12-17T04:39:26+00:00
+
+Skip to content
+FORCS Restaurant Accounting home
+Services
+Who We Serve
+Areas We Serve
+Technology
+About
+Blog
+Contact
+(607) 873-6727Get a Free Consultation
+Services
+Who We Serve
+Areas We Serve
+Technology
+About
+Blog
+Contact
+Get a Free ConsultationCall (607) 873-6727
+Home
+Blog
+Restaurant Prime Cost: The One Number Every Operator Should Manage Weekly
+Financial Management
+Restaurant Prime Cost: The One Number Every Operator Should Manage Weekly
+Steven Mamis, MBA, MSA·July 8, 2026·11 min read
+TL;DR: Prime cost (food cost plus labor cost, as a percentage of sales) is the single most important number on a restaurant P&L. 2026 benchmarks put full-service prime cost at 60 to 65% of revenue, with leaner fast-casual formats running 55 to 60%. Labor alone eats a big share: the National Restaurant Association’s 2024 data puts full-service labor at a median 36.5% of sales, and 42.9% for operators who lost money. Above 70%, the model rarely works.
+Restaurant prime cost, the sum of your food cost and labor cost expressed as a percentage of sales, is the single most important operational number on a restaurant P&L. Industry benchmarks run 55 to 60% for QSR, 60 to 65% for full-service casual, and up to 68% for fine dining. Above 70%, you can’t profit no matter how well you manage the rest of the business.
+Prime cost matters more than any single line item because food and labor are the two costs that move most directly with your operational decisions. Rent is fixed. Insurance is fixed. Utilities move slowly. But food and labor respond within the same week to what you order, how you schedule, what you sell, and how you manage the line. That immediacy is why prime cost is the operator’s steering wheel.
+This guide covers how to calculate prime cost correctly, what real targets look like by concept, why food cost and labor cost need to be managed together, and the biggest moves that pull prime cost down 3 to 5 points.
+What Is Prime Cost?
+Prime cost is the combined percentage of sales you spend on food, beverage, and every form of restaurant labor: hourly wages, salaries, payroll taxes, and benefits. It’s calculated as (Cost of Goods Sold plus Total Labor Cost) divided by Net Sales, and it matters more than either number alone because food and labor constantly trade off against each other.
+Both components matter. Cost of Goods Sold equals beginning inventory plus purchases minus ending inventory, covering everything used to prepare and serve product: proteins, produce, dry goods, dairy, beverages, and disposables that ship with food. Total labor cost means gross wages plus payroll taxes, workers’ comp, benefits, and management salaries, covering everyone whose time is tied to running the restaurant, not just the hourly crew.
+Prime cost that only includes hourly kitchen labor looks better than reality. Prime cost that only includes food without beverage misses a chunk of the picture. The number that means anything for management is all food, all beverage, and all restaurant labor combined.
+What’s the Ideal Prime Cost by Restaurant Concept?
+Ideal prime cost ranges from 45% for catering, where labor is highly efficient and waste is minimal, up to 68% for fine dining, where premium ingredients and skilled labor both cost more. Most full-service concepts should target 60 to 65%, and most quick-service and counter concepts should target 55 to 60%, based on 2026 industry benchmarks.
+Concept
+Prime cost target
+What drives it
+Quick-service
+55 to 60% (best-in-class franchisees run 52 to 55%)
+Small crews, fast throughput and higher-margin menu items
+Fast-casual
+58 to 63%
+Better ingredients than QSR raise food cost, but menu prices support the model
+Full-service casual
+60 to 65%
+Tightest zone in the industry. National Restaurant Association data puts labor alone at a median 36.5% of sales in 2024
+Fine dining
+60 to 68%
+Premium ingredients and skilled kitchen labor. A strong wine program can help absorb overall cost of goods sold
+Bars and nightlife
+55 to 60%
+Beverage cost of goods sold runs roughly 18 to 24% versus 28 to 35% for food, which lowers overall cost even with lower productivity per labor hour
+Catering
+45 to 55%
+Labor is highly efficient when service is compressed, and food waste is minimal when orders are known in advance
+Full-service casual is the one to watch: you have to manage both food and labor well to stay under 65%.
+Why Does Prime Cost Matter More Than Food Cost Alone?
+Watching food cost in isolation hides the tradeoff between food and labor, so two restaurants can look completely different on paper while running the same real prime cost. A restaurant with 30% food cost and 38% labor cost has a 68% prime cost that’s unsustainable, even though the food number looks great on its own.
+Compare that to a restaurant running 34% food cost and 28% labor cost, for a healthy 62% prime cost. The second restaurant uses more prep-ready product, pre-portioned proteins, pre-washed produce, and better vendor programs, which raises food cost but drops labor cost more. The net result is better profitability. Neither restaurant is “right” in isolation. You can only see the tradeoff by watching prime cost as a single number.
+How to Calculate Prime Cost Weekly
+Monthly prime cost is history. Weekly prime cost is management. Pull sales from your POS, net of discounts and refunds, including food, beverage, and any counted revenue like service charges recorded as receipts rather than tips (exclude gift card sales and record only redemptions). For cost of goods sold, take beginning inventory value plus all purchases invoiced for the week, minus ending inventory value. Spot inventories on high-cost categories like proteins and produce are enough for weekly management; a full inventory once a month with weekly spots on volatile items captures most of the value with a fraction of the labor.
+For labor, pull all wages plus estimated employer taxes and benefits, plus a pro-rata slice of salaried management for the week (divide monthly salaries by 4.33). Prime cost percentage equals (COGS plus Labor) divided by Sales. Do this every Tuesday morning for the prior week. If your accountant isn’t producing this, or the process takes more than two hours a week, the accounting workflow needs to be fixed. Our post on the 30-minute weekly financial review goes deeper.
+A worked example makes the math concrete. These are round numbers for illustration, not benchmarks. Say a restaurant does $75,000 in net sales for the period:
+COGS: $10,000 beginning inventory plus $25,000 in purchases, minus $8,000 ending inventory, equals $27,000.
+Total labor: wages, salaries, bonuses, payroll taxes and benefits for front and back of house come to $18,000.
+Prime cost: $27,000 plus $18,000 equals $45,000.
+Prime cost %: $45,000 divided by $75,000 in sales equals 60%.
+That 60% sits at the bottom of the full-service target range. A full-service restaurant can work with it. A quick-service concept at 60% is at the top of its range and should be looking for points.
+Notice that bonuses are in the labor line. Fully loaded labor means everything you pay to staff the restaurant: wages, salaries, manager bonuses, payroll taxes and benefits. Bonuses are the piece operators leave out most often, because they usually get paid outside the regular payroll run and land in a different account. Leave them out and labor looks lighter than it is, the same way it does when payroll taxes get coded to a miscellaneous expense. In a weekly calculation, accrue a share of the expected bonus each week. That way the quarterly payout doesn’t make one week look like a disaster and the other twelve look better than they were.
+How to Move Prime Cost Down 3 to 5 Points
+If your prime cost is running above the benchmark for your concept, here’s the practical playbook we walk clients through.
+1. Reprice the menu against current invoices, not theoretical costs. Every 90 days, rebuild your recipe costing using invoices from the last 30 days. Ingredient prices drift, and a recipe that costed at 27% two years ago might run at 34% today. Typical impact: 1.5 to 3 points off food cost.
+2. Fix POS item-level cost mapping. Many operators have menu items in their POS with wrong cost data: a burger sells with food cost logged at $2.30 when the real cost, based on invoices and actual portion, is $2.95. Typical impact: 1 to 2 points off food cost, plus much better visibility. This is exactly what our restaurant operations layer solves.
+3. Schedule to sales, not to historical staffing. Most restaurants schedule labor based on “what we usually do on Tuesdays” instead of what next Tuesday’s forecast actually supports. Forecasted labor as a percentage of forecasted sales, not headcount as a habit, typically cuts scheduled hours 8 to 12% at concepts that haven’t optimized. Typical impact: 2 to 3 points off labor cost.
+4. Reduce salaried overhead relative to sales. If sales have softened and your salaried management structure was sized for a bigger volume, the model doesn’t fit anymore. Consolidate management roles, cross-train shift leaders, and remove salaried assistant managers where hourly leads can hold the role. This is the hardest lever to pull because it’s personal, but it’s the highest-impact move for restaurants running above 70% prime cost.
+5. Menu-engineer around high-margin, high-mix items. Every menu has items that are both high-mix and high-margin. Give those items real estate: placement, descriptions, server recommendations. Small mix shifts compound. Over 40 menu items and a busy week, shifting a few points of mix toward lower-food-cost items can add up to 1.5 to 2 points of margin improvement.
+Food Cost vs. Labor Cost: Where to Focus First
+If prime cost is elevated, the diagnostic is which side is out of range. For full-service casual dining, food cost above 34% means focusing on food first: recipe repricing, POS mapping, and menu engineering move the number faster than labor changes. Labor cost above 35% means focusing on labor first: schedule optimization, salaried right-sizing, and cross-training deliver bigger gains. If both are elevated, fix labor first, since labor changes typically show up in the P&L within 2 to 4 weeks while food changes take 6 to 8 weeks.
+Will More Sales Fix a High Prime Cost?
+Usually not. Extra sales run through the same recipes, portions and schedules, so a restaurant at 68% prime cost keeps about 32 cents of every new dollar before rent, the same as the old dollars. Fix the percentage first, then push volume.
+Owners often reach for marketing when profit gets tight. The trouble is that volume magnifies whatever the operation already does. If portions drift and the schedule isn’t built from a forecast, a busier month just produces more of the same leak, and the bank balance can stay flat even as sales grow.
+The math on the percentage side is bigger than most operators expect. On $1 million in annual sales, every point of prime cost is $10,000. A 3-point swing, from 63% to 66%, is $30,000 a year. For a lot of independents, that’s the difference between the owner taking a paycheck and not.
+Before you spend to drive more traffic, add catering or extend hours, check that you can answer these four questions:
+Do you know last week’s prime cost by Tuesday?
+Can you predict labor percentage before the schedule posts?
+Do your managers know the food and labor targets they’re accountable for?
+Do you know the weekly sales number where you break even?
+If any answer is no, the next dollar of profit is more likely to come from operations than from marketing.
+Where FORCS Fits In
+Watching prime cost isn’t optional for a well-run restaurant. It’s the core discipline of restaurant management accounting. Every operator we work with gets a weekly prime cost report, item-level cost mapping, and the analysis that surfaces where the money is actually going.
+If your current bookkeeping workflow produces a P&L 30 days after the month closes, you’re too far behind reality on prime cost to fix anything in time. Book a consultation and we’ll show you what your weekly prime cost close would look like.
+Frequently Asked Questions
+What is a good prime cost for a restaurant?
+Most full-service restaurants target 60 to 65 percent of total sales. Quick service usually runs lower, around 55 to 60 percent, because labor is lighter. Fine dining often sits at the top of the range or slightly above it, since both the ingredients and the kitchen staff cost more. Anything above 70 percent leaves too little to cover rent, utilities, and profit.
+What is the difference between prime cost and COGS?
+COGS covers food and beverage only. Prime cost adds all labor to that number. Since labor is the other big cost you can actually control week to week, prime cost gives you a far more honest read on the business than food cost alone.
+Does prime cost include rent?
+No. Rent is a fixed occupancy cost, not a prime cost. Prime cost is limited to the two costs that move with volume and that you can change this week: what you buy and who you schedule. Rent stays the same whether you do 200 covers or 600, which is exactly why it sits outside the calculation.
+What is the 30/30/30 rule for restaurants?
+It is a rough budgeting guide: about 30 percent to food and beverage cost, 30 percent to labor, and 30 percent to overhead, leaving roughly 10 percent as profit. Treat it as a sanity check rather than a target. Real concepts vary enough that a steakhouse and a coffee shop can both be healthy while looking nothing like those splits.
+Does prime cost include salaried management or just hourly labor?
+It should include all labor: hourly wages, salaries, payroll taxes, workers’ comp, and benefits. Salaried management is a real labor cost, and leaving it out makes prime cost look better than it actually is.
+Free checklist
+Is your bookkeeper doing this?
+The 15 things that should happen in your restaurant's books every month. Free 2-page PDF.
+Get the Checklist
+Want this handled for your restaurant?
+FORCS keeps your books clean and your prime cost under control, accounting plus real operations support.
+Get a Free Consultation
+Written by
+Steven Mamis, MBA, MSA
+Founder & Managing Partner
+Steven brings 20+ years of accounting experience, 8 of them in restaurants — including serving as Controller for a 58 unit, $120M+ franchise operation.
+Connect on LinkedIn
+Like this? Make FORCS a preferred source and our posts show up higher in your Google results.
+Keep reading
+Related articles
+Financial ManagementJul 6, 2026
+What's a Good Restaurant Profit Margin in 2026?
+A good restaurant profit margin in 2026 is 3 to 5% net for full-service, 6 to 9% for QSR and 10 to 15% for bars. Benchmarks and how to lift yours.
+Read more about What's a Good Restaurant Profit Margin in 2026?
+Financial ManagementJul 9, 2026
+The 12 Restaurant KPIs Every Owner Should Track Weekly
+The 12 restaurant KPIs that move margin: prime cost, food and labor cost %, sales per labor hour, average check and more, with 2026 benchmarks.
+Read more about The 12 Restaurant KPIs Every Owner Should Track Weekly
+Restaurant OperationsApr 30, 2026
+What Is an Ideal Restaurant Labor Cost in 2026?
+An ideal restaurant labor cost in 2026 runs 25% to 40% of net sales depending on service model. Benchmarks by concept and how to manage it.
+Read more about What Is an Ideal Restaurant Labor Cost in 2026?
+Ready to Increase Profit and Take Control of Your Business?
+Let's build a stronger, more profitable restaurant, together.
+Call (607) 873-6727Get a Free Consultation
+FORCSRestaurant Accounting
+GAAP-compliant restaurant accounting, bookkeeping, payroll and operations support — built by a controller managing 58 restaurant locations. NYC-based, serving restaurants nationwide.
+10 E 33rd St 8th Floor, New York, NY 10016 (607) 873-6727 info@useforcs.com
+FORCS on LinkedIn
+FORCS on Instagram
+FORCS on Facebook
+FORCS on Reddit
+FORCS on YouTube
+Get our restaurant accounting posts in Google Search
+Services
+Restaurant Accounting Services
+Restaurant Bookkeeping Services
+Restaurant Operations Support
+Restaurant Payroll & Tax Services
+Restaurant Consulting Services
+Restaurant Automation Services
+Technology We Use
+Areas We Serve
+New York City
+Long Island
+Northern NJ
+Boston
+Miami
+Los Angeles
+Chicago
+Austin
+Las Vegas
+Who We Serve
+Fine Dining
+Multi-Unit & Franchise
+Independent
+Bakery & Café
+Quick Service
+Bar & Nightlife
+Free Resources
+Monthly Books Checklist
+Cash Advance Calculator
+inKind Journal Entry Builder
+See all
+Company
+About
+Blog
+Contact
+Privacy Policy
+Terms of Use
+© 2026 FORCS, LLC. All rights reserved.
+Restaurant accounting & operations, done right.
+Call (607) 873-6727Free Consultation

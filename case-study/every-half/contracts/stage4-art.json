@@ -1,0 +1,37 @@
+{
+  "contractVersion": "1.0.0",
+  "houseStyle": "japanese-ink-warm-watercolor",
+  "brandVisualDnaDoc": "brand-visual-dna.md",
+  "auditedUrls": [
+    "https://everyhalf.vn",
+    "https://www.instagram.com/everyhalfcoffeeroasters/"
+  ],
+  "brandHexColors": ["#F6F6F3", "#111111", "#6E58A0", "#7B9F65", "#F37043"],
+  "illustrations": [
+    {
+      "slot": "hero",
+      "relativePath": "assets/hero-every-half.jpg",
+      "aspectRatio": "16:9",
+      "inspectedViaReadFile": true,
+      "zeroTextVerified": true
+    },
+    {
+      "slot": "mid",
+      "relativePath": "assets/mid-two-variants.jpg",
+      "aspectRatio": "16:9",
+      "inspectedViaReadFile": true,
+      "zeroTextVerified": true
+    },
+    {
+      "slot": "outro",
+      "relativePath": "assets/outro-farm-to-cpg.jpg",
+      "aspectRatio": "16:9",
+      "inspectedViaReadFile": true,
+      "zeroTextVerified": true
+    }
+  ],
+  "mediumGatesPassed": {
+    "MG-06": true,
+    "MG-07": true
+  }
+}

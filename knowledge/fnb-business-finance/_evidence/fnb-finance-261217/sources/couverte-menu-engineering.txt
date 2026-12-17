@@ -1,0 +1,118 @@
+Source-URL: https://www.couverte.io/journal/menu-engineering-matrix-explained
+Fetched: 2026-12-17T04:39:16+00:00
+
+Skip to the content
+Couverte. ProductMarketResourcesAboutContact sales
+ENES
+Log in See your market Menu
+ProductMarketResourcesAboutContact sales
+ENES Log in
+← All journal entries Menu engineering
+The menu engineering matrix explained: Stars, Plowhorses, Puzzles, and Dogs
+By Sagar Sharma · 24 June 2026 · 7 min read
+In short
+The menu engineering matrix sorts the dishes in one menu category by two numbers: contribution margin (menu price minus plated food cost) and popularity (each dish's share of the category's orders). High on both is a Star. Popular with a thin margin is a Plowhorse. Profitable but rarely ordered is a Puzzle. Low on both is a Dog. Each quadrant points to a different move: hold Stars, reprice or re-cost Plowhorses, reposition Puzzles, and cut Dogs unless they serve a purpose.
+The menu engineering matrix, also called the menu engineering grid or chart, is the one tool every operator has seen and most use wrong. It plots every dish on two axes — how much it contributes when it sells, and how often it sells — and sorts the menu into four quadrants. The quadrant is not the answer. It is the question the dish is asking you. This is what each one means, how an item ends up there, and the move that actually fits.
+If you want the underlying method — how to cost a recipe, set the thresholds, and run the whole loop — that is in the complete guide to menu engineering. Here we go quadrant by quadrant.
+The four quadrants at a glance
+The menu engineering matrix. Every dish in a category lands in one of four quadrants.
+Quadrant
+Margin
+Popularity
+The question it asks
+First move
+Star
+High
+High
+How do we keep this exactly as it is?
+Hold the recipe, the price and the position
+Plowhorse
+Low
+High
+How do we make a loved dish pay?
+A small price step, then the plate cost
+Puzzle
+High
+Low
+Why is nobody finding this?
+Move it, rename it, hand-sell it
+Dog
+Low
+Low
+Does it earn its place another way?
+Cut it, unless it is an anchor, a signature or a necessity
+How an item lands in a quadrant
+Two lines split the grid. The vertical line is contribution margin — menu price minus plated food cost — and the cut-off is usually the category average. The horizontal line is popularity, the item’s share of orders within its category, against a benchmark share. Above both lines is “high”; below is “low.” Cross them and you get four kinds of dish. Run it per category — starters against starters, mains against mains — because a €9 starter and a €32 main will never compete fairly on the same grid.
+How to identify Stars, Plowhorses, Puzzles and Dogs on your own menu
+You need two numbers for each dish and one period of sales. Four weeks is enough to start.
+Pick one category. Mains, for example. Never mix categories on one grid.
+Work out each dish’s contribution margin. Menu price minus plated food cost, in cash.
+Find the category’s average contribution margin. Weight it by units sold, so a dish ordered 300 times counts for more than one ordered 30 times. Dishes above the average are high margin.
+Work out each dish’s share of orders. Units of the dish divided by all units sold in the category.
+Set the popularity line. The conventional cut-off is 70% of an even share. With eight mains an even share is 12.5%, so the line sits at 8.75%. Dishes above it are popular.
+Place each dish. High on both is a Star. Popular with a thin margin is a Plowhorse. A strong margin that rarely sells is a Puzzle. Low on both is a Dog.
+An example with invented numbers: a main takes 14% of the category’s orders and contributes €9 a plate, against a category average of €11.50. It clears the popularity line with room to spare and falls short on margin, so it is a Plowhorse. The menu profitability calculator runs the same arithmetic on a menu you paste in.
+Stars — high margin, high popularity
+Stars earn well and sell well. They are the dishes guests associate with you, and they carry the section. The instinct to “improve” a Star is the main way operators break one.
+What to do:
+Hold the line. Keep the recipe, the portion, and the plating stable. Consistency is the asset.
+Protect the position. Stars belong where the eye lands — top of the section, near the section header, in the call-out box. Don’t bury a Star to make room for a new dish.
+Never discount them. A Star on a promotion trains your best margin to sell for less. Discount around it, not through it.
+Learn from them. A Star tells you what your guest values enough to pay for. The next new dish should rhyme with it, not fight it.
+Plowhorses — low margin, high popularity
+The Plowhorse, also written “plow horse” and sometimes called a workhorse, is the most dangerous dish on the menu, because it is loved. Everyone orders it, so nobody questions it — and every cover earns less than it should. The popularity is real; the margin leak is hidden underneath it.
+What to do, in order of least disruption:
+Nudge the price. A small increase on a high-volume item is the fastest margin you will ever find, and a loyal dish absorbs a modest rise without losing its crowd.
+Re-spec the plate. Trim cost the guest doesn’t perceive — a cheaper but equal-quality component, a right-sized garnish, a portion calibrated to what actually gets eaten rather than left.
+Redirect the demand. Use the menu layout to put a higher-margin neighbour in the Plowhorse’s light, so some of that traffic moves one dish over.
+Re-engineer, don’t remove. You rarely cut a Plowhorse — it’s why people came. You make it pay.
+A Plowhorse that gets a careful price and portion pass can cross the line into a Star without losing a single order.
+Puzzles — high margin, low popularity
+Puzzles are profitable when they sell, and they don’t sell. The margin says keep them; the volume says nobody is finding them. Before you give up on a Puzzle, work out why it’s invisible.
+What to do:
+Reposition it. Move it out of the bottom of the section and into a spot the eye actually reaches. Many Puzzles are simply in the wrong place on the page.
+Rename and re-describe it. A flat name with no descriptor sells nothing. The right name and a sentence that makes the dish vivid can move a Puzzle on their own.
+Check the price signal. A Puzzle priced as the most expensive thing in its section reads as a risk. Sometimes the fix is a small reduction; sometimes it’s an anchor placed above it so it no longer looks like the gamble.
+Hand-sell it. A Puzzle is the dish to put in the server’s mouth — the specials mention, the “if you’ve not had it before” line.
+A repositioned Puzzle can become a Star. A Puzzle you stop working becomes a Dog.
+Dogs — low margin, low popularity
+Dogs neither earn nor sell. The default is removal — but not on reflex, because a few Dogs earn their place for reasons the grid can’t see.
+Keep a Dog only when it is one of these:
+A deliberate anchor — a high-priced item that makes the dish beside it look like good value.
+A signature the kitchen is known for, or a dish that defines the concept.
+A necessity — the vegan main, the kids’ option, the allergy-safe plate that keeps a whole table.
+If a Dog is none of those, it is cost you are carrying for nothing: prep time, inventory, menu space, and kitchen attention. Cut it, and let the freed capacity go to the Stars and Puzzles.
+The quadrant is the question, not the answer
+The trap is treating the matrix as a final answer: Star good, Dog bad, done. It isn’t. The quadrant tells you which question to ask; the move is a judgement call about position, price, recipe, and what the dish is for. Two Plowhorses can need opposite fixes. A Dog can be the most important thing on the menu. The grid narrows the decision; it doesn’t make it.
+It is also only true on the day you ran it. Costs drift, your comp set repositions, and a Star slides toward Plowhorse the moment a key ingredient jumps. That is why the matrix is worth re-running on a tight cadence rather than once a year, the argument we make in why menu engineering belongs in a weekly discipline. To see your own dishes set against what the places around you charge, see your market.
+Four quadrants, four questions, one habit: look at every dish through both numbers, often enough to act while the answer is still true.
+Questions people ask
+What is a Plowhorse in menu engineering?
+A Plowhorse, also written plow horse, is a dish that sells well but earns a thin contribution margin. It is rarely removed, because it is often why guests come. The usual fix is a small price step first, then a lower plate cost that the guest does not notice.
+How do you identify Stars, Plowhorses, Puzzles and Dogs on a menu?
+Take one category and four weeks of sales. Work out each dish's contribution margin and the category average, weighted by units sold. Work out each dish's share of orders and set the popularity line at 70% of an even share: with eight mains that is 8.75%. A dish above both lines is a Star, above popularity only is a Plowhorse, above margin only is a Puzzle, below both is a Dog.
+Is a menu engineering matrix the same as a menu engineering grid or chart?
+Yes. Matrix, grid and chart are names for the same four-quadrant tool, with contribution margin on one axis and popularity on the other.
+Should you remove every Dog from the menu?
+No. Cut a Dog unless it is a deliberate price anchor, a signature the kitchen is known for, or a necessity such as the vegan main or the children's option. If it is none of those, it costs prep time, stock and menu space for nothing.
+How often should you run the menu engineering matrix?
+Often enough to act while the answer is still true. Costs, prices and the places around you move, so a dish can slide from Star to Plowhorse between annual reviews. Re-run it whenever a key cost or price changes, and ideally on a weekly rhythm.
+Related reading
+Menu engineering
+How to price a restaurant menu: a step-by-step method
+Pricing a dish is not one number, it's a band. How to set the cost floor, find the market ceiling, and choose the price inside that range by contribution.
+5 October 2026 · 6 min read
+Menu engineering
+How often should a restaurant change its menu prices?
+Most restaurants reprice once or twice a year. Here's why that interval is wrong now — and a practical cadence for reviewing prices without reprinting the menu every week.
+24 June 2026 · 3 min read
+Menu engineering
+Menu engineering: the complete guide for restaurant and hotel F&B
+What menu engineering is, how the four-quadrant matrix works, how to calculate contribution margin and popularity, and why the analysis belongs in a weekly cadence — a practical guide for restaurant and hotel F&B operators.
+24 June 2026 · 8 min read
+See where your restaurants and bars stand on their own block.
+Send us a menu and the hotel's address. We will show you where the prices sit against the places around it.
+See your market
+Couverte. The data behind every cover
+Couverte is restaurant intelligence software for hotel food and beverage, and for independent restaurants and bars.
+ProductMarketFor restaurants and barsFounding cohortAboutTrust and dataResourcesContact salesPrivacyTerms info@couverte.io Cookie preferences

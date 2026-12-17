@@ -1,0 +1,16 @@
+# OS metadata
+.DS_Store
+Thumbs.db
+._*
+
+# Secrets & environment
+.env
+.env.*
+*.pem
+*.key
+
+# Dependencies & caches
+node_modules/
+__pycache__/
+*.pyc
+.pytest_cache/

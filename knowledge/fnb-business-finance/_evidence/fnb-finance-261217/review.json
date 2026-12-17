@@ -1,0 +1,157 @@
+{
+  "reviewer_runtime": "gemini-flash-reviewer",
+  "verdict": "pass",
+  "note": "Independent review on Gemini Flash runtime: verified quotes against live sources, 3-statement linkages, USAR/Prime Cost/Menu Engineering/RevPASH, Circular 99/2025/TT-BTC, contradiction resolution, and honest version/execution N/A declarations.",
+  "reviewed_at": "2026-12-17T04:48:08+00:00",
+  "ledger_sha256": "1f6135fbfe52786b95fe8280eea429b1b9352178ff170dfa2266c263cb7377a4",
+  "captures_sha256": "fb986d40b90f968efa657130398f577d8155dcd0fa9de220f6c8eb3393d8ffd1",
+  "claims_sha256": "b3553651ebb8817e1a443d5ea4751cdb6b311676816e86548c466b1a05f1ca8b",
+  "confirm_version_na": true,
+  "confirm_execution_na": true,
+  "sources": [
+    {
+      "url": "https://online.hbs.edu/blog/post/how-to-read-financial-statements",
+      "path": "_evidence/fnb-finance-261217/sources/hbs-read-financial-statements.txt",
+      "status": "ok",
+      "quotes_found": 6,
+      "quotes_total": 6,
+      "missing_atoms": []
+    },
+    {
+      "url": "https://www.paperchase.ac/accounting/restaurant-chart-of-accounts/",
+      "path": "_evidence/fnb-finance-261217/sources/paperchase-chart-of-accounts.txt",
+      "status": "ok",
+      "quotes_found": 4,
+      "quotes_total": 4,
+      "missing_atoms": []
+    },
+    {
+      "url": "https://www.paperchase.ac/accounting/restaurant-financial-statements/",
+      "path": "_evidence/fnb-finance-261217/sources/paperchase-financial-statements.txt",
+      "status": "ok",
+      "quotes_found": 9,
+      "quotes_total": 9,
+      "missing_atoms": []
+    },
+    {
+      "url": "https://sevenrooms.com/blog/restaurant-revpash/",
+      "path": "_evidence/fnb-finance-261217/sources/sevenrooms-revpash.txt",
+      "status": "ok",
+      "quotes_found": 2,
+      "quotes_total": 2,
+      "missing_atoms": []
+    },
+    {
+      "url": "https://www.couverte.io/journal/menu-engineering-matrix-explained",
+      "path": "_evidence/fnb-finance-261217/sources/couverte-menu-engineering.txt",
+      "status": "ok",
+      "quotes_found": 2,
+      "quotes_total": 2,
+      "missing_atoms": []
+    },
+    {
+      "url": "https://thefoost.com/blog/menu-engineering-restaurant-menu-design-guide-2026/",
+      "path": "_evidence/fnb-finance-261217/sources/foost-menu-engineering.txt",
+      "status": "ok",
+      "quotes_found": 1,
+      "quotes_total": 1,
+      "missing_atoms": []
+    },
+    {
+      "url": "https://www.restaurant-accounting.com/12-calendar-months-vs-4-4-5-accounting-periods/",
+      "path": "_evidence/fnb-finance-261217/sources/restacct-445-periods.txt",
+      "status": "ok",
+      "quotes_found": 1,
+      "quotes_total": 1,
+      "missing_atoms": []
+    },
+    {
+      "url": "https://www.vietnam-briefing.com/news/circular-99-vietnam-accounting-regime-means-for-ifrs-alignment.html/",
+      "path": "_evidence/fnb-finance-261217/sources/vnbrief-circular-99.txt",
+      "status": "ok",
+      "quotes_found": 2,
+      "quotes_total": 2,
+      "missing_atoms": []
+    },
+    {
+      "url": "https://vietnam.acclime.com/news-insights/circular-99-2025-key-changes-in-vietnams-accounting-rules-every-business-must-know/",
+      "path": "_evidence/fnb-finance-261217/sources/acclime-circular-99.txt",
+      "status": "ok",
+      "quotes_found": 2,
+      "quotes_total": 2,
+      "missing_atoms": []
+    },
+    {
+      "url": "https://www.forvismazars.com/vn/en/insights/vietnam-updates/thought-catalysts/circular-99-2025-tt-btc",
+      "path": "_evidence/fnb-finance-261217/sources/forvis-circular-99.txt",
+      "status": "ok",
+      "quotes_found": 2,
+      "quotes_total": 2,
+      "missing_atoms": []
+    },
+    {
+      "url": "https://expertis.vn/en/circular-99-corporate-accounting-vietnam-handbook/",
+      "path": "_evidence/fnb-finance-261217/sources/expertis-circular-99.txt",
+      "status": "ok",
+      "quotes_found": 1,
+      "quotes_total": 1,
+      "missing_atoms": []
+    },
+    {
+      "url": "https://aaronallen.com/blog/restaurant-cash-flow-statement",
+      "path": "_evidence/fnb-finance-261217/sources/aaronallen-cash-flow.txt",
+      "status": "ok",
+      "quotes_found": 3,
+      "quotes_total": 3,
+      "missing_atoms": []
+    },
+    {
+      "url": "https://www.useforcs.com/blog/restaurant-prime-cost-explained/",
+      "path": "_evidence/fnb-finance-261217/sources/useforcs-prime-cost.txt",
+      "status": "ok",
+      "quotes_found": 4,
+      "quotes_total": 4,
+      "missing_atoms": []
+    },
+    {
+      "url": "https://ahlbeckcook.com/resources/restaurant-prime-cost/",
+      "path": "_evidence/fnb-finance-261217/sources/ahlbeck-prime-cost.txt",
+      "status": "ok",
+      "quotes_found": 4,
+      "quotes_total": 4,
+      "missing_atoms": []
+    },
+    {
+      "url": "https://www.vastcfo.com/restaurant-working-capital-explained/",
+      "path": "_evidence/fnb-finance-261217/sources/vastcfo-working-capital.txt",
+      "status": "ok",
+      "quotes_found": 4,
+      "quotes_total": 4,
+      "missing_atoms": []
+    },
+    {
+      "url": "https://www.getmyfixe.com/comparing-restaurant-accounting-calendars-monthly-vs-4-4-5-vs-13-period/",
+      "path": "_evidence/fnb-finance-261217/sources/getmyfixe-calendars.txt",
+      "status": "ok",
+      "quotes_found": 1,
+      "quotes_total": 1,
+      "missing_atoms": []
+    },
+    {
+      "url": "https://www.useforcs.com/blog/4-4-5-accounting-restaurant-fiscal-calendar/",
+      "path": "_evidence/fnb-finance-261217/sources/useforcs-445-calendar.txt",
+      "status": "ok",
+      "quotes_found": 1,
+      "quotes_total": 1,
+      "missing_atoms": []
+    },
+    {
+      "url": "https://pivotal180.com/the-three-key-financial-statements/",
+      "path": "_evidence/fnb-finance-261217/sources/pivotal180-three-statements.txt",
+      "status": "ok",
+      "quotes_found": 2,
+      "quotes_total": 2,
+      "missing_atoms": []
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "contractVersion": "1.0.0",
+  "accountingStandard": "VAS TT99/2025 + Starbucks Form 10-K Benchmark",
+  "currency": "VND_BILLION",
+  "loadedLaborMultiplier": 1.30,
+  "csvFiles": {
+    "consolidatedPnl": "data/every-half-consolidated-pnl.csv",
+    "unitEconomics": "data/every-half-unit-economics-by-variant.csv",
+    "balanceSheetCashFlow": "data/every-half-balance-sheet-cashflow.csv"
+  },
+  "headlineMetrics": {
+    "monthlyNetRevenueB": 22.00,
+    "retailNetRevenueB": 20.00,
+    "grossMarginPct": 67.3,
+    "storeEbitMarginPct": 15.25,
+    "companyEbitB": 1.15,
+    "monthlyFcfB": -1.00
+  },
+  "nonObviousLevers": [
+    "Free Oatside Barista milk swap actually saves COGS vs Meiji fresh milk while delighting health-conscious customers.",
+    "Office lobby stores closing at 18:00 (and Sundays at Hallmark) cut 1 full shift (30%-40% labor savings), hitting 20.5% Store EBIT."
+  ],
+  "mediumGatesPassed": {
+    "MG-03": true,
+    "MG-04": true,
+    "MG-05": true
+  }
+}

@@ -1,0 +1,530 @@
+Source-URL: https://www.paperchase.ac/accounting/restaurant-chart-of-accounts/
+Fetched: 2026-12-17T04:39:03+00:00
+
+Skip to content
+Curious about pricing Paperchase services for your business? Get Pricing Now.
+Curious about pricing Paperchase services for your business? Get Pricing Now.
+About Us
+Hospitality Services
+Accounting
+Day-to-Day Financials
+Analytics
+Consulting
+CFO
+Advisory Services
+Fundraising
+Operator
+Investor
+Sectors
+Restaurants
+Table Service
+Fast Casual
+Bars & Nightlife
+Hotels
+Pricing
+Resources
+Case Studies
+Blog
+Webinars
+Investor Newsletter
+Research
+Restaurant Insights
+Partnership Ecosystem
+Talk to an Expert
+Login
+Talk to an Expert
+Accounting
+Restaurant Chart of Accounts: How to Structure It (With Template Layout)
+A restaurant chart of accounts is the numbered list of every account in a restaurant’s general ledger, organized so that each sale, purchase, payroll run and bill is coded to a specific asset, liability, equity, revenue or expense line. It is the skeleton every financial report hangs on. Get the structure right and your P&L shows food cost, beverage cost and labor in a form you can act on. Get it wrong and no software will produce clean numbers.
+Many operators inherit a chart from a generic accounting package, and it shows. Food and liquor purchases share one “Cost of Sales” account, kitchen and floor wages share one payroll line, and card fees sit under “Miscellaneous.” The books balance, but the reports cannot answer the questions operators ask: What is my food cost this week? Is the bar pouring to target? Is back-of-house labor creeping up?
+This guide sets out a recommended numbering structure, explains why each split matters for prime cost and KPI reporting, shows how the industry’s uniform systems approach the problem, and covers the mistakes we see most often.
+Key Takeaways
+Split revenue by food, beverage and other income, and split cost of goods sold the same way, so every cost percentage has a matching sales figure.
+Break labor into front-of-house, back-of-house, management and benefits/payroll taxes, so labor percentage and prime cost read straight off the P&L.
+Use consistent numbering ranges (1000s assets through 9000s other items) to keep the ledger readable.
+The Uniform System of Accounts for Restaurants (USAR) and, for hotels, USALI give a tested reference for structure and terminology.
+Multi-location groups should share one chart of accounts and tag each site, not duplicate accounts per venue.
+What a Restaurant Chart of Accounts Does
+Every accounting system records each transaction in at least two accounts. The chart of accounts is the list of those accounts, each with a number, name and type. Balance sheet accounts carry forward year to year; income statement accounts reset at year-end into retained earnings.
+For a restaurant, the chart does three jobs:
+It drives the financial statements. The P&L, balance sheet and cash flow statement are account balances grouped and summed. If you want a line on a report, it needs an account behind it.
+It sets the detail for management reporting. Food cost, beverage cost, labor percentage and prime cost all depend on how revenue and costs are split at account level.
+It supports recordkeeping. The IRS notes that good records help you prepare your financial statements, identify sources of income and keep track of deductible expenses. A clear account structure makes those records usable.
+A useful rule: the chart should be as detailed as the decisions you make, and no more.
+A Recommended Restaurant Chart of Accounts Numbering Structure
+The ranges below follow the common small-business convention, adapted for restaurants. Four-digit numbers leave room to add accounts later without renumbering.
+Account range
+Category
+Example accounts
+1000–1999
+Assets
+1010 Operating Bank, 1050 Cash on Hand, 1100 Credit Card Receivables, 1200 Food Inventory, 1210 Beverage Inventory, 1500 Equipment, 1600 Accumulated Depreciation
+2000–2999
+Liabilities
+2010 Accounts Payable, 2100 Accrued Payroll, 2110 Tips Payable, 2200 Sales Tax Payable, 2300 Gift Cards Outstanding, 2700 Long-Term Debt
+3000–3999
+Equity
+3010 Owner Capital, 3100 Draws or Distributions, 3900 Retained Earnings
+4000–4999
+Revenue
+4010 Food Sales, 4100 Liquor Sales, 4110 Beer Sales, 4120 Wine Sales, 4300 Event Revenue, 4800 Discounts & Comps
+5000–5999
+Cost of goods sold
+5010 Food Cost, 5100 Liquor Cost, 5110 Beer Cost, 5120 Wine Cost
+6000–6999
+Labor
+6010 FOH Wages, 6020 BOH Wages, 6100 Management Salaries, 6200 Payroll Taxes, 6300 Benefits
+7000–7499
+Operating expenses
+7010 Smallwares, 7030 Paper & Disposables, 7100 Repairs, 7200 Utilities, 7300 Marketing, 7400 Card & Delivery Fees
+7500–7999
+Occupancy
+7510 Rent, 7520 Common Area Maintenance, 7540 Property Insurance
+8000–8999
+General & administrative
+8010 Accounting, 8020 Legal & Professional, 8100 Software & POS, 8200 Licenses & Permits
+9000–9999
+Other income / expense
+9010 Interest Expense, 9100 Depreciation & Amortization, 9200 Other Income
+Three design points matter most:
+Revenue and COGS mirror each other. 4010 Food Sales pairs with 5010 Food Cost; 4100 Liquor Sales pairs with 5100 Liquor Cost. That symmetry gives each category a cost percentage in one step.
+Discounts and comps are contra-revenue. A negative revenue account keeps gross sales, net sales and comp levels visible instead of burying them in marketing.
+Delivery platform fees get their own line, so you can track and renegotiate them.
+Why the Splits Matter: Prime Cost, Food Cost and Labor Reporting
+A restaurant-specific structure lets the P&L calculate the KPIs operators manage to.
+Food cost percentage = Food Cost (5010) ÷ Food Sales (4010). If food and beverage share one COGS or revenue account, this ratio cannot come from the ledger. Our guide to food cost percentage covers how to track and lower it.
+Labor percentage = Total Labor (6000s) ÷ Net Sales. With FOH, BOH and management separated, you can see which team is driving the number.
+Prime cost = Total COGS (5000s) + Total Labor (6000s), as a percentage of sales. Because the ranges sit side by side, prime cost becomes one subtotal. For targets, see Restaurant Prime Cost: How to Calculate It and What Yours Should Be.
+Account group
+P&L line
+KPI it feeds
+4010 Food Sales
+Food revenue
+Food cost %, sales mix, average check
+4100–4120 Beverage Sales
+Beverage revenue
+Beverage cost %, pour cost
+4800 Discounts & Comps
+Net sales deduction
+Comp % of gross sales
+5010 Food Cost
+COGS: food
+Food cost %, prime cost
+5100–5120 Beverage Cost
+COGS: beverage
+Beverage cost % by category, prime cost
+6010–6100 Wages & Salaries
+Labor
+Labor %, sales per labor hour, prime cost
+6200–6300 Taxes & Benefits
+Labor burden
+Total labor %, prime cost
+7000–7499 Operating Expenses
+Controllable expenses
+Controllable profit, cost per cover
+7500–7999 Occupancy
+Occupancy
+Occupancy % of sales, four-wall EBITDA
+8000s G&A
+General & administrative
+EBITDA, overhead %
+A short worked example
+Take an illustrative month (example figures, not benchmarks or client data). Food sales are $120,000 and beverage sales $40,000, for $160,000 net sales. Food cost is $36,000, beverage cost $9,200, and total labor $52,000.
+Food cost % = $36,000 ÷ $120,000 = 30.0%
+Beverage cost % = $9,200 ÷ $40,000 = 23.0%
+Labor % = $52,000 ÷ $160,000 = 32.5%
+Prime cost = $97,200, or 60.75% of sales
+With a single COGS account of $45,200, blended cost of sales reads 28.25%. That looks fine but hides whether the kitchen or the bar is off target. The split turns a number into a decision.
+The Uniform System of Accounts for Restaurants and USALI
+You do not need to invent a structure from scratch. The National Restaurant Association publishes The Uniform System of Accounts for Restaurants (USAR), described as a guide to standardized restaurant accounting, financial controls, record-keeping and relevant tax matters. It is aimed at single-unit and small multi-unit operators and their bookkeepers and accountants.
+The main benefit of USAR-style groupings is comparability. When your P&L uses the same categories as industry reports, lenders and investors, benchmarking needs no re-sorting, and a new accountant recognizes the layout immediately.
+Hotels use the Uniform System of Accounts for the Lodging Industry (USALI). The American Hotel & Lodging Association says USALI is used all over the world as the “standard” for hospitality accounting, and AHLA and HFTP agreed in December 2022 to produce it jointly. USALI organizes results by operated department (rooms, food and beverage and others) and then undistributed expenses, which is why a hotel restaurant reports differently from a standalone one. See our guide to hotel accounting procedures and standards for more.
+Most operators use USAR or USALI categories as the backbone, then add or remove sub-accounts to fit their concept.
+What Changes by Business Type
+Full-service and fine dining usually need deeper beverage detail (wine by the glass and bottle, for example) and separate accounts for private dining and events.
+Quick-service and fast-casual need fewer beverage accounts but more detail on packaging, third-party delivery revenue and commissions.
+Bars reverse the weighting: beverage revenue and COGS need the most detail, split by spirits, draft, packaged beer, wine and non-alcoholic. Pour cost by category is the key KPI.
+Hotels follow USALI departments and keep F&B revenue, cost and payroll inside the F&B department.
+Multi-site groups need the same chart at every location plus a consistent way to tag each site.
+Multi-Location Tracking: Classes, Locations and Entities
+The most common mistake in growing groups is a new set of accounts per venue: “Food Sales – Downtown,” “Food Sales – Midtown.” It works for two sites and breaks at five.
+The better approach is one master chart with a second dimension for location, called a class, location, tracking category or cost center depending on your software. Each transaction gets an account (what it is) and a tag (where it happened). You can then run identical P&Ls by site, consolidate without manual work, compare food cost, labor and prime cost like for like, and add a site with one new tag.
+Where each location is a separate legal entity, keep the chart identical across entities so consolidation stays simple. Give central costs (commissary, head office, group marketing) their own tag and allocate them with a documented method. Our guide to multi-location restaurant accounting covers group finance structure.
+Common Restaurant Chart of Accounts Mistakes
+1. One COGS account for everything. Without food and beverage separated, you cannot calculate category cost percentages. This is the most valuable fix in most charts.
+2. Labor in one line. Combining FOH, BOH, management and payroll taxes hides where labor cost is moving.
+3. Too many accounts. Hundreds of small accounts created for one-off questions mean more places to miscode. Use tags for occasional detail.
+4. Fees in “Miscellaneous.” Card processing, delivery commissions and bank charges each deserve their own account.
+5. Gift cards booked as sales. Gift card proceeds are generally a liability until redeemed; recording them as revenue overstates sales in the month sold. Confirm treatment with your accountant.
+6. Restructuring mid-year without remapping. Merging accounts in month seven breaks year-over-year comparisons. Restructure at the start of a year or quarter, and map old accounts to new so history stays comparable. A clean chart also makes the restaurant cash flow statement easier to build.
+7. Accounts that do not match the P&L. If your monthly P&L regroups ledger accounts by hand in a spreadsheet, the chart is not doing its job. See how to read a restaurant P&L line by line for what a well-structured P&L looks like.
+Accounting, payroll and recordkeeping rules change and vary by jurisdiction, so confirm any treatment with a qualified adviser before changing your books.
+Conclusion
+A restaurant chart of accounts is not the most visible part of your finance function, but it decides whether your reports are useful. Split revenue and COGS by food and beverage, break labor into the parts you manage, keep clear numbering ranges, and use location tags rather than duplicate accounts as you grow. Treat USAR and USALI as reference points and adapt from there.
+If you would like your chart of accounts reviewed or rebuilt, our restaurant accounting services team supports operators from single sites to multi-unit groups. US operators can contact our New York hospitality accounting team, and UK operators can get in touch with our London team.
+Frequently Asked Questions
+What is a restaurant chart of accounts?
+It is the organized, numbered list of every account in a restaurant’s general ledger, grouped into assets, liabilities, equity, revenue and expenses. Restaurant-specific splits, such as food versus beverage sales and FOH versus BOH labor, let the P&L report food cost, labor and prime cost directly.
+How many accounts should a restaurant have?
+There is no fixed number. A single site can work with a compact chart, while a multi-concept group needs more detail in revenue, COGS and labor. If an account rarely has activity and never changes a decision, consider merging it.
+Should food and beverage be separate accounts?
+Yes. Separate revenue and cost accounts for food and each beverage category let you calculate each cost percentage straight from the ledger. A blended cost of sales can look acceptable while one category is well off target.
+What is the Uniform System of Accounts for Restaurants?
+It is a National Restaurant Association publication setting out a standardized approach to restaurant accounting, financial controls and record-keeping. Many operators use its categories as the backbone of their chart so reports are comparable with industry data.
+How do multi-location restaurants track each site?
+They use one shared chart of accounts and tag every transaction to a location using classes or tracking categories in their software. This gives identical P&Ls per site and simple consolidation without duplicating accounts.
+When is the best time to change a chart of accounts?
+The start of a fiscal year or quarter is cleanest, so the new structure covers whole periods. Map old accounts to new ones so prior figures can be restated, and update POS, payroll and purchasing integrations at the same time.
+Author details
+admin
+Search
+Search
+Recent Posts
+Hotel City Ledger vs Guest Ledger: How Receivables Work
+Comments Off on Hotel City Ledger vs Guest Ledger: How Receivables Work
+Intercompany Accounting Journal Entries: A Restaurant Guide
+Comments Off on Intercompany Accounting Journal Entries: A Restaurant Guide
+Restaurant Payback Period: When Does a New Location Pay Off?
+Comments Off on Restaurant Payback Period: When Does a New Location Pay Off?
+Same Store Sales Growth: How to Measure Like-for-Like Sales
+Comments Off on Same Store Sales Growth: How to Measure Like-for-Like Sales
+How Much Does It Cost to Open a Restaurant in Los Angeles?
+Comments Off on How Much Does It Cost to Open a Restaurant in Los Angeles?
+Restaurant Turnaround: A Financial Plan for Struggling Sites
+Comments Off on Restaurant Turnaround: A Financial Plan for Struggling Sites
+Hotel Capex Planning: Budgets, PIPs and Prioritizing Spend
+Comments Off on Hotel Capex Planning: Budgets, PIPs and Prioritizing Spend
+Gift Card Breakage: Accounting for Unredeemed Gift Cards
+Comments Off on Gift Card Breakage: Accounting for Unredeemed Gift Cards
+NYC Restaurant Profit Margin: What’s Realistic and Why
+Comments Off on NYC Restaurant Profit Margin: What’s Realistic and Why
+Comps and Voids: How Restaurants Track and Account for Them
+Comments Off on Comps and Voids: How Restaurants Track and Account for Them
+Operators are surprised by what we already know about their situation.
+Find Out What We See
+HOSPITALITY SERVICES
+Accounting
+Day-to-Day Financials
+Analytics
+Consulting
+CFO
+Corporate Finance
+Fundraising
+Operator
+Investor
+Property
+Real Estate
+Pricing
+SECTORS
+Restaurants
+Table Services
+Fast Casual
+Bars and Nightlife
+Hotels
+RESOURCES
+Case Studies
+Blog
+Webinars
+Investor Newsletter
+Research
+Restaurant Insights
+COMPANY
+About
+Core Values
+Career
+Integrations
+Contact Sales
+Press
+FAQ
+Login
+PARTNER ECOSYSTEM
+Operations Partners
+Technology Partners
+Marketing Partners
+Certifications
+LONDON
+14A Sydenham Rd,
+Croydon CR0 2EE
+Tel: +1 (646) 964-4182
+NEW YORK
+19 W 36 St, 7th Floor
+New York, NY 10018
+Tel: +1 (646) 964-4182
+LOS ANGELES
+6800 Owensmouth Ave
+Suite 350
+Canoga Park, Los Angeles CA 91303
+Tel: +1 (646) 964-4182
+MIAMI
+175 SW 7th St #1900
+Miami, FL 33130
+Tel: +1 (646) 964-4182
+DUBAI
+Office 20, Workspace Downtown, Next to Dubai Mall Metro Station, Sheikh Zayed Road, Dubai, UAE
+Tel: +1 (646) 964-4182
+For media inquiries, contact us at [email protected]
+©2026 Paperchase. All rights reserved.
+Privacy Policy | Cookie Policy | Website Acceptable Use Policy | Certifications | Safeguarding of Client Funds
+BACS | Cyber Essentials | Information Security Management System Standard - ISO 27001:2013 | GDPR
+For customers based in the United Kingdom, the Payment Account and/or Mastercard cards as applicable are issued by Paynetics UK, Company number 1248133, with its registered address at 1st Floor, 18 Devonshire Row, London, England, EC2M 4RH. Paynetics UK is an electronic money institution authorised and regulated by the Financial Conduct Authority (firm reference number 942777) for the issuance of e-money and provision of payment services in the UK. Weavr Ltd is a distributor of Paynetics UK on the territory of the UK. Paystratus Group Limited provides software and support services to Weavr Ltd. To ensure your funds are safe, Paynetics UK follows a process known as ‘safeguarding’ which is a regulatory requirement for all EMIs. In this process Paynetics UK keeps your money separate from its own (firm) money and places it in a safeguarding account with a Bank. Electronic Money issued is not covered by any Deposit Guarantee Scheme which is a government backed scheme offering protection to customers’ funds of up to £85,000 in the UK under the FSCS per customer. However, in the event of an insolvency, your funds would remain in the safeguarded account at the designated Bank and separated from Paynetics’ accounts and funds. For further details on the safeguarding, visit https://www.paynetics.digital/safeguarding-of-clients-funds/ Safeguarding of Clients Funds - Paynetics
+A post from Anton Chernev on Paynetics provided by: https://www.paynetics.digital
+HOSPITALITY SERVICES
+Accounting
+Day-to-Day Financials
+Analytics
+Consulting
+CFO
+Corporate Finance
+Fundraising
+Operator
+Investor
+Property
+Real Estate
+Pricing
+SECTORS
+Restaurants
+Table Services
+Fast Casual
+Bars and Nightlife
+Hotels
+RESOURCES
+Case Studies
+Blog
+Webinars
+Investor Newsletter
+Research
+Restaurant Insights
+COMPANY
+About
+Core Values
+Career
+Integrations
+Contact Sales
+Press
+FAQ
+Login
+PARTNER ECOSYSTEM
+Operations Partners
+Technology Partners
+Marketing Partners
+Certifications
+LONDON
+14A Sydenham Rd,
+Croydon CR0 2EE
+NEW YORK
+19 W 36 St, 7th Floor
+New York, NY 10018
+LOS ANGELES
+6800 Owensmouth Ave Suite 350, Canoga Park, Los Angeles CA 91303
+MIAMI
+175 SW 7th St #1900 Miami, FL 33130
+DUBAI
+Office 20, Workspace Downtown,
+Next to Dubai Mall Metro Station,
+Sheikh Zayed Road, Dubai, UAE
+For media inquiries, contact us at [email protected]
+©2026 Paperchase. All rights reserved.
+Privacy Policy | Cookie Policy | Website Acceptable Use Policy | Certifications | Safeguarding of Client Funds
+BACS | Cyber Essentials | Information Security Management System Standard - ISO 27001:2013 | GDPR
+For customers based in the United Kingdom, the Payment Account and/or Mastercard cards as applicable are issued by Paynetics UK, Company number 1248133, with its registered address at 1st Floor, 18 Devonshire Row, London, England, EC2M 4RH. Paynetics UK is an electronic money institution authorised and regulated by the Financial Conduct Authority (firm reference number 942777) for the issuance of e-money and provision of payment services in the UK. Weavr Ltd is a distributor of Paynetics UK on the territory of the UK.
+Paystratus Group Limited provides software and support services to Weavr Ltd. To ensure your funds are safe, Paynetics UK follows a process known as ‘safeguarding’ which is a regulatory requirement for all EMIs. In this process Paynetics UK keeps your money separate from its own (firm) money and places it in a safeguarding account with a Bank. Electronic Money issued is not covered by any Deposit Guarantee Scheme which is a government backed scheme offering protection to customers’ funds of up to £85,000 in the UK under the FSCS per customer. However, in the event of an insolvency, your funds would remain in the safeguarded account at the designated Bank and separated from Paynetics’ accounts and funds. For further details on the safeguarding, visit https://www.paynetics.digital/safeguarding-of-clients-funds/ Safeguarding of Clients Funds - Paynetics
+A post from Anton Chernev on Paynetics provided by: https://www.paynetics.digital
+Show More
+Show Less
+About Us
+Hospitality Services
+Accounting
+Day-to-Day Financials
+Analytics
+Consulting
+CFO
+Advisory Services
+Fundraising
+Operator
+Investor
+Sectors
+Restaurant
+Table Service
+Fast Casual
+Bars & Nightlife
+Hotels
+Pricing
+Resources
+Case Studies
+Blog
+Webinars
+Investor Newsletter
+Research
+Restaurant Insights
+Partnership Ecosystem
+Contact Sales
+Login
+Your Benchmark Calculator Has Been Downloaded
+×
+Amit Monga
+COO
+Amit Monga serves as the global Chief Operating Officer for Paperchase Accountancy. Amit is an accomplished senior leader with 25 years of international, multi-industry experience across technology, manufacturing, and R&D working for Top MNCs across the globe in senior leadership roles. Serving most recently as Managing Director for Litera at India, he successfully founded the India Centre of Excellence enabling 5X revenue growth for the organisation. Prior to this, he served as Managing Director for Thomson Reuters HighQ in India, where his organizational transformation efforts were key to manifold increase in company enterprise valuation within 30 months. Amit combines commercial acumen with operational prowess, specializing in scaling multi-geography organizations, M&A integration, and forging strategic partnerships to deliver accelerated business outcomes.
+×
+Rajesh Bhardwaj
+Founder & CEO Junoon
+Rajesh Bhardwaj is an entrepreneur and restaurant operator and consultant with decades of experience in the industry. He co-founded Café Spice, grew it to 12 units, and later launched Michelin-starred Junoon in New York. In 2023, he opened Jazba, an upscale casual dining concept. Rajesh has also led projects like American Gymkhana in Orlando and Doha, and Loya for Taj Hotels across India. With a global background in hospitality, he continues to shape Indian dining on the international stage.
+×
+Jae Lee
+Chef & Owner Nowon
+Chef Jae Lee is a dynamic and acclaimed culinary leader with over 15 years of experience, and the owner of Nowon. Immigrating to NYC at age eight and starting his culinary journey at 18, Jae quickly ascended through esteemed kitchens, becoming Executive Chef at Momosan Ramen & Sake and Hotel 50 Bowery. Following the success of his "Him" pop-up, he launched Nowon, a critically acclaimed Korean-American restaurant that has since expanded to multiple locations, including a second outpost in Bushwick and its first out-of-state venture in Boston, with further expansion planned.
+×
+Ish Makda
+CFO La Petit Maison
+Dynamic and commercially focused CFO with 20+ years of global leadership in hospitality and F&B across the UK, Middle East, Europe, Asia, and the US. Recognized for scaling operations, driving financial and digital transformation, and enabling cross-border expansion. A strategic yet pragmatic finance leader with boardroom credibility, operational depth, and a proven track record in optimizing financial performance, governance, and investor relations.
+×
+Clint Fendley
+Chief Financial Officer & Pizza
+Clinton D. Fendley was appointed Chief Financial Officer of &pizza in December 2023 after having served as Chief Financial Officer of Rave Restaurant Group, Inc. Mr. Fendley served as an officer of Rave Restaurant Group, Inc. from January 2020 until November 2023. Previously, Mr. Fendley was employed since 2015 in the international division at 7-Eleven, Inc. Mr. Fendley began his professional career as an auditor with Price Waterhouse LLP, an international accounting firm now known as PwC. He is a Certified Public Accountant licensed in Texas.
+×
+Cem Buyukkaya
+Chief Investment and Finance Officer Dream International
+Cem Buyukkaya is the Chief Investments and Finance Officer at Dream International, a holding company that invests in and operates leading luxury lifestyle restaurant brands across more than 15 countries. The group’s portfolio includes globally recognised names such as Amazonico, Coya, Nusret, Zuma as well as Gattopardo and Bar des Pres. Cem leads the group’s investment strategy, business development, portfolio management, and finance operations. He joined Dream International in 2019, following his role in the Investments and M&A team at Doğuş Group, where he focused on cross-border transactions in the luxury hospitality, retail, and maritime sectors. His early career included roles at PwC and in corporate banking.
+Cem holds a BA in Economics from Anadolu University, an MSc in Finance from Dokuz Eylul University, and a Master of Legal Studies in EU Business Law from the Vienna University of Economics and Business, where his thesis focused on legal due diligence risks in the hospitality sector. He is currently pursuing an Executive MBA at the University of Oxford’s Saïd Business School and is a Certified Public Accountant.
+×
+Versha Uttamchandani
+Head of Partnerships & Account Manager, UK
+A finance professional with 16+ years of experience in hospitality accounting, financial strategy, and business development. Versha specializes in client success management, process optimization, and strategic partnerships, driving revenue growth and operational efficiency. She works with businesses of all sizes, from independent operators to global hospitality groups, providing tailored financial solutions that support expansion and long-term success. With strong interpersonal skills, she builds lasting client and partner relationships, playing a key role in strengthening Paperchase’s global presence through industry insights and innovative financial strategies. Versha is dedicated to delivering exceptional client experiences by integrating smart financial solutions, streamlining operations, and fostering meaningful collaborations that drive sustainable growth. Her ability to communicate effectively across all levels ensures seamless financial management and strategic decision-making.
+×
+Ruhel Ahmed
+Senior Account Manager, USA
+Ruhel started his career as a barback in some of New York’s hottest clubs while he earned his accounting degree. After working in the finance department of several restaurants, he joined Paperchase 8 years ago and is currently serving as a senior account manager. He manages an array of clients across New York and the US from QSR chains to local icons of fine dining. He is one of the veteran mentors of Paperchase’s Restaurant Finance 101 webinars.
+×
+Jasmin Chovatiya
+Business Finance Manager, UK
+A seasoned Chartered Accountant with 15+ years of experience in accounting and finance within the hospitality industry. At Paperchase, I specialized in client success management, process optimization, budgeting and forecasting, implementation, weekly analytics, and client onboarding. Committed to leveraging technology to improve operational efficiency, build lasting client relationships, and align business strategies with stakeholder objectives. Recognized for a robust technical skillset and exceptional interpersonal communication across all organizational levels.
+×
+Hirnav Patel
+CIO
+Hirnav Patel is an accomplished Chief Information Officer at Paperchase, with extensive experience in IT infrastructure, cloud technologies, and information security. With a strong track record in the outsourcing and offshoring industry, he leads global IT delivery, resource management, and strategic technology initiatives to drive operational efficiency and innovation. Hirnav specializes in compliance frameworks such as ISO 27001 and GDPR, ensuring data security and regulatory adherence across global operations. He has deep expertise in IT modernization, migrating legacy systems to the cloud, and optimizing IT resources. His technical proficiency spans Microsoft 365, Azure, server administration, and network security, making him instrumental in designing and implementing robust IT environments.
+×
+Bimal Desai
+Product Manager
+Bimal is a Chartered Accountant by qualification and a coder by passion, joining Paperchase in 2013. Driven by his passion for developing software products, he has developed various software solutions and automation across different platforms, including Web, iOS, and Android. These solutions have enabled businesses to achieve increased productivity through process transformation at all levels. Currently, Bimal leads a global software development team at Paperchase, with the ambitious goal of transforming the company into a “Technology First” organization. He implemented Paperchase’s online portal to streamline client communication and reporting. His current focus is on activating partner accessibility to the portal, driving real-time reporting to our clients, and delivering real-time AI solutions to our clients.
+×
+Shaunak Amin
+Industry Expert
+Shaunak is an experienced and innovative entrepreneur who has helped launch and scale businesses in different industries. He is the Co-founder and CEO of STADIUM and SnackMagic. In addition to the entrepreneurial ventures, his career spans financial technology and investment management with senior roles at Novus – a fintech firm based in NYC, SAIL Advisors- a multi-billion-dollar family office based out of Hong Kong, ING Investment Management, and SEI Investments. Shaunak’s startup company Stadium was able to grow a new business SnackMagic, entirely during the lockdown. The company switched gears and transformed from being a meal delivery service to offices, to delivering “build your own box” snacks to remote workers during the pandemic. He is a long term investor in Paperchase. His marketing abilities and business growth skills add value to Paperchase’s branding and operation as expansion continues.
+×
+Zahir Kasmani
+Advisor
+Zahir joined BGF in 2018 as part of the Investment Team in London. His main role is to identify and execute investments. Before BGF, he worked in KPMG's Corporate Finance team advising owner-manager, corporate and private equity clients on a range of mid-market M&A transactions. He spearheaded the funding process for Paperchase, allowing for continued expansion of our services.
+×
+Nitin Thakore
+Advisor
+Nitin Thakor is an entrepreneur, futurist, investor, advisor, and philanthropist who is building his legacy in the service of budding entrepreneurs. He is the Founder and Chairman of GeBBS Healthcare Solutions and CEO of The Thakor Family Office. A widely recognized thought leader and trendspotter in healthcare, he continues to forge new inroads into innovation and champion value-driven, technology-enabled solutions. He advises Paperchase on business growth as it enters the next stage of expansion.
+×
+Steven Clarke
+Non-Executive Chairman
+Steven Clarke is a highly experienced investment professional and board advisor. He currently serves on the boards of three software businesses—QV Systems, Reactive Technologies, and Planixs—where he works with founders and growth-focused investors. He is also an independent consultant advising scaling businesses, particularly in the technology sector. Steven serves as Chair of the Bethnal Green Ventures Investment Committee. In 2024, he was appointed Chair of Loughborough Business School, where he leads the Strategic Advisory Board supporting the executive leadership team. He joined Paperchase as a nonexecutive chairman. His skills in market leadership are an invaluable asset to Paperchase.
+×
+Download Your Restaurant Budgeting Template Now
+×
+Bhavin Gandhi
+Assistant VP, Middle East
+A seasoned Chartered Accountant, boasts over 15 years of dedicated service with Paperchase Accountancy, specializing in catering to the intricate accounting needs of the hospitality industry, particularly within the dynamic Middle East region. Renowned for his technological proficiency and dynamic leadership, he spearheads the optimization of back-office operations, diligently enhancing process efficiency for our esteemed restaurant clientele while fortifying their financial frameworks. Bhavin excels in translating client requirements into tangible financial triumphs, fostering profound trust among investors, proprietors, and teams alike. His collaborative ethos and unwavering commitment to ongoing refinement have propelled Paperchase Middle East's hospitality clients toward unparalleled success, cementing his role as the driving force behind their triumphs.
+×
+Sushant Parihar
+Head of Project Management
+Sushant Parihar is a seasoned professional serving as the Head of the Project Management at Paperchase. With an illustrious career spanning 14 years, Sushant has honed his expertise in project management and training & development, becoming a driving force behind successful project implementations and organizational growth. During his tenure of 3 years at Paperchase, Sushant has been instrumental in spearheading a diverse array of projects, from orchestrating the establishment of new offices in burgeoning markets like India to orchestrating the seamless execution of global-level events, Sushant has consistently demonstrated his ability to deliver results with precision and effectiveness.
+×
+Maulik Patel
+Director PBSL
+With over 14 years of leadership at Paperchase, Maulik is an expert in understanding business dynamics and offering tailored solutions to enhance business operations. Under his guidance, PBSL excels in accounting, VAT, tax payroll, and end-to-end back-office operations. He consistently introduces innovative strategies that streamline operations, increasing efficiency leading to client satisfaction. He has seen tremendous growth due to his expertise in bringing clients on board and maintaining long-term partnerships. He is a man of discipline, dedication and reliance and this is what makes him distinct from his peers. His motivational skills enable his team to perform to best of their abilities
+×
+Dimitre Krouchev
+VP Corporate Finance
+Dimitre joins the Paperchase team with a decade of experience in corporate finance. He has successfully guided clients to secure over $115 million in debt & equity funding within the hospitality sector. As a former Senior Associate at Triple Enterprises (now Paperchase), Dimitre led the corporate finance division, focusing on financial advisory, M&A and fundraising for restaurant groups. He managed deal origination, due diligence, and valuation.
+At Triple Enterprises, he worked with notable brands such as Stonefire Grill, Novikov [Franchisee], Casa Cruz, Dog Haus, Pouring with Heart, Seaspice, Pitfire Pizza, Superba, and American Beauty. He also founded DK Financial Consulting, a firm that offered strategic finance, underwriting and fundraising advisory to restaurant groups, real estate private equity, and startups. He also served as a finance manager at Falcon Water Technologies, a water tech company, where he handled corporate development and M&A activities. Dimitre started his career as an equity research analyst at Taylor Frigon Capital Management.
+He holds a finance degree with honors and an economics minor from Cal Poly, San Luis Obispo, where he was recruited on a tennis D1 scholarship. He has also passed CFA Level II. He enjoys traveling, reading and playing chess in his spare time.
+×
+Nishan Bhaker
+Head of Property Services
+Paperchase Property Services is spearheaded by a self-confessed restaurant addict, Nishan Bhaker has a passion for hospitality as a consumer as well as being an experienced property professional. So when he is not hunting down the best restaurant sites for clients, he immerses himself in the restaurant scene in London, the Middle East and New York hunting down the best places to eat, or to be seen in.
+Nishan prides himself on his approachability and giving honest advice to clients - rather than urging them to take a property that might not be ideal. More interested in longevity when it comes to business relationships and having his finger on the pulse of London and the worlds restaurant scene means Nishan often finds himself persuading clients to consider areas they might not have previously looked at — to the client’s benefit, thinking outside the box always. Trying to open the client’s eyes to new and emerging areas where the city has a real buzz.
+×
+Vishal Sharma
+Director of Operations, UK
+With over 7 years at Paperchase UK, Vishal thrives on tackling challenges for high-end hospitality clients. He's a client champion, translating needs into financial success, and a tech-savvy leader streamlining processes for efficiency. A master communicator and motivating force, he builds trust with investors, owners, and teams, driving operational excellence with his collaborative spirit and dedication to continuous learning. He's the engine behind Paperchase UK's hospitality client success.
+×
+Caroline Scannell
+Brand Development Director
+As the Brand Development Director, Caroline is committed to developing quality client and partner relationships and strengthening Paperchase’s reputation globally through education and content. As a natural-born hospitality fanatic, at an early age, Caroline could be found pouring through Zagat guides like they were picture books. She’s successfully parlayed this passion into a successful career in client relations for luxury hospitality companies. She has worked with VIP clients at top hotels and restaurants like Faena Hotel in Miami and Le Bernardin and honed her relationship management skills by overseeing private membership communities and restaurants. When she’s not meeting with clients or collaborating with the Paperchase team to develop new initiatives, you can find her paddleboarding to the nearest spit of land or making a pot of slow-roasted ragu.
+×
+Manit Singh
+Business Development Manager, UAE
+Hotelier by education and foodie by choice. Manit educated himself in hospitality from the Oberoi Group of Hotels and Resorts and then moved to specialise in Food & Beverage with the ITC Hotel group in India.
+Post this he managed different food & beverage operations in hotels before moving to Dubai in 2014 to pursue his MBA in Marketing and HR. While doing his MBA, Manit joined Zomato in Dubai as a sales manager and worked with them for almost 7 years.
+During this time, he was part of the launch team of various products including Zomato Online Ordering which grew to become one of the biggest food delivery platforms in the UAE. Over his time, he helped build various sales and account management teams and mentored new team members.
+At Paperchase, Manit is the Business Development Head for the UAE market and is focused on growing the brand and adding more clients to the existing portfolio.
+×
+Marc Bertorelli
+Business Development Manager
+With an academic, professional, and family background in hospitality it feels like Marc was destined to join Paperchase as our Business Development Manager. After gaining his BSc (Hons) in International Hospitality Management, Marc chose not to follow his father and grandfather into the kitchen, and instead opted to pursue front-of-house roles in his hospitality career. This led him to gain customer-facing experience in establishments such as the London Mandarin Oriental, the Michelin stared ‘The Foliage’ and the Savoy before joining Paperchase where he is responsible for developing new client relationships.
+×
+Willow Jolly
+Director of Client Success, UK
+With a career spanning two decades in hospitality management, operations and consultancy, Willow has joined the global team at Paperchase to develop our client success journey. She plays a central role in understanding our clients’ needs and enhancing their experiences; strengthening our relationships and delivering a service which supports our client partnerships. Hailing from Western Canada, Willow moved to the UK over 30 years ago and loves nothing more than spending quality time with her family, going on excursions and appreciating all of life’s experiences – if this includes a fantastic glass of red wine and a wonderful meal than all the better.
+×
+Giselle Mastrosanti
+Director of Restaurant Operations, USA
+Over 20 years of hospitality experience at the highest level in hospitality in Europe, US, Asia and Africa. Extensive experience on all areas of hospitality, from creating concepts for multi-site venues, overseeing food and drinks direction for new openings, P&L responsibilities, budgeting for different concepts, developing and implementing marketing strategies and SOP’s for the group to ensure consistency throughout all phases of operation.
+×
+Philip Gay
+Partner
+Philip Gay since 2010 has founded and run Triple Enterprises which is focused in multi-unit operations, featuring the restaurant industry. Principal focus is in financial infrastructure (back office), operations, consulting and advisory work, Triple Enterprises have a proven track record of operating, buying, selling and financing high quality companies. The Firm’s network incorporates more than 30 years in financial services and corporate growth initiatives, having built countless relationships with investors and executives.
+He also has sat on the board of Motorcarparts of America, currently a $1/2B revenue company (Nasdaq symbol “MPAA”) since 2005, serving as general board and audit chair.
+×
+Ruchika Mundhra
+Operations Manager, USA
+With over a decade of experience in finance and international firms like Nomura and EY, Ruchika Mundhra leverages her expertise to drive operational excellence as Director of US Operations at Paperchase. A master of streamlining processes and maximizing profits, she empowers restaurants with insightful analytics, audit readiness, and a keen understanding of their unique financial landscape. Passionate about building relationships, Ruchika translates complex data into actionable insights, making her a trusted advisor and the engine behind Paperchase's success.
+×
+Simon Binder
+Executive Chairman
+I am a customer-focused restaurant consultant with 30 years’ experience in highly competitive London and international markets. Translating creative concepts into viable business propositions, I deliver end-to-end project management, fundraising strategy and value-based solutions that enable restaurateurs to flourish.
+Influential at both board level and delivering hands-on operational support, I have an instinctive understanding of restaurants and how to build a compelling retail offer. Having been in the restaurant business all my working life, as an owner, start-up entrepreneur and board advisor, I feel privileged to help fledgling restaurateurs overcome specific challenges, achieve investment funding, guide strategy and share knowledge as a matter expert.
+×
+Ryan Heiling
+CFO
+Ryan serves as the global CFO of Paperchase Accountancy, bringing over 15 years of financial leadership experience across SaaS, professional services, and fintech sectors. He began his career at PwC and has since held senior finance roles at multiple high-growth organizations, driving operational scale and strategic transformation. A licensed CPA and CFA charter holder, Ryan specializes in fundraising, operational efficiency, and go-to-market strategy, guiding companies through periods of rapid growth and evolution.
+×
+Shalabh Jain
+Managing Director
+Shalabh Jain brings extensive and diverse experience spanning 36 years, primarily focused on global team leadership, strategic planning and execution, operations and quality management. With a background as a seasoned global leader in Business Process Management for top-tier global firms, Shalabh has successfully led teams across the UK, USA, and Asia Pacific, delivering complex business outcomes and driving transformation. His experience portrays both internal and external leadership, proficiently managing high-performing teams and consistently delivering results to all stakeholders, including Customers, Investors, Employees, and Partners.
+Shalabh possesses a profound understanding of our business, market dynamics, and the challenges and opportunities that lie ahead. His strategic acumen, collaborative approach, and commitment to excellence position him as the ideal candidate to navigate our next phase of evolution.
+×
+Nish Patel
+CEO
+Nish Patel is the global CEO of Paperchase Accountancy, a leading outsourced accounting solutions provider that specializes in serving the hospitality industry. The company, founded in London over 30 years ago, now boasts offices in London, New York, Miami, Los Angeles, and Dubai, and works with clients across the US, UK, Europe, Middle East, and Far East. Local account handlers are supported by a robust back-office operation in the founders’ hometown of Ahmedabad, India.
+Nish received his Bachelor of Commerce from Gujarat University, then moved to the UK to pursue his master’s degree at the London School of Accountancy & Management, graduating in 2006. For the last 15 years he has worked in various FP&A roles for restaurant groups, eventually being dispatched in 2010 to open US operations for Paperchase, and then ascending to the role of global CEO in 2022.
+×
+Aku Patel
+Founder of Paperchase
+Director and founder of Paperchase Accountancy, Aku previously pursued a career at Deloitte, before following his passion for hospitality and establishing Paperchase with his brothers in the late 80’s, which is now the UKs leading hospitality accountancy.
+His fascination for how restaurants work stems from his childhood experiences, whilst helping to run his parents’ restaurant in Kenya with his brothers, an interest that hasn’t escaped him after 30+ years. Aku regularly shares his expertise and experience to help restaurateurs achieve success, having worked with leading brands, such as Zuma, The Fat Duck, The Ledbury and COYA since their inception. Continuing to support hospitality brands across the globe in the UK, USA, Europe, Asia, the Middle East and Africa, Aku is enthusiastic about seeing hospitality businesses flourish and remains committed to helping them successfully adapt to the fast-paced environment and competition within the industry.
+×
+Table of Contents
+×
+Key Takeaways
+What a Restaurant Chart of Accounts Does
+A Recommended Restaurant Chart of Accounts Numbering Structure
+Why the Splits Matter: Prime Cost, Food Cost and Labor Reporting
+A short worked example
+The Uniform System of Accounts for Restaurants and USALI
+What Changes by Business Type
+Multi-Location Tracking: Classes, Locations and Entities
+Common Restaurant Chart of Accounts Mistakes
+Conclusion
+Frequently Asked Questions
+What is a restaurant chart of accounts?
+How many accounts should a restaurant have?
+Should food and beverage be separate accounts?
+What is the Uniform System of Accounts for Restaurants?
+How do multi-location restaurants track each site?
+When is the best time to change a chart of accounts?
+→
+Table of Contents

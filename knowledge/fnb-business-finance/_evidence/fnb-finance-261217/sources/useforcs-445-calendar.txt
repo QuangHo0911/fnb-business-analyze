@@ -1,0 +1,146 @@
+Source-URL: https://www.useforcs.com/blog/4-4-5-accounting-restaurant-fiscal-calendar/
+Fetched: 2026-12-17T04:39:55+00:00
+
+Skip to content
+FORCS Restaurant Accounting home
+Services
+Who We Serve
+Areas We Serve
+Technology
+About
+Blog
+Contact
+(607) 873-6727Get a Free Consultation
+Services
+Who We Serve
+Areas We Serve
+Technology
+About
+Blog
+Contact
+Get a Free ConsultationCall (607) 873-6727
+Home
+Blog
+What Is 4-4-5 Accounting? The Restaurant Fiscal Calendar Explained
+Financial Management
+What Is 4-4-5 Accounting? The Restaurant Fiscal Calendar Explained
+Steven Mamis, MBA, MSA·July 17, 2026·9 min read
+TL;DR: A 4-4-5 accounting calendar splits each quarter into three periods of 4 weeks, 4 weeks, and 5 weeks, always 13 weeks total, so every period ends on the same weekday, usually a Sunday. Restaurants use it instead of calendar months because every period then has the same number of weekends, which calendar months never guarantee. The tradeoff is setup work and a mismatch with the IRS tax year.
+Ask a restaurant owner why last March looks so much better than last February, and most will guess it was the weather or a menu change. This is exactly what 4-4-5 accounting fixes. Often it’s simpler: March had five weekends and February had four. That’s not a performance story, that’s a calendar accident.
+The 4-4-5 calendar divides the year into 13-week quarters instead of calendar months. Each quarter breaks into three periods of 4 weeks, 4 weeks, and 5 weeks, and every period always ends on the same day of the week. Big restaurant chains and retailers have used it since the 1930s, and it’s a big reason their weekly sales reports actually mean something from one period to the next.
+This guide covers what a 4-4-5 calendar actually is, with a real example. It explains why it beats calendar months for restaurant reporting, how it connects to the weekly KPI tracking every well-run restaurant should already be doing, and what it actually takes to switch your books over to it.
+What Is a 4-4-5 Accounting Calendar?
+A 4-4-5 calendar divides each fiscal quarter into three reporting periods of 4 weeks, 4 weeks, and 5 weeks. That’s 13 weeks per quarter and 52 weeks per year. Every period starts and ends on the same day of the week, most often Sunday, instead of the calendar-month cutoff that lands on a different weekday every time.
+Here’s a concrete example. Say your fiscal year starts on Sunday, December 28. Period 1 runs 4 weeks, ending Sunday, January 25. Period 2 runs another 4 weeks, ending Sunday, February 22. Period 3 runs 5 weeks, ending Sunday, March 29. That’s quarter one done in exactly 13 weeks, and period 4 of the next quarter starts fresh on Monday, March 30.
+The name describes the pattern within each quarter: 4 weeks, then 4 weeks, then 5 weeks. A company that puts the 5-week period first or in the middle instead is running a 5-4-4 or 4-5-4 calendar. All three are the same idea in a different order. The National Retail Federation’s version, the 4-5-4 calendar, is the industry-standard reference most large retail and restaurant groups build from.
+Since 52 weeks is only 364 days, the calendar runs one day short of the actual year. Every five to six years an extra week gets added to true it back up, most recently in 2023. That 53rd week is the main asterisk on an otherwise clean system.
+Why Do Restaurants Use 4-4-5 Instead of Calendar Months?
+Restaurants use 4-4-5 accounting because it guarantees every reporting period has the same number of weekends and weekdays, which calendar months never do. A five-weekend month, like a 31-day month starting on a Friday, can post noticeably higher sales than the four-weekend month next to it. That gap has nothing to do with actual performance.
+Weekends drive a disproportionate share of restaurant sales. When a five-weekend month gets compared to a four-weekend month, the extra Saturday and Sunday can create an artificial spike in revenue. That makes it hard to tell whether February was actually weaker than March, or just shorter on high-traffic days. Multiply that across a multi-unit group comparing store to store, or an owner comparing this year to last, and calendar-month noise adds up fast.
+A 4-4-5 period fixes this because every period contains the same weekday and weekend mix every single time. Aligning your reporting periods with your operating rhythm, rather than an arbitrary calendar cutoff, is the same logic behind tracking KPIs weekly instead of waiting for month-end. A 4-week period against a prior 4-week period is an apples-to-apples comparison. A calendar month rarely is.
+How 4-4-5 Affects Labor Scheduling and Sales Comparisons
+A 4-4-5 calendar keeps labor scheduling and sales comparisons cleaner because pay periods, inventory counts, and reporting periods all close on the same day, every time, with no partial weeks to estimate or split across two months.
+Most restaurants already schedule staff and forecast sales weekly. A reporting period that’s just a fixed number of whole weeks fits the way the business actually runs. Calendar months break a week in half at the cutoff. That forces the accountant to guess or accrue labor cost for the days that spill into the next month. A 4-4-5 period never splits a week, so payroll and reporting periods land in sync. Labor cost percentage for the period is the real number, not an estimate.
+The same logic helps physical inventory counts. Since every period ends on the same weekday, counts happen on a predictable schedule instead of landing on whatever day the calendar month happens to end. That consistency is also what makes comparable sales, or comp sales, mean something. Comparing a full 4 or 5 week period to the same period a year earlier filters out calendar noise that raw weeks or calendar months can’t. It’s the same reason restaurant labor cost should always be read as a percentage of sales, not raw dollars.
+How Does 4-4-5 Fit Into Weekly KPI Tracking?
+A 4-4-5 calendar is the reporting wrapper around KPIs you’re likely already tracking weekly, like prime cost, sales per labor hour, and comp sales. It doesn’t replace your weekly numbers, it groups them into periods that can be trusted for period-over-period and year-over-year comparison.
+If you’re already pulling a weekly KPI dashboard, covering prime cost, food cost, labor cost, and comp sales, you’re most of the way to 4-4-5 already. The calendar just formalizes how those weeks roll up. Four weeks make a period, three periods make a quarter, and now “this period versus last period” is a fair fight. Both periods contain the same number of Fridays and Saturdays.
+This matters most for prime cost tracking, since food and labor cost both swing with weekend volume. A 5-week period will show higher total labor dollars than a 4-week period, simply because there are more shifts to staff. But the percentage of sales should hold steady if the business is actually performing the same. Watch the percentage, not the raw dollars, and watch it period-over-period rather than month-over-month. That’s what makes the KPI dashboard trustworthy instead of misleading.
+Should You Switch Your Books to 4-4-5?
+Switching to 4-4-5 accounting means resetting your chart of accounts periods and retraining whoever closes the books. It also means accepting that your fiscal periods will not line up with the IRS calendar year most restaurants file under. It’s worth it for growing multi-unit groups. It’s often not worth the overhead for a single small location.
+Your bank, credit card processor, and most vendor invoices still run on calendar months. That means someone has to manually split or allocate any bill that doesn’t fall neatly into your fiscal weeks, which adds real bookkeeping time every period. Rent, insurance, and other fixed monthly costs need a consistent allocation method since they don’t naturally divide across 4 or 5 week periods.
+Most restaurants still file taxes on the calendar year, not the fiscal one. The IRS doesn’t recognize 4-4-5 periods for a standard calendar-year filer. Your CPA needs a clean way to translate 13 fiscal periods back into 12 calendar months at tax time. That extra reconciliation step is a real, recurring cost, not a one-time setup task.
+Your POS and accounting software both need to support it. QuickBooks Online doesn’t natively run a 4-4-5 fiscal calendar. Most owners using it build custom weekly reports and roll them up manually instead. Restaurant365 has native support: pick the 4-4-5 structure in Fiscal Period Setup, set a start date, and optionally turn on automatic 53rd-week handling. If you’re on QuickBooks and not ready for a platform switch, a well-built weekly reporting layer inside your existing chart of accounts gets you most of the benefit without a full calendar migration.
+Scale is what tips the decision. A single-location restaurant with simple books usually gets more value from clean weekly numbers inside a normal calendar month than from a full 4-4-5 conversion. Multi-unit groups comparing dozens of locations get real value from making the switch. So does anyone reporting to investors or a franchisor that already expects fiscal periods.
+Where FORCS Fits In
+Whether or not a full 4-4-5 conversion makes sense for your restaurant, the underlying discipline is what we build for every client: closing the books on a consistent weekly rhythm and comparing like periods to like periods. We set up weekly reporting inside your existing chart of accounts. For multi-unit groups ready for a true fiscal calendar, we handle the Restaurant365 setup and the reconciliation work that keeps your CPA and the IRS calendar year in sync.
+If your monthly close still lands weeks after the period ends, or you’ve never been sure whether last month was actually stronger or just longer, that’s worth a conversation. Book a consultation and we’ll walk through what a comparable reporting calendar would look like for your specific concept and unit count.
+Frequently Asked Questions
+What does 4-4-5 mean in accounting?
+It describes how a quarter is split into weeks: a four week month, another four week month, then a five week month. Each period ends on the same weekday, so every period contains the same number of Fridays and Saturdays. For a restaurant, that makes period to period comparisons meaningful instead of noisy.
+What is the 4-4-5 calendar for 2026?
+It depends on the weekday you close periods on and the month you start. Most restaurants anchor to a Sunday or Monday close and begin the year in early January. Once you pick a close day and a start date, the rest of the year follows automatically. Set it once and leave it alone, because changing it mid-stream makes prior year comparisons useless.
+What is the difference between the 4-4-5 and the 4-5-4 retail calendar?
+Only where the five week month sits inside the quarter. The 4-5-4 calendar puts it in the middle and is the retail standard published by the National Retail Federation. The 4-4-5 puts it at the end. Restaurants can use either. What matters is that you stay consistent.
+When does a 4-4-5 year need a 53rd week?
+Fifty-two weeks is 364 days, so the calendar loses a day against the real year and drifts. Every five or six years you add a 53rd week to catch up. Plan for it, because that extra week inflates one period’s sales and every year over year comparison that touches it.
+How do you set 4-4-5 accounting periods in Restaurant365?
+You define the fiscal calendar during setup by choosing the period close day and the fiscal year start, and R365 generates the periods from there. Change it early or not at all, since reporting history is built on those period definitions. This is one of the few settings genuinely painful to undo later.
+Free checklist
+Is your bookkeeper doing this?
+The 15 things that should happen in your restaurant's books every month. Free 2-page PDF.
+Get the Checklist
+Want this handled for your restaurant?
+FORCS keeps your books clean and your prime cost under control, accounting plus real operations support.
+Get a Free Consultation
+Written by
+Steven Mamis, MBA, MSA
+Founder & Managing Partner
+Steven brings 20+ years of accounting experience, 8 of them in restaurants — including serving as Controller for a 58 unit, $120M+ franchise operation.
+Connect on LinkedIn
+Like this? Make FORCS a preferred source and our posts show up higher in your Google results.
+Keep reading
+Related articles
+Financial ManagementOct 15, 2026
+The Weekly Restaurant Financial Review in 30 Minutes
+A weekly restaurant financial review takes 30 minutes when the data is ready. Which numbers to read, in what order, and what should trigger action.
+Read more about The Weekly Restaurant Financial Review in 30 Minutes
+Restaurant OperationsSep 9, 2025
+Restaurant365 Implementation for Multi-Unit Groups
+A Restaurant365 implementation plan for multi-unit groups: rollout order, one chart of accounts, recipes, payroll feeds and the 4-4-5 calendar.
+Read more about Restaurant365 Implementation for Multi-Unit Groups
+Financial ManagementAug 17, 2026
+Multi-Unit Restaurant Accounting: What Changes When You Grow Past 2-3 Locations
+Multi-unit restaurant accounting: one chart of accounts, consolidated plus location-level reporting and unit benchmarking that surfaces problems.
+Read more about Multi-Unit Restaurant Accounting: What Changes When You Grow Past 2-3 Locations
+Ready to Increase Profit and Take Control of Your Business?
+Let's build a stronger, more profitable restaurant, together.
+Call (607) 873-6727Get a Free Consultation
+FORCSRestaurant Accounting
+GAAP-compliant restaurant accounting, bookkeeping, payroll and operations support — built by a controller managing 58 restaurant locations. NYC-based, serving restaurants nationwide.
+10 E 33rd St 8th Floor, New York, NY 10016 (607) 873-6727 info@useforcs.com
+FORCS on LinkedIn
+FORCS on Instagram
+FORCS on Facebook
+FORCS on Reddit
+FORCS on YouTube
+Get our restaurant accounting posts in Google Search
+Services
+Restaurant Accounting Services
+Restaurant Bookkeeping Services
+Restaurant Operations Support
+Restaurant Payroll & Tax Services
+Restaurant Consulting Services
+Restaurant Automation Services
+Technology We Use
+Areas We Serve
+New York City
+Long Island
+Northern NJ
+Boston
+Miami
+Los Angeles
+Chicago
+Austin
+Las Vegas
+Who We Serve
+Fine Dining
+Multi-Unit & Franchise
+Independent
+Bakery & Café
+Quick Service
+Bar & Nightlife
+Free Resources
+Monthly Books Checklist
+Cash Advance Calculator
+inKind Journal Entry Builder
+See all
+Company
+About
+Blog
+Contact
+Privacy Policy
+Terms of Use
+© 2026 FORCS, LLC. All rights reserved.
+Restaurant accounting & operations, done right.
+Call (607) 873-6727Free Consultation
