@@ -37,9 +37,9 @@
       "notes": "Approved Stage 5 demo case study narrative (04-essay-script.md) ahead of artwork generation."
     },
     "HUM-06": {
-      "status": "pending",
-      "approvedAt": "",
-      "notes": ""
+      "status": "approved",
+      "approvedAt": "2026-12-18T17:31:55.000Z",
+      "notes": "Approved Desktop/Mobile Visual Essay QA and requested commit, push, and GitHub Pages deploy."
     }
   },
   "stages": {
@@ -64,14 +64,12 @@
       "contractPath": "contracts/stage5-copy.json"
     },
     "stage6": {
-      "status": "in_progress",
+      "status": "completed",
       "contractPath": "contracts/stage6-web-qa.json"
     }
   },
   "handoffReadiness": {
-    "readyToPublish": false,
-    "blockingReasons": [
-      "Awaiting HUM-04 approval before starting Stage 6 web build & QA."
-    ]
+    "readyToPublish": true,
+    "blockingReasons": []
   }
 }

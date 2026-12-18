@@ -202,6 +202,8 @@ body {
   height: auto;
   display: block;
   mix-blend-mode: multiply;
+  -webkit-mask-image: radial-gradient(ellipse 88% 84% at 50% 50%, #000 72%, transparent 100%);
+  mask-image: radial-gradient(ellipse 88% 84% at 50% 50%, #000 72%, transparent 100%);
 }
 
 .editorial-figure figcaption {
@@ -1273,9 +1275,11 @@ body {
    ========================================================================== */
 @media (max-width: 1100px) {
   .viz-tile {
+    top: 46px;
+    height: calc(100vh - 46px);
     margin-left: 0;
     width: 100%;
-    padding: 0.75rem 0.75rem 0.85rem;
+    padding: 0.55rem 0.75rem 0.75rem;
     justify-content: flex-start;
   }
 
@@ -1336,11 +1340,27 @@ body {
   }
 
   .receipt-meta,
-  .receipt-kpis,
-  .madlib-stats,
-  .sim-metrics,
   .variant-cards {
     grid-template-columns: 1fr;
+  }
+
+  .receipt-kpis,
+  .madlib-stats,
+  .sim-metrics {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 0.35rem;
+  }
+
+  .stat-chip {
+    padding: 0.38rem 0.42rem;
+  }
+
+  .stat-chip__val {
+    font-size: 0.8rem;
+  }
+
+  .stat-chip__lbl {
+    font-size: 0.64rem;
   }
 
   .unit-grid {

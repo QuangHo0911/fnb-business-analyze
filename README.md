@@ -8,7 +8,8 @@ Kho nghiên cứu tài chính và mô hình kinh doanh F&B tại Việt Nam theo
 
 | Thương hiệu | Quy mô mô hình hóa | Tiêu điểm tài chính *(ước tính)* | Tài liệu & Sản phẩm |
 | :--- | :--- | :--- | :--- |
-| **[Every Half Coffee Roasters](./case-study/every-half/README.md)** | 47 cửa hàng + 2 xưởng rang + B2B/CPG *(cuối 2026)* | Doanh thu thuần ~22,0 tỷ VNĐ/tháng · Store EBIT ~15,25% · Company EBIT +5,2% | [Tóm tắt](./case-study/every-half/README.md) · [Visual Essay (`index.html`)](./case-study/every-half/index.html) · [BCTC 3 bảng](./case-study/every-half/01-monthly-financial-statements.md) · [CX Service Blueprint](./case-study/every-half/service-blueprint/every-half-cx-blueprint.html) · [CSV Data](./case-study/every-half/data/) |
+| **[Every Half Coffee Roasters](./case-study/every-half/README.md)** | 47 cửa hàng + 2 xưởng rang + B2B/CPG *(cuối 2026)* | Doanh thu thuần ~22,0 tỷ VNĐ/tháng · Store EBIT ~15,25% · Company EBIT +5,2% | [Tóm tắt](./case-study/every-half/README.md) · [Visual Essay (Live)](https://quangho0911.github.io/fnb-business-analyze/case-study/every-half/) · [BCTC 3 bảng](./case-study/every-half/01-monthly-financial-statements.md) · [CX Service Blueprint](./case-study/every-half/service-blueprint/every-half-cx-blueprint.html) · [CSV Data](./case-study/every-half/data/) |
+| **[Highlands Coffee](./case-study/highlands-coffee/README.md)** | 1.117 cửa hàng (983 tự vận hành + 134 nhượng quyền) + Nhà máy Cái Mép + CPG *(Q3/2026)* | Doanh thu thuần ~506,0 tỷ VNĐ/tháng · Company EBITDA 112,6 tỷ (22,3%) · FCF +35,0 tỷ/tháng | [Tóm tắt](./case-study/highlands-coffee/README.md) · [Visual Essay (Live)](https://quangho0911.github.io/fnb-business-analyze/case-study/highlands-coffee/) · [BCTC 3 bảng](./case-study/highlands-coffee/01-monthly-financial-statements.md) · [Source Register](./case-study/highlands-coffee/03-source-register-and-evidence-audit.md) · [CSV Data](./case-study/highlands-coffee/data/) |
 
 ---
 
@@ -100,6 +101,7 @@ python3 -m http.server 8000
 
 Sau đó mở trình duyệt tại:
 - Visual Essay Every Half: `http://localhost:8000/case-study/every-half/`
+- Visual Essay Highlands Coffee: `http://localhost:8000/case-study/highlands-coffee/`
 - CX Service Blueprint: `http://localhost:8000/case-study/every-half/service-blueprint/every-half-cx-blueprint.html`
 
 ### Khởi tạo một Case Study mới
