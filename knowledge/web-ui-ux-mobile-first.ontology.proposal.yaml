@@ -1,0 +1,90 @@
+# web-ui-ux-mobile-first.ontology.proposal.yaml: copy to <pack-root>/ontology.yaml only after the owner approves (Rule R1)
+# Proposed pack: web-ui-ux-mobile-first   (root: knowledge/web-ui-ux-mobile-first/)
+# Question answered: Which industry standards (WCAG 2.2, Nielsen Norman heuristics, Apple HIG, Material Design,
+# web.dev Core Web Vitals, MDN/W3C responsive specs) must a mobile-first responsive case-study website meet,
+# with which measurable thresholds, and which UX/UI defects must be checked before publishing?
+version: "1"
+interfaces:
+  sourced-document:
+    properties: [title, description, when, source_attribution]
+    sections: ["## Purpose", "## When to Use / When NOT", "## Core Knowledge Content", "## Failure Modes (Mandatory)"]
+    rules: [anchors-match-cited-claims]
+  evidence-claim:
+    properties: [title, statement, claim_type, confidence, atom_ids, evidence]
+    sections: ["## Statement", "## Evidence"]
+  frozen-source:
+    properties: [title, url, kind, publisher, captures]
+    sections: ["## Capture"]
+object_types:
+  concept:
+    implements: [sourced-document]
+    properties:
+      - {name: domain, type: string}
+  guide:
+    implements: [sourced-document]
+    properties:
+      - {name: domain, type: string}
+  comparison:
+    implements: [sourced-document]
+    properties:
+      - {name: domain, type: string}
+  decision-record:
+    implements: [sourced-document]
+    properties:
+      - {name: domain, type: string}
+  claim:
+    implements: [evidence-claim]
+    folder: claims
+    properties:
+      - {name: claim_type, type: enum, values: [FACT, FAILURE_MODE, BENCHMARK, CONTRADICTION, INFERENCE]}
+      - {name: confidence, type: enum, values: [HIGH, MEDIUM, LOW]}
+      - {name: resolution, type: string}
+  source:
+    implements: [frozen-source]
+    folder: sources
+    properties:
+      - {name: kind, type: enum, values: [official, academic, vendor, practitioner, community, first-party]}
+  entity:
+    folder: entities
+  standard:
+    folder: entities
+    properties:
+      - {name: category, type: enum, values: [accessibility-standard, platform-guideline, usability-heuristic, performance-metric, web-platform-spec]}
+link_types:
+  - {link_type: cites, from: sourced-document, to: claim, cardinality: many-to-many}
+  - {link_type: supported-by, from: claim, to: source, cardinality: many-to-many}
+  - {link_type: contradicts, from: claim, to: claim, cardinality: many-to-many}
+  - {link_type: compares, from: sourced-document, to: sourced-document, cardinality: many-to-many}
+  - {link_type: depends-on, from: sourced-document, to: sourced-document, cardinality: many-to-many}
+  - {link_type: about, from: [sourced-document, claim], to: [entity, standard], cardinality: many-to-many}
+extra_keys: []
+
+# Rationale & Cost (stripped when copied to ontology.yaml after approval):
+# 1. standard (folder: entities, property category enum) — the ONLY schema addition:
+#    - Why: the same standards are cited by several documents (WCAG 2.2 SC 1.4.3 / 1.4.10 / 2.5.8 / 2.4.11,
+#      Apple HIG touch targets, Material Design touch targets, Nielsen 10 heuristics, Core Web Vitals LCP/INP/CLS,
+#      MDN viewport meta / media queries). Each needs one id that documents and claims link to via `about`.
+#    - category enum: the owner filters "what is mandatory (accessibility-standard) vs platform advice
+#      (platform-guideline) vs measurable perf budget (performance-metric)".
+#    - Cost: every standard entity needs a valid `category` and at least one `about` link (R10).
+#    - Not added: an entity type per UI component / per defect (would be "entity for every noun", concepts.md §3);
+#      defects live as FAILURE_MODE claims cited by the audit-checklist document.
+# 2. Proposed 8 documents (kebab-case, one question each):
+#    - mobile-first-responsive-foundations (concept): mobile-first, viewport meta, fluid grid, breakpoints by content, responsive images
+#    - accessibility-wcag-22-essentials (guide): contrast 4.5:1 / 3:1, reflow at 320 CSS px, resize text 200%, text spacing,
+#      target size 24x24, focus visible / not obscured, reduced motion, alt text
+#    - touch-typography-and-layout (guide): touch targets 44pt / 48dp, base font 16px, line length, line height, spacing, thumb zone
+#    - performance-core-web-vitals (guide): LCP <= 2.5 s, INP <= 200 ms, CLS <= 0.1 at p75; image sizing, lazy loading, font loading
+#    - usability-heuristics-and-mobile-patterns (concept): Nielsen 10 heuristics, scanning (F-pattern), mobile navigation, forms
+#    - long-form-data-visual-essay-on-mobile (guide): charts / tables / scrollytelling on small screens (fits the case-study visual essay)
+#    - touch-target-standards-comparison (comparison): WCAG 24px (AA) vs 44px (AAA) vs Apple 44pt vs Material 48dp -> which to adopt
+#    - ui-ux-defect-audit-checklist (guide): pre-publish checklist of FAILURE_MODE claims (overflow, hover-only, low contrast, layout shift,
+#      iOS input zoom < 16px, 100vh traps, unlabeled icons, tiny tap targets ...)  -> 8 documents total (max allowed)
+# 3. Target library / code applicability (Rule R13):
+#    - version_applicability: not_applicable (standards & design knowledge pack; WCAG version pinned to 2.2 in claims, no software library)
+#    - execution_applicability: not_applicable (no executable code is the subject; thresholds are quoted, not measured)
+# 4. Sources: >= 2 independent publishers per material claim (W3C/WAI, Apple, Google Material, web.dev/Google Chrome, MDN/Mozilla,
+#    Nielsen Norman Group, Baymard Institute, Smashing Magazine, GOV.UK Design System). Note: web.dev and Material are both Google
+#    -> declared as publisher "Google" once (R7), so they count as ONE publisher.
+# 5. Required claims for the gate (pack init --require): claim-wcag-contrast-minimum-4-5, claim-wcag-reflow-320,
+#    claim-wcag-target-size-minimum-24, claim-cwv-lcp-2-5s, claim-viewport-meta-width-device-width

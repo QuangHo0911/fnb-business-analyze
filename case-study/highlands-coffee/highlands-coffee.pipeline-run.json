@@ -1,0 +1,77 @@
+{
+  "contractVersion": "1.0.0",
+  "slug": "highlands-coffee",
+  "brandName": "Highlands Coffee",
+  "projectDir": "/Users/apple/fnb-business-analyze/case-study/highlands-coffee",
+  "createdAt": "2026-12-18T16:33:50.466Z",
+  "pipelineConfig": {
+    "mode": "full_staged",
+    "approvalMode": "human_gate",
+    "illustrationStyle": "japanese-ink-warm-watercolor",
+    "visualEssayReference": "https://pudding.cool/2020/10/police-misconduct/"
+  },
+  "humanGates": {
+    "HUM-01": {
+      "status": "approved",
+      "approvedAt": "2026-12-18T16:47:02.000Z",
+      "notes": "Approved core thesis and 5-variant store portfolio (1,117 stores)."
+    },
+    "HUM-02": {
+      "status": "approved",
+      "approvedAt": "2026-12-18T16:57:46.000Z",
+      "notes": "Approved POS/Menu forensics and 5-variant demand & Net AOV framework."
+    },
+    "HUM-03": {
+      "status": "approved",
+      "approvedAt": "2026-12-18T17:18:38.000Z",
+      "notes": "Approved 3-statement financial model and Source Register alongside demo essay content."
+    },
+    "HUM-04": {
+      "status": "approved",
+      "approvedAt": "2026-12-18T17:22:28.000Z",
+      "notes": "Approved Brand Visual DNA and 3x 16:9 Japanese Ink & Warm Watercolor illustrations."
+    },
+    "HUM-05": {
+      "status": "approved",
+      "approvedAt": "2026-12-18T17:18:38.000Z",
+      "notes": "Approved Stage 5 demo case study narrative (04-essay-script.md) ahead of artwork generation."
+    },
+    "HUM-06": {
+      "status": "pending",
+      "approvedAt": "",
+      "notes": ""
+    }
+  },
+  "stages": {
+    "stage1": {
+      "status": "completed",
+      "contractPath": "contracts/stage1-profile.json"
+    },
+    "stage2": {
+      "status": "completed",
+      "contractPath": "contracts/stage2-demand.json"
+    },
+    "stage3": {
+      "status": "completed",
+      "contractPath": "contracts/stage3-finance.json"
+    },
+    "stage4": {
+      "status": "completed",
+      "contractPath": "contracts/stage4-art.json"
+    },
+    "stage5": {
+      "status": "completed",
+      "contractPath": "contracts/stage5-copy.json"
+    },
+    "stage6": {
+      "status": "in_progress",
+      "contractPath": "contracts/stage6-web-qa.json"
+    }
+  },
+  "handoffReadiness": {
+    "readyToPublish": false,
+    "blockingReasons": [
+      "Awaiting HUM-04 approval before starting Stage 6 web build & QA."
+    ]
+  }
+}

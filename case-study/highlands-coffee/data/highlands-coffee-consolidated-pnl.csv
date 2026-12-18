@@ -1,0 +1,24 @@
+Line_Code,Line_Item_VI,Line_Item_EN,Monthly_VND_Billion,Annualized_VND_Billion,Pct_of_Total_Net_Revenue,Starbucks_FY2024_Pct,Evidence_Tier,Notes
+1,Tổng Doanh thu thuần,Total Net Revenues,506.00,6072.00,100.0%,100.0%,T1+T2+T3,Sau VAT 8% (NQ 204/2025/QH15) và ~6% chiết khấu bình quân
+1a,  Doanh thu bán lẻ 983 cửa hàng tự vận hành,  Company-Operated Stores Revenue,464.42,5573.04,91.8%,82.0%,T1+T2+T3,Bình quân 472.45 triệu VND/quán/tháng x 983 quán tự vận hành (JFC Q3/2026)
+1b,  Doanh thu Nhượng quyền (134 quán) và CPG đóng gói,  Franchise Royalty & Supply + CPG Revenue,41.58,498.96,8.2%,18.0%,T2+T3,Gồm ~16.04 tỷ từ 134 quán nhượng quyền (VN & Philippines) + ~25.54 tỷ CPG đóng gói/RTD
+2,Giá vốn và Phân phối (COGS),Product and Distribution Costs,-143.91,-1726.92,-28.4%,-30.9%,T2,Tổng giá vốn hợp nhất (thấp hơn Starbucks nhờ Nhà máy Cái Mép & Robusta nội địa)
+2a,  COGS Bán lẻ 983 cửa hàng (27.0% DT quán),  Retail Store COGS,-125.20,-1502.40,-24.7%,,T2,Gồm hao hụt ~2.8% và chi phí chế biến/phân phối từ Nhà máy Cái Mép
+2b,  COGS Cung ứng Nhượng quyền và CPG (45.0% DT 1b),  Franchise Supply & CPG COGS,-18.71,-224.52,-3.7%,,T3,Gồm hạt rang xay/nguyên liệu bán sỉ cho 134 quán và bao bì/chiết khấu kênh siêu thị CPG
+3,Lợi nhuận gộp hợp nhất,Gross Profit,362.09,4345.08,71.6%,69.1%,Derived,Biên gộp riêng mảng bán lẻ 983 quán đạt 73.0% (Trà Sen Vàng ~80.5% GM)
+4,Chi phí vận hành cửa hàng,Store Operating Expenses,-214.70,-2576.40,-42.4%,-42.0%,T2,Bằng 46.2% doanh thu bán lẻ 983 quán (tương đương chuẩn hiệu suất Starbucks toàn cầu)
+4a,  Nhân sự cửa hàng (Total Loaded Labor),  Store Loaded Labor,-76.64,-919.68,-15.1%,,T1+T2,16.5% DT bán lẻ (mô hình thẻ rung tự phục vụ + hệ số tải 1.30x BHXH 21.5% & T13 cho FT)
+4b,  Tiền thuê mặt bằng và CAM (Occupancy),  Store Occupancy & Rent,-86.99,-1043.88,-17.2%,,T2,18.7% DT bán lẻ (bình quân 88.5 triệu/quán/tháng cho ngã tư & TTTM)
+4c,  OpEx kiểm soát được tại quán,  Store Controllable OpEx,-51.07,-612.84,-10.1%,,T2+T3,11.0% DT bán lẻ (điện nước máy lạnh/phí app ròng sau markup/POS R-Keeper/bảo trì)
+5,Chi phí vận hành khác (CPG & Hỗ trợ Nhượng quyền),Other Operating Expenses,-7.30,-87.60,-1.4%,-1.5%,T3,Logistics CPG/TMĐT và đội ngũ giám sát chất lượng 134 quán nhượng quyền
+5_SUB,TỔNG PHỤ: Contribution EBITDA,Contribution EBITDA (Pre-D&A & Pre-HQ),140.09,1681.08,27.7%,25.6%,Derived,Riêng 983 quán tự vận hành tạo Store EBITDA = 124.51 tỷ/tháng (26.8% DT quán)
+6,Khấu hao tài sản cố định,Depreciation and Amortization,-40.88,-490.56,-8.1%,-4.2%,T1+T2,Cao hơn Starbucks do tốc độ mở mới ~14 quán/tháng và Nhà máy Cái Mép 500 tỷ (04/2025)
+6a,  Khấu hao 983 cửa hàng,  Store Depreciation,-35.38,-424.56,-7.0%,,T2,Store EBIT sau khấu hao = 89.13 tỷ/tháng (19.2% DT bán lẻ; ~40% quán cũ đã hết khấu hao fit-out)
+6b,  Khấu hao Nhà máy Cái Mép và HQ/ERP,  Cai Mep Roastery & HQ Depreciation,-5.50,-66.00,-1.1%,,T1+T2,Khấu hao Nhà máy Cái Mép 500 tỷ (PROBAT Đức) + hạ tầng Microsoft Dynamics 365 & HQ
+7,Chi phí Quản lý chung (G&A / HQ),General and Administrative Expenses,-27.50,-330.00,-5.4%,-7.0%,T2+T3,Lợi thế quy mô 1.117 quán nén G&A xuống 5.4% (HQ Landmark 81 + quản lý vùng + Marketing + IPO)
+8,LỢI NHUẬN HOẠT ĐỘNG (EBIT),Operating Income (EBIT),71.71,860.52,14.2%,15.0%,Derived,Biên EBIT hợp nhất tiệm cận chuẩn Starbucks toàn cầu (15.0%)
+8_MEMO,Chỉ tiêu bổ sung: Company EBITDA,Company EBITDA (EBIT + D&A),112.59,1351.08,22.3%,19.2%,Derived,Khớp sát JFC 9T/2026 EBITDA quy năm (~1.323 tỷ; biên 2025 là 22.18% - lệch 0.1 điểm %)
+9,Thu nhập / (Chi phí) tài chính ròng,Net Interest Expense,-3.50,-42.00,-0.7%,,T2+T3,Chi phí lãi vay (~6.5 tỷ trên nợ ~1.040 tỷ tài trợ Cái Mép & mở rộng) trừ lãi tiền gửi (~3.0 tỷ)
+10,Lợi nhuận trước thuế (EBT),Earnings Before Tax (EBT),68.21,818.52,13.5%,,Derived,
+11,Thuế TNDN (CIT 20%),Corporate Income Tax (20%),-13.64,-163.68,-2.7%,,T1+T2,Thuế suất phổ thông 20% theo luật Việt Nam
+12,LỢI NHUẬN RÒNG (Net Income),Net Income,54.57,654.84,10.8%,10.4%,Derived,Khớp chuẩn Starbucks FY24 (10.4%); tương ứng ~15.5x EV/EBITDA tại định giá 800M USD (09/2026)

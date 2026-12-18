@@ -1,7 +1,7 @@
 {
   "contractVersion": "1.0.0",
   "voiceRegister": "linkedin_public_editorial",
-  "targetWordCount": 2100,
+  "targetWordCount": 4700,
   "scriptPath": "index.html",
   "aiArtworkDisclosureIncluded": true,
   "mediumGatesPassed": {

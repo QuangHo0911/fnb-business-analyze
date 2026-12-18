@@ -1,0 +1,324 @@
+Source-URL: https://developer.chrome.com/docs/lighthouse/seo/font-size
+Fetched: 2026-12-18T17:11:19+00:00
+
+Skip to main content
+Docs
+Build with Chrome
+Learn how Chrome works, participate in origin trials, and build with Chrome everywhere.
+Web Platform
+Isolated Web Apps (IWA)
+Capabilities
+Automation and testing
+ChromeDriver
+Extensions
+Chrome Web Store
+Chromium
+Web on Android
+Origin trials
+Release notes
+Productivity
+Create the best experience for your users with the web's best tools.
+DevTools
+Lighthouse
+Chrome UX Report
+Accessibility
+Modern Web Guidance
+Get things done quicker and neater, with our ready-made libraries.
+Workbox
+Puppeteer
+Experience
+Design a beautiful and performant web with Chrome.
+AI
+Performance
+CSS and UI
+Identity
+Payments
+Privacy and security
+Ads
+Resources
+More from Chrome and Google.
+All documentation
+Baseline open_in_new
+web.dev open_in_new
+PageSpeed Insights audit open_in_new
+Case studies
+Blog
+New in Chrome
+/
+English
+Deutsch
+Español – América Latina
+Français
+Indonesia
+Italiano
+Nederlands
+Polski
+Português – Brasil
+Tiếng Việt
+Türkçe
+Русский
+עברית
+العربيّة
+فارسی
+हिंदी
+বাংলা
+ภาษาไทย
+中文 – 简体
+中文 – 繁體
+日本語
+한국어
+Sign in
+Docs
+Lighthouse
+Lighthouse
+Get started
+Performance audits
+Accessibility audits
+Best Practices audits
+SEO audits
+Agentic browsing audits
+Docs
+More
+Lighthouse
+Get started
+Performance audits
+Accessibility audits
+Best Practices audits
+SEO audits
+Agentic browsing audits
+Case studies
+Blog
+New in Chrome
+Overview
+Performance
+Performance audit scoring
+Metrics
+First Contentful Paint
+Speed Index
+Total Blocking Time
+Largest Contentful Paint
+Cumulative Layout Shift
+Insights
+CSS selector costs
+Document request latency
+Duplicated JavaScript
+Font display
+Forced reflow
+Improve image delivery
+INP breakdown
+Layout shift culprits
+LCP breakdown
+LCP request discovery
+Legacy JavaScript
+Modern HTTP
+Network dependency tree
+Optimize DOM size
+Optimize viewport for mobile
+Render-blocking requests
+3rd parties
+Use efficient cache lifetimes
+Diagnostics
+Avoid enormous network payloads
+Avoid non-composited animations
+Defer offscreen images
+Ensure the page can be restored from the back/forward cache
+Keep request counts low and transfer sizes small
+Lazy load third-party resources with facades
+Minify CSS
+Minify JavaScript
+Minimize main thread work
+Preload key requests
+Reduce JavaScript execution time
+Remove unused CSS
+User Timing marks and measures
+Retired Metrics
+Time to Interactive
+First Meaningful Paint
+First CPU Idle
+Max Potential First Input Delay
+Accessibility
+Accessibility audit scoring
+Manual checks
+Custom controls have ARIA roles
+Custom controls have associated labels
+Trapped user focus
+Interactive controls are keyboard-focusable
+Interactive elements indicate their purpose and state
+The page has a logical tab order
+The user's focus is directed to new content added to the page
+Offscreen content is hidden from assistive technology
+HTML5 landmark elements are used to improve navigation
+Visual order on the page follows DOM order
+Learn Accessibility
+Best practices audit
+General best practices
+Page lacks the HTML doctype, thus triggering quirks mode
+Browser errors were logged to the console
+Displays images with incorrect aspect ratio
+Charset declaration is missing or occurs too late in the HTML
+Make your page fast
+Uses document.write()
+Use passive listeners to improve scrolling performance
+Make your page secure
+Links to cross-origin destinations are unsafe
+Includes front-end JavaScript libraries with known security vulnerabilities
+Ensure CSP is effective against XSS attacks
+Does not use HTTPS
+Does not redirect HTTP traffic to HTTPS
+Use a strong HSTS policy
+Mitigate clickjacking with XFO or CSP
+Mitigate Dom-Based XSS with Trusted Types
+Create a good user experience
+Requests the notification permission on page load
+Requests the geolocation permission on page load
+Prevents users from pasting into input fields
+Avoid deprecated technologies
+Uses Application Cache
+Uses deprecated APIs
+Diagnostic audits
+Detected JavaScript libraries
+Baseline Features
+SEO
+Help search engines understand your content
+Document does not have a meta description
+Links do not have descriptive text
+Document doesn't have a valid hreflang
+Document does not have a valid rel=canonical
+Help search engines crawl and index
+Page has unsuccessful HTTP status code
+robots.txt is not valid
+Document uses plugins
+Mobile friendly changes
+Document doesn't use legible font sizes
+Tap targets are not sized appropriately
+Manual checks
+Structured data is valid
+Agentic browsing
+Agentic browsing scoring
+WebMCP integration
+Registered WebMCP tools
+Forms missing declarative WebMCP
+WebMCP schema validity
+Discoverability
+llms.txt
+ard.json
+Accessibility
+Accessibility for agents
+Layout stability
+Layout stability
+Migrations
+Lighthouse v3 Migration Guide
+Build with Chrome
+Web Platform
+Isolated Web Apps (IWA)
+Capabilities
+Automation and testing
+ChromeDriver
+Extensions
+Chrome Web Store
+Chromium
+Web on Android
+Origin trials
+Release notes
+Productivity
+DevTools
+Lighthouse
+Chrome UX Report
+Accessibility
+Modern Web Guidance
+Workbox
+Puppeteer
+Experience
+AI
+Performance
+CSS and UI
+Identity
+Payments
+Privacy and security
+Ads
+Resources
+All documentation
+Baseline <span class="material-icons" style="font-size: 12px;" aria-hidden="true" translate="no">open_in_new</span>
+web.dev <span class="material-icons" style="font-size: 12px;" aria-hidden="true" translate="no">open_in_new</span>
+PageSpeed Insights audit <span class="material-icons" style="font-size: 12px;" aria-hidden="true" translate="no">open_in_new</span>
+Home
+Docs
+Lighthouse
+Get started
+Document doesn't use legible font sizes
+Stay organized with collections
+Save and categorize content based on your preferences.
+Warning: This audit has been removed as of Lighthouse 13. For more information see What's new in Lighthouse 13.
+Many search engines rank pages based on how mobile-friendly they are. Font
+sizes smaller than 12 px are often difficult to read on mobile devices
+and may require users to zoom in to display text at a comfortable reading size.
+How the Lighthouse font size audit fails
+Lighthouse flags pages
+with font sizes that are too small to read easily on mobile:
+Lighthouse flags pages on which 40% or more of the text has a font size smaller
+than 12 px. When a page fails the audit, Lighthouse lists the results in a
+table with four columns:
+Source
+The source location of the CSS ruleset that is causing the illegible text.
+Selector
+The selector of the ruleset.
+% of Page Text
+The percentage of text on the page that is affected by the ruleset.
+Font Size
+The computed size of the text.
+Note: Each SEO audit is weighted equally
+in the Lighthouse SEO Score,
+except for the manual Structured data is valid audit.
+Learn more in the Lighthouse Scoring Guide.
+How to fix illegible fonts
+Check font sizes in your CSS. Aim to have a font size of at least 12 px on
+at least 60% of the text on your page.
+How to fix a missing viewport config
+If Lighthouse reports Text is illegible because of a missing viewport config,
+add a <meta name="viewport" content="width=device-width, initial-scale=1">
+tag to the <head> of your document.
+See the Does not have a <meta name="viewport"> tag with width or initial-scale
+post for more information.
+Resources
+Source code for Document does not use legible font sizes audit
+Except as otherwise noted, the content of this page is licensed under the Creative Commons Attribution 4.0 License, and code samples are licensed under the Apache 2.0 License. For details, see the Google Developers Site Policies. Java is a registered trademark of Oracle and/or its affiliates.
+Last updated 2019-05-02 UTC.
+[[["Easy to understand","easyToUnderstand","thumb-up"],["Solved my problem","solvedMyProblem","thumb-up"],["Other","otherUp","thumb-up"]],[["Missing the information I need","missingTheInformationINeed","thumb-down"],["Too complicated / too many steps","tooComplicatedTooManySteps","thumb-down"],["Out of date","outOfDate","thumb-down"],["Samples / code issue","samplesCodeIssue","thumb-down"],["Other","otherDown","thumb-down"]],["Last updated 2019-05-02 UTC."],[],[]]
+Contribute
+File a bug
+See open issues
+Related content
+Chromium updates
+Case studies
+Archive
+Podcasts & shows
+Follow
+@ChromiumDev on X
+YouTube
+Chrome for Developers on LinkedIn
+RSS
+Terms
+Privacy
+Manage cookies
+English
+Deutsch
+Español – América Latina
+Français
+Indonesia
+Italiano
+Nederlands
+Polski
+Português – Brasil
+Tiếng Việt
+Türkçe
+Русский
+עברית
+العربيّة
+فارسی
+हिंदी
+বাংলা
+ภาษาไทย
+中文 – 简体
+中文 – 繁體
+日本語
+한국어

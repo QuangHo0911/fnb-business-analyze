@@ -1,0 +1,284 @@
+Source-URL: https://www.debugbear.com/docs/metrics/cumulative-layout-shift
+Fetched: 2026-12-18T17:14:11+00:00
+
+Skip to main content
+DebugBear
+Product
+Home
+Real User Monitoring
+Synthetic Website Monitoring
+Uptime Monitoring
+Why Use DebugBear?
+DocumentationBlog
+PricingStart Free Trial
+DebugBear Documentation
+Getting Started
+Why Use DebugBear?
+Lab Test Setup
+Lab Test Data
+Real User Monitoring
+Uptime Monitoring
+Dashboards
+Performance Metrics
+Core Web Vitals
+Time to First Byte
+First Contentful Paint
+Largest Contentful Paint
+Interaction to Next Paint
+Cumulative Layout Shift
+Performance Score
+Total Blocking Time
+Web Performance Metrics
+Metric Ratings
+More Metrics
+Guides
+Web Performance
+Alert Notifications
+API
+Integrations
+Teams & Projects
+Other
+Fix Your Website Performance
+Deliver a great user experience with in-depth page speed insights and monitoring.
+Start Free TrialGo To App
+🏠
+Performance Metrics
+Cumulative Layout Shift
+On this page
+Measure And Optimize Cumulative Layout Shift (CLS)
+Cumulative Layout Shift (CLS) is one of the three Core Web Vitals metrics that impact search result rankings in Google.
+CLS measures how much unexpected layout shift visitors experience. Ever clicked a button only to have it move at the last second? That's layout shift in action, created when content moves around on the page after the initial load.
+This article takes a closer look at what layout shift is, how you can measure it, and how to optimize CLS.
+Core Web Vitals Monitoring
+Synthetic Tests · Real User Monitoring · Google CrUX data
+➔ Start Free Trial➔ Go To App
+What is Cumulative Layout Shift?​
+The Cumulative Layout Shift metric measures visual stability. Your CLS score increases when page content moves around after being rendered.
+Here's an example where an image appears at the top of the page after the website text has already been rendered. As a result, the text shifts down on the page.
+You may have experienced a website where the page loaded initially and then a header or advertisement was injected into the top of the page causing the rest of the page to shift downwards.
+CLS captures this kind of visual instability because it interferes with clicking buttons or simply reading text. In effect, it measures user frustration caused by a jumpy webpage.
+tip
+While most of the time visual instability is only disorienting, in some cases it can lead to an accidental payment or form submission.
+Cumulative Layout Shift Example​
+This filmstrip demonstrates content shift after the initial render. When the banner loads it pushes the heading and article text down.
+For this page the CLS value is 0.13.
+If you look closely there are actually two layout shifts on this page. The first one occurs after 2.5s when the web font loads, causing the title and description to re-render. After this, the description takes up a little less space, and the content below it shifts upward.
+How is CLS calculated?​
+Think of Cumulative Layout Shift as an "unexpected movement score" for your webpage. It's calculated by summing up individual layout shifts in a certain time window, which can cover up to 5 seconds.
+tip
+Originally CLS measured total layout shift throughout the lifetime of the page. The current windowed definition was introduced in May 2021.
+Each individual layout shift is scored based on two components:
+the impact fraction measures how much of the screen area is impacted
+the distance fraction measures how far an element has moved
+The final score is calculated by multiplying the two numbers.
+Example calculation​
+Take the example layout shift below:
+the main text takes up 50% of the screen
+the ad takes up 20% of the screen
+So the total impact fraction for the shift is 70%. The main text moves down by 20% of the screen. That's the distance fraction.
+The final layout shift score is 70% * 20% = 0.14.
+Changes to how Cumulative Layout Shift is defined​
+CLS measurement varies slightly across Chrome versions. Google documents CLS definition changes here.
+Browser optimizations can also improve CLS issues, for example when images that previously caused layout shift load faster and can therefore be rendered the first time page content appears. Google has also been working to optimize image priorities for the first five website images.
+How is CLS reported in single-page applications?​
+A single-page application (SPA) keeps the same document open as the visitor moves around, so new layout shifts keep getting recorded and the score can go up.
+In the Chrome User Experience Report (CrUX), Google attributes those shifts to the URL the visitor first opened, so a badly shifting product page can show up against the category page they arrived from.
+Chrome 151 can measure Core Web Vitals for each soft navigation, so you can report a separate score per page by enabling SPA mode.
+What is a good Cumulative Layout Shift score?​
+A Cumulative Layout Shift score of 0.1 or less is considered good for user experience. Scores between 0.1 and 0.25 need improvement, while scores above 0.25 are poor.
+Rating
+CLS score
+Good
+0.1 or less
+Needs improvement
+Between 0.1 and 0.25
+Poor
+More than 0.25
+Unlike the other Core Web Vitals, CLS is a unitless score rather than a time in milliseconds. A score of 0.1 means that, within the worst five-second window, content covering 10% of the viewport shifted by the full height of the viewport, or an equivalent combination of area and distance.
+Google evaluates the 75th percentile of page loads, so 75% of your visitors need to have a good CLS for the page to pass the Core Web Vitals assessment. The thresholds are the same for mobile and desktop, but Google assesses each device type separately.
+Cumulative Layout Shift is one of the Core Web Vitals metrics that Google uses as a search result ranking signal.
+The other two web vitals metrics you should optimize are Largest Contentful Paint and Interaction to Next Paint.
+CLS and SEO: How does Google use the Cumulative Layout Shift metric?​
+To optimize your search rankings you need a CLS score of 0.1 or less. But how does Google collect and use this data?
+The data Google uses for search rankings comes from CrUX, which collects data from Chrome users who have opted in to sharing usage statistics.
+What that means in practice:
+Data is aggregated over a rolling 28-day period, so regressions and fixes don't show up immediately
+Interactions that happen after the initial page load are also counted, so you may have a good CLS score in lab tests but a poor score in field data
+Google uses the 75th percentile, so a good average isn't enough if a significant share of visitors have a poor CLS score
+You can see an example of the data delay in this screenshot from the DebugBear monitoring dashboard. There's a regression in the CLS score, which is fixed after about a week. This shows up right away in the lab data at the bottom, but the CrUX scores at the top only start to reflect the change in user experience gradually.
+How does Cumulative Layout Shift affect Lighthouse scores?​
+Since Lighthouse 10, Cumulative Layout Shift determines 25% of the overall Lighthouse Performance score.
+You can see the CLS subscore in a DebugBear page speed test result:
+What causes unexpected layout shift?​
+Layout shift happens when some page content renders later than other content. This can happen either during the initial page load, or later on as the visitor interacts with your website.
+During the initial load, other resources gradually become available and change the appearance of the website. For example, that can be because a font loads or a JavaScript widget renders on the website.
+tip
+Only unexpected layout shift increases your CLS score. Layout shift that follows within 500 milliseconds of a user interaction does not contribute.
+Let's take a look at some common causes of poor CLS scores. You can also check out our detailed guide to fixing CLS issues on your website.
+Missing image width and height attributes​
+You can prevent some layout shifts if you know the size of the element that's being loaded. In that case, you can provide an empty placeholder with the appropriate height, and then fill in the contents later.
+Setting an explicit width and height for images ensures that the image renders at the appropriate size right away.
+<img src="product.png" width="200" height="150" />
+Alternatively, you can also use the CSS aspect-ratio property to set the aspect ratio of the image, which allows the browser to calculate the appropriate height based on the width.
+<img src="product.png" width="200" style="aspect-ratio: 4 / 3" />
+Missing single-page app container height​
+Single-page applications often load content dynamically after the initial render. This can cause layout shift when inserted elements have variable heights, leading to visual instability.
+You can prevent this kind of layout shift by setting a min-height on the root element of your application, for example 900px, which covers viewports up to that height.
+<div id="app" style="min-height: 900px"></div>
+Consider showing a spinner or skeleton loader to tell visitors that content is loading.
+Web fonts​
+Web fonts may trigger layout shifts when the size of the loaded web font is different from that of the fallback font that's used for the initial render.
+Your browser does not support the video tag.
+You can reduce these layout shifts by setting the font-display CSS property to either optional or fallback. Both will hide the text for up to 100ms, completely preventing layout shifts if the web font loads quickly. If the font loads slowly the browser will use a system font initially.
+font-display: fallback switches to the web font if it loads within 3s. font-display: optional never shows the web font if it takes more than 100ms to load.
+Simon Hearne has written an article all about preventing layout shifts caused by web fonts.
+Ads and third-party embeds​
+Third-party content often loads after most of the page has already rendered. For example, a banner ad may be injected at the top of the page, causing the rest of the content to shift downwards.
+The solution here is to make sure that your ad slots and other embeds have a predefined size, even when the code that's required to fill them hasn't loaded yet.
+<div id="banner-ad" style="min-height: 200px; min-width: 800px;"></div>
+Google has a more detailed guide on how to minimize layout shift for Google Publisher Tags specifically.
+Lazy loaded content​
+Content that loads as the user scrolls down the page can cause layout shift when it appears. To avoid that:
+Make sure the lazy loaded content container has a predefined size
+If you use a lazy loading library, make sure it starts loading content slightly before it enters the viewport
+Slow UI updates after user interactions​
+The page layout is expected to change after a user interaction, for example when the user opens a different tab on your website. That's why layout shifts that happen within 500 milliseconds of a user interaction don't count towards your CLS score.
+However, if your website doesn't update quickly after the interaction, then any layout shift that follows does increase your website CLS. That means you should ensure that:
+Running the code handling the interaction is fast
+Network requests required to render new content finish quickly
+Monitor Page Speed & Core Web Vitals
+DebugBear monitoring includes:
+In-depth Page Speed Reports
+Automated Recommendations
+Real User Analytics Data
+Start Free TrialGo To App
+Why is Cumulative Layout Shift different in field and lab data?​
+Lab data comes from an isolated test environment, while field data comes from real users.
+Lighthouse lab data only tests layout shifts during the initial page load, while field data also counts layout shifts that users experience when scrolling down the page or interacting with menus or other UI components. This can lead to discrepancies and sometimes make Cumulative Layout Shift difficult to debug.
+Our article on CLS score differences between lab and field data explains common causes of discrepancies and what you can do to identify and replicate CLS issues.
+tip
+Setting up real user monitoring gives you detailed insight on what's causing layout shift for your visitors, including when scrolling or navigating through different sections of the page.
+For example, you can see:
+How users interacted with the page before the layout shift
+What scroll position the layout shift occurred at
+How the largest layout shift element differs between users
+Whether specific device sizes have worse layout shift scores
+How to measure Cumulative Layout Shift​
+There are several tools that can help measure and diagnose Cumulative Layout Shift issues:
+Chrome DevTools can highlight layout shift regions on the page
+Lighthouse performance tests measure CLS and list the shifted elements
+The DebugBear CLS test reports CLS and lists every layout shift on the page
+The Layout Instability API detects layout shifts programmatically with JavaScript
+Layout Shifts in Chrome DevTools​
+Chrome DevTools can highlight layout shifts as part of its rendering tooling. First, click the three dots in the top right corner, then select More tools, and finally click Rendering.
+You can then enable highlighting for Layout Shift Regions.
+Now, when content moves on the page, Chrome will show a blue highlight rectangle for the affected DOM nodes.
+info
+DevTools also has a Layout shift culprits insight in the Performance tab.
+The DevTools performance trace can also help you identify layout shifts and what might have caused them.
+Cumulative Layout Shift in Lighthouse​
+You can find the CLS metric as one of the 5 key metrics at the top of each Lighthouse report. PageSpeed Insights is built on top of Lighthouse, so you'll find this data in the report there too.
+The filmstrip below can help identify what's causing the layout shift.
+The Layout shift culprits diagnostic shows you specific elements that have shifted on the page and how much they contributed to the overall CLS score.
+In some cases, Lighthouse also suggests potential root causes here, like an unsized image element or a web font causing a change in text size.
+Run a CLS test with DebugBear​
+The free DebugBear CLS test checks Cumulative Layout Shift across different screen sizes, identifies the page elements that shift unexpectedly, and shows whether scrolling increases the score.
+For a more detailed analysis, running a full website speed test gives you access to the CLS data alongside the other Core Web Vitals.
+You can find the Cumulative Layout Shift metric in the page Overview tab of the DebugBear application, just above the filmstrip.
+The Web Vitals tab includes a CLS debugger that shows all layout shifts on the page and provides in-depth diagnostics to help you check and improve your Cumulative Layout Shift score.
+The listing also shows each individual source element and how far it moved around on the page.
+Layout Instability API​
+The Layout Instability API detects layout shifts and calculates CLS in real-time within your web application.
+Here's how to use a PerformanceObserver to retrieve and monitor layout-shift entries:
+var cumulativeLayoutShift = 0;
+const observer = new PerformanceObserver((list) => {
+list.getEntries().forEach((entry) => {
+// Don't count if the layout shift is a result of user interaction
+if (!entry.hadRecentInput) {
+cumulativeLayoutShift += entry.value;
+}
+console.log({ entry, cumulativeLayoutShift });
+});
+});
+// `buffered: true` to report layout shifts that have already happened on the page
+observer.observe({ type: "layout-shift", buffered: true });
+A layout-shift entry looks like this. Each event lists the DOM nodes that shifted.
+You can also use the web-vitals.js library to measure real-user CLS and other Core Web Vitals on your website.
+Monitoring Cumulative Layout Shift over time​
+You can use DebugBear to measure Cumulative Layout Shift over time and optimize your CLS scores.
+The Web Vitals tab shows both real-user data and the result of the lab-based performance test. The real user data comes from the Chrome User Experience Report (CrUX), which Google uses as a ranking signal.
+The project dashboard gives you a high-level view of page speed and Core Web Vitals across your website and your competitors, which makes it easy to spot pages with poor CLS.
+Track real-user CLS scores​
+Real user monitoring data can give you a more nuanced view of what the distribution of experiences looks like for all visitors on your website.
+The Cumulative Layout Shift metric dashboard lets you see how CLS scores vary between different visitors, highlights CLS scores on your most-visited pages, and identifies pages with poor visual stability.
+Each visitor experience is also available individually, so you can check the main CLS element, the device size, and the user interactions that led up to the layout shift.
+DebugBear provides comprehensive web performance and Core Web Vitals insights. Sign up for a free trial.
+Monitor Page Speed & Core Web Vitals
+DebugBear monitoring includes:
+In-depth Page Speed Reports
+Automated Recommendations
+Real User Analytics Data
+Start Free TrialGo To App
+Last updated on Oct 8, 2026
+Previous
+Interaction to Next Paint
+Next
+Performance Score
+What is Cumulative Layout Shift?
+Cumulative Layout Shift Example
+How is CLS calculated?
+Example calculation
+Changes to how Cumulative Layout Shift is defined
+How is CLS reported in single-page applications?
+What is a good Cumulative Layout Shift score?
+CLS and SEO: How does Google use the Cumulative Layout Shift metric?
+How does Cumulative Layout Shift affect Lighthouse scores?
+What causes unexpected layout shift?
+Missing image width and height attributes
+Missing single-page app container height
+Web fonts
+Ads and third-party embeds
+Lazy loaded content
+Slow UI updates after user interactions
+Why is Cumulative Layout Shift different in field and lab data?
+How to measure Cumulative Layout Shift
+Layout Shifts in Chrome DevTools
+Cumulative Layout Shift in Lighthouse
+Run a CLS test with DebugBear
+Layout Instability API
+Monitoring Cumulative Layout Shift over time
+Track real-user CLS scores
+Learn More
+Documentation
+API
+Blog
+Product
+Changelog
+Pricing
+Homepage
+Features
+Core Web Vitals Monitoring
+Real User Monitoring
+Synthetic Website Monitoring
+Lighthouse Score Monitoring
+Web Performance
+Core Web Vitals
+Web Performance Metrics
+Improve Website Performance
+Free Tools
+Website Speed Test
+HTML Size Analyzer
+JSON Size Analyzer
+CSS Size Analyzer
+TTFB Test
+NoScript Test
+HAR File Analyzer
+SEO Checker
+Legal
+Terms and privacy
+Support
+support@debugbear.com
+Contact
+Social
+YouTube
+LinkedIn

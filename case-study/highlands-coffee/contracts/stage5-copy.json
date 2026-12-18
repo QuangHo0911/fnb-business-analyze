@@ -1,0 +1,17 @@
+{
+  "contractVersion": "1.0.0",
+  "slug": "highlands-coffee",
+  "headline": "Highlands Coffee giữ ly cà phê 29 nghìn suốt nhiều năm nhưng vẫn tạo hơn một nghìn tỷ EBITDA mỗi năm nhờ bốn bánh răng kinh tế",
+  "stepCount": 11,
+  "aiArtworkDisclosureIncluded": true,
+  "linterResults": {
+    "errors": 0,
+    "plain006": 0,
+    "plain007": 0,
+    "plain001": 57
+  },
+  "mediumGatesPassed": {
+    "MG-08": true,
+    "MG-09": true
+  }
+}

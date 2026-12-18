@@ -1,0 +1,46 @@
+{
+  "contractVersion": "1.0.0",
+  "slug": "highlands-coffee",
+  "houseStyle": "japanese-ink-warm-watercolor",
+  "brandVisualDnaDoc": "brand-visual-dna.md",
+  "generationTool": "Antigravity image-generator (generate_image)",
+  "auditedUrls": [
+    "https://www.highlandscoffee.com.vn",
+    "https://www.highlandscoffee.com.vn/vn/he-thong-cua-hang.html"
+  ],
+  "brandHexColors": [
+    "#B22830",
+    "#F9F9F9",
+    "#53382C",
+    "#231F20",
+    "#5F8D4E",
+    "#D9A441"
+  ],
+  "illustrations": [
+    {
+      "slot": "hero",
+      "relativePath": "assets/hero-highlands.jpg",
+      "aspectRatio": "16:9",
+      "inspectedViaReadFile": true,
+      "zeroTextVerified": true
+    },
+    {
+      "slot": "mid",
+      "relativePath": "assets/mid-variants-highlands.jpg",
+      "aspectRatio": "16:9",
+      "inspectedViaReadFile": true,
+      "zeroTextVerified": true
+    },
+    {
+      "slot": "outro",
+      "relativePath": "assets/outro-roastery-cpg.jpg",
+      "aspectRatio": "16:9",
+      "inspectedViaReadFile": true,
+      "zeroTextVerified": true
+    }
+  ],
+  "mediumGatesPassed": {
+    "MG-06": true,
+    "MG-07": true
+  }
+}

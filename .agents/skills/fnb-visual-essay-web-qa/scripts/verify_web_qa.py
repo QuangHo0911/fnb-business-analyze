@@ -246,6 +246,41 @@ def main():
                     check(interactions_tested >= 1, "HG-11", "No interactive controls (.receipt-tab, .annot-btn, .madlib-select, .control-select, .scale-range) found to smoke-test.")
                     page.close()
 
+                    # --- Laptop 1280x720 Vertical Clipping Gate (HG-09) ---
+                    lpage = browser.new_page(viewport={"width": 1280, "height": 720})
+                    lpage.goto(base_url, wait_until="networkidle")
+                    lpage.wait_for_timeout(300)
+                    clipped_steps = []
+                    for st in lpage.locator(".tile-wrapper .step[data-step]").all():
+                        step_id = st.get_attribute("data-step")
+                        st.evaluate("e => e.scrollIntoView({ behavior: 'instant', block: 'center' })")
+                        lpage.wait_for_timeout(120)
+                        clip = lpage.evaluate("""(sid) => {
+                            const el = document.querySelector(`.step[data-step="${sid}"]`);
+                            const tile = el && el.closest('.tile-wrapper')?.querySelector('.viz-tile');
+                            const stage = tile && tile.firstElementChild;
+                            if (!tile || !stage) return null;
+                            const tr = tile.getBoundingClientRect();
+                            const sr = stage.getBoundingClientRect();
+                            return {
+                                stage: stage.className,
+                                topClip: Math.round(tr.top - sr.top),
+                                botClip: Math.round(sr.bottom - tr.bottom),
+                                stageH: Math.round(sr.height),
+                                tileH: Math.round(tr.height)
+                            };
+                        }""", step_id)
+                        if clip and (clip["topClip"] > 2 or clip["botClip"] > 2):
+                            clipped_steps.append(
+                                f"step {step_id} ({clip['stage']}: {clip['stageH']}px > {clip['tileH']}px, topClip={clip['topClip']}px, botClip={clip['botClip']}px)"
+                            )
+                    check(
+                        len(clipped_steps) == 0,
+                        "HG-09",
+                        f"Sticky .viz-tile vertical clipping at Laptop 1280x720: {'; '.join(clipped_steps)}",
+                    )
+                    lpage.close()
+
                     # --- Mobile 390x844 & 360x740 (HG-10) ---
                     for vw, vh, label in [(390, 844, "390x844"), (360, 740, "360x740")]:
                         mpage = browser.new_page(viewport={"width": vw, "height": vh})

@@ -1,0 +1,398 @@
+Source-URL: https://developer.mozilla.org/en-US/docs/Web/Accessibility/Guides/Mobile_accessibility_checklist
+Fetched: 2026-12-18T17:13:54+00:00
+
+Skip to main content
+Skip to search
+HTML
+HTML: Markup language
+HTML reference
+Elements
+Global attributes
+Attributes
+See all…
+HTML guides
+Responsive images
+HTML cheatsheet
+Date & time formats
+See all…
+Markup languages
+SVG
+MathML
+XML
+CSS
+CSS: Styling language
+CSS reference
+Properties
+Selectors
+At-rules
+Values
+See all…
+CSS guides
+Box model
+Animations
+Flexbox
+Colors
+See all…
+Layout cookbook
+Column layouts
+Centering an element
+Card component
+See all…
+JavaScriptJS
+JavaScript: Scripting language
+JS reference
+Standard built-in objects
+Expressions & operators
+Statements & declarations
+Functions
+See all…
+JS guides
+Control flow & error handling
+Loops and iteration
+Working with objects
+Using classes
+See all…
+Web APIs
+Web APIs: Programming interfaces
+Web API reference
+File system API
+Fetch API
+Geolocation API
+HTML DOM API
+Push API
+Service worker API
+See all…
+Web API guides
+Using the Web animation API
+Using the Fetch API
+Working with the History API
+Using the Web speech API
+Using web workers
+All
+All web technology
+Technologies
+Accessibility
+HTTP
+URI
+Web extensions
+WebAssembly
+WebDriver
+See all…
+Topics
+Media
+Performance
+Privacy
+Security
+Progressive web apps
+Learn
+Learn web development
+Frontend developer course
+Getting started modules
+Core modules
+MDN Curriculum
+Check out the video course from Scrimba, our partner
+Learn HTML
+Structuring content with HTML module
+Learn CSS
+CSS styling basics module
+CSS layout module
+Learn JavaScript
+Dynamic scripting with JavaScript module
+Tools
+Discover our tools
+MCP server
+Playground
+HTTP Observatory
+Border-image generator
+Border-radius generator
+Box-shadow generator
+Color format converter
+Color mixer
+Shape generator
+About
+Get to know MDN better
+About MDN
+Advertise with us
+Community
+MDN on GitHub
+Blog
+Toggle sidebar
+Web
+Accessibility
+Guides
+Mobile accessibility checklist
+Theme
+OS default
+Light
+Dark
+English (US)
+Remember language
+Learn more
+Deutsch
+English (US)
+Français
+日本語
+한국어
+Português (do Brasil)
+Русский
+中文 (简体)
+正體中文 (繁體)
+Mobile accessibility checklist
+This document provides a concise checklist of accessibility requirements for mobile app developers. It is intended to continuously evolve as more patterns arise.
+In this article
+Color
+Visibility
+Focus
+Text equivalents
+Handling state
+Orientation
+General guidelines
+Color
+Color contrast must comply with WCAG 2.2 AA level requirements:
+Contrast ratio of 4.5:1 for normal text (less than 18 point or 14 point bold.)
+Contrast ratio of 3:1 for large text (at least 18 point or 14 point bold.)
+Information conveyed via color must be also available by other means too (underlined text for links, etc.)
+Visibility
+Content hiding techniques such as zero opacity, z-index order and off-screen placement must not be used exclusively to handle visibility.
+Everything other than the currently visible screen must be truly invisible (especially relevant for single page apps with multiple cards):
+Use the hidden attribute or visibility or display style properties.
+Unless absolutely unavoidable, aria-hidden attribute should not be used.
+Focus
+All activatable elements must be focusable:
+Standard controls such as links, buttons, and form fields are focusable by default.
+Non-standard controls must have an appropriate ARIA Role assigned to them, such as button, link, or checkbox.
+Focus should be handled in a logical order and consistent manner.
+Text equivalents
+Text equivalent must be provided for every non-strictly presentational non-text element within the app.
+Use alt and title where appropriate (read Steve Faulkner's post about Using the HTML title attribute for a good guide.)
+If the above attributes are not applicable, use appropriate ARIA States and Properties such as aria-label, aria-labelledby, or aria-describedby.
+Images of text must be avoided.
+All user interface components with visible text (or image of text) as labels must have the same text available in the programmatic name of the component. WCAG 2.1: Label in name.
+All form controls must have labels (<label> elements) for the benefit of screen reader users.
+Handling state
+Standard controls such as radio buttons and checkboxes are handled by the operating system. However, for other custom controls state changes must be provided via ARIA States such as aria-checked, aria-disabled, aria-selected, aria-expanded, and aria-pressed.
+Orientation
+Content should not be restricted to a single orientation, such as portrait or landscape, unless essential. WCAG 2.1: Orientation
+Examples of when an orientation is essential is a piano application or a bank check.
+General guidelines
+An app title must be provided.
+Headings must not break hierarchical structure
+html
+<h1>Top level heading</h1>
+<h2>Secondary heading</h2>
+<h2>Another secondary heading</h2>
+<h3>Low level heading</h3>
+ARIA Landmark Roles should be used to describe an app or document structure, such as banner, complementary, contentinfo, main, navigation, search.
+For touch events, ensure the following (WCAG 2.1: Pointer Cancellation):
+The down-event should not be used to execute any part of the function;
+Failing the above, completion of the function should be on the up-event, and a mechanism is available to abort the action before its completion or to undo the action after its completion;
+Failing the above, the up-event should be able to undo any action that was triggered on a down event;
+All the above may be violated if it is essential to trigger the action on the down event, usually to simulate real-world experiences or to provide real-time feedback. For example, game controls, piano keyboards, or virtual keyboards.
+Touch targets must be large enough for the user to interact with (see the BBC Mobile Accessibility Guidelines for useful touch target size guidelines).
+Note:
+The original version of this document was written by Yura Zenevich.
+Help improve MDN
+Was this page helpful to you?
+Yes
+No
+Learn how to contribute
+This page was last modified on Mar 10, 2026 by MDN contributors.
+View this page on GitHub • Report a problem with this content
+Filter sidebar
+Clear filter input
+Accessibility
+Guides
+Information for web authors
+Personalization to help browse safely
+Accessible web applications and widgets
+Keyboard-navigable JavaScript widgets
+Mobile accessibility checklist
+Cognitive accessibility
+Spatial patterns
+Colors and Luminance
+Preventing seizures and physical reactions
+Understanding WCAG
+Keyboard accessible
+Operable
+Perceivable
+Robust
+Text labels and names
+Understandable
+ARIA
+ARIA guides
+ARIA live regions
+Screen reader implementors guide
+Using ARIA: Roles, states, and properties
+Using ARIA for labels with embedded fields
+ARIA reference
+Attributes
+aria-activedescendant
+aria-atomic
+aria-autocomplete
+aria-braillelabel
+aria-brailleroledescription
+aria-busy
+aria-checked
+aria-colcount
+aria-colindex
+aria-colindextext
+aria-colspan
+aria-controls
+aria-current
+aria-describedby
+aria-description
+aria-details
+aria-disabled
+aria-dropeffect
+aria-errormessage
+aria-expanded
+aria-flowto
+aria-grabbed
+aria-haspopup
+aria-hidden
+aria-invalid
+aria-keyshortcuts
+aria-label
+aria-labelledby
+aria-level
+aria-live
+aria-modal
+aria-multiline
+aria-multiselectable
+aria-orientation
+aria-owns
+aria-placeholder
+aria-posinset
+aria-pressed
+aria-readonly
+aria-relevant
+aria-required
+aria-roledescription
+aria-rowcount
+aria-rowindex
+aria-rowindextext
+aria-rowspan
+aria-selected
+aria-setsize
+aria-sort
+aria-valuemax
+aria-valuemin
+aria-valuenow
+aria-valuetext
+Roles
+alert
+alertdialog
+application
+article
+banner
+button
+cell
+checkbox
+columnheader
+combobox
+command
+comment
+complementary
+composite
+contentinfo
+definition
+dialog
+directory
+document
+feed
+figure
+form
+generic
+graphics-document
+graphics-object
+graphics-symbol
+grid
+gridcell
+group
+heading
+img
+input
+landmark
+link
+list
+listbox
+listitem
+log
+main
+mark
+marquee
+math
+menu
+menubar
+menuitem
+menuitemcheckbox
+menuitemradio
+meter
+navigation
+none
+note
+option
+presentation
+progressbar
+radio
+radiogroup
+range
+region
+roletype
+row
+rowgroup
+rowheader
+scrollbar
+search
+searchbox
+section
+sectionhead
+select
+separator
+slider
+spinbutton
+status
+Structural
+structure
+suggestion
+switch
+tab
+table
+tablist
+tabpanel
+term
+textbox
+timer
+toolbar
+tooltip
+tree
+treegrid
+treeitem
+widget
+window
+Your blueprint for a better internet.
+MDN
+About
+Blog
+Mozilla careers
+Advertise with us
+MDN Plus
+Product help
+Contribute
+MDN Community
+Community resources
+Writing guidelines
+MDN Discord
+MDN on GitHub
+Developers
+Web technologies
+Learn web development
+Guides
+Tutorials
+Glossary
+Hacks blog
+Website Privacy Notice
+Telemetry Settings
+Legal
+Community Participation Guidelines
+Portions of this content are ©1998–2026 by individual mozilla.org contributors. Content available under a Creative Commons license.

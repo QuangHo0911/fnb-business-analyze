@@ -487,10 +487,17 @@ a:hover {
   width: calc(100% - var(--annotation-width));
   display: flex;
   flex-direction: column;
-  justify-content: center;
+  justify-content: flex-start;
   align-items: center;
-  padding: 1.5rem 2rem;
+  padding: 1rem 1.75rem;
+  overflow-y: auto;
   z-index: 1;
+}
+
+.viz-tile > * {
+  margin-top: auto;
+  margin-bottom: auto;
+  flex-shrink: 0;
 }
 
 .text-column {
@@ -1000,8 +1007,8 @@ a:hover {
   display: flex;
   flex-wrap: wrap;
   justify-content: center;
-  gap: 0.65rem;
-  margin-bottom: 0.85rem;
+  gap: 0.5rem 0.75rem;
+  margin-bottom: 0.5rem;
 }
 
 .control-group {
@@ -1016,8 +1023,8 @@ a:hover {
   font-family: var(--font-sans);
   font-size: 0.8rem;
   font-weight: 500;
-  min-height: 38px;
-  padding: 0.25rem 0.6rem;
+  min-height: 34px;
+  padding: 0.2rem 0.55rem;
   border: 1px solid #bdbdbd;
   border-radius: 4px;
   background: #ffffff;
@@ -1028,29 +1035,29 @@ a:hover {
 .unit-summary-strip {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 0.5rem;
+  gap: 0.45rem;
   width: 100%;
   max-width: 620px;
-  margin-bottom: 0.85rem;
+  margin-bottom: 0.55rem;
 }
 
 .unit-kpi {
   background: #ffffff;
   border: 1px solid #e2e2e2;
   border-radius: 4px;
-  padding: 0.5rem 0.7rem;
+  padding: 0.35rem 0.55rem;
   text-align: center;
 }
 
 .unit-kpi__label {
-  font-size: 0.7rem;
+  font-size: 0.68rem;
   color: var(--ink-muted);
   display: block;
 }
 
 .unit-kpi__val {
   font-family: var(--font-mono);
-  font-size: 1rem;
+  font-size: 0.94rem;
   font-weight: 700;
   color: #000;
 }
@@ -1085,8 +1092,8 @@ a:hover {
   background: #ffffff;
   border: 1px solid #d5d5d5;
   border-radius: 6px;
-  padding: 1rem 1.2rem;
-  margin-top: 0.65rem;
+  padding: 0.8rem 1rem;
+  margin-top: 0.5rem;
 }
 
 .scale-panel.is-visible {
@@ -1098,34 +1105,34 @@ a:hover {
   align-items: center;
   justify-content: space-between;
   gap: 0.75rem;
-  margin-bottom: 0.65rem;
-  font-size: 0.84rem;
+  margin-bottom: 0.45rem;
+  font-size: 0.82rem;
 }
 
 .scale-range {
   width: 100%;
   accent-color: #1a1a1a;
-  height: 28px;
+  height: 24px;
   cursor: pointer;
 }
 
 .scale-metrics {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 0.5rem;
-  margin-top: 0.65rem;
-  font-size: 0.78rem;
+  gap: 0.45rem;
+  margin-top: 0.45rem;
+  font-size: 0.76rem;
 }
 
 .scale-metric {
   background: #f7f7f7;
-  padding: 0.5rem 0.6rem;
+  padding: 0.4rem 0.55rem;
   border-radius: 4px;
 }
 
 .scale-metric__num {
   font-family: var(--font-mono);
-  font-size: 0.98rem;
+  font-size: 0.94rem;
   font-weight: 700;
   display: block;
   margin-top: 2px;
@@ -1134,6 +1141,15 @@ a:hover {
 .is-pos { color: #1b6b45; }
 .is-neg { color: #b91c1c; }
 
+.scale-note {
+  margin: 0.5rem 0 0;
+  padding-top: 0.4rem;
+  border-top: 1px dashed #e2e2e2;
+  font-size: 0.71rem;
+  line-height: 1.42;
+  color: var(--ink-muted);
+}
+
 /* Store Profile Tooltip Card (Pudding .d3-tip style) */
 .store-tip {
   width: 100%;
@@ -1141,11 +1157,15 @@ a:hover {
   background: #ffffff;
   border: 1px solid #000000;
   border-radius: 5px;
-  padding: 0.85rem 1rem;
-  margin-top: 0.7rem;
-  font-size: 0.82rem;
-  line-height: 1.48;
+  padding: 0.65rem 0.9rem;
+  margin-top: 0.5rem;
+  font-size: 0.8rem;
+  line-height: 1.44;
   box-shadow: 0 6px 18px rgba(0, 0, 0, 0.08);
+}
+
+.store-tip.is-hidden-for-scale {
+  display: none;
 }
 
 .store-tip__head {
@@ -1153,19 +1173,19 @@ a:hover {
   justify-content: space-between;
   align-items: baseline;
   gap: 0.75rem;
-  padding-bottom: 0.45rem;
+  padding-bottom: 0.35rem;
   border-bottom: 1px solid #e6e6e6;
-  margin-bottom: 0.5rem;
+  margin-bottom: 0.4rem;
 }
 
 .store-tip__name {
   font-weight: 700;
-  font-size: 0.9rem;
+  font-size: 0.88rem;
 }
 
 .store-tip__tag {
   font-family: var(--font-mono);
-  font-size: 0.72rem;
+  font-size: 0.7rem;
   padding: 2px 6px;
   border-radius: 3px;
 }
@@ -1173,20 +1193,29 @@ a:hover {
 .store-tip__grid {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 0.45rem;
-  margin-top: 0.45rem;
+  gap: 0.4rem;
+  margin-top: 0.35rem;
 }
 
 .store-tip__cell span {
   display: block;
-  font-size: 0.68rem;
+  font-size: 0.66rem;
   text-transform: uppercase;
   color: var(--ink-muted);
 }
 
 .store-tip__cell strong {
   font-family: var(--font-mono);
-  font-size: 0.84rem;
+  font-size: 0.82rem;
+}
+
+.store-tip__note {
+  margin-top: 0.45rem;
+  padding-top: 0.35rem;
+  border-top: 1px dashed #e6e6e6;
+  font-size: 0.7rem;
+  line-height: 1.4;
+  color: var(--ink-muted);
 }
 
 /* ==========================================================================
@@ -1505,6 +1534,47 @@ a:hover {
   padding-top: 0.65rem;
 }
 
+.bench-footnote {
+  margin: 0.65rem 0 0;
+  padding-top: 0.55rem;
+  border-top: 1px solid #ececec;
+  font-size: 0.73rem;
+  line-height: 1.5;
+  color: var(--ink-muted);
+}
+
+.sensitivity-details {
+  margin-top: 0.85rem;
+}
+
+.sensitivity-lead {
+  margin: 0 0 0.55rem;
+  font-size: 0.78rem;
+  line-height: 1.5;
+  color: var(--ink-soft);
+}
+
+.sensitivity-scroll {
+  width: 100%;
+  overflow-x: auto;
+}
+
+.sensitivity-table {
+  margin-top: 0.25rem;
+  font-size: 0.75rem;
+}
+
+.sensitivity-table tr.is-base td {
+  background: #f5f3fa;
+}
+
+.sensitivity-note {
+  margin: 0.65rem 0 0;
+  font-size: 0.74rem;
+  line-height: 1.5;
+  color: var(--ink-soft);
+}
+
 /* Methodology & Sources (.method — Pudding 0.8rem, max-width: 600px) */
 .method {
   max-width: 600px;
@@ -1566,6 +1636,12 @@ a:hover {
     padding: 0.85rem 0.85rem 1rem;
     justify-content: flex-start;
     padding-top: 1.25rem;
+    overflow-y: visible;
+  }
+
+  .viz-tile > * {
+    margin-top: 0;
+    margin-bottom: 0;
   }
 
   .text-column {

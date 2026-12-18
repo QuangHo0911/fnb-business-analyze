@@ -1,0 +1,220 @@
+Source-URL: https://www.gov.uk/service-manual/technology/designing-for-different-browsers-and-devices
+Fetched: 2026-12-18T17:11:20+00:00
+
+Cookies on GOV.UK
+We use some essential cookies to make this website work.
+We’d like to set additional cookies to understand how you use GOV.UK, remember your settings and improve government services.
+We also use cookies set by other sites to help us deliver content from their services.
+You have accepted additional cookies. You can change your cookie settings at any time.
+You have rejected additional cookies. You can change your cookie settings at any time.
+Accept additional cookies
+Reject additional cookies
+View cookies
+Hide cookie message
+Skip to main content
+Navigation menu
+Menu
+Menu
+Services and information
+Benefits
+Births, death, marriages and care
+Business and self-employed
+Childcare and parenting
+Citizenship and living in the UK
+Crime, justice and the law
+Disabled people
+Driving and transport
+Education and learning
+Employing people
+Environment and countryside
+Housing and local services
+Money and tax
+Passports, travel and living abroad
+Visas and immigration
+Working, jobs and pensions
+Government activity
+Departments
+Departments, agencies and public bodies
+News
+News stories, speeches, letters and notices
+Guidance and regulation
+Detailed guidance, regulations and rules
+Research and statistics
+Reports, analysis and official statistics
+Policy papers and consultations
+Consultations and strategy
+Transparency
+Data, Freedom of Information releases and corporate reports
+Search GOV.UK
+×
+Search GOV.UK
+Search
+Search GOV.UK
+Search
+Service manual
+Technology
+Technology
+Designing for different browsers and devices
+From:
+Technology community (frontend development)
+Give feedback about this page
+Contents
+Test for compatibility
+Browsers to test in (from February 2026)
+Testing with assistive technologies
+Design for your audience
+Adapt to changing behaviour
+Related guides
+Your service must be universally accessible. This means building it to work on every browser or device that your users access it on.
+Test for compatibility
+Technology is always changing, so users’ experience of your service will vary according to the technical capabilities of their browsers and devices.
+Different browsers handle technologies like CSS, HTML and JavaScript in slightly different ways. It’s fine if there are small, visible differences in how a page renders - as long as it does not make it harder for the user to understand the content or interact with the page.
+Services do not have to look perfect in every browser. But users must be able to access and use all the information and features they need, regardless of which browser they use.
+Use progressive enhancement to give your service the best possible chance of working for the majority of your users.
+Browsers to test in (from February 2026)
+You should test your service in these browsers:
+Operating system
+Browser
+iOS
+Chrome (latest stable version)
+Safari (on supported versions of iOS)
+Edge (latest stable version)
+Windows
+Edge (latest stable version)
+Chrome (latest stable version)
+Firefox (latest stable version)
+Android
+Chrome (latest stable version)
+Samsung Internet (latest stable version)
+Firefox (latest stable version)
+macOS
+Safari (on supported versions of macOS)
+Chrome (latest stable version)
+Firefox (latest stable version)
+The list in the table represents approximately 98% of the most popular browsers used on GOV.UK.
+Some users may access your service using older or unsupported browsers. You should use analytics to understand how your users access the service and decide whether additional support is needed.
+Testing for services that are for government use
+If your service is aimed at internal users rather than the general public you should look at your analytics data and check which browsers your users are using. Then you can then make an informed decision about which browsers to test with.
+Testing with assistive technologies
+You’ll also need to make sure your service works with assistive technologies.
+Design for your audience
+When designing your service, you should analyse your users’ choice of:
+operating systems
+browsers
+browser versions
+screen size and resolutions
+choice of mobile device
+If evidence shows that your users have specific needs or extra support requirements, you can use this to make a case for not meeting these browser requirements.
+For example, the trade tariff team chose not to tailor their tool to smaller screens as it’s largely used by office workers working during office hours.
+Equally, if your audience is likely to include those working in the public sector, there may be higher use of older, more limited browsers.
+As your digital service develops, you should encourage more people to use it (this is called ‘channel shift’). You should also consider how this may affect future usage patterns. Channel shift means you must also consider your potential future audience.
+Adapt to changing behaviour
+Decisions about compatibility cannot be something you specify at the start of your project and then forget about. Digital services need to reflect and adapt to the changing digital behaviour of their users.
+Do this by researching your users and checking statistics on a regular basis. You must also make sure there’s an obvious way for users to report problems so you can carry out additional testing and make adjustments to your service.
+New products and platforms might not appear in any data, but it makes sense for you to test against them if they’re likely to be popular.
+You also have to work out when to stop supporting a product or system if its popularity is declining.
+Related guides
+You may also find these guides useful:
+Progressive enhancement
+Making your service accessible: an introduction
+Testing for accessibility
+Updates to this page
+Published:
+23 May 2016
+Last updated:
+30 January 2026
+Show all updates
+30 January 2026
+Updated information about which browsers to test in.
+Removed information about the need to specifically support Internet Explorer 11 because this is now out of date.
+18 September 2024
+List of browsers to test in updated. Commitment to update browser list updated to annual.
+16 June 2022
+Updated the list of browsers to support, removing Internet Explorer. Added some information on circumstances when it should still be supported.
+6 August 2021
+Reviewed list of browsers to make sure it's still current, based on recent usage figures for GOV.UK. No change from the January 2021 version of the list.
+4 February 2021
+Reviewed list of browsers to make sure it's still current, based on recent usage figures for GOV.UK. No change from the June 2020 version of the list.
+30 June 2020
+Reviewed list of browsers to make sure it's still current, based on recent usage figures for GOV.UK. No change from the January 2020 version of the list.
+20 December 2019
+Updated list of browsers to test in: earliest version of iOS Safari is now 12.1 rather than 10.3.
+25 June 2019
+Updated the requirement to test in Safari for iOS from 9.3 to 10.3 to reflect usage statistics.
+11 January 2019
+Removed requirement to test with Safari 11 and earlier versions, as they fall outside of the 95% most popular browsers.
+26 June 2018
+Removed Internet Explorer versions 8 to 10 from the list of browsers to test your service with.
+4 May 2018
+Removed requirement to test on Windows phone, as it falls outside of the 95% most common browser/device combinations.
+16 March 2018
+Added links to Microsoft virtual machines for testing services in IE 8 to 10.
+12 January 2018
+Samsung Internet added to list of browsers you must test with.
+3 October 2017
+Added guidance on how to test with different assistive technologies, including which software to test with.
+6 April 2017
+Updated browser requirements table based on usage statistics:
+* Internet Explorer 8 (functional) to Internet Explorer 8-10 (functional)
+* Internet Explorer 9+ (compliant) to Internet Explorer 11 (compliant)
+* Safari 9+ (compliant) to Safari 9.3+ (compliant)
+16 November 2016
+The list of browsers to test in has been updated.
+5 September 2016
+Updated the list of browsers to test in for public-facing and government-only services.
+23 May 2016
+Guidance first published
+Is this page useful?
+Maybe
+Yes this page is useful
+No this page is not useful
+Thank you for your feedback
+Report a problem with this page
+Help us improve GOV.UK
+Do not include personal or financial information like your National Insurance number or credit card details.
+This field is for robots only. Please leave blank
+What were you doing?
+What went wrong?
+Send
+Cancel
+Help us improve GOV.UK
+To help us improve GOV.UK, we’d like to know more about your visit today.
+Please fill in this survey (opens in a new tab).
+Cancel
+Services and information
+Benefits
+Births, death, marriages and care
+Business and self-employed
+Childcare and parenting
+Citizenship and living in the UK
+Crime, justice and the law
+Disabled people
+Driving and transport
+Education and learning
+Employing people
+Environment and countryside
+Housing and local services
+Money and tax
+Passports, travel and living abroad
+Visas and immigration
+Working, jobs and pensions
+Government activity
+Departments
+News
+Guidance and regulation
+Research and statistics
+Policy papers and consultations
+Transparency
+How government works
+Get involved
+Support links
+Help
+Privacy
+Cookies
+Accessibility statement
+Contact
+Terms and conditions
+Rhestr o Wasanaethau Cymraeg
+Government Digital Service
+All content is available under the Open Government Licence v3.0, except where otherwise stated
+© Crown copyright

@@ -39,10 +39,10 @@
 
 ---
 
-## 3. 5 Phát hiện Cốt lõi (Key Analytical Takeaways)
+## 3. 7 Phát hiện Cốt lõi (Key Analytical Takeaways)
 
 1. **Giải mã sản lượng thật từ Mã Cơ quan Thuế (`M1-YY-LY0RV-NNNNNNNNNNN`):** 2 hóa đơn GTGT khởi tạo từ máy tính tiền trên Scribd và 3 bill nhiệt iPOS xác nhận Every Half xuất hóa đơn máy tính tiền **1-1 với đơn POS**. Tổng lượng đơn toàn chuỗi tăng từ **`~1.054 đơn/ngày`** (đầu 2025) lên **`~3.622 đơn/ngày`** (tháng 1/2026) — **gấp `3,44 lần` YoY**, khớp tuyệt đối với công bố Series A (*"doanh thu tăng hơn 3 lần YoY"*).
-2. **Nghịch lý COGS của chính sách "Miễn phí Oat Milk":** Tại TP.HCM, giá sỉ **Oatside Barista (`~34 đ/ml`) rẻ hơn sữa tươi thanh trùng Meiji (`~54 đ/ml`) tới ~37%**. Cho khách đổi Oat Milk miễn phí vừa là đòn bẩy marketing mạnh, vừa giúp **giảm `~3.500 đ` COGS/ly**.
+2. **Nghịch lý COGS của chính sách "Miễn phí Oat Milk":** Tại TP.HCM, giá sỉ **Oatside Barista (`~6.200 đ / 180 ml`) rẻ hơn sữa tươi thanh trùng Meiji (`~9.700 đ / 180 ml`) tới `~36%`**. Cho khách đổi Oat Milk miễn phí vừa là đòn bẩy marketing mạnh, vừa giúp **giảm `~3.500 đ` COGS/ly**.
 3. **Bí mật biên lợi nhuận `14%–16%` nằm ở Portfolio Mặt bằng Lai:** Nhóm **Office Lobby** (*The Hallmark, mPlaza*) cắt hoàn toàn ca tối (đóng cửa `18:00`, The Hallmark nghỉ CN) giúp nén tỷ lệ nhân sự xuống **`~16,6%`** và hoàn vốn CapEx chỉ **`~8–12 tháng`**; còn nhóm **Shophouse Hạng A** (*Sala, Vinhomes CP*) giữ dòng tiền mạnh cả 7 ngày (`220–250 đơn/ngày`) để đạt **Store EBIT `~15,3%`**.
 4. **Đòn bẩy hoạt động (Operating Leverage) đã kích hoạt:** Ở quy mô 47 cửa hàng, tổng Store EBIT (`3,05 tỷ/tháng`) đã vượt chi phí HQ G&A (`2,25 tỷ/tháng`), đưa tập đoàn sang trạng thái **EBIT dương (`+1,15 tỷ/tháng`)**.
 5. **Lý do gọi 8 triệu USD Series A dù cửa hàng có lãi:** Mục đích không phải "cứu lỗ vận hành", mà để tài trợ **Expansion CapEx mở ~20 quán/năm** (`~3,4 tỷ/tháng`), **vốn lưu động thu mua mùa vụ hạt nhân xanh** (tháng 11–2, lộ trình vùng trồng `8ha → 18ha → 50ha`), và **đầu tư hạ tầng/marketing mảng CPG xuất khẩu**.

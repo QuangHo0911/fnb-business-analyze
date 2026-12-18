@@ -59,7 +59,7 @@ Cấu trúc trình bày theo chuẩn **Starbucks Corporation Form 10-K FY2024 (U
 | **CapEx đầu tư ban đầu / quán** `[T2]` | `800 tr` *(KH 36th)* | `1.950 tr` *(KH 48th)* | `1.200 tr` *(KH 48th)* | `1.530 tr` *(KH 48th)* | `660 tr` *(KH 48th)* | `~1.118 tr` *(bình quân)* |
 | **Thời gian hoàn vốn (Payback = CapEx / EBITDA)** | **~8,2 tháng** | **~13,3 tháng** | **~15,4 tháng** | **~13,5 tháng** | **~12,9 tháng** | **~12,5 tháng** |
 
-*(Ghi chú: Nhóm **4. Hospitality & Kiosk mới** có CapEx thấp do cộng sinh hạ tầng khách sạn M Village/Somerset hoặc mô hình kiosk nhỏ như Ngọc Hà, nên dù doanh thu bình quân thấp hơn vẫn duy trì được Store EBIT ~`14,4%` và hoàn vốn ~13 tháng).*
+*(Ghi chú: Nhóm **4. Hospitality & Kiosk mới** có CapEx thấp do cộng sinh hạ tầng khách sạn M Village/Somerset hoặc mô hình kiosk nhỏ như Ngọc Hà, nên dù doanh thu bình quân thấp hơn vẫn duy trì được Store EBIT ~`14,8%` và hoàn vốn ~13 tháng).*
 
 ---
 

@@ -55,22 +55,22 @@
     { name: 'Tôn Đức Thắng', addr: 'Saigon Riverside Office, 2A-4A Tôn Đức Thắng, Q.1', city: 'TP.HCM', variant: 'office', hours: '07:00–18:00', closeEarly: true, rev: 380, ebit: 20.8, anchor: 'Cụm văn phòng ven sông' },
     { name: 'More Pasteur', addr: 'Tầng G tòa More, 34 Pasteur, Quận 1', city: 'TP.HCM', variant: 'office', hours: '07:00–18:00', closeEarly: true, rev: 350, ebit: 19.5, anchor: 'Sảnh văn phòng Q.1' },
     { name: 'Nguyễn Văn Thủ', addr: '217 Nguyễn Văn Thủ, Quận 1', city: 'TP.HCM', variant: 'office', hours: '07:00–18:30', closeEarly: true, rev: 340, ebit: 19.2, anchor: 'Góc Takeaway văn phòng' },
-    { name: 'Phạm Ngọc Thạch', addr: '32 Phạm Ngọc Thạch, Quận 3', city: 'TP.HCM', variant: 'office', hours: '07:00–18:00', closeEarly: true, rev: 360, ebit: 20.1, anchor: 'Khu văn phòng Q.3' },
+    { name: 'Phạm Ngọc Thạch', addr: '32 Phạm Ngọc Thạch, Quận 3', city: 'TP.HCM', variant: 'office', hours: '07:00–18:00', closeEarly: true, rev: 360, ebit: 20.4, anchor: 'Khu văn phòng Q.3' },
     { name: 'Centre Point', addr: '241 Nguyễn Trọng Tuyển, Phú Nhuận', city: 'TP.HCM', variant: 'office', hours: '07:00–18:00', closeEarly: true, rev: 365, ebit: 20.4, anchor: 'Sảnh tòa nhà hạng A' },
     { name: 'Hoàng Văn Thái (IMV)', addr: 'Tòa nhà IMV, 87 Hoàng Văn Thái, Quận 7', city: 'TP.HCM', variant: 'office', hours: '07:00–18:00', closeEarly: true, rev: 355, ebit: 20.0, anchor: 'Lõi tài chính Phú Mỹ Hưng' },
     { name: 'IFC Tower Tây Hồ Tây', addr: '6 Hoàng Minh Thảo, Tây Hồ Tây', city: 'Hà Nội', variant: 'office', hours: '07:00–17:00', closeEarly: true, rev: 390, ebit: 22.0, anchor: 'Cắt ca sớm 17:00' },
 
     // 4 Shophouse Tier A (2-floor high volume)
     { name: 'SALA Sarica/Sarina', addr: 'C1 Sarina, 62 Hoàng Thế Thiện, TP. Thủ Đức', city: 'TP.HCM', variant: 'shophouseA', hours: '07:00–21:30 (7 ngày)', closeEarly: false, rev: 720, ebit: 15.3, anchor: 'Bill thật #120244 (18:25 T7)' },
-    { name: 'Vinhomes Central Park', addr: 'Park 4, 208 Nguyễn Hữu Cảnh, Bình Thạnh', city: 'TP.HCM', variant: 'shophouseA', hours: '07:00–21:30 (7 ngày)', closeEarly: false, rev: 740, ebit: 15.6, anchor: 'Maps 4,8★ (379 rv / 13 th)' },
+    { name: 'Vinhomes Central Park', addr: 'Park 4, 208 Nguyễn Hữu Cảnh, Bình Thạnh', city: 'TP.HCM', variant: 'shophouseA', hours: '07:00–21:30 (7 ngày)', closeEarly: false, rev: 740, ebit: 15.5, anchor: 'Maps 4,8★ (379 rv / 13 th)' },
     { name: 'Saigon Pearl', addr: '92 Nguyễn Hữu Cảnh, Bình Thạnh', city: 'TP.HCM', variant: 'shophouseA', hours: '07:00–21:30 (7 ngày)', closeEarly: false, rev: 660, ebit: 14.6, anchor: 'Khu cư dân & Expat cao cấp' },
     { name: 'Tống Hữu Định (Thảo Điền)', addr: '36 Tống Hữu Định, TP. Thủ Đức', city: 'TP.HCM', variant: 'shophouseA', hours: '07:00–21:30 (7 ngày)', closeEarly: false, rev: 680, ebit: 14.9, anchor: 'Trục Expat Thảo Điền' },
 
     // 10 Shophouse Standard
-    { name: 'Midtown Phú Mỹ Hưng', addr: 'Lô M8 Midtown, Quận 7', city: 'TP.HCM', variant: 'shophouseStd', hours: '07:00–21:30', closeEarly: false, rev: 430, ebit: 13.4, anchor: 'Shophouse đại đô thị PMH' },
+    { name: 'Midtown Phú Mỹ Hưng', addr: 'Lô M8 Midtown, Quận 7', city: 'TP.HCM', variant: 'shophouseStd', hours: '07:00–21:30', closeEarly: false, rev: 430, ebit: 13.2, anchor: 'Shophouse đại đô thị PMH' },
     { name: 'Le Jardin Nam Phúc', addr: 'Shophouse 76 Nam Phúc, Quận 7', city: 'TP.HCM', variant: 'shophouseStd', hours: '07:00–21:30', closeEarly: false, rev: 390, ebit: 12.5, anchor: 'Khu dân cư Nam Viên' },
-    { name: 'The Infiniti Riviera', addr: 'SH A01, 2 Nguyễn Văn Tưởng, Quận 7', city: 'TP.HCM', variant: 'shophouseStd', hours: '07:00–21:30', closeEarly: false, rev: 400, ebit: 12.7, anchor: 'Chân đế chung cư cao cấp' },
-    { name: 'Hưng Gia 4', addr: '48 Nội khu Hưng Gia 4, Quận 7', city: 'TP.HCM', variant: 'shophouseStd', hours: '07:00–21:30', closeEarly: false, rev: 420, ebit: 13.1, anchor: 'Khu cư dân Hàn/Expat' },
+    { name: 'The Infiniti Riviera', addr: 'SH A01, 2 Nguyễn Văn Tưởng, Quận 7', city: 'TP.HCM', variant: 'shophouseStd', hours: '07:00–21:30', closeEarly: false, rev: 400, ebit: 12.6, anchor: 'Chân đế chung cư cao cấp' },
+    { name: 'Hưng Gia 4', addr: '48 Nội khu Hưng Gia 4, Quận 7', city: 'TP.HCM', variant: 'shophouseStd', hours: '07:00–21:30', closeEarly: false, rev: 420, ebit: 13.0, anchor: 'Khu cư dân Hàn/Expat' },
     { name: 'Celadon City', addr: 'SH S2.0.13 Diamond Alnata Plus, Tân Phú', city: 'TP.HCM', variant: 'shophouseStd', hours: '07:00–21:30', closeEarly: false, rev: 385, ebit: 12.3, anchor: 'Đại đô thị phía Tây' },
     { name: 'Bến Văn Đồn', addr: '243 Bến Văn Đồn, Quận 4', city: 'TP.HCM', variant: 'shophouseStd', hours: '07:00–21:30', closeEarly: false, rev: 435, ebit: 13.5, anchor: 'Cụm chung cư trung tâm Q.4' },
     { name: 'Hoa Mai (Phan Xích Long)', addr: '27 Hoa Mai, Phú Nhuận', city: 'TP.HCM', variant: 'shophouseStd', hours: '07:00–21:30', closeEarly: false, rev: 425, ebit: 13.2, anchor: 'Khu dân cư/văn phòng PXL' },
@@ -79,11 +79,11 @@
     { name: 'Midori Park The Ten', addr: 'B1-07 Lý Thái Tổ, TP. Mới', city: 'Tỉnh khác', variant: 'shophouseStd', hours: '07:00–21:30', closeEarly: false, rev: 380, ebit: 12.2, anchor: 'KĐT chuyên gia Nhật, Bình Dương' },
 
     // 11 Townhouse Core & Flagship Roastery
-    { name: 'Ngô Văn Năm', addr: '19A Ngô Văn Năm, Quận 1', city: 'TP.HCM', variant: 'townhouse', hours: '07:00–21:30', closeEarly: false, rev: 680, ebit: 15.4, anchor: 'Bill #200245 + HĐ #10049' },
-    { name: 'Centec (Hai Bà Trưng)', addr: 'Hẻm 145 Hai Bà Trưng, Quận 3', city: 'TP.HCM', variant: 'townhouse', hours: '07:00–21:30', closeEarly: false, rev: 640, ebit: 14.8, anchor: 'Bill thật #210231 (iPOS)' },
-    { name: 'Roastery Thảo Điền', addr: '01 Đường số 10, Thảo Điền (Flagship)', city: 'TP.HCM', variant: 'townhouse', hours: '07:00–21:30', closeEarly: false, rev: 650, ebit: 14.5, anchor: 'Xưởng rang mở Loring S15' },
-    { name: 'Tú Xương', addr: '6E Tú Xương, Quận 3', city: 'TP.HCM', variant: 'townhouse', hours: '07:00–21:30', closeEarly: false, rev: 600, ebit: 14.2, anchor: 'Biệt thự sân vườn trung tâm' },
-    { name: 'Hồ Con Rùa', addr: '10 Công trường Quốc Tế, Quận 3', city: 'TP.HCM', variant: 'townhouse', hours: '07:00–21:30', closeEarly: false, rev: 610, ebit: 14.4, anchor: 'Vị trí điểm nhấn trung tâm' },
+    { name: 'Ngô Văn Năm', addr: '19A Ngô Văn Năm, Quận 1', city: 'TP.HCM', variant: 'townhouse', hours: '07:00–21:30', closeEarly: false, rev: 680, ebit: 15.2, anchor: 'Bill #200245 + HĐ #10049' },
+    { name: 'Centec (Hai Bà Trưng)', addr: 'Hẻm 145 Hai Bà Trưng, Quận 3', city: 'TP.HCM', variant: 'townhouse', hours: '07:00–21:30', closeEarly: false, rev: 640, ebit: 14.6, anchor: 'Bill thật #210231 (iPOS)' },
+    { name: 'Roastery Thảo Điền', addr: '01 Đường số 10, Thảo Điền (Flagship)', city: 'TP.HCM', variant: 'townhouse', hours: '07:00–21:30', closeEarly: false, rev: 650, ebit: 14.3, anchor: 'Xưởng rang mở Loring S15' },
+    { name: 'Tú Xương', addr: '6E Tú Xương, Quận 3', city: 'TP.HCM', variant: 'townhouse', hours: '07:00–21:30', closeEarly: false, rev: 600, ebit: 14.0, anchor: 'Biệt thự sân vườn trung tâm' },
+    { name: 'Hồ Con Rùa', addr: '10 Công trường Quốc Tế, Quận 3', city: 'TP.HCM', variant: 'townhouse', hours: '07:00–21:30', closeEarly: false, rev: 610, ebit: 14.3, anchor: 'Vị trí điểm nhấn trung tâm' },
     { name: 'Đồng Khởi (Ngô Đức Kế)', addr: '8-24 Ngô Đức Kế, Quận 1', city: 'TP.HCM', variant: 'townhouse', hours: '07:00–21:30', closeEarly: false, rev: 590, ebit: 14.0, anchor: 'Lõi du lịch & văn phòng Q.1' },
     { name: 'Nguyễn Thị Diệu', addr: '38A Nguyễn Thị Diệu, Quận 3', city: 'TP.HCM', variant: 'townhouse', hours: '07:00–21:30', closeEarly: false, rev: 520, ebit: 13.4, anchor: 'Nhà phố yên tĩnh Q.3' },
     { name: 'Bưu Điện Hà Nội', addr: '10 Lê Thạch, Hoàn Kiếm', city: 'Hà Nội', variant: 'townhouse', hours: '07:00–21:30', closeEarly: false, rev: 560, ebit: 13.8, anchor: 'Trung tâm Hồ Gươm' },
@@ -95,14 +95,14 @@
     { name: 'Võ Thị Sáu (M Village)', addr: '232/23 Võ Thị Sáu, Quận 3', city: 'TP.HCM', variant: 'kiosk', hours: '07:00–21:30', closeEarly: false, rev: 320, ebit: 16.5, anchor: 'Cộng sinh M Village · Sandbox 2021' },
     { name: 'Trương Định (M Village)', addr: '14 Trương Định, Quận 3', city: 'TP.HCM', variant: 'kiosk', hours: '07:00–21:30', closeEarly: false, rev: 295, ebit: 15.8, anchor: 'Tầng trệt M Village Hotel' },
     { name: 'Somerset Chancellor', addr: '21-23 Nguyễn Thị Minh Khai, Quận 1', city: 'TP.HCM', variant: 'kiosk', hours: '07:00–21:30', closeEarly: false, rev: 310, ebit: 16.1, anchor: 'Căn hộ dịch vụ Expat Q.1' },
-    { name: 'Phan Đăng Lưu (Beacon)', addr: 'Khu vực Phan Đăng Lưu, Phú Nhuận', city: 'TP.HCM', variant: 'kiosk', hours: '07:00–21:30', closeEarly: false, rev: 255, ebit: 14.5, anchor: 'Điểm mở rộng nội đô 2026' },
-    { name: 'Bến tàu Bình An', addr: 'Khu vực bến Waterbus Bình An, Thủ Đức', city: 'TP.HCM', variant: 'kiosk', hours: '07:00–21:30', closeEarly: false, rev: 270, ebit: 15.0, anchor: 'Điểm ven sông hút khách chiều' },
-    { name: 'Điểm mới TP.HCM #1', addr: 'Chi nhánh mở rộng cuối 2026, TP.HCM', city: 'TP.HCM', variant: 'kiosk', hours: '07:00–21:30', closeEarly: false, rev: 225, ebit: 13.5, anchor: 'Giai đoạn ramp-up 2026' },
+    { name: 'Beacon (Phan Đăng Lưu)', addr: '14–16 Phan Đăng Lưu, P. Gia Định', city: 'TP.HCM', variant: 'kiosk', hours: '07:00–21:30', closeEarly: false, rev: 255, ebit: 14.5, anchor: 'Danh sách chính thức everyhalf.vn' },
+    { name: 'Nguyễn Văn Thương', addr: '75 Nguyễn Văn Thương, P. Thạnh Mỹ Tây', city: 'TP.HCM', variant: 'kiosk', hours: '07:00–21:30', closeEarly: false, rev: 270, ebit: 15.4, anchor: 'Danh sách chính thức everyhalf.vn' },
+    { name: 'Thi Sách', addr: '26 Thi Sách, P. Sài Gòn (Q.1)', city: 'TP.HCM', variant: 'kiosk', hours: '07:00–21:30', closeEarly: false, rev: 225, ebit: 13.5, anchor: 'Danh sách chính thức everyhalf.vn' },
     { name: 'Hanoi Tower Thợ Nhuộm', addr: '69 Thợ Nhuộm, Hoàn Kiếm', city: 'Hà Nội', variant: 'kiosk', hours: '07:00–21:30', closeEarly: false, rev: 275, ebit: 15.2, anchor: 'Cộng sinh căn hộ dịch vụ' },
-    { name: 'Ngọc Hà Kiosk', addr: 'Kiosk 01, 19 Ngọc Hà, Ba Đình', city: 'Hà Nội', variant: 'kiosk', hours: '07:00–21:30', closeEarly: false, rev: 220, ebit: 13.8, anchor: 'HĐ thật #2399 (~80 đơn/ngày)' },
-    { name: 'Châu Long', addr: '34 Châu Long, Ba Đình', city: 'Hà Nội', variant: 'kiosk', hours: '07:00–21:30', closeEarly: false, rev: 230, ebit: 14.0, anchor: 'Nhà phố quy mô gọn HN' },
-    { name: 'Làng Lụa Hội An', addr: '28 Nguyễn Tất Thành, Hội An Tây', city: 'Đà Nẵng', variant: 'kiosk', hours: '07:00–21:00', closeEarly: false, rev: 215, ebit: 14.2, anchor: 'Cộng sinh khuôn viên du lịch' },
-    { name: 'Vincom Ngô Quyền', addr: 'Vincom Plaza Ngô Quyền, Sơn Trà', city: 'Đà Nẵng', variant: 'kiosk', hours: '07:00–21:30', closeEarly: false, rev: 205, ebit: 13.2, anchor: 'Điểm mở rộng Đà Nẵng 2026' },
+    { name: 'Ngọc Hà Kiosk', addr: '19C Ngọc Hà, Ba Đình', city: 'Hà Nội', variant: 'kiosk', hours: '07:00–21:30', closeEarly: false, rev: 220, ebit: 13.8, anchor: 'HĐ thật #2399 (~80 đơn/ngày)' },
+    { name: 'Châu Long', addr: '34 Châu Long, Ba Đình', city: 'Hà Nội', variant: 'kiosk', hours: '07:30–21:30', closeEarly: false, rev: 230, ebit: 14.0, anchor: 'Nhà phố quy mô gọn HN' },
+    { name: 'Làng Lụa Hội An', addr: '28 Nguyễn Tất Thành, Hội An Tây', city: 'Đà Nẵng', variant: 'kiosk', hours: '07:00–20:30', closeEarly: false, rev: 215, ebit: 14.2, anchor: 'Cộng sinh khuôn viên du lịch' },
+    { name: 'Vincom Đà Nẵng', addr: '910A Ngô Quyền, An Hải', city: 'Đà Nẵng', variant: 'kiosk', hours: '07:00–21:30', closeEarly: false, rev: 205, ebit: 13.2, anchor: 'Danh sách chính thức everyhalf.vn' },
     { name: 'Đà Lạt (Lê Đại Hành)', addr: '19A Lê Đại Hành, TP. Đà Lạt', city: 'Tỉnh khác', variant: 'kiosk', hours: '07:00–21:30', closeEarly: false, rev: 200, ebit: 13.4, anchor: 'Điểm kết nối vùng trồng Lâm Đồng' }
   ];
 
@@ -334,6 +334,7 @@
   const kpiEbit = document.getElementById('kpi-ebit');
   const scalePanel = document.getElementById('scale-panel');
   const scaleRange = document.getElementById('scale-range');
+  const storeTipEl = document.getElementById('store-tip');
 
   let selectedStoreName = 'SALA Sarica/Sarina';
 
@@ -388,32 +389,93 @@
     }
 
     const svgW = 700;
-    const padX = 24;
-    const sqSize = groupMode === 'all' ? 32 : 26;
-    const gap = 8;
-    let curY = 26;
     let html = '';
+    let finalH = 160;
 
-    groups.forEach(g => {
-      html += `<text x="${padX}" y="${curY}" font-family="Be Vietnam Pro, sans-serif" font-size="13" font-weight="600" fill="#222">${g.title}</text>`;
-      curY += 14;
-      const cols = Math.floor((svgW - padX * 2) / (sqSize + gap));
+    function drawGroupBlock(g, startX, startY, availW, sqSize, gap) {
+      let out = `<text x="${startX}" y="${startY}" font-family="Be Vietnam Pro, sans-serif" font-size="12.5" font-weight="600" fill="#222">${g.title}</text>`;
+      const topY = startY + 11;
+      const cols = Math.max(1, Math.floor((availW + gap) / (sqSize + gap)));
       g.items.forEach((store, idx) => {
         const col = idx % cols;
         const row = Math.floor(idx / cols);
-        const x = padX + col * (sqSize + gap);
-        const y = curY + row * (sqSize + gap);
+        const x = startX + col * (sqSize + gap);
+        const y = topY + row * (sqSize + gap);
         const fill = groupMode === 'hours'
           ? (store.closeEarly ? '#f5ba84' : '#5bb6d2')
           : VARIANT_LABELS[store.variant].color;
         const isSel = store.name === selectedStoreName;
-        html += `<rect class="store-rect ${isSel ? 'is-selected' : ''}" data-store="${store.name}" x="${x}" y="${y}" width="${sqSize}" height="${sqSize}" rx="4" fill="${fill}" stroke="${isSel ? '#000' : '#f9f9f9'}" stroke-width="${isSel ? 2.2 : 1.2}"><title>${store.name} (${store.city}) — ${store.rev}tr/th</title></rect>`;
+        out += `<rect class="store-rect ${isSel ? 'is-selected' : ''}" data-store="${store.name}" x="${x}" y="${y}" width="${sqSize}" height="${sqSize}" rx="4" fill="${fill}" stroke="${isSel ? '#000' : '#f9f9f9'}" stroke-width="${isSel ? 2.2 : 1.2}"><title>${store.name} (${store.city}) — ${store.rev}tr/th</title></rect>`;
       });
       const rowsUsed = Math.ceil(g.items.length / cols);
-      curY += rowsUsed * (sqSize + gap) + 26;
-    });
+      const blockH = 11 + rowsUsed * (sqSize + gap);
+      return { out, blockH };
+    }
 
-    const finalH = Math.max(210, curY);
+    if (groupMode === 'variant' && groups.length > 1) {
+      // 2-column compact grid so all 5 variants fit comfortably inside laptop 720px viewport
+      const padX = 12;
+      const colGap = 16;
+      const colW = (svgW - padX * 2 - colGap) / 2; // 330px -> fits 12 x 22px squares on 1 row
+      const sqSize = 22;
+      const gap = 6;
+      let curY = 20;
+      for (let i = 0; i < groups.length; i += 2) {
+        const left = drawGroupBlock(groups[i], padX, curY, colW, sqSize, gap);
+        html += left.out;
+        let rowMaxH = left.blockH;
+        if (groups[i + 1]) {
+          const right = drawGroupBlock(groups[i + 1], padX + colW + colGap, curY, colW, sqSize, gap);
+          html += right.out;
+          rowMaxH = Math.max(rowMaxH, right.blockH);
+        }
+        curY += rowMaxH + 22;
+      }
+      finalH = Math.max(150, curY - 6);
+    } else if (groupMode === 'city' && groups.length > 1) {
+      // Large city (TP.HCM) full-width on top, smaller cities paired side-by-side below
+      const padX = 16;
+      const sqSize = 24;
+      const gap = 6;
+      let curY = 20;
+      const largeGroups = groups.filter(g => g.items.length > 12);
+      const smallGroups = groups.filter(g => g.items.length <= 12);
+      largeGroups.forEach(g => {
+        const res = drawGroupBlock(g, padX, curY, svgW - padX * 2, sqSize, gap);
+        html += res.out;
+        curY += res.blockH + 22;
+      });
+      if (smallGroups.length) {
+        let curX = padX;
+        let rowMaxH = 0;
+        smallGroups.forEach(g => {
+          const needW = Math.max(125, g.items.length * (sqSize + gap) + 18);
+          if (curX + needW > svgW - padX && curX > padX) {
+            curY += rowMaxH + 22;
+            curX = padX;
+            rowMaxH = 0;
+          }
+          const res = drawGroupBlock(g, curX, curY, svgW - padX - curX, sqSize, gap);
+          html += res.out;
+          rowMaxH = Math.max(rowMaxH, res.blockH);
+          curX += needW;
+        });
+        curY += rowMaxH + 14;
+      }
+      finalH = Math.max(145, curY - 4);
+    } else {
+      const padX = 18;
+      const sqSize = groupMode === 'all' ? 28 : 24;
+      const gap = groupMode === 'all' ? 7 : 6;
+      let curY = 22;
+      groups.forEach(g => {
+        const res = drawGroupBlock(g, padX, curY, svgW - padX * 2, sqSize, gap);
+        html += res.out;
+        curY += res.blockH + 22;
+      });
+      finalH = Math.max(145, curY - 6);
+    }
+
     unitSvg.setAttribute('viewBox', `0 0 ${svgW} ${finalH}`);
     unitSvg.innerHTML = html;
 
@@ -421,6 +483,7 @@
       rect.addEventListener('click', () => {
         const st = STORES.find(s => s.name === rect.dataset.store);
         if (st) {
+          if (storeTipEl) storeTipEl.classList.remove('is-hidden-for-scale');
           updateStoreTip(st);
           renderUnitChart();
         }
@@ -435,18 +498,23 @@
   unitGroup.addEventListener('change', renderUnitChart);
   unitCity.addEventListener('change', renderUnitChart);
 
-  // Operating Leverage Scale Simulator (10 -> 80 stores)
+  // Operating Leverage Scale Simulator (10 -> 80 stores, anchored at n=47 P&L & ~35-store break-even)
   function updateScaleSimulator() {
     const n = parseInt(scaleRange.value, 10);
-    // Retail rev scales at ~425.5M/store + B2B/CPG ~2.0B (scales modestly with brand)
-    const retailRev = (n * 0.42553);
-    const cpgRev = 0.8 + (n / 47) * 1.2;
+    // Retail rev scales at ~425.53M/store (20.00B at 47 stores)
+    const retailRev = n * (20.0 / 47.0);
+    // B2B/CPG accelerates after brand scale (~0.20B at 10 -> 2.00B at 47 -> ~3.8B at 80)
+    const cpgRev = n <= 47
+      ? 0.20 + 1.80 * Math.pow(Math.max(0, (n - 10) / 37.0), 2.8)
+      : 2.00 + (n - 47) * 0.055;
     const totalRev = retailRev + cpgRev;
     // Store EBIT = 15.25% of retail + CPG net contrib (~27.5% of cpg) - Roastery D&A (0.20)
     const storeEbit = retailRev * 0.1525;
     const cpgContrib = cpgRev * 0.275;
-    // HQ G&A has fixed base (~1.15B) + semi-variable (~0.0234B per store) -> at 47 stores = 2.25B (10.2%)
-    const ga = 1.15 + n * 0.0234;
+    // Pre-built HQ G&A core (~2.15B at 10 -> 2.25B at 47 = 10.2%), scaling with area managers above 47
+    const ga = n <= 47
+      ? 2.15 + ((n - 10) / 37.0) * 0.10
+      : 2.25 + (n - 47) * 0.016;
     const gaPct = (ga / totalRev) * 100;
     const companyEbit = storeEbit + cpgContrib - 0.20 - ga;
 
@@ -511,6 +579,7 @@
     if (stepIdx >= 7 && stepIdx <= 10) {
       const showScale = stepIdx === 9;
       scalePanel.classList.toggle('is-visible', showScale);
+      if (storeTipEl) storeTipEl.classList.toggle('is-hidden-for-scale', showScale);
       const unitTitle = document.getElementById('unit-title');
       const unitSub = document.getElementById('unit-sub');
 
@@ -553,7 +622,7 @@
       const roastBe = document.getElementById('roast-breakeven');
       if (stepIdx === 11) {
         roastTitle.textContent = 'Every Half đứng tách biệt giữa nhà máy công nghiệp và nhóm nhập hạt ngoại';
-        roastSub.textContent = 'Trục ngang: quy mô chuỗi · Trục dọc: giá bán lẻ/ly · Bấm vào từng chấm để soi chi tiết';
+        roastSub.textContent = 'Trục ngang: quy mô chuỗi (thang phi tuyến theo tầng) · Trục dọc: giá bán lẻ/ly · Bấm vào từng chấm để soi chi tiết';
         if (roastBe) roastBe.classList.remove('is-visible');
         renderRoasteryMap('everyhalf', false);
         updateRoastTip('everyhalf');
@@ -716,7 +785,7 @@
       }, t.txt));
     });
 
-    // X-axis labels
+    // X-axis labels (non-linear scale by tier)
     [
       { x: 140, txt: '3–5 quán' },
       { x: 235, txt: '~10 quán' },
@@ -728,6 +797,9 @@
         x: t.x, y: 282, 'text-anchor': 'middle', fill: '#666', 'font-size': 10.5, 'font-family': 'JetBrains Mono, monospace'
       }, t.txt));
     });
+    svg.appendChild(el('text', {
+      x: 635, y: 296, 'text-anchor': 'end', fill: '#888', 'font-size': 9.5, 'font-style': 'italic', 'font-family': 'Be Vietnam Pro, sans-serif'
+    }, 'Quy mô chuỗi (thang phi tuyến theo tầng)'));
 
     // Bubbles
     ROASTERS.forEach(r => {

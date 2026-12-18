@@ -1,0 +1,346 @@
+Source-URL: https://baymard.com/blog/line-length-readability
+Fetched: 2026-12-18T17:11:18+00:00
+
+Baymard Institute
+Product
+Use Cases
+Apply UX Best Practice
+Design with confidence
+UX Audit Service
+Find conversion blockers
+Justify UX Decisions
+Win stakeholder buy-in
+Grow UX Expertise
+Professional training & certification
+Compare your UX
+Benchmark against competitors
+Research & Tools
+Research-Backed UX Insights
+250,000+ hours of UX research
+Best Practice UX Standards
+Over 700 UX Standards
+UX Design Examples
+18,000+ Structured Design Examples
+UX Benchmarking
+Measure and Compare Your UX Performance
+UX-Ray 2.0
+Identify Your Biggest UX Opportunities
+UX-Query
+Instant research-backed answers
+Figma Plugin
+Bring research where you work
+“Intelligent, consumer-focused insights that are clear and actionable.”
+Will Close, Director of A/B testing at Nike.com
+Read 200+ Testimonials
+UX AuditUX Audit Services
+UX Audit Deepdive
+Learn more about Audits
+UX Audit Resources
+Free articles on UX audits
+UX Audit Industries
+35+ ecommerce industries covered
+"An eye opener. This UX audit helped validate assumptions we had and provided visibility on issues we overlooked."
+Michael Tran, Sr. Business Analyst at Sony PlayStation
+Read 200+ Testimonials
+Research Focus
+Industries
+B2C Retail:
+Direct-to-Consumer,
+Luxury Goods,
+Apparel & Accessories,
+Footwear,
+Jewelry & Watches,
+Eyewear,
+Home & Hardware,
+Electronics & Office,
+Mass Merchant,
+Furniture & Home Decor,
+Health & Beauty,
+Sports Gear & Equipment,
+Vitamins & Supplements,
+Automotive Parts,
+Toys, Crafts & Hobbies,
+Merchandise & Print-to-Order,
+Pet Food & Care,
+Video Games,
+Educational Reading & Books,
+Event Ticketing
+Subscriptions & Services:
+Digital Subscriptions & SaaS,
+Telco,
+ISP,
+Insurance,
+Online Learning
+Travel & Accommodation:
+Travel Accommodations,
+Travel Tours & Experience Booking,
+Flight Booking & Airlines
+B2B:
+Electronic Components & Machinery,
+Medical & Pharma,
+B2B Ecommerce,
+Digital Subscriptions & SaaS,
+Merchandise & Print-to-Order
+Food & Consumables:
+Online Grocery,
+Food Delivery & Takeout,
+Beverages,
+E-cigarette & Vaping,
+Meal Kits,
+Consumables Subscriptions,
+Vitamins & Supplements
+Themes
+Homepage & Category
+On-Site Search
+Accessibility
+Product List
+Product Page
+Cart & Checkout
+Accounts & Self-Service
+Mobile Web
+Mobile App
+“Intelligent, consumer-focused insights that are clear and actionable.”
+Will Close, Director of A/B testing at Nike.com
+Read 200+ Testimonials
+Resources
+UX Research Articles
+450+ UX articles based on large-scale usability research
+Knowledge Hub
+Discover UX best practices, industry trends, and latest news
+Company News & Product Updates
+Discover the latest company and product updates from Baymard
+Success Stories
+See real results from organizations using Baymard's insights
+Testimonials
+See how teams use Baymard to improve their UX
+Search for Research and Resources
+Pricing
+Log In
+Book a Demo
+Baymard InstituteNavigation
+Free UX Research
+Research Articles
+Readability: The Optimal Line Length
+Research Articles
+Readability: The Optimal Line Length
+Edward Scott
+Research Lead
+Published May 10, 2022
+Key Takeaways
+The optimal line length for body text is 50–75 characters
+Shorter or longer line lengths can hurt readability
+Our large-scale testing reveals that text line length often makes product or service descriptions unnecessarily difficult for users to read
+Video Summary
+Having the right amount of characters on each line is key to the readability of your text.
+Indeed, our Premium UX research and large-scale e-commerce UX testing reveals that long lines of text are typically perceived by users as intimidating and overwhelming.
+As result, users faced with overly long lines of text are more likely to avoid reading the text.
+Consequently, as readability drops more users will fail to fully understand a product’s or service’s benefits, and thus decide that a particular product or service won’t meet their needs.
+In this article we’ll discuss the following:
+General principles regarding text line lengths and readability
+How overly long lines of text negatively impact e-commerce users
+The optimal text line length for e-commerce sites & accessibility concerns
+1) General Principles Regarding Text Line Lengths and Readability
+Varying line lengths ultimately end up impacting the overall readability of a site’s text.
+Having the right amount of characters on each line is key to the readability of your text.
+Indeed, it shouldn’t merely be your design that dictates the width of your text — the ability of users to easily read through the text should also be a critical factor.
+Some fundamental exploration of line length and readability was conducted by Emil Ruder, a mid-twentieth century Swiss graphic designer.
+Ruder concluded that the optimal line length for body text is 50–60 characters per line, including spaces (“Typographie”, E. Ruder).
+Other sources suggest that up to 75 characters is acceptable.
+Setting aside the specific number for the moment, what are the downsides of violating this range?
+Too wide: if a line of text is too long the reader’s eyes will have a hard time focusing on the text. This is because the line length makes it difficult to gauge where the line starts and ends. Furthermore it can be difficult to continue onto the correct line in large blocks of text.
+Too narrow: if a line is too short the eye will have to travel back too often, breaking the reader’s rhythm. Too-short lines also tend to stress readers, making them begin on the next line before finishing the current one (hence skipping potentially important words).
+It turns out that the subconscious mind is energized when jumping to the next line (as long as it doesn’t happen too frequently; see above bullet point). At the beginning of every new line the reader is focused, but this focus gradually wears off over the duration of the line (“Typographie”, E. Ruder).
+During our e-commerce testing, we’ve verified these basic readability precepts for users who are navigating e-commerce sites.
+2) How Overly Long Lines of Text Negatively Impact E-Commerce Users
+While images, videos, gifs, and other content play an important role in e-commerce users’ ability to evaluate products and services, for many users text is the critical factor in their decision-making process.
+Of course, the importance of a site’s text depends greatly on the product or service being considered: users considering dresses in apparel e-commerce are much more likely to be swayed by the visual representation of the product compared to users considering a new grill or digital subscription service, where the product and service features and benefits are typically communicated largely through text.
+However, even if text isn’t as important for certain products, for the site as a whole text will always play a critical role — for example, in the FAQ UX or for reviews or when users are attempting to navigate the checkout UX.
+Yet when text is difficult to read due to the length of the lines, users are much less willing to engage with the text, or struggle to read efficiently.
+“There’s way too much here, I can’t even suss out what would be helpful.” This user on Mahalo found the lengthy description paragraphs hard to digest.
+“It’s a little more difficult, I would say, to just kind of read through this…I’m never a fan of having to read through all this material.” This user shopping for rental properties at Vrbo complained about the lengthy “About Us” section for a property he was considering. Lengthy lines of text are intimidating and discourage users from reading.
+Indeed, during testing we’ve observed users immediately go back to a previous page when arriving at a page that includes long lines of text, as they simply didn’t want to bother trying to “get through” the information.
+Other users we’ve observed will reluctantly decide to read the text, but they often fail to read through the entire text and instead leave the page without a full understanding of the product or service.
+Either way, long lines of text will be an impediment to users’ ability to gather more information about a product or service.
+3) The Optimal Text Line Length for E-Commerce Sites & Accessibility Concerns
+Given the issues caused by overly lengthy lines of text, what’s the ideal line length to support readability?
+The Web Accessibility Initiative (WCAG) guideline 1.4.8 states that, in order to be accessible to all users, lines of text should be 80 or fewer characters (or 40 or fewer characters if the text is Chinese, Japanese, or Korean).
+Our accessibility research, as well as our other general e-commerce Premium research, supports this UX Standard, as users have been observed to get fatigued when trying to navigate extremely long lines of text (e.g., 100+ characters).
+Thus, this is another case where adhering to UX Standards written based on accessibility principles will, at the same time, improve the experience for all users, including those without accessibility needs.
+To ensure line lengths don’t exceed 80 characters, the CSS max-width property can be set using font-relative lengths of around 70ch or 34em (note that this value will need to be adjusted slightly up or down depending on the font used).
+“They’re making a different point with the ‘Plays where you play’…‘Bluetooth connectivity’…it’s a lot easier for me to understand. You can tell that…these are the selling features that make our speaker different from others, and this is what makes it special.” A user at Bose found it easy to navigate the product description for Bluetooth speakers, which was structured by “feature highlights” and had line lengths that supported readability.
+“I wanted to see if it was waterproof…and it said ‘Don’t submerge it’. Which I thought was helpful to know.” The product description for the speaker at B&H Photo explained the speaker’s features in an easy-to-read format featuring blocks of text and bullet lists. When it comes to the mobile UX, line length is less likely to be an issue due to the narrow viewport in portrait mode, but line length can become an issue in landscape mode if the design doesn’t support keeping lines of text at 80 characters or fewer.
+Additionally, using blocks of text together with bullet lists can help break up lines of text, as can structuring product pages by feature highlights.
+Support Users Attempting to Learn More about a Product or Service
+“I can’t immediately tell from this picture but the fact that it says it fits ‘in the palm of your hand’ means it is quite small.” A user at Bose relied on product description text to get a sense of a speaker’s size. Images are critical for users considering products online, yet they often fall short. In these cases it’s critical that the text supports readability so that it can serve as an effective fallback.
+Providing users with text line lengths of 80 characters or fewer is one step toward more readable text on a site.
+However, it’s important to keep in mind that line length is only one component of text readability.
+Additionally, in order to be in compliance with accessibility standards, text styling must be able to be set as follows:
+Line height (i.e., the spacing between lines of text): 1.5em (i.e., 1.5 times the font size)
+Paragraph spacing: 2em
+Word spacing: 0.16em
+Letter spacing (i.e., tracking): 0.12em
+(Premium subscribers can view our UX Standard for more on general page design requirements for accessibility.)
+By setting line lengths to support readability, sites will encourage users to learn more about their products and services — which, as our testing has shown, typically results in increased user interest and increases the likelihood that users will decide to purchase a product or service.
+This article presents the research findings from just 1 of the 700+ UX Standards in Baymard – get full access to learn how to create a “State of the Art” ecommerce user experience.
+Edward Scott
+Research Lead
+Published May 10, 2022
+Ed is the team lead for UX research at Baymard and has been with Baymard since 2016. Ed oversees all UX research areas at Baymard. His specializations within ecommerce UX are Mobile, Checkout, Product Finding, Product Page, and Accounts and Self-Service. Ed has a PhD in technical communication and information design.
+If you have any comments on this article you can leave them on LinkedIn
+Share:
+Related Articles
+Users Continue to Double-Click Online
+4 Design Patterns That Violate “Back” Button UX Expectations – 59% of Sites Get It Wrong
+Popular
+‘Touch Keyboard’ Implementations Have Improved Just 9% Since 2013 (60% Still Get it Wrong)
+Popular
+Form Usability: Getting ‘Address Line 2’ Right
+Popular
+10 UX Requirements to Follow for a User-Friendly Homepage Carousel Design
+Popular
+Improve Validation Errors with Adaptive Messages (98% Don’t)
+Popular
+Field Label UX: Place Labels Above the Field
+Popular
+See all 52 ‘Product Page’ and 8 ‘Accessibility’ articles
+User Experience Research, Delivered Weekly
+Join 60,000+ UX professionals and get a new UX article every week.
+Loading...
+Ready to turn every UX decision into a revenue driver?
+Make best-in-class design decisions and improve conversions with validated, industry-specific UX research and benchmarks.
+BOOK A DEMOSEE PRICING
+Baymard’s UX research is used by 29,000+ UX professionals and by 71% of all Fortune 500 ecommerce companies
+UX Audit Service
+Led by human experts
+30 UX researchers, benchmarkers, and auditors specializing in 35+ ecommerce industries.
+Tailored to your needs
+Customizable service; audit your entire site, specific flows, and competitor sites.
+Independent & objective
+Independent party to align stakeholders with evidence.
+Free UX Research
+Research Articles
+Read 450+ free, in-depth best practice articles based on Baymard's deep UX research findings.
+Knowledge Hub
+The latest ecommerce UX insights, practical guides, trends, and company news from Baymard.
+Benchmarks
+Case studies of 344 top ecommerce sites. Ranked using 275,000+ UX performance scores.
+UX Design Examples
+Over 18,000 annotated ecommerce UX design examples to inspire your next project.
+Product
+UX-Ray 2.0
+Identify your biggest UX opportunities
+UX-Query
+AI-powered UX research assistant
+Figma Plugin
+Research-backed UX best practices in Figma
+Review Tool
+Expert UX review of your designs
+Personalized Research
+Custom UX research for your needs
+Training & UX Certification
+Learn UX best practices
+Research Focus
+IndustriesThemesHomepage & CategoryOn-Site SearchAccessibilityProduct ListProduct PageCart & CheckoutAccounts & Self-ServiceMobile WebMobile App
+Company:
+About
+Testimonials
+Our Methodology
+Jobs
+Speaking
+Support:
+Help Center
+Privacy Policy
+Terms & Conditions
+Roadmap & Changelog
+Status
+Resources:
+Cart Abandonment Stats
+Credit Card Patterns
+UX Blog
+Subscribe to Free UX Articles
+Loading...
+Delivered weekly, ad-free full-length research articles, 1-click unsubscribe at any time
+US: +1 (315) 216-7151
+EU: +45 88 10 85 58
+info@baymard.com
+© Baymard Institute 2026
+US: +1 (315) 216-7151
+EU: +45 88 10 85 58
+info@baymard.com
+Follow us on
+InstagramX (Twitter)LinkedIn
+Apply UX Best Practice
+Design with confidence
+UX Audit Service
+Find conversion blockers
+Justify UX Decisions
+Win stakeholder buy-in
+Grow UX Expertise
+Professional training & certification
+Compare your UX
+Benchmark against competitors
+Research-Backed UX Insights
+250,000+ hours of UX research
+Best Practice UX Standards
+Over 700 UX Standards
+UX Design Examples
+18,000+ Structured Design Examples
+UX Benchmarking
+Measure and Compare Your UX Performance
+UX-Ray 2.0
+Identify Your Biggest UX Opportunities
+UX-Query
+Instant research-backed answers
+Figma Plugin
+Bring research where you work
+UX AuditUX Audit Services
+UX Audit Deepdive
+Learn more about Audits
+UX Audit Resources
+Free articles on UX audits
+UX Audit Industries
+35+ ecommerce industries covered
+"An eye opener. This UX audit helped validate assumptions we had and provided visibility on issues we overlooked."
+Michael Tran, Sr. Business Analyst at Sony PlayStation
+Read 200+ Testimonials
+UX Audit Deepdive
+Learn more about Audits
+UX Audit Resources
+Free articles on UX audits
+UX Audit Industries
+35+ ecommerce industries covered
+Homepage & Category
+On-Site Search
+Accessibility
+Product List
+Product Page
+Cart & Checkout
+Accounts & Self-Service
+Mobile Web
+Mobile App
+UX Research Articles
+450+ UX articles based on large-scale usability research
+Knowledge Hub
+Discover UX best practices, industry trends, and latest news
+Company News & Product Updates
+Discover the latest company and product updates from Baymard
+Success Stories
+See real results from organizations using Baymard's insights
+Testimonials
+See how teams use Baymard to improve their UX
+Company:
+About
+Testimonials
+Our Methodology
+Jobs
+Speaking
+Support:
+Help Center
+Privacy Policy
+Terms & Conditions
+Roadmap & Changelog
+Status
+Resources:
+Cart Abandonment Stats
+Credit Card Patterns
+UX Blog

@@ -1,0 +1,104 @@
+{
+  "contractVersion": "1.0.0",
+  "slug": "highlands-coffee",
+  "posSystem": "Dcorp R-Keeper POS + Microsoft Dynamics 365 ERP",
+  "eInvoiceSystem": "Bkav eHoadon (tracuu.ehoadon.vn) — Cash-Register E-Invoice under MST 0309965814",
+  "vatRate": 0.08,
+  "vatLegalBasis": "Nghị quyết 204/2025/QH15 & Nghị định 174/2025/NĐ-CP (8% VAT valid 2025-07-01 through 2026-12-31)",
+  "estimatedDiscountRate": 0.06,
+  "deliveryAppMarkupRange": "15%-25% above counter menu prices on ShopeeFood/GrabFood",
+  "verifiedReceipts": [
+    {
+      "id": "R1",
+      "type": "pos_einvoice_stack_verification",
+      "branch": "System-wide (Công ty CP Dịch vụ Cà phê Cao Nguyên — MST 0309965814)",
+      "date": "2026-12-18",
+      "sourceUrl": "https://www.dcorp.com.vn",
+      "evidenceTier": "T1",
+      "note": "Verified Dcorp R-Keeper POS + Microsoft Dynamics 365 ERP deployment and Bkav eHoadon cash-register e-invoice integration; 8% statutory VAT for non-alcoholic F&B through 2026-12-31."
+    },
+    {
+      "id": "R2",
+      "type": "official_menu_pricing_audit",
+      "branch": "Standard Vietnam Stores (Tier 1/2 Urban)",
+      "date": "2026-12-18",
+      "sourceUrl": "https://www.highlandscoffee.com.vn",
+      "evidenceTier": "T1",
+      "note": "Phin Sua Da 29k/39k/45k (S/M/L, holding 29k entry anchor since pre-2022), Tra Sen Vang 45k/55k/65k, Freeze Tra Xanh 55k/65k/69k, Banh Mi Que 19k (14k condensed milk dip)."
+    },
+    {
+      "id": "R3",
+      "type": "multi_variant_ops_hours_audit",
+      "branch": "Vincom Landmark 81 (V2), Flagship 28 Thanh Nien Hanoi (V4), Drive-Thru 249 Hoang Van Thu HCMC (V4)",
+      "date": "2026-12-18",
+      "sourceUrl": "https://www.highlandscoffee.com.vn/vn/he-thong-cua-hang.html",
+      "evidenceTier": "T2",
+      "note": "Verified real operating windows: Mall V2 09:00/10:00-21:00/22:00; Street/Flagship/Drive-Thru 07:00-22:00/22:30; Drive-Thru serves motorbikes & cars in 3-5 mins; PVOil kiosks run 1-2 staff/shift."
+    },
+    {
+      "id": "R4",
+      "type": "delivery_pricing_promo_audit",
+      "branch": "ShopeeFood / GrabFood / HighlandsDI / MoMo Ecosystem",
+      "date": "2026-12-18",
+      "sourceUrl": "https://shopee.vn",
+      "evidenceTier": "T2",
+      "note": "Delivery apps carry 15%-25% menu markup to absorb platform fees and co-fund Buy-2-Get-1 / 20k-50k vouchers; estimated blended system discount ~6.0% of gross sales."
+    }
+  ],
+  "variantDemand": [
+    {
+      "variantId": "V1",
+      "name": "Street Corner & Townhouse (410 company-owned stores)",
+      "grossRetailAovVnd": 88500,
+      "netAovVnd": 77000,
+      "ordersPerActiveDay": 215,
+      "activeDaysPerMonth": 30,
+      "monthlyNetSalesMVnd": 496.65
+    },
+    {
+      "variantId": "V2",
+      "name": "Mall & Commercial Center (245 company-owned stores)",
+      "grossRetailAovVnd": 98800,
+      "netAovVnd": 86000,
+      "ordersPerActiveDay": 205,
+      "activeDaysPerMonth": 30,
+      "monthlyNetSalesMVnd": 528.90
+    },
+    {
+      "variantId": "V3",
+      "name": "Office & Urban Residential Base (230 company-owned stores)",
+      "grossRetailAovVnd": 82700,
+      "netAovVnd": 72000,
+      "ordersPerActiveDay": 195,
+      "activeDaysPerMonth": 28,
+      "monthlyNetSalesMVnd": 393.12
+    },
+    {
+      "variantId": "V4",
+      "name": "Flagship Heritage & Agile Formats (98 company-owned stores)",
+      "grossRetailAovVnd": 86200,
+      "netAovVnd": 75000,
+      "ordersPerActiveDay": 185,
+      "activeDaysPerMonth": 30,
+      "monthlyNetSalesMVnd": 416.25
+    },
+    {
+      "variantId": "V5",
+      "name": "Franchised & International Outlets (134 franchised stores — System-Wide Store Sales)",
+      "grossRetailAovVnd": 87300,
+      "netAovVnd": 76000,
+      "ordersPerActiveDay": 175,
+      "activeDaysPerMonth": 30,
+      "monthlyNetSalesMVnd": 399.00
+    }
+  ],
+  "triangulationSummary": {
+    "companyOwnedMonthlyNetSalesBVnd": 464.42,
+    "companyOwnedAnnualizedNetSalesBVnd": 5573.01,
+    "avgMonthlyNetSalesPerOwnedStoreMVnd": 472.45,
+    "estimatedTotalAnnualBillsMillions": 79.85,
+    "estimatedAnnualCustomerVisitsMillions": 115.79,
+    "publicAnchorVisits": ">100 million customer visits/year disclosed by Highlands Coffee / JFC (2025-2026)"
+  },
+  "mediumGateMG02Passed": true
+}

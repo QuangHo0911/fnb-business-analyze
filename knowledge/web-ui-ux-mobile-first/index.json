@@ -1,0 +1,5536 @@
+[
+  {
+    "id": "accessibility-wcag-22-essentials",
+    "path": "accessibility-wcag-22-essentials.md",
+    "sha256": "162a8387697ee4b4039568a67e5fa52fbe4013c826cceb620fa4125895ab1185",
+    "ontology_sha256": "5cccdae269ef47a37a84893ee149358ef415897fb1b218f9cc3c4fd733934b2f",
+    "object_type": "guide",
+    "superseded_by": null,
+    "domain": "web-ui-ux",
+    "trust_tier": "draft",
+    "when": [
+      "Khi ch\u1ecdn b\u1ea3ng m\u00e0u, c\u1ee1 ch\u1eef, n\u00fat v\u00e0 form cho website case study.",
+      "Khi ch\u1ea1y accessibility audit tr\u01b0\u1edbc khi publish."
+    ],
+    "description": "C\u00e1c success criteria WCAG 2.2 m\u1ee9c A/AA b\u1eaft bu\u1ed9c cho website case study, k\u00e8m ng\u01b0\u1ee1ng \u0111o \u0111\u01b0\u1ee3c (4.5:1, 3:1, 320 CSS px, 200%, 24\u00d724 px) v\u00e0 c\u00e1ch ki\u1ec3m.",
+    "status": "experimental",
+    "links_out": [
+      {
+        "link_type": "cites",
+        "target_id": "claim-wcag22-nine-new-criteria"
+      },
+      {
+        "link_type": "cites",
+        "target_id": "claim-wcag22-parsing-removed"
+      },
+      {
+        "link_type": "cites",
+        "target_id": "claim-wcag-contrast-minimum-4-5"
+      },
+      {
+        "link_type": "cites",
+        "target_id": "claim-wcag-contrast-large-text-3-1"
+      },
+      {
+        "link_type": "cites",
+        "target_id": "claim-large-text-size-in-px"
+      },
+      {
+        "link_type": "cites",
+        "target_id": "claim-wcag-non-text-contrast-3-1"
+      },
+      {
+        "link_type": "cites",
+        "target_id": "claim-apple-contrast-wcag-aa"
+      },
+      {
+        "link_type": "cites",
+        "target_id": "claim-wcag-reflow-320"
+      },
+      {
+        "link_type": "cites",
+        "target_id": "claim-reflow-two-dimensional-exceptions"
+      },
+      {
+        "link_type": "cites",
+        "target_id": "claim-wcag-resize-text-200"
+      },
+      {
+        "link_type": "cites",
+        "target_id": "claim-wcag-text-spacing"
+      },
+      {
+        "link_type": "cites",
+        "target_id": "claim-wcag-target-size-minimum-24"
+      },
+      {
+        "link_type": "cites",
+        "target_id": "claim-wcag-focus-visible"
+      },
+      {
+        "link_type": "cites",
+        "target_id": "claim-wcag-focus-not-obscured"
+      },
+      {
+        "link_type": "cites",
+        "target_id": "claim-hover-content-dismissible"
+      },
+      {
+        "link_type": "cites",
+        "target_id": "claim-wcag-animation-from-interactions"
+      },
+      {
+        "link_type": "cites",
+        "target_id": "claim-prefers-reduced-motion"
+      },
+      {
+        "link_type": "cites",
+        "target_id": "claim-wcag-text-alternatives"
+      },
+      {
+        "link_type": "cites",
+        "target_id": "claim-color-not-only-means"
+      },
+      {
+        "link_type": "cites",
+        "target_id": "claim-wcag-link-purpose"
+      },
+      {
+        "link_type": "cites",
+        "target_id": "claim-form-controls-need-labels"
+      },
+      {
+        "link_type": "cites",
+        "target_id": "claim-contrast-never-rounded"
+      },
+      {
+        "link_type": "cites",
+        "target_id": "claim-sticky-layers-obscure-focus"
+      },
+      {
+        "link_type": "cites",
+        "target_id": "claim-vestibular-motion-triggers"
+      },
+      {
+        "link_type": "cites",
+        "target_id": "claim-alt-text-not-redundant"
+      },
+      {
+        "link_type": "cites",
+        "target_id": "claim-wcag-orientation-not-locked"
+      },
+      {
+        "link_type": "about",
+        "target_id": "std-wcag-22"
+      },
+      {
+        "link_type": "about",
+        "target_id": "std-apple-hig"
+      },
+      {
+        "link_type": "depends-on",
+        "target_id": "mobile-first-responsive-foundations"
+      }
+    ],
+    "links_in": [
+      {
+        "link_type": "compares",
+        "source_id": "touch-target-standards-comparison"
+      },
+      {
+        "link_type": "depends-on",
+        "source_id": "touch-target-standards-comparison"
+      },
+      {
+        "link_type": "depends-on",
+        "source_id": "ui-ux-defect-audit-checklist"
+      }
+    ],
+    "source_count": 5,
+    "evidence_age_days": 0,
+    "links_in_count": 3
+  },
+  {
+    "id": "claim-alt-text-not-redundant",
+    "path": "claims/claim-alt-text-not-redundant.md",
+    "sha256": "632b04e1a85fd38f3e82f53d0582d68480cefda036cbf83e25341507eb9a30f4",
+    "ontology_sha256": "5cccdae269ef47a37a84893ee149358ef415897fb1b218f9cc3c4fd733934b2f",
+    "object_type": "claim",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [
+      {
+        "link_type": "supported-by",
+        "target_id": "webaim-org-techniques-alttext"
+      }
+    ],
+    "links_in": [
+      {
+        "link_type": "cites",
+        "source_id": "accessibility-wcag-22-essentials"
+      },
+      {
+        "link_type": "cites",
+        "source_id": "ui-ux-defect-audit-checklist"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 2
+  },
+  {
+    "id": "claim-apple-contrast-wcag-aa",
+    "path": "claims/claim-apple-contrast-wcag-aa.md",
+    "sha256": "f7393def59b245b7f8977ee5733af6b90547bdfbfc58b0944fe2b75b61976cb7",
+    "ontology_sha256": "5cccdae269ef47a37a84893ee149358ef415897fb1b218f9cc3c4fd733934b2f",
+    "object_type": "claim",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [
+      {
+        "link_type": "supported-by",
+        "target_id": "developer-apple-com-tutorials-data-design-human-interface"
+      }
+    ],
+    "links_in": [
+      {
+        "link_type": "cites",
+        "source_id": "accessibility-wcag-22-essentials"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  },
+  {
+    "id": "claim-apple-control-size-44-28",
+    "path": "claims/claim-apple-control-size-44-28.md",
+    "sha256": "c31cbea6bba7bcea0eadc3497e6c27de9b6eb409500e019222fcb4181df5abe3",
+    "ontology_sha256": "5cccdae269ef47a37a84893ee149358ef415897fb1b218f9cc3c4fd733934b2f",
+    "object_type": "claim",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [
+      {
+        "link_type": "supported-by",
+        "target_id": "developer-apple-com-tutorials-data-design-human-interface"
+      }
+    ],
+    "links_in": [
+      {
+        "link_type": "cites",
+        "source_id": "touch-target-standards-comparison"
+      },
+      {
+        "link_type": "cites",
+        "source_id": "touch-typography-and-layout"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 2
+  },
+  {
+    "id": "claim-apple-padding-12-24pt",
+    "path": "claims/claim-apple-padding-12-24pt.md",
+    "sha256": "fdc39ba0002a5ebfcb1e2747c60eb3f27876acb6d3c696cb64bcbea7c4b7c8d9",
+    "ontology_sha256": "5cccdae269ef47a37a84893ee149358ef415897fb1b218f9cc3c4fd733934b2f",
+    "object_type": "claim",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [
+      {
+        "link_type": "supported-by",
+        "target_id": "developer-apple-com-tutorials-data-design-human-interface"
+      }
+    ],
+    "links_in": [
+      {
+        "link_type": "cites",
+        "source_id": "touch-typography-and-layout"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  },
+  {
+    "id": "claim-avoid-steppers",
+    "path": "claims/claim-avoid-steppers.md",
+    "sha256": "074122cb6ef7020b6bc24f8b2846d80ce60bbc5ab841fe565eb97e80994bf6e3",
+    "ontology_sha256": "5cccdae269ef47a37a84893ee149358ef415897fb1b218f9cc3c4fd733934b2f",
+    "object_type": "claim",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [
+      {
+        "link_type": "supported-by",
+        "target_id": "pudding-cool-process-responsive-scrollytelling"
+      }
+    ],
+    "links_in": [
+      {
+        "link_type": "cites",
+        "source_id": "long-form-data-visual-essay-on-mobile"
+      },
+      {
+        "link_type": "cites",
+        "source_id": "ui-ux-defect-audit-checklist"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 2
+  },
+  {
+    "id": "claim-avoid-vh-in-scrollytelling",
+    "path": "claims/claim-avoid-vh-in-scrollytelling.md",
+    "sha256": "8073d65608254bb291fb62ac3a78492f7b3b1d21755d9770fa14bed741d9c068",
+    "ontology_sha256": "5cccdae269ef47a37a84893ee149358ef415897fb1b218f9cc3c4fd733934b2f",
+    "object_type": "claim",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [
+      {
+        "link_type": "supported-by",
+        "target_id": "pudding-cool-process-responsive-scrollytelling"
+      },
+      {
+        "link_type": "supported-by",
+        "target_id": "web-dev-blog-viewport-units"
+      }
+    ],
+    "links_in": [
+      {
+        "link_type": "cites",
+        "source_id": "long-form-data-visual-essay-on-mobile"
+      },
+      {
+        "link_type": "cites",
+        "source_id": "ui-ux-defect-audit-checklist"
+      }
+    ],
+    "source_count": 2,
+    "evidence_age_days": 0,
+    "links_in_count": 2
+  },
+  {
+    "id": "claim-breakpoint-where-content-breaks",
+    "path": "claims/claim-breakpoint-where-content-breaks.md",
+    "sha256": "e87e07ffb255867be7859baf1d24aa8a0c39ff260834edfb367c1d27ad2b42c5",
+    "ontology_sha256": "5cccdae269ef47a37a84893ee149358ef415897fb1b218f9cc3c4fd733934b2f",
+    "object_type": "claim",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [
+      {
+        "link_type": "supported-by",
+        "target_id": "developer-mozilla-org-en-us-docs-learn-web-development-core"
+      }
+    ],
+    "links_in": [
+      {
+        "link_type": "cites",
+        "source_id": "mobile-first-responsive-foundations"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  },
+  {
+    "id": "claim-breakpoints-relative-units",
+    "path": "claims/claim-breakpoints-relative-units.md",
+    "sha256": "d0db894ee9936d2ea518c4a56094b1a0b1ee073a33e02dea96bee493b04daadd",
+    "ontology_sha256": "5cccdae269ef47a37a84893ee149358ef415897fb1b218f9cc3c4fd733934b2f",
+    "object_type": "claim",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [
+      {
+        "link_type": "supported-by",
+        "target_id": "developer-mozilla-org-en-us-docs-learn-web-development-core"
+      },
+      {
+        "link_type": "supported-by",
+        "target_id": "web-dev-articles-responsive-web-design-basics"
+      }
+    ],
+    "links_in": [
+      {
+        "link_type": "cites",
+        "source_id": "mobile-first-responsive-foundations"
+      }
+    ],
+    "source_count": 2,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  },
+  {
+    "id": "claim-carousel-low-discoverability",
+    "path": "claims/claim-carousel-low-discoverability.md",
+    "sha256": "6b2ce31c5bc10c3a947ac29377f2c0a918aaa77053c78008a9bfbcc59dfc6351",
+    "ontology_sha256": "5cccdae269ef47a37a84893ee149358ef415897fb1b218f9cc3c4fd733934b2f",
+    "object_type": "claim",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [
+      {
+        "link_type": "supported-by",
+        "target_id": "www-nngroup-com-articles-mobile-carousels"
+      }
+    ],
+    "links_in": [
+      {
+        "link_type": "cites",
+        "source_id": "ui-ux-defect-audit-checklist"
+      },
+      {
+        "link_type": "cites",
+        "source_id": "usability-heuristics-and-mobile-patterns"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 2
+  },
+  {
+    "id": "claim-coarse-pointer-query",
+    "path": "claims/claim-coarse-pointer-query.md",
+    "sha256": "c82d0eec597251353055cbfe593e6fdbf0bf7f5ac050982ca946a92d4da6e631",
+    "ontology_sha256": "5cccdae269ef47a37a84893ee149358ef415897fb1b218f9cc3c4fd733934b2f",
+    "object_type": "claim",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [
+      {
+        "link_type": "supported-by",
+        "target_id": "web-dev-articles-accessible-tap-targets"
+      }
+    ],
+    "links_in": [
+      {
+        "link_type": "cites",
+        "source_id": "touch-typography-and-layout"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  },
+  {
+    "id": "claim-color-not-only-means",
+    "path": "claims/claim-color-not-only-means.md",
+    "sha256": "e7c695c0e6232b1c1e1f17d058c503e068bbf53278b58d840f56e81c40e19a32",
+    "ontology_sha256": "5cccdae269ef47a37a84893ee149358ef415897fb1b218f9cc3c4fd733934b2f",
+    "object_type": "claim",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [
+      {
+        "link_type": "supported-by",
+        "target_id": "www-w3-org-tr-wcag22"
+      },
+      {
+        "link_type": "supported-by",
+        "target_id": "developer-apple-com-tutorials-data-design-human-interface"
+      },
+      {
+        "link_type": "supported-by",
+        "target_id": "www-nngroup-com-articles-web-form-design"
+      }
+    ],
+    "links_in": [
+      {
+        "link_type": "cites",
+        "source_id": "accessibility-wcag-22-essentials"
+      },
+      {
+        "link_type": "cites",
+        "source_id": "usability-heuristics-and-mobile-patterns"
+      }
+    ],
+    "source_count": 3,
+    "evidence_age_days": 0,
+    "links_in_count": 2
+  },
+  {
+    "id": "claim-combo-navigation-performs-better",
+    "path": "claims/claim-combo-navigation-performs-better.md",
+    "sha256": "629434498a4c0fb5fea6240aa7fec2c2e9b04144a586b81decf21eb437e36754",
+    "ontology_sha256": "5cccdae269ef47a37a84893ee149358ef415897fb1b218f9cc3c4fd733934b2f",
+    "object_type": "claim",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [
+      {
+        "link_type": "supported-by",
+        "target_id": "www-nngroup-com-articles-find-navigation-mobile-even"
+      }
+    ],
+    "links_in": [
+      {
+        "link_type": "cites",
+        "source_id": "usability-heuristics-and-mobile-patterns"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  },
+  {
+    "id": "claim-content-prioritization",
+    "path": "claims/claim-content-prioritization.md",
+    "sha256": "9bd771be829e7508892ba99593139cd577e34254d92cf80df09fd98ba8dff775",
+    "ontology_sha256": "5cccdae269ef47a37a84893ee149358ef415897fb1b218f9cc3c4fd733934b2f",
+    "object_type": "claim",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [
+      {
+        "link_type": "supported-by",
+        "target_id": "www-nngroup-com-articles-responsive-web-design-definition"
+      }
+    ],
+    "links_in": [
+      {
+        "link_type": "cites",
+        "source_id": "mobile-first-responsive-foundations"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  },
+  {
+    "id": "claim-contrast-never-rounded",
+    "path": "claims/claim-contrast-never-rounded.md",
+    "sha256": "04acea98d88f95b148aabc3834b60e4a07b0794e9a1c809cef486baa9c9b3590",
+    "ontology_sha256": "5cccdae269ef47a37a84893ee149358ef415897fb1b218f9cc3c4fd733934b2f",
+    "object_type": "claim",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [
+      {
+        "link_type": "supported-by",
+        "target_id": "www-w3-org-wai-wcag22-understanding-contrast-minimum-html"
+      },
+      {
+        "link_type": "supported-by",
+        "target_id": "webaim-org-articles-contrast"
+      }
+    ],
+    "links_in": [
+      {
+        "link_type": "cites",
+        "source_id": "accessibility-wcag-22-essentials"
+      },
+      {
+        "link_type": "cites",
+        "source_id": "ui-ux-defect-audit-checklist"
+      }
+    ],
+    "source_count": 2,
+    "evidence_age_days": 0,
+    "links_in_count": 2
+  },
+  {
+    "id": "claim-cwv-75th-percentile",
+    "path": "claims/claim-cwv-75th-percentile.md",
+    "sha256": "481df839af583d73f05c85c596a2eb434535352d2db007cb20f1bbfbcd035909",
+    "ontology_sha256": "5cccdae269ef47a37a84893ee149358ef415897fb1b218f9cc3c4fd733934b2f",
+    "object_type": "claim",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [
+      {
+        "link_type": "supported-by",
+        "target_id": "web-dev-articles-vitals"
+      }
+    ],
+    "links_in": [
+      {
+        "link_type": "cites",
+        "source_id": "performance-core-web-vitals"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  },
+  {
+    "id": "claim-cwv-cls-0-1",
+    "path": "claims/claim-cwv-cls-0-1.md",
+    "sha256": "ace370dd37012ec2fc2f74e4ea4f4d912e42e85f87b1ba3b089f0e524566f0b3",
+    "ontology_sha256": "5cccdae269ef47a37a84893ee149358ef415897fb1b218f9cc3c4fd733934b2f",
+    "object_type": "claim",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [
+      {
+        "link_type": "supported-by",
+        "target_id": "web-dev-articles-vitals"
+      },
+      {
+        "link_type": "supported-by",
+        "target_id": "web-dev-articles-cls"
+      },
+      {
+        "link_type": "supported-by",
+        "target_id": "www-debugbear-com-docs-metrics-cumulative-layout-shift"
+      }
+    ],
+    "links_in": [
+      {
+        "link_type": "cites",
+        "source_id": "performance-core-web-vitals"
+      }
+    ],
+    "source_count": 2,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  },
+  {
+    "id": "claim-cwv-inp-200ms",
+    "path": "claims/claim-cwv-inp-200ms.md",
+    "sha256": "45ad136af1c302c8f3d588950bee3df7436dad90619b2cf339ff9ecac73f4829",
+    "ontology_sha256": "5cccdae269ef47a37a84893ee149358ef415897fb1b218f9cc3c4fd733934b2f",
+    "object_type": "claim",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [
+      {
+        "link_type": "supported-by",
+        "target_id": "web-dev-articles-vitals"
+      },
+      {
+        "link_type": "supported-by",
+        "target_id": "web-dev-articles-inp"
+      },
+      {
+        "link_type": "supported-by",
+        "target_id": "www-debugbear-com-docs-metrics-interaction-to-next-paint"
+      }
+    ],
+    "links_in": [
+      {
+        "link_type": "cites",
+        "source_id": "performance-core-web-vitals"
+      }
+    ],
+    "source_count": 2,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  },
+  {
+    "id": "claim-cwv-lcp-2-5s",
+    "path": "claims/claim-cwv-lcp-2-5s.md",
+    "sha256": "9044c0632d073e0af71197cdb58b3027bc16a61e59b195809e38a426fedfd07c",
+    "ontology_sha256": "5cccdae269ef47a37a84893ee149358ef415897fb1b218f9cc3c4fd733934b2f",
+    "object_type": "claim",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [
+      {
+        "link_type": "supported-by",
+        "target_id": "web-dev-articles-vitals"
+      },
+      {
+        "link_type": "supported-by",
+        "target_id": "web-dev-articles-lcp"
+      },
+      {
+        "link_type": "supported-by",
+        "target_id": "www-debugbear-com-docs-metrics-largest-contentful-paint"
+      }
+    ],
+    "links_in": [
+      {
+        "link_type": "cites",
+        "source_id": "performance-core-web-vitals"
+      }
+    ],
+    "source_count": 2,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  },
+  {
+    "id": "claim-f-pattern-mobile",
+    "path": "claims/claim-f-pattern-mobile.md",
+    "sha256": "6bc0746f4afe6cef281aaf91b181bc1567b1f8cda589a429ba6a8d7c672d38f8",
+    "ontology_sha256": "5cccdae269ef47a37a84893ee149358ef415897fb1b218f9cc3c4fd733934b2f",
+    "object_type": "claim",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [
+      {
+        "link_type": "supported-by",
+        "target_id": "www-nngroup-com-articles-f-shaped-pattern-reading-web"
+      }
+    ],
+    "links_in": [
+      {
+        "link_type": "cites",
+        "source_id": "usability-heuristics-and-mobile-patterns"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  },
+  {
+    "id": "claim-fingertip-width",
+    "path": "claims/claim-fingertip-width.md",
+    "sha256": "cdb471ee1aa2cffeccd2564b1e2deb8255441d7614b936828e40591eab35bef2",
+    "ontology_sha256": "5cccdae269ef47a37a84893ee149358ef415897fb1b218f9cc3c4fd733934b2f",
+    "object_type": "claim",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [
+      {
+        "link_type": "supported-by",
+        "target_id": "www-nngroup-com-articles-touch-target-size"
+      }
+    ],
+    "links_in": [
+      {
+        "link_type": "cites",
+        "source_id": "touch-target-standards-comparison"
+      },
+      {
+        "link_type": "cites",
+        "source_id": "touch-typography-and-layout"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 2
+  },
+  {
+    "id": "claim-fluid-images-max-width-100",
+    "path": "claims/claim-fluid-images-max-width-100.md",
+    "sha256": "4e98e9a3f329f16b186c1fd6d42e9c542db5b276482c0f3a93f25bec6f8594dd",
+    "ontology_sha256": "5cccdae269ef47a37a84893ee149358ef415897fb1b218f9cc3c4fd733934b2f",
+    "object_type": "claim",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [
+      {
+        "link_type": "supported-by",
+        "target_id": "web-dev-articles-responsive-web-design-basics"
+      },
+      {
+        "link_type": "supported-by",
+        "target_id": "developer-mozilla-org-en-us-docs-learn-web-development-core"
+      }
+    ],
+    "links_in": [
+      {
+        "link_type": "cites",
+        "source_id": "mobile-first-responsive-foundations"
+      }
+    ],
+    "source_count": 2,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  },
+  {
+    "id": "claim-font-display-affects-cwv",
+    "path": "claims/claim-font-display-affects-cwv.md",
+    "sha256": "5902d1e50715488ce98ae9ac7658ceaef0f8594ed33ee29802d4e6abfd41fa2e",
+    "ontology_sha256": "5cccdae269ef47a37a84893ee149358ef415897fb1b218f9cc3c4fd733934b2f",
+    "object_type": "claim",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [
+      {
+        "link_type": "supported-by",
+        "target_id": "web-dev-articles-font-best-practices"
+      }
+    ],
+    "links_in": [
+      {
+        "link_type": "cites",
+        "source_id": "performance-core-web-vitals"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  },
+  {
+    "id": "claim-forced-rotation-annoys",
+    "path": "claims/claim-forced-rotation-annoys.md",
+    "sha256": "53bbfca93741ea3c5f25c607aa214084268133358d4a0055f3bb867fe0111782",
+    "ontology_sha256": "5cccdae269ef47a37a84893ee149358ef415897fb1b218f9cc3c4fd733934b2f",
+    "object_type": "claim",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [
+      {
+        "link_type": "supported-by",
+        "target_id": "www-nngroup-com-articles-mobile-tables"
+      }
+    ],
+    "links_in": [
+      {
+        "link_type": "cites",
+        "source_id": "long-form-data-visual-essay-on-mobile"
+      },
+      {
+        "link_type": "cites",
+        "source_id": "ui-ux-defect-audit-checklist"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 2
+  },
+  {
+    "id": "claim-form-controls-need-labels",
+    "path": "claims/claim-form-controls-need-labels.md",
+    "sha256": "786ce65032e6534665a138452e29095b5b75b57a4b5379a5f2a519cb0fbfedd3",
+    "ontology_sha256": "5cccdae269ef47a37a84893ee149358ef415897fb1b218f9cc3c4fd733934b2f",
+    "object_type": "claim",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [
+      {
+        "link_type": "supported-by",
+        "target_id": "www-w3-org-wai-tutorials-forms-labels"
+      }
+    ],
+    "links_in": [
+      {
+        "link_type": "cites",
+        "source_id": "accessibility-wcag-22-essentials"
+      },
+      {
+        "link_type": "cites",
+        "source_id": "usability-heuristics-and-mobile-patterns"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 2
+  },
+  {
+    "id": "claim-form-single-column",
+    "path": "claims/claim-form-single-column.md",
+    "sha256": "9e82c25b2432adfbe84ce285f0c64a03d21804a5a29d0163d204ea2940e7992d",
+    "ontology_sha256": "5cccdae269ef47a37a84893ee149358ef415897fb1b218f9cc3c4fd733934b2f",
+    "object_type": "claim",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [
+      {
+        "link_type": "supported-by",
+        "target_id": "www-nngroup-com-articles-web-form-design"
+      }
+    ],
+    "links_in": [
+      {
+        "link_type": "cites",
+        "source_id": "usability-heuristics-and-mobile-patterns"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  },
+  {
+    "id": "claim-google-touch-target-48dp",
+    "path": "claims/claim-google-touch-target-48dp.md",
+    "sha256": "2f6a8c15c2b407112d808c88be76897305e09c7a982be80219b5113b35f6ce8f",
+    "ontology_sha256": "5cccdae269ef47a37a84893ee149358ef415897fb1b218f9cc3c4fd733934b2f",
+    "object_type": "claim",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [
+      {
+        "link_type": "supported-by",
+        "target_id": "support-google-com-accessibility-android-answer-7101858"
+      },
+      {
+        "link_type": "supported-by",
+        "target_id": "web-dev-articles-accessible-tap-targets"
+      }
+    ],
+    "links_in": [
+      {
+        "link_type": "cites",
+        "source_id": "touch-target-standards-comparison"
+      },
+      {
+        "link_type": "cites",
+        "source_id": "touch-typography-and-layout"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 2
+  },
+  {
+    "id": "claim-heuristic-consistency-standards",
+    "path": "claims/claim-heuristic-consistency-standards.md",
+    "sha256": "808b29006103070bd5d4b075e4b511465597985b0f2ecd644453d6bee6999e15",
+    "ontology_sha256": "5cccdae269ef47a37a84893ee149358ef415897fb1b218f9cc3c4fd733934b2f",
+    "object_type": "claim",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [
+      {
+        "link_type": "supported-by",
+        "target_id": "www-nngroup-com-articles-ten-usability-heuristics"
+      }
+    ],
+    "links_in": [
+      {
+        "link_type": "cites",
+        "source_id": "usability-heuristics-and-mobile-patterns"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  },
+  {
+    "id": "claim-heuristic-error-prevention",
+    "path": "claims/claim-heuristic-error-prevention.md",
+    "sha256": "50bc8d9399dac28afc694a02ebe6b216b00e305ad0fe7a348532fb869ee82ba2",
+    "ontology_sha256": "5cccdae269ef47a37a84893ee149358ef415897fb1b218f9cc3c4fd733934b2f",
+    "object_type": "claim",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [
+      {
+        "link_type": "supported-by",
+        "target_id": "www-nngroup-com-articles-ten-usability-heuristics"
+      }
+    ],
+    "links_in": [
+      {
+        "link_type": "cites",
+        "source_id": "usability-heuristics-and-mobile-patterns"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  },
+  {
+    "id": "claim-heuristic-minimalist-design",
+    "path": "claims/claim-heuristic-minimalist-design.md",
+    "sha256": "b9f7b6c28c8c6043dde6cd656d4d8d4c5ebb051893e33626d02cbce8da4d68f4",
+    "ontology_sha256": "5cccdae269ef47a37a84893ee149358ef415897fb1b218f9cc3c4fd733934b2f",
+    "object_type": "claim",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [
+      {
+        "link_type": "supported-by",
+        "target_id": "www-nngroup-com-articles-ten-usability-heuristics"
+      }
+    ],
+    "links_in": [
+      {
+        "link_type": "cites",
+        "source_id": "usability-heuristics-and-mobile-patterns"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  },
+  {
+    "id": "claim-heuristic-recognition-over-recall",
+    "path": "claims/claim-heuristic-recognition-over-recall.md",
+    "sha256": "cb16caa2786d3f2429747860fc55597cb16faab222e968b204bdabc98c7ccf96",
+    "ontology_sha256": "5cccdae269ef47a37a84893ee149358ef415897fb1b218f9cc3c4fd733934b2f",
+    "object_type": "claim",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [
+      {
+        "link_type": "supported-by",
+        "target_id": "www-nngroup-com-articles-ten-usability-heuristics"
+      }
+    ],
+    "links_in": [
+      {
+        "link_type": "cites",
+        "source_id": "usability-heuristics-and-mobile-patterns"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  },
+  {
+    "id": "claim-heuristic-visibility-of-status",
+    "path": "claims/claim-heuristic-visibility-of-status.md",
+    "sha256": "23b0c95bed0c15278363d00748738781896e85390da0bcfd7eb5bf42f1dbca30",
+    "ontology_sha256": "5cccdae269ef47a37a84893ee149358ef415897fb1b218f9cc3c4fd733934b2f",
+    "object_type": "claim",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [
+      {
+        "link_type": "supported-by",
+        "target_id": "www-nngroup-com-articles-ten-usability-heuristics"
+      }
+    ],
+    "links_in": [
+      {
+        "link_type": "cites",
+        "source_id": "usability-heuristics-and-mobile-patterns"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  },
+  {
+    "id": "claim-hidden-navigation-degrades",
+    "path": "claims/claim-hidden-navigation-degrades.md",
+    "sha256": "6be72cd7366873c0522f8a6a8f224c41bae890b731f86546e60ed588577bc30e",
+    "ontology_sha256": "5cccdae269ef47a37a84893ee149358ef415897fb1b218f9cc3c4fd733934b2f",
+    "object_type": "claim",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [
+      {
+        "link_type": "supported-by",
+        "target_id": "www-nngroup-com-articles-find-navigation-mobile-even"
+      }
+    ],
+    "links_in": [
+      {
+        "link_type": "cites",
+        "source_id": "ui-ux-defect-audit-checklist"
+      },
+      {
+        "link_type": "cites",
+        "source_id": "usability-heuristics-and-mobile-patterns"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 2
+  },
+  {
+    "id": "claim-horizontal-scroll-needs-signifier",
+    "path": "claims/claim-horizontal-scroll-needs-signifier.md",
+    "sha256": "2a0faa21d34788f5bd8b2802b2b75f09904aac2dc9c95899a4f1ca8e83f103ea",
+    "ontology_sha256": "5cccdae269ef47a37a84893ee149358ef415897fb1b218f9cc3c4fd733934b2f",
+    "object_type": "claim",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [
+      {
+        "link_type": "supported-by",
+        "target_id": "www-nngroup-com-articles-mobile-tables"
+      }
+    ],
+    "links_in": [
+      {
+        "link_type": "cites",
+        "source_id": "long-form-data-visual-essay-on-mobile"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  },
+  {
+    "id": "claim-hover-content-dismissible",
+    "path": "claims/claim-hover-content-dismissible.md",
+    "sha256": "a92a6c85466b050cfde721dfac0f61a9eb42c2e939ed192add9a7762576b7196",
+    "ontology_sha256": "5cccdae269ef47a37a84893ee149358ef415897fb1b218f9cc3c4fd733934b2f",
+    "object_type": "claim",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [
+      {
+        "link_type": "supported-by",
+        "target_id": "www-w3-org-wai-wcag22-understanding-content-on-hover-or"
+      }
+    ],
+    "links_in": [
+      {
+        "link_type": "cites",
+        "source_id": "accessibility-wcag-22-essentials"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  },
+  {
+    "id": "claim-hover-unreliable-on-touch",
+    "path": "claims/claim-hover-unreliable-on-touch.md",
+    "sha256": "462d362f1f66682b18d4e1cafbb3276a76087d9ad54af8c837f189478711968a",
+    "ontology_sha256": "5cccdae269ef47a37a84893ee149358ef415897fb1b218f9cc3c4fd733934b2f",
+    "object_type": "claim",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [
+      {
+        "link_type": "supported-by",
+        "target_id": "developer-mozilla-org-en-us-docs-web-css-reference-at-rules-2"
+      }
+    ],
+    "links_in": [
+      {
+        "link_type": "cites",
+        "source_id": "long-form-data-visual-essay-on-mobile"
+      },
+      {
+        "link_type": "cites",
+        "source_id": "touch-typography-and-layout"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 2
+  },
+  {
+    "id": "claim-icon-padding-expands-target",
+    "path": "claims/claim-icon-padding-expands-target.md",
+    "sha256": "2061fa39aed50fb5ad7d0d8028635a6401f0698e15115c8421ca065720b9fd37",
+    "ontology_sha256": "5cccdae269ef47a37a84893ee149358ef415897fb1b218f9cc3c4fd733934b2f",
+    "object_type": "claim",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [
+      {
+        "link_type": "supported-by",
+        "target_id": "web-dev-articles-accessible-tap-targets"
+      }
+    ],
+    "links_in": [
+      {
+        "link_type": "cites",
+        "source_id": "touch-target-standards-comparison"
+      },
+      {
+        "link_type": "cites",
+        "source_id": "touch-typography-and-layout"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 2
+  },
+  {
+    "id": "claim-img-width-height-prevent-cls",
+    "path": "claims/claim-img-width-height-prevent-cls.md",
+    "sha256": "c4854891e4471624940c328bb18bc553b3bcb103b07dcd5f4747012b4ae134e3",
+    "ontology_sha256": "5cccdae269ef47a37a84893ee149358ef415897fb1b218f9cc3c4fd733934b2f",
+    "object_type": "claim",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [
+      {
+        "link_type": "supported-by",
+        "target_id": "web-dev-articles-optimize-cls"
+      }
+    ],
+    "links_in": [
+      {
+        "link_type": "cites",
+        "source_id": "long-form-data-visual-essay-on-mobile"
+      },
+      {
+        "link_type": "cites",
+        "source_id": "performance-core-web-vitals"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 2
+  },
+  {
+    "id": "claim-ios-input-zoom-under-16px",
+    "path": "claims/claim-ios-input-zoom-under-16px.md",
+    "sha256": "88fea83912b8e61e2a79570bf6c36a00ccec040e0db5c41892fbde65604a10f6",
+    "ontology_sha256": "5cccdae269ef47a37a84893ee149358ef415897fb1b218f9cc3c4fd733934b2f",
+    "object_type": "claim",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [
+      {
+        "link_type": "supported-by",
+        "target_id": "css-tricks-com-16px-or-larger-text-prevents-ios-form-zoom"
+      }
+    ],
+    "links_in": [
+      {
+        "link_type": "cites",
+        "source_id": "touch-typography-and-layout"
+      },
+      {
+        "link_type": "cites",
+        "source_id": "ui-ux-defect-audit-checklist"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 2
+  },
+  {
+    "id": "claim-labels-above-fields-mobile",
+    "path": "claims/claim-labels-above-fields-mobile.md",
+    "sha256": "675fea869a077c3ab45dfe84ae56c90547126936f18106f73e1659106611370e",
+    "ontology_sha256": "5cccdae269ef47a37a84893ee149358ef415897fb1b218f9cc3c4fd733934b2f",
+    "object_type": "claim",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [
+      {
+        "link_type": "supported-by",
+        "target_id": "www-nngroup-com-articles-web-form-design"
+      }
+    ],
+    "links_in": [
+      {
+        "link_type": "cites",
+        "source_id": "usability-heuristics-and-mobile-patterns"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  },
+  {
+    "id": "claim-large-text-size-in-px",
+    "path": "claims/claim-large-text-size-in-px.md",
+    "sha256": "00449ed1a38666f12f44163b5040840721adac05f9f514d3ace8ed5d21f37701",
+    "ontology_sha256": "5cccdae269ef47a37a84893ee149358ef415897fb1b218f9cc3c4fd733934b2f",
+    "object_type": "claim",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [
+      {
+        "link_type": "supported-by",
+        "target_id": "webaim-org-articles-contrast"
+      }
+    ],
+    "links_in": [
+      {
+        "link_type": "cites",
+        "source_id": "accessibility-wcag-22-essentials"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  },
+  {
+    "id": "claim-layout-shift-harms",
+    "path": "claims/claim-layout-shift-harms.md",
+    "sha256": "9c2b5eee7c4ebe35190244ee1ed9d5d010ba0e035fdc5c270a09acfc9a1c3ef7",
+    "ontology_sha256": "5cccdae269ef47a37a84893ee149358ef415897fb1b218f9cc3c4fd733934b2f",
+    "object_type": "claim",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [
+      {
+        "link_type": "supported-by",
+        "target_id": "web-dev-articles-cls"
+      }
+    ],
+    "links_in": [
+      {
+        "link_type": "cites",
+        "source_id": "performance-core-web-vitals"
+      },
+      {
+        "link_type": "cites",
+        "source_id": "ui-ux-defect-audit-checklist"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 2
+  },
+  {
+    "id": "claim-legible-font-size-12px",
+    "path": "claims/claim-legible-font-size-12px.md",
+    "sha256": "7fba14959aaa665d6fecfe0c9ec61bbe03837199c2e05e710a09ab3c26c03fb8",
+    "ontology_sha256": "5cccdae269ef47a37a84893ee149358ef415897fb1b218f9cc3c4fd733934b2f",
+    "object_type": "claim",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [
+      {
+        "link_type": "supported-by",
+        "target_id": "developer-chrome-com-docs-lighthouse-seo-font-size"
+      }
+    ],
+    "links_in": [
+      {
+        "link_type": "cites",
+        "source_id": "touch-typography-and-layout"
+      },
+      {
+        "link_type": "cites",
+        "source_id": "ui-ux-defect-audit-checklist"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 2
+  },
+  {
+    "id": "claim-lighthouse-font-audit-removed",
+    "path": "claims/claim-lighthouse-font-audit-removed.md",
+    "sha256": "64733c650073ebb6a74ecfe1e7adad22aaff28b09761c65b45c8753a9e57ea00",
+    "ontology_sha256": "5cccdae269ef47a37a84893ee149358ef415897fb1b218f9cc3c4fd733934b2f",
+    "object_type": "claim",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [
+      {
+        "link_type": "supported-by",
+        "target_id": "developer-chrome-com-docs-lighthouse-seo-font-size"
+      }
+    ],
+    "links_in": [
+      {
+        "link_type": "cites",
+        "source_id": "touch-typography-and-layout"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  },
+  {
+    "id": "claim-line-length-50-75",
+    "path": "claims/claim-line-length-50-75.md",
+    "sha256": "c44b5f9914c5d4860d0d0605889b08e25d2dc2aafcacdc8c7a3c2b8b55c32cb6",
+    "ontology_sha256": "5cccdae269ef47a37a84893ee149358ef415897fb1b218f9cc3c4fd733934b2f",
+    "object_type": "claim",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [
+      {
+        "link_type": "supported-by",
+        "target_id": "baymard-com-blog-line-length-readability"
+      },
+      {
+        "link_type": "supported-by",
+        "target_id": "www-w3-org-tr-wcag22"
+      }
+    ],
+    "links_in": [
+      {
+        "link_type": "cites",
+        "source_id": "touch-typography-and-layout"
+      }
+    ],
+    "source_count": 2,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  },
+  {
+    "id": "claim-line-too-long-or-short",
+    "path": "claims/claim-line-too-long-or-short.md",
+    "sha256": "d2544bcc3d1618f2b235c999e265bc813fdf0260048a02f97014b387cf91fd69",
+    "ontology_sha256": "5cccdae269ef47a37a84893ee149358ef415897fb1b218f9cc3c4fd733934b2f",
+    "object_type": "claim",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [
+      {
+        "link_type": "supported-by",
+        "target_id": "baymard-com-blog-line-length-readability"
+      }
+    ],
+    "links_in": [
+      {
+        "link_type": "cites",
+        "source_id": "touch-typography-and-layout"
+      },
+      {
+        "link_type": "cites",
+        "source_id": "ui-ux-defect-audit-checklist"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 2
+  },
+  {
+    "id": "claim-mobile-first-single-column-then-enhance",
+    "path": "claims/claim-mobile-first-single-column-then-enhance.md",
+    "sha256": "e6af1e0b023183e52c29ed445312afeb04022f08e40fe2daf96e3662d041affa",
+    "ontology_sha256": "5cccdae269ef47a37a84893ee149358ef415897fb1b218f9cc3c4fd733934b2f",
+    "object_type": "claim",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [
+      {
+        "link_type": "supported-by",
+        "target_id": "developer-mozilla-org-en-us-docs-learn-web-development-core"
+      },
+      {
+        "link_type": "supported-by",
+        "target_id": "pudding-cool-process-responsive-scrollytelling"
+      }
+    ],
+    "links_in": [
+      {
+        "link_type": "cites",
+        "source_id": "long-form-data-visual-essay-on-mobile"
+      },
+      {
+        "link_type": "cites",
+        "source_id": "mobile-first-responsive-foundations"
+      }
+    ],
+    "source_count": 2,
+    "evidence_age_days": 0,
+    "links_in_count": 2
+  },
+  {
+    "id": "claim-mobile-table-two-columns",
+    "path": "claims/claim-mobile-table-two-columns.md",
+    "sha256": "e3170f7c4f609e6726da653feaa8503cad5dd822e63d1663e4b65411568e9647",
+    "ontology_sha256": "5cccdae269ef47a37a84893ee149358ef415897fb1b218f9cc3c4fd733934b2f",
+    "object_type": "claim",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [
+      {
+        "link_type": "supported-by",
+        "target_id": "www-nngroup-com-articles-mobile-tables"
+      }
+    ],
+    "links_in": [
+      {
+        "link_type": "cites",
+        "source_id": "long-form-data-visual-essay-on-mobile"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  },
+  {
+    "id": "claim-never-disable-zoom",
+    "path": "claims/claim-never-disable-zoom.md",
+    "sha256": "dedc631841270e5b9f818acf31f89d8d41dbebbfff221dcec859103a8b5409d8",
+    "ontology_sha256": "5cccdae269ef47a37a84893ee149358ef415897fb1b218f9cc3c4fd733934b2f",
+    "object_type": "claim",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [
+      {
+        "link_type": "supported-by",
+        "target_id": "developer-mozilla-org-en-us-docs-web-html-reference-elements"
+      },
+      {
+        "link_type": "supported-by",
+        "target_id": "css-tricks-com-16px-or-larger-text-prevents-ios-form-zoom"
+      }
+    ],
+    "links_in": [
+      {
+        "link_type": "cites",
+        "source_id": "mobile-first-responsive-foundations"
+      },
+      {
+        "link_type": "cites",
+        "source_id": "ui-ux-defect-audit-checklist"
+      }
+    ],
+    "source_count": 2,
+    "evidence_age_days": 0,
+    "links_in_count": 2
+  },
+  {
+    "id": "claim-nielsen-10-heuristics",
+    "path": "claims/claim-nielsen-10-heuristics.md",
+    "sha256": "16ab431dc1b2109bf0cfa25824ba499580d6a50f2d290458cfcf4c64d1f75c79",
+    "ontology_sha256": "5cccdae269ef47a37a84893ee149358ef415897fb1b218f9cc3c4fd733934b2f",
+    "object_type": "claim",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [
+      {
+        "link_type": "supported-by",
+        "target_id": "www-nngroup-com-articles-ten-usability-heuristics"
+      }
+    ],
+    "links_in": [
+      {
+        "link_type": "cites",
+        "source_id": "usability-heuristics-and-mobile-patterns"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  },
+  {
+    "id": "claim-nng-touch-target-1cm",
+    "path": "claims/claim-nng-touch-target-1cm.md",
+    "sha256": "6dcdd9cc65a540e2d1f7a3c19cb9048793c0ab7a066c9c796b1964862016b4b5",
+    "ontology_sha256": "5cccdae269ef47a37a84893ee149358ef415897fb1b218f9cc3c4fd733934b2f",
+    "object_type": "claim",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [
+      {
+        "link_type": "supported-by",
+        "target_id": "www-nngroup-com-articles-touch-target-size"
+      }
+    ],
+    "links_in": [
+      {
+        "link_type": "cites",
+        "source_id": "touch-target-standards-comparison"
+      },
+      {
+        "link_type": "cites",
+        "source_id": "touch-typography-and-layout"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 2
+  },
+  {
+    "id": "claim-no-horizontal-scroll",
+    "path": "claims/claim-no-horizontal-scroll.md",
+    "sha256": "d01d26466fb04b34821d96f59047316719a28634400b33f6f206f8c4752e6a94",
+    "ontology_sha256": "5cccdae269ef47a37a84893ee149358ef415897fb1b218f9cc3c4fd733934b2f",
+    "object_type": "claim",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [
+      {
+        "link_type": "supported-by",
+        "target_id": "web-dev-articles-responsive-web-design-basics"
+      }
+    ],
+    "links_in": [
+      {
+        "link_type": "cites",
+        "source_id": "mobile-first-responsive-foundations"
+      },
+      {
+        "link_type": "cites",
+        "source_id": "ui-ux-defect-audit-checklist"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 2
+  },
+  {
+    "id": "claim-no-lazy-load-lcp-image",
+    "path": "claims/claim-no-lazy-load-lcp-image.md",
+    "sha256": "55bef6ea942da71b1e2ea2e68653a0760f27e520fd6e5779e1344a9c4bf2f398",
+    "ontology_sha256": "5cccdae269ef47a37a84893ee149358ef415897fb1b218f9cc3c4fd733934b2f",
+    "object_type": "claim",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [
+      {
+        "link_type": "supported-by",
+        "target_id": "web-dev-articles-browser-level-image-lazy-loading"
+      },
+      {
+        "link_type": "supported-by",
+        "target_id": "www-debugbear-com-docs-metrics-largest-contentful-paint"
+      }
+    ],
+    "links_in": [
+      {
+        "link_type": "cites",
+        "source_id": "performance-core-web-vitals"
+      },
+      {
+        "link_type": "cites",
+        "source_id": "ui-ux-defect-audit-checklist"
+      }
+    ],
+    "source_count": 2,
+    "evidence_age_days": 0,
+    "links_in_count": 2
+  },
+  {
+    "id": "claim-one-handed-use-49",
+    "path": "claims/claim-one-handed-use-49.md",
+    "sha256": "24ee39d562c4e2e698ef590e73a90170db84725dbaa4d1bcfb8138ce20739394",
+    "ontology_sha256": "5cccdae269ef47a37a84893ee149358ef415897fb1b218f9cc3c4fd733934b2f",
+    "object_type": "claim",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [
+      {
+        "link_type": "supported-by",
+        "target_id": "www-uxmatters-com-mt-archives-2013-02-how-do-users-really"
+      },
+      {
+        "link_type": "supported-by",
+        "target_id": "www-smashingmagazine-com-2016-09-the-thumb-zone-designing"
+      }
+    ],
+    "links_in": [
+      {
+        "link_type": "cites",
+        "source_id": "touch-typography-and-layout"
+      }
+    ],
+    "source_count": 2,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  },
+  {
+    "id": "claim-placeholder-not-label",
+    "path": "claims/claim-placeholder-not-label.md",
+    "sha256": "0b104f8ca34ef0a39428c963300867975bc4818d566aa2826a1da9ea6e2c854c",
+    "ontology_sha256": "5cccdae269ef47a37a84893ee149358ef415897fb1b218f9cc3c4fd733934b2f",
+    "object_type": "claim",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [
+      {
+        "link_type": "supported-by",
+        "target_id": "www-nngroup-com-articles-form-design-placeholders"
+      }
+    ],
+    "links_in": [
+      {
+        "link_type": "cites",
+        "source_id": "ui-ux-defect-audit-checklist"
+      },
+      {
+        "link_type": "cites",
+        "source_id": "usability-heuristics-and-mobile-patterns"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 2
+  },
+  {
+    "id": "claim-prefers-reduced-motion",
+    "path": "claims/claim-prefers-reduced-motion.md",
+    "sha256": "231a11b914796a1950f142c2164aa72ea56dc28c2d2569482ad72715649d0fb1",
+    "ontology_sha256": "5cccdae269ef47a37a84893ee149358ef415897fb1b218f9cc3c4fd733934b2f",
+    "object_type": "claim",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [
+      {
+        "link_type": "supported-by",
+        "target_id": "developer-mozilla-org-en-us-docs-web-css-reference-at-rules"
+      },
+      {
+        "link_type": "supported-by",
+        "target_id": "developer-apple-com-tutorials-data-design-human-interface"
+      }
+    ],
+    "links_in": [
+      {
+        "link_type": "cites",
+        "source_id": "accessibility-wcag-22-essentials"
+      },
+      {
+        "link_type": "cites",
+        "source_id": "long-form-data-visual-essay-on-mobile"
+      }
+    ],
+    "source_count": 2,
+    "evidence_age_days": 0,
+    "links_in_count": 2
+  },
+  {
+    "id": "claim-progressive-enhancement",
+    "path": "claims/claim-progressive-enhancement.md",
+    "sha256": "094bc11d3218b6e20f762d104c00e6bfc9d1abff2d73ae48237cfb25b64760cb",
+    "ontology_sha256": "5cccdae269ef47a37a84893ee149358ef415897fb1b218f9cc3c4fd733934b2f",
+    "object_type": "claim",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [
+      {
+        "link_type": "supported-by",
+        "target_id": "www-gov-uk-service-manual-technology-designing-for-different"
+      }
+    ],
+    "links_in": [
+      {
+        "link_type": "cites",
+        "source_id": "mobile-first-responsive-foundations"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  },
+  {
+    "id": "claim-reflow-two-dimensional-exceptions",
+    "path": "claims/claim-reflow-two-dimensional-exceptions.md",
+    "sha256": "030c69d94840fe3e58b1ed80467d2594ec59a3fa72ea26acee5b031fcd927dbd",
+    "ontology_sha256": "5cccdae269ef47a37a84893ee149358ef415897fb1b218f9cc3c4fd733934b2f",
+    "object_type": "claim",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [
+      {
+        "link_type": "supported-by",
+        "target_id": "www-w3-org-wai-wcag22-understanding-reflow-html"
+      },
+      {
+        "link_type": "supported-by",
+        "target_id": "www-nngroup-com-articles-mobile-tables"
+      }
+    ],
+    "links_in": [
+      {
+        "link_type": "cites",
+        "source_id": "accessibility-wcag-22-essentials"
+      },
+      {
+        "link_type": "cites",
+        "source_id": "long-form-data-visual-essay-on-mobile"
+      }
+    ],
+    "source_count": 2,
+    "evidence_age_days": 0,
+    "links_in_count": 2
+  },
+  {
+    "id": "claim-responsive-images-save-bandwidth",
+    "path": "claims/claim-responsive-images-save-bandwidth.md",
+    "sha256": "c6d15492f48e650415f7160ae5e6367b0036da20059865d4fdd1474ba9a65463",
+    "ontology_sha256": "5cccdae269ef47a37a84893ee149358ef415897fb1b218f9cc3c4fd733934b2f",
+    "object_type": "claim",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [
+      {
+        "link_type": "supported-by",
+        "target_id": "developer-mozilla-org-en-us-docs-web-html-guides-responsive"
+      }
+    ],
+    "links_in": [
+      {
+        "link_type": "cites",
+        "source_id": "mobile-first-responsive-foundations"
+      },
+      {
+        "link_type": "cites",
+        "source_id": "performance-core-web-vitals"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 2
+  },
+  {
+    "id": "claim-rwd-elements-reshuffle",
+    "path": "claims/claim-rwd-elements-reshuffle.md",
+    "sha256": "ea993a632bfdcc72583d1dbaeb8660da6e1c56fff08391266247e520b7194e9f",
+    "ontology_sha256": "5cccdae269ef47a37a84893ee149358ef415897fb1b218f9cc3c4fd733934b2f",
+    "object_type": "claim",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [
+      {
+        "link_type": "supported-by",
+        "target_id": "www-nngroup-com-articles-responsive-web-design-definition"
+      }
+    ],
+    "links_in": [
+      {
+        "link_type": "cites",
+        "source_id": "mobile-first-responsive-foundations"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  },
+  {
+    "id": "claim-rwd-not-cure-all",
+    "path": "claims/claim-rwd-not-cure-all.md",
+    "sha256": "23cbee655209d6074534ff612eaefc438be1312e5c2a622ce37ea971e7350b3e",
+    "ontology_sha256": "5cccdae269ef47a37a84893ee149358ef415897fb1b218f9cc3c4fd733934b2f",
+    "object_type": "claim",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [
+      {
+        "link_type": "supported-by",
+        "target_id": "www-nngroup-com-articles-responsive-web-design-definition"
+      }
+    ],
+    "links_in": [
+      {
+        "link_type": "cites",
+        "source_id": "mobile-first-responsive-foundations"
+      },
+      {
+        "link_type": "cites",
+        "source_id": "ui-ux-defect-audit-checklist"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 2
+  },
+  {
+    "id": "claim-rwd-ships-same-code",
+    "path": "claims/claim-rwd-ships-same-code.md",
+    "sha256": "4f3387dee29fd92a53b95af47ce63f9fd0eb795c53384e72714c71bb9346a056",
+    "ontology_sha256": "5cccdae269ef47a37a84893ee149358ef415897fb1b218f9cc3c4fd733934b2f",
+    "object_type": "claim",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [
+      {
+        "link_type": "supported-by",
+        "target_id": "www-nngroup-com-articles-responsive-web-design-definition"
+      }
+    ],
+    "links_in": [
+      {
+        "link_type": "cites",
+        "source_id": "performance-core-web-vitals"
+      },
+      {
+        "link_type": "cites",
+        "source_id": "ui-ux-defect-audit-checklist"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 2
+  },
+  {
+    "id": "claim-scroll-hijack-swipe",
+    "path": "claims/claim-scroll-hijack-swipe.md",
+    "sha256": "52595420464f90bde16a35d5d09334ef2c71f89742d81bfdfdde01ca66ec3175",
+    "ontology_sha256": "5cccdae269ef47a37a84893ee149358ef415897fb1b218f9cc3c4fd733934b2f",
+    "object_type": "claim",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [
+      {
+        "link_type": "supported-by",
+        "target_id": "pudding-cool-process-responsive-scrollytelling"
+      },
+      {
+        "link_type": "supported-by",
+        "target_id": "www-nngroup-com-articles-scrolljacking-101"
+      }
+    ],
+    "links_in": [
+      {
+        "link_type": "cites",
+        "source_id": "long-form-data-visual-essay-on-mobile"
+      },
+      {
+        "link_type": "cites",
+        "source_id": "ui-ux-defect-audit-checklist"
+      },
+      {
+        "link_type": "cites",
+        "source_id": "usability-heuristics-and-mobile-patterns"
+      }
+    ],
+    "source_count": 2,
+    "evidence_age_days": 0,
+    "links_in_count": 3
+  },
+  {
+    "id": "claim-scrolly-keep-for-meaningful-transitions",
+    "path": "claims/claim-scrolly-keep-for-meaningful-transitions.md",
+    "sha256": "53eb7a86ba249a1050f36669af74dc4b263f7476a90343b7d23c14a593d8d8c9",
+    "ontology_sha256": "5cccdae269ef47a37a84893ee149358ef415897fb1b218f9cc3c4fd733934b2f",
+    "object_type": "claim",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [
+      {
+        "link_type": "supported-by",
+        "target_id": "pudding-cool-process-responsive-scrollytelling"
+      }
+    ],
+    "links_in": [
+      {
+        "link_type": "cites",
+        "source_id": "long-form-data-visual-essay-on-mobile"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  },
+  {
+    "id": "claim-scrolly-scroll-or-stack",
+    "path": "claims/claim-scrolly-scroll-or-stack.md",
+    "sha256": "50bd365d1035dc034e5185bcf38333bbc25834a5f8499ed24679e21873ef1604",
+    "ontology_sha256": "5cccdae269ef47a37a84893ee149358ef415897fb1b218f9cc3c4fd733934b2f",
+    "object_type": "claim",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [
+      {
+        "link_type": "supported-by",
+        "target_id": "pudding-cool-process-responsive-scrollytelling"
+      }
+    ],
+    "links_in": [
+      {
+        "link_type": "cites",
+        "source_id": "long-form-data-visual-essay-on-mobile"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  },
+  {
+    "id": "claim-small-large-dynamic-viewport-units",
+    "path": "claims/claim-small-large-dynamic-viewport-units.md",
+    "sha256": "45fdbdff07101d48b9367fe2586776d9ff64d80f538c68cfd02d072e86e8b77a",
+    "ontology_sha256": "5cccdae269ef47a37a84893ee149358ef415897fb1b218f9cc3c4fd733934b2f",
+    "object_type": "claim",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [
+      {
+        "link_type": "supported-by",
+        "target_id": "web-dev-blog-viewport-units"
+      }
+    ],
+    "links_in": [
+      {
+        "link_type": "cites",
+        "source_id": "long-form-data-visual-essay-on-mobile"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  },
+  {
+    "id": "claim-srcset-sizes",
+    "path": "claims/claim-srcset-sizes.md",
+    "sha256": "4af590dc8d7e0615620b848c6c34b6114d025fa14a505000a130bee74a527074",
+    "ontology_sha256": "5cccdae269ef47a37a84893ee149358ef415897fb1b218f9cc3c4fd733934b2f",
+    "object_type": "claim",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [
+      {
+        "link_type": "supported-by",
+        "target_id": "developer-mozilla-org-en-us-docs-web-html-guides-responsive"
+      }
+    ],
+    "links_in": [
+      {
+        "link_type": "cites",
+        "source_id": "mobile-first-responsive-foundations"
+      },
+      {
+        "link_type": "cites",
+        "source_id": "performance-core-web-vitals"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 2
+  },
+  {
+    "id": "claim-sticky-layers-obscure-focus",
+    "path": "claims/claim-sticky-layers-obscure-focus.md",
+    "sha256": "c0bdbab8e54f75288e1984f10dc50fd78b53a33963356ec1c87a7d6e2001a860",
+    "ontology_sha256": "5cccdae269ef47a37a84893ee149358ef415897fb1b218f9cc3c4fd733934b2f",
+    "object_type": "claim",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [
+      {
+        "link_type": "supported-by",
+        "target_id": "www-w3-org-wai-wcag22-understanding-focus-not-obscured"
+      }
+    ],
+    "links_in": [
+      {
+        "link_type": "cites",
+        "source_id": "accessibility-wcag-22-essentials"
+      },
+      {
+        "link_type": "cites",
+        "source_id": "ui-ux-defect-audit-checklist"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 2
+  },
+  {
+    "id": "claim-sticky-table-headers",
+    "path": "claims/claim-sticky-table-headers.md",
+    "sha256": "d589649e93949cdd8a3f7378c88e7db413be60f43e53bd0e0c4b71e5681893b2",
+    "ontology_sha256": "5cccdae269ef47a37a84893ee149358ef415897fb1b218f9cc3c4fd733934b2f",
+    "object_type": "claim",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [
+      {
+        "link_type": "supported-by",
+        "target_id": "www-nngroup-com-articles-mobile-tables"
+      }
+    ],
+    "links_in": [
+      {
+        "link_type": "cites",
+        "source_id": "long-form-data-visual-essay-on-mobile"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  },
+  {
+    "id": "claim-targets-big-then-spaced",
+    "path": "claims/claim-targets-big-then-spaced.md",
+    "sha256": "cdf5aa9ca052d4a38f91473fa06b076ac67e5ed467be4a981315a42635a34366",
+    "ontology_sha256": "5cccdae269ef47a37a84893ee149358ef415897fb1b218f9cc3c4fd733934b2f",
+    "object_type": "claim",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [
+      {
+        "link_type": "supported-by",
+        "target_id": "www-nngroup-com-articles-touch-target-size"
+      }
+    ],
+    "links_in": [
+      {
+        "link_type": "cites",
+        "source_id": "touch-target-standards-comparison"
+      },
+      {
+        "link_type": "cites",
+        "source_id": "touch-typography-and-layout"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 2
+  },
+  {
+    "id": "claim-test-real-devices-networks",
+    "path": "claims/claim-test-real-devices-networks.md",
+    "sha256": "1e997d9f4c3ae6f0b34649463f7ea236afe79329de57d4c43bb8436b6392b8ed",
+    "ontology_sha256": "5cccdae269ef47a37a84893ee149358ef415897fb1b218f9cc3c4fd733934b2f",
+    "object_type": "claim",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [
+      {
+        "link_type": "supported-by",
+        "target_id": "www-nngroup-com-articles-responsive-web-design-definition"
+      }
+    ],
+    "links_in": [
+      {
+        "link_type": "cites",
+        "source_id": "mobile-first-responsive-foundations"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  },
+  {
+    "id": "claim-thumb-driven-75",
+    "path": "claims/claim-thumb-driven-75.md",
+    "sha256": "8a8e7302b41a0a9a753013d5f583624ba8c9e919159b9f001dcbd80fbec9ee04",
+    "ontology_sha256": "5cccdae269ef47a37a84893ee149358ef415897fb1b218f9cc3c4fd733934b2f",
+    "object_type": "claim",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [
+      {
+        "link_type": "supported-by",
+        "target_id": "www-smashingmagazine-com-2016-09-the-thumb-zone-designing"
+      }
+    ],
+    "links_in": [
+      {
+        "link_type": "cites",
+        "source_id": "touch-typography-and-layout"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  },
+  {
+    "id": "claim-touch-target-minimum-disagreement",
+    "path": "claims/claim-touch-target-minimum-disagreement.md",
+    "sha256": "152d7468144972b22f454cc64168ba678a37738eb2825b089880278e35c5bd4c",
+    "ontology_sha256": "5cccdae269ef47a37a84893ee149358ef415897fb1b218f9cc3c4fd733934b2f",
+    "object_type": "claim",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [
+      {
+        "link_type": "supported-by",
+        "target_id": "support-google-com-accessibility-android-answer-7101858"
+      },
+      {
+        "link_type": "contradicts",
+        "target_id": "claim-wcag-target-size-minimum-24"
+      }
+    ],
+    "links_in": [
+      {
+        "link_type": "cites",
+        "source_id": "touch-target-standards-comparison"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  },
+  {
+    "id": "claim-touch-targets-large-enough",
+    "path": "claims/claim-touch-targets-large-enough.md",
+    "sha256": "0c718794032dc4dbc62935fd39bb0ed05515a2b5a6a3e41f08e63106db0b2d88",
+    "ontology_sha256": "5cccdae269ef47a37a84893ee149358ef415897fb1b218f9cc3c4fd733934b2f",
+    "object_type": "claim",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [
+      {
+        "link_type": "supported-by",
+        "target_id": "developer-mozilla-org-en-us-docs-web-accessibility-guides"
+      }
+    ],
+    "links_in": [
+      {
+        "link_type": "cites",
+        "source_id": "touch-target-standards-comparison"
+      },
+      {
+        "link_type": "cites",
+        "source_id": "touch-typography-and-layout"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 2
+  },
+  {
+    "id": "claim-touch-targets-spaced-8px",
+    "path": "claims/claim-touch-targets-spaced-8px.md",
+    "sha256": "971cfd4cfff4eb8c70487cafd3868c6ddfec77f1652b073354f7605db8a577a7",
+    "ontology_sha256": "5cccdae269ef47a37a84893ee149358ef415897fb1b218f9cc3c4fd733934b2f",
+    "object_type": "claim",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [
+      {
+        "link_type": "supported-by",
+        "target_id": "web-dev-articles-accessible-tap-targets"
+      }
+    ],
+    "links_in": [
+      {
+        "link_type": "cites",
+        "source_id": "touch-target-standards-comparison"
+      },
+      {
+        "link_type": "cites",
+        "source_id": "touch-typography-and-layout"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 2
+  },
+  {
+    "id": "claim-vestibular-motion-triggers",
+    "path": "claims/claim-vestibular-motion-triggers.md",
+    "sha256": "ecbaf97fa8f4bd85298e76790964ed9736609cb6846267d6c71aa56e16805bc4",
+    "ontology_sha256": "5cccdae269ef47a37a84893ee149358ef415897fb1b218f9cc3c4fd733934b2f",
+    "object_type": "claim",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [
+      {
+        "link_type": "supported-by",
+        "target_id": "developer-mozilla-org-en-us-docs-web-css-reference-at-rules"
+      }
+    ],
+    "links_in": [
+      {
+        "link_type": "cites",
+        "source_id": "accessibility-wcag-22-essentials"
+      },
+      {
+        "link_type": "cites",
+        "source_id": "ui-ux-defect-audit-checklist"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 2
+  },
+  {
+    "id": "claim-viewport-meta-width-device-width",
+    "path": "claims/claim-viewport-meta-width-device-width.md",
+    "sha256": "2d531d162a82ada3b6ee1583160cdafed391d9faae9d8d826e6d52d382843c2a",
+    "ontology_sha256": "5cccdae269ef47a37a84893ee149358ef415897fb1b218f9cc3c4fd733934b2f",
+    "object_type": "claim",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [
+      {
+        "link_type": "supported-by",
+        "target_id": "web-dev-articles-responsive-web-design-basics"
+      },
+      {
+        "link_type": "supported-by",
+        "target_id": "developer-mozilla-org-en-us-docs-web-html-reference-elements"
+      }
+    ],
+    "links_in": [
+      {
+        "link_type": "cites",
+        "source_id": "mobile-first-responsive-foundations"
+      }
+    ],
+    "source_count": 2,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  },
+  {
+    "id": "claim-wcag-animation-from-interactions",
+    "path": "claims/claim-wcag-animation-from-interactions.md",
+    "sha256": "94eda5efc02b190f5b7eff74dfc678448a53e1b9c7036045096927209c26131a",
+    "ontology_sha256": "5cccdae269ef47a37a84893ee149358ef415897fb1b218f9cc3c4fd733934b2f",
+    "object_type": "claim",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [
+      {
+        "link_type": "supported-by",
+        "target_id": "www-w3-org-tr-wcag22"
+      }
+    ],
+    "links_in": [
+      {
+        "link_type": "cites",
+        "source_id": "accessibility-wcag-22-essentials"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  },
+  {
+    "id": "claim-wcag-contrast-large-text-3-1",
+    "path": "claims/claim-wcag-contrast-large-text-3-1.md",
+    "sha256": "01925410a7f9964928b3c8839c15f821867af74c5f74860590dc14d2b6e2c908",
+    "ontology_sha256": "5cccdae269ef47a37a84893ee149358ef415897fb1b218f9cc3c4fd733934b2f",
+    "object_type": "claim",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [
+      {
+        "link_type": "supported-by",
+        "target_id": "www-w3-org-tr-wcag22"
+      }
+    ],
+    "links_in": [
+      {
+        "link_type": "cites",
+        "source_id": "accessibility-wcag-22-essentials"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  },
+  {
+    "id": "claim-wcag-contrast-minimum-4-5",
+    "path": "claims/claim-wcag-contrast-minimum-4-5.md",
+    "sha256": "32a1d2eeb2bf29bfa0af8bc8c86efddc7e75ff680623a79cb2bf33a2dbc1804f",
+    "ontology_sha256": "5cccdae269ef47a37a84893ee149358ef415897fb1b218f9cc3c4fd733934b2f",
+    "object_type": "claim",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [
+      {
+        "link_type": "supported-by",
+        "target_id": "www-w3-org-tr-wcag22"
+      },
+      {
+        "link_type": "supported-by",
+        "target_id": "www-w3-org-wai-wcag22-understanding-contrast-minimum-html"
+      },
+      {
+        "link_type": "supported-by",
+        "target_id": "webaim-org-articles-contrast"
+      }
+    ],
+    "links_in": [
+      {
+        "link_type": "cites",
+        "source_id": "accessibility-wcag-22-essentials"
+      }
+    ],
+    "source_count": 2,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  },
+  {
+    "id": "claim-wcag-focus-not-obscured",
+    "path": "claims/claim-wcag-focus-not-obscured.md",
+    "sha256": "676f6c67fdf75b23a2ba7ce8d32a89844ca373829391d8d070f4b5dca426fced",
+    "ontology_sha256": "5cccdae269ef47a37a84893ee149358ef415897fb1b218f9cc3c4fd733934b2f",
+    "object_type": "claim",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [
+      {
+        "link_type": "supported-by",
+        "target_id": "www-w3-org-tr-wcag22"
+      }
+    ],
+    "links_in": [
+      {
+        "link_type": "cites",
+        "source_id": "accessibility-wcag-22-essentials"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  },
+  {
+    "id": "claim-wcag-focus-visible",
+    "path": "claims/claim-wcag-focus-visible.md",
+    "sha256": "086e686c27813c50c97d406b97d4c7ca096ec4c82fe423ebeaae8e9367dcd1dc",
+    "ontology_sha256": "5cccdae269ef47a37a84893ee149358ef415897fb1b218f9cc3c4fd733934b2f",
+    "object_type": "claim",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [
+      {
+        "link_type": "supported-by",
+        "target_id": "www-w3-org-tr-wcag22"
+      }
+    ],
+    "links_in": [
+      {
+        "link_type": "cites",
+        "source_id": "accessibility-wcag-22-essentials"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  },
+  {
+    "id": "claim-wcag-link-purpose",
+    "path": "claims/claim-wcag-link-purpose.md",
+    "sha256": "fa7eb404bb835604bdbad9dc3780bc7b828d03d1408f65b2cd2543ee9ac1364d",
+    "ontology_sha256": "5cccdae269ef47a37a84893ee149358ef415897fb1b218f9cc3c4fd733934b2f",
+    "object_type": "claim",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [
+      {
+        "link_type": "supported-by",
+        "target_id": "www-w3-org-tr-wcag22"
+      }
+    ],
+    "links_in": [
+      {
+        "link_type": "cites",
+        "source_id": "accessibility-wcag-22-essentials"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  },
+  {
+    "id": "claim-wcag-non-text-contrast-3-1",
+    "path": "claims/claim-wcag-non-text-contrast-3-1.md",
+    "sha256": "b14bdfdbba683ea02823c7eea85b7828e863b8e50552f978e0b9bcc62c639e0c",
+    "ontology_sha256": "5cccdae269ef47a37a84893ee149358ef415897fb1b218f9cc3c4fd733934b2f",
+    "object_type": "claim",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [
+      {
+        "link_type": "supported-by",
+        "target_id": "www-w3-org-tr-wcag22"
+      }
+    ],
+    "links_in": [
+      {
+        "link_type": "cites",
+        "source_id": "accessibility-wcag-22-essentials"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  },
+  {
+    "id": "claim-wcag-orientation-not-locked",
+    "path": "claims/claim-wcag-orientation-not-locked.md",
+    "sha256": "6369bba7d6a8ecc91663f2a1fc51eeb55db08f53e7f95baf41496c2796ba525e",
+    "ontology_sha256": "5cccdae269ef47a37a84893ee149358ef415897fb1b218f9cc3c4fd733934b2f",
+    "object_type": "claim",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [
+      {
+        "link_type": "supported-by",
+        "target_id": "www-w3-org-tr-wcag22"
+      }
+    ],
+    "links_in": [
+      {
+        "link_type": "cites",
+        "source_id": "accessibility-wcag-22-essentials"
+      },
+      {
+        "link_type": "cites",
+        "source_id": "mobile-first-responsive-foundations"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 2
+  },
+  {
+    "id": "claim-wcag-reflow-320",
+    "path": "claims/claim-wcag-reflow-320.md",
+    "sha256": "23348133e62af112d81636a73cd7927c440610c7aa493453f887766f7b5ad623",
+    "ontology_sha256": "5cccdae269ef47a37a84893ee149358ef415897fb1b218f9cc3c4fd733934b2f",
+    "object_type": "claim",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [
+      {
+        "link_type": "supported-by",
+        "target_id": "www-w3-org-tr-wcag22"
+      },
+      {
+        "link_type": "supported-by",
+        "target_id": "www-w3-org-wai-wcag22-understanding-reflow-html"
+      }
+    ],
+    "links_in": [
+      {
+        "link_type": "cites",
+        "source_id": "accessibility-wcag-22-essentials"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  },
+  {
+    "id": "claim-wcag-resize-text-200",
+    "path": "claims/claim-wcag-resize-text-200.md",
+    "sha256": "7694931f9355bda2a8478df68a418912588166d631053b7deef0ba26dacc3230",
+    "ontology_sha256": "5cccdae269ef47a37a84893ee149358ef415897fb1b218f9cc3c4fd733934b2f",
+    "object_type": "claim",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [
+      {
+        "link_type": "supported-by",
+        "target_id": "www-w3-org-tr-wcag22"
+      },
+      {
+        "link_type": "supported-by",
+        "target_id": "developer-apple-com-tutorials-data-design-human-interface"
+      }
+    ],
+    "links_in": [
+      {
+        "link_type": "cites",
+        "source_id": "accessibility-wcag-22-essentials"
+      },
+      {
+        "link_type": "cites",
+        "source_id": "touch-typography-and-layout"
+      }
+    ],
+    "source_count": 2,
+    "evidence_age_days": 0,
+    "links_in_count": 2
+  },
+  {
+    "id": "claim-wcag-target-size-enhanced-44",
+    "path": "claims/claim-wcag-target-size-enhanced-44.md",
+    "sha256": "326d73536c7fbdb87c47a1036683f534ad904c5bc4278495e0dab1742be25d7d",
+    "ontology_sha256": "5cccdae269ef47a37a84893ee149358ef415897fb1b218f9cc3c4fd733934b2f",
+    "object_type": "claim",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [
+      {
+        "link_type": "supported-by",
+        "target_id": "www-w3-org-tr-wcag22"
+      }
+    ],
+    "links_in": [
+      {
+        "link_type": "cites",
+        "source_id": "touch-target-standards-comparison"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  },
+  {
+    "id": "claim-wcag-target-size-minimum-24",
+    "path": "claims/claim-wcag-target-size-minimum-24.md",
+    "sha256": "738170141dca64cd4ec96c10323a5bb4fbfba114419c07fbc2cbebf5c06bfaf7",
+    "ontology_sha256": "5cccdae269ef47a37a84893ee149358ef415897fb1b218f9cc3c4fd733934b2f",
+    "object_type": "claim",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [
+      {
+        "link_type": "supported-by",
+        "target_id": "www-w3-org-tr-wcag22"
+      },
+      {
+        "link_type": "supported-by",
+        "target_id": "www-w3-org-wai-wcag22-understanding-target-size-minimum-html"
+      }
+    ],
+    "links_in": [
+      {
+        "link_type": "cites",
+        "source_id": "accessibility-wcag-22-essentials"
+      },
+      {
+        "link_type": "cites",
+        "source_id": "touch-target-standards-comparison"
+      },
+      {
+        "link_type": "contradicts",
+        "source_id": "claim-touch-target-minimum-disagreement"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 3
+  },
+  {
+    "id": "claim-wcag-text-alternatives",
+    "path": "claims/claim-wcag-text-alternatives.md",
+    "sha256": "34e7c5abcfecea34c45ad1fd612ee422bd778f57467e84a9a5f18f31e82f9461",
+    "ontology_sha256": "5cccdae269ef47a37a84893ee149358ef415897fb1b218f9cc3c4fd733934b2f",
+    "object_type": "claim",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [
+      {
+        "link_type": "supported-by",
+        "target_id": "www-w3-org-tr-wcag22"
+      },
+      {
+        "link_type": "supported-by",
+        "target_id": "webaim-org-techniques-alttext"
+      }
+    ],
+    "links_in": [
+      {
+        "link_type": "cites",
+        "source_id": "accessibility-wcag-22-essentials"
+      }
+    ],
+    "source_count": 2,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  },
+  {
+    "id": "claim-wcag-text-spacing",
+    "path": "claims/claim-wcag-text-spacing.md",
+    "sha256": "d25be0eb91a71e2257f4568a71718ccf81b3fe1beb134718beb69e53c718b32f",
+    "ontology_sha256": "5cccdae269ef47a37a84893ee149358ef415897fb1b218f9cc3c4fd733934b2f",
+    "object_type": "claim",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [
+      {
+        "link_type": "supported-by",
+        "target_id": "www-w3-org-tr-wcag22"
+      }
+    ],
+    "links_in": [
+      {
+        "link_type": "cites",
+        "source_id": "accessibility-wcag-22-essentials"
+      },
+      {
+        "link_type": "cites",
+        "source_id": "touch-typography-and-layout"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 2
+  },
+  {
+    "id": "claim-wcag22-nine-new-criteria",
+    "path": "claims/claim-wcag22-nine-new-criteria.md",
+    "sha256": "de2d209b8bed1ba49984b735593bb0bdb7112471a5818903697bbddb9c235565",
+    "ontology_sha256": "5cccdae269ef47a37a84893ee149358ef415897fb1b218f9cc3c4fd733934b2f",
+    "object_type": "claim",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [
+      {
+        "link_type": "supported-by",
+        "target_id": "www-w3-org-wai-standards-guidelines-wcag-new-in-22"
+      }
+    ],
+    "links_in": [
+      {
+        "link_type": "cites",
+        "source_id": "accessibility-wcag-22-essentials"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  },
+  {
+    "id": "claim-wcag22-parsing-removed",
+    "path": "claims/claim-wcag22-parsing-removed.md",
+    "sha256": "b3f9ea9983aafdb9e6e0be033e1a2578173f6c769ee98caf3ba3909bc2a7910f",
+    "ontology_sha256": "5cccdae269ef47a37a84893ee149358ef415897fb1b218f9cc3c4fd733934b2f",
+    "object_type": "claim",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [
+      {
+        "link_type": "supported-by",
+        "target_id": "www-w3-org-wai-standards-guidelines-wcag-new-in-22"
+      }
+    ],
+    "links_in": [
+      {
+        "link_type": "cites",
+        "source_id": "accessibility-wcag-22-essentials"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  },
+  {
+    "id": "claim-webaim-95-9-fail",
+    "path": "claims/claim-webaim-95-9-fail.md",
+    "sha256": "9aebd2cfed04b23ff3fc63c99eb000ea9d8e377ca691c307d3d3488ca99d568b",
+    "ontology_sha256": "5cccdae269ef47a37a84893ee149358ef415897fb1b218f9cc3c4fd733934b2f",
+    "object_type": "claim",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [
+      {
+        "link_type": "supported-by",
+        "target_id": "webaim-org-projects-million"
+      }
+    ],
+    "links_in": [
+      {
+        "link_type": "cites",
+        "source_id": "ui-ux-defect-audit-checklist"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  },
+  {
+    "id": "claim-webaim-form-labels-33",
+    "path": "claims/claim-webaim-form-labels-33.md",
+    "sha256": "7165cab502018eb71a6568e7075a780aca40acd4c99ece7de422ba965c8074ca",
+    "ontology_sha256": "5cccdae269ef47a37a84893ee149358ef415897fb1b218f9cc3c4fd733934b2f",
+    "object_type": "claim",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [
+      {
+        "link_type": "supported-by",
+        "target_id": "webaim-org-projects-million"
+      }
+    ],
+    "links_in": [
+      {
+        "link_type": "cites",
+        "source_id": "ui-ux-defect-audit-checklist"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  },
+  {
+    "id": "claim-webaim-low-contrast-83-9",
+    "path": "claims/claim-webaim-low-contrast-83-9.md",
+    "sha256": "49d0cec3373dd85ba80ad231e7b1f6f83291e1cc17c831ad33d60b90a2f5d533",
+    "ontology_sha256": "5cccdae269ef47a37a84893ee149358ef415897fb1b218f9cc3c4fd733934b2f",
+    "object_type": "claim",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [
+      {
+        "link_type": "supported-by",
+        "target_id": "webaim-org-projects-million"
+      }
+    ],
+    "links_in": [
+      {
+        "link_type": "cites",
+        "source_id": "ui-ux-defect-audit-checklist"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  },
+  {
+    "id": "claim-webaim-six-categories-96",
+    "path": "claims/claim-webaim-six-categories-96.md",
+    "sha256": "8464187471cd9d939c619a57899b46d7c440e3da535cc370993d5a7ae67f3571",
+    "ontology_sha256": "5cccdae269ef47a37a84893ee149358ef415897fb1b218f9cc3c4fd733934b2f",
+    "object_type": "claim",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [
+      {
+        "link_type": "supported-by",
+        "target_id": "webaim-org-projects-million"
+      }
+    ],
+    "links_in": [
+      {
+        "link_type": "cites",
+        "source_id": "ui-ux-defect-audit-checklist"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  },
+  {
+    "id": "std-apple-hig",
+    "path": "entities/std-apple-hig.md",
+    "sha256": "16ddcb1cd0d1567db235d9650ecc3504088eca872d807899ba41b493289cec57",
+    "ontology_sha256": "5cccdae269ef47a37a84893ee149358ef415897fb1b218f9cc3c4fd733934b2f",
+    "object_type": "standard",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [],
+    "links_in": [
+      {
+        "link_type": "about",
+        "source_id": "accessibility-wcag-22-essentials"
+      },
+      {
+        "link_type": "about",
+        "source_id": "touch-target-standards-comparison"
+      },
+      {
+        "link_type": "about",
+        "source_id": "touch-typography-and-layout"
+      }
+    ],
+    "source_count": 0,
+    "evidence_age_days": null,
+    "links_in_count": 3
+  },
+  {
+    "id": "std-core-web-vitals",
+    "path": "entities/std-core-web-vitals.md",
+    "sha256": "48209e09bb9612f04b292331489115ccdcd2cdb73c53eb15b7d9286bf16b3e08",
+    "ontology_sha256": "5cccdae269ef47a37a84893ee149358ef415897fb1b218f9cc3c4fd733934b2f",
+    "object_type": "standard",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [],
+    "links_in": [
+      {
+        "link_type": "about",
+        "source_id": "performance-core-web-vitals"
+      },
+      {
+        "link_type": "about",
+        "source_id": "ui-ux-defect-audit-checklist"
+      }
+    ],
+    "source_count": 0,
+    "evidence_age_days": null,
+    "links_in_count": 2
+  },
+  {
+    "id": "std-css-viewport-units",
+    "path": "entities/std-css-viewport-units.md",
+    "sha256": "a2755059620bc7aa8f4b896cf058e200dc6102fdb2756bf80caaac8e4a50a4f5",
+    "ontology_sha256": "5cccdae269ef47a37a84893ee149358ef415897fb1b218f9cc3c4fd733934b2f",
+    "object_type": "standard",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [],
+    "links_in": [
+      {
+        "link_type": "about",
+        "source_id": "long-form-data-visual-essay-on-mobile"
+      },
+      {
+        "link_type": "about",
+        "source_id": "ui-ux-defect-audit-checklist"
+      }
+    ],
+    "source_count": 0,
+    "evidence_age_days": null,
+    "links_in_count": 2
+  },
+  {
+    "id": "std-material-design",
+    "path": "entities/std-material-design.md",
+    "sha256": "71ce883325c1e640ee86b125bfc41a9482e4be251ad4a310c1946c80f245e78b",
+    "ontology_sha256": "5cccdae269ef47a37a84893ee149358ef415897fb1b218f9cc3c4fd733934b2f",
+    "object_type": "standard",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [],
+    "links_in": [
+      {
+        "link_type": "about",
+        "source_id": "touch-target-standards-comparison"
+      },
+      {
+        "link_type": "about",
+        "source_id": "touch-typography-and-layout"
+      }
+    ],
+    "source_count": 0,
+    "evidence_age_days": null,
+    "links_in_count": 2
+  },
+  {
+    "id": "std-nielsen-heuristics",
+    "path": "entities/std-nielsen-heuristics.md",
+    "sha256": "a763598eae97e0e52a59105783bc7875a9961d3f52511d1bc5c4bfe7a9bc3ee1",
+    "ontology_sha256": "5cccdae269ef47a37a84893ee149358ef415897fb1b218f9cc3c4fd733934b2f",
+    "object_type": "standard",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [],
+    "links_in": [
+      {
+        "link_type": "about",
+        "source_id": "ui-ux-defect-audit-checklist"
+      },
+      {
+        "link_type": "about",
+        "source_id": "usability-heuristics-and-mobile-patterns"
+      }
+    ],
+    "source_count": 0,
+    "evidence_age_days": null,
+    "links_in_count": 2
+  },
+  {
+    "id": "std-viewport-meta-media-queries",
+    "path": "entities/std-viewport-meta-media-queries.md",
+    "sha256": "87d5dad380ad391b18b645e35a4e27a55638637beb2d3922246b04a097a394f7",
+    "ontology_sha256": "5cccdae269ef47a37a84893ee149358ef415897fb1b218f9cc3c4fd733934b2f",
+    "object_type": "standard",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [],
+    "links_in": [
+      {
+        "link_type": "about",
+        "source_id": "mobile-first-responsive-foundations"
+      },
+      {
+        "link_type": "about",
+        "source_id": "ui-ux-defect-audit-checklist"
+      }
+    ],
+    "source_count": 0,
+    "evidence_age_days": null,
+    "links_in_count": 2
+  },
+  {
+    "id": "std-wcag-22",
+    "path": "entities/std-wcag-22.md",
+    "sha256": "6bd4d28b808ed429fdb755ebfd0ea76931ea8f5254ec48643588cf5b58417925",
+    "ontology_sha256": "5cccdae269ef47a37a84893ee149358ef415897fb1b218f9cc3c4fd733934b2f",
+    "object_type": "standard",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [],
+    "links_in": [
+      {
+        "link_type": "about",
+        "source_id": "accessibility-wcag-22-essentials"
+      },
+      {
+        "link_type": "about",
+        "source_id": "long-form-data-visual-essay-on-mobile"
+      },
+      {
+        "link_type": "about",
+        "source_id": "mobile-first-responsive-foundations"
+      },
+      {
+        "link_type": "about",
+        "source_id": "touch-target-standards-comparison"
+      },
+      {
+        "link_type": "about",
+        "source_id": "touch-typography-and-layout"
+      },
+      {
+        "link_type": "about",
+        "source_id": "ui-ux-defect-audit-checklist"
+      }
+    ],
+    "source_count": 0,
+    "evidence_age_days": null,
+    "links_in_count": 6
+  },
+  {
+    "id": "long-form-data-visual-essay-on-mobile",
+    "path": "long-form-data-visual-essay-on-mobile.md",
+    "sha256": "028dbab5f486b45c3562abfdccc67be36c791077f3c2509544064a78259fd6bd",
+    "ontology_sha256": "5cccdae269ef47a37a84893ee149358ef415897fb1b218f9cc3c4fd733934b2f",
+    "object_type": "guide",
+    "superseded_by": null,
+    "domain": "web-ui-ux",
+    "trust_tier": "draft",
+    "when": [
+      "Khi d\u1ef1ng ph\u1ea7n scrollytelling, bi\u1ec3u \u0111\u1ed3 v\u00e0 b\u1ea3ng BCTC c\u1ee7a case study tr\u00ean mobile.",
+      "Khi bi\u1ec3u \u0111\u1ed3/b\u1ea3ng b\u1ecb tr\u00e0n, gi\u1eadt ho\u1eb7c kh\u00f3 \u0111\u1ecdc tr\u00ean \u0111i\u1ec7n tho\u1ea1i."
+    ],
+    "description": "C\u00e1ch \u0111\u01b0a visual essay ki\u1ec3u The Pudding (scrollytelling, bi\u1ec3u \u0111\u1ed3, b\u1ea3ng s\u1ed1 li\u1ec7u t\u00e0i ch\u00ednh) l\u00ean mobile m\u00e0 kh\u00f4ng v\u1ee1: scroll hay stack, tr\u00e1nh stepper/scroll-hijack, kh\u00f4ng d\u00f9ng vh, b\u1ea3ng 2 c\u1ed9t + sticky header.",
+    "status": "experimental",
+    "links_out": [
+      {
+        "link_type": "cites",
+        "target_id": "claim-mobile-first-single-column-then-enhance"
+      },
+      {
+        "link_type": "cites",
+        "target_id": "claim-scrolly-scroll-or-stack"
+      },
+      {
+        "link_type": "cites",
+        "target_id": "claim-scrolly-keep-for-meaningful-transitions"
+      },
+      {
+        "link_type": "cites",
+        "target_id": "claim-small-large-dynamic-viewport-units"
+      },
+      {
+        "link_type": "cites",
+        "target_id": "claim-mobile-table-two-columns"
+      },
+      {
+        "link_type": "cites",
+        "target_id": "claim-sticky-table-headers"
+      },
+      {
+        "link_type": "cites",
+        "target_id": "claim-reflow-two-dimensional-exceptions"
+      },
+      {
+        "link_type": "cites",
+        "target_id": "claim-horizontal-scroll-needs-signifier"
+      },
+      {
+        "link_type": "cites",
+        "target_id": "claim-hover-unreliable-on-touch"
+      },
+      {
+        "link_type": "cites",
+        "target_id": "claim-prefers-reduced-motion"
+      },
+      {
+        "link_type": "cites",
+        "target_id": "claim-img-width-height-prevent-cls"
+      },
+      {
+        "link_type": "cites",
+        "target_id": "claim-avoid-vh-in-scrollytelling"
+      },
+      {
+        "link_type": "cites",
+        "target_id": "claim-avoid-steppers"
+      },
+      {
+        "link_type": "cites",
+        "target_id": "claim-scroll-hijack-swipe"
+      },
+      {
+        "link_type": "cites",
+        "target_id": "claim-forced-rotation-annoys"
+      },
+      {
+        "link_type": "about",
+        "target_id": "std-css-viewport-units"
+      },
+      {
+        "link_type": "about",
+        "target_id": "std-wcag-22"
+      },
+      {
+        "link_type": "depends-on",
+        "target_id": "mobile-first-responsive-foundations"
+      }
+    ],
+    "links_in": [
+      {
+        "link_type": "depends-on",
+        "source_id": "ui-ux-defect-audit-checklist"
+      }
+    ],
+    "source_count": 6,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  },
+  {
+    "id": "mobile-first-responsive-foundations",
+    "path": "mobile-first-responsive-foundations.md",
+    "sha256": "8a50ffee7a0c04f6ed065e238351267091d3bb9510220519acc79d30b204517a",
+    "ontology_sha256": "5cccdae269ef47a37a84893ee149358ef415897fb1b218f9cc3c4fd733934b2f",
+    "object_type": "concept",
+    "superseded_by": null,
+    "domain": "web-ui-ux",
+    "trust_tier": "draft",
+    "when": [
+      "Khi b\u1eaft \u0111\u1ea7u d\u1ef1ng khung HTML/CSS cho website case study v\u00e0 c\u1ea7n ch\u1ecdn c\u00e1ch ti\u1ebfp c\u1eadn layout mobile-first.",
+      "Khi review m\u1ed9t trang b\u1ecb cu\u1ed9n ngang, ch\u1eef b\u00e9 ho\u1eb7c b\u1ecb thu nh\u1ecf tr\u00ean \u0111i\u1ec7n tho\u1ea1i."
+    ],
+    "description": "\u0110\u1ecbnh ngh\u0129a mobile-first v\u00e0 responsive web design theo chu\u1ea9n ng\u00e0nh: th\u1ebb meta viewport, c\u1ea5m kh\u00f3a zoom, breakpoint theo n\u1ed9i dung b\u1eb1ng \u0111\u01a1n v\u1ecb t\u01b0\u01a1ng \u0111\u1ed1i, \u1ea3nh fluid v\u00e0 responsive images, \u01b0u ti\u00ean n\u1ed9i dung, progressive enhancement, test thi\u1ebft b\u1ecb th\u1eadt.",
+    "status": "experimental",
+    "links_out": [
+      {
+        "link_type": "cites",
+        "target_id": "claim-viewport-meta-width-device-width"
+      },
+      {
+        "link_type": "cites",
+        "target_id": "claim-never-disable-zoom"
+      },
+      {
+        "link_type": "cites",
+        "target_id": "claim-mobile-first-single-column-then-enhance"
+      },
+      {
+        "link_type": "cites",
+        "target_id": "claim-rwd-elements-reshuffle"
+      },
+      {
+        "link_type": "cites",
+        "target_id": "claim-content-prioritization"
+      },
+      {
+        "link_type": "cites",
+        "target_id": "claim-breakpoints-relative-units"
+      },
+      {
+        "link_type": "cites",
+        "target_id": "claim-breakpoint-where-content-breaks"
+      },
+      {
+        "link_type": "cites",
+        "target_id": "claim-no-horizontal-scroll"
+      },
+      {
+        "link_type": "cites",
+        "target_id": "claim-fluid-images-max-width-100"
+      },
+      {
+        "link_type": "cites",
+        "target_id": "claim-wcag-orientation-not-locked"
+      },
+      {
+        "link_type": "cites",
+        "target_id": "claim-responsive-images-save-bandwidth"
+      },
+      {
+        "link_type": "cites",
+        "target_id": "claim-srcset-sizes"
+      },
+      {
+        "link_type": "cites",
+        "target_id": "claim-progressive-enhancement"
+      },
+      {
+        "link_type": "cites",
+        "target_id": "claim-test-real-devices-networks"
+      },
+      {
+        "link_type": "cites",
+        "target_id": "claim-rwd-not-cure-all"
+      },
+      {
+        "link_type": "about",
+        "target_id": "std-viewport-meta-media-queries"
+      },
+      {
+        "link_type": "about",
+        "target_id": "std-wcag-22"
+      }
+    ],
+    "links_in": [
+      {
+        "link_type": "depends-on",
+        "source_id": "accessibility-wcag-22-essentials"
+      },
+      {
+        "link_type": "depends-on",
+        "source_id": "long-form-data-visual-essay-on-mobile"
+      },
+      {
+        "link_type": "depends-on",
+        "source_id": "performance-core-web-vitals"
+      },
+      {
+        "link_type": "depends-on",
+        "source_id": "touch-typography-and-layout"
+      },
+      {
+        "link_type": "depends-on",
+        "source_id": "ui-ux-defect-audit-checklist"
+      }
+    ],
+    "source_count": 7,
+    "evidence_age_days": 0,
+    "links_in_count": 5
+  },
+  {
+    "id": "performance-core-web-vitals",
+    "path": "performance-core-web-vitals.md",
+    "sha256": "aee63a7f4256b0f39be67f46720000dc21ef31462dd99948d40ff48fe17e60a3",
+    "ontology_sha256": "5cccdae269ef47a37a84893ee149358ef415897fb1b218f9cc3c4fd733934b2f",
+    "object_type": "guide",
+    "superseded_by": null,
+    "domain": "web-ui-ux",
+    "trust_tier": "draft",
+    "when": [
+      "Khi \u0111\u1eb7t performance budget cho website case study c\u00f3 nhi\u1ec1u \u1ea3nh minh h\u1ecda v\u00e0 bi\u1ec3u \u0111\u1ed3.",
+      "Khi Lighthouse/PageSpeed b\u00e1o LCP, INP ho\u1eb7c CLS k\u00e9m."
+    ],
+    "description": "Ng\u01b0\u1ee1ng Core Web Vitals \u0111o \u1edf p75 t\u00e1ch mobile/desktop, v\u00e0 c\u00e1c th\u1ef1c h\u00e0nh ch\u1ed1ng layout shift, lazy-load \u0111\u00fang, font-display, responsive images \u0111\u1ec3 gi\u1eef hi\u1ec7u n\u0103ng mobile.",
+    "status": "experimental",
+    "links_out": [
+      {
+        "link_type": "cites",
+        "target_id": "claim-cwv-lcp-2-5s"
+      },
+      {
+        "link_type": "cites",
+        "target_id": "claim-cwv-inp-200ms"
+      },
+      {
+        "link_type": "cites",
+        "target_id": "claim-cwv-cls-0-1"
+      },
+      {
+        "link_type": "cites",
+        "target_id": "claim-cwv-75th-percentile"
+      },
+      {
+        "link_type": "cites",
+        "target_id": "claim-img-width-height-prevent-cls"
+      },
+      {
+        "link_type": "cites",
+        "target_id": "claim-font-display-affects-cwv"
+      },
+      {
+        "link_type": "cites",
+        "target_id": "claim-responsive-images-save-bandwidth"
+      },
+      {
+        "link_type": "cites",
+        "target_id": "claim-srcset-sizes"
+      },
+      {
+        "link_type": "cites",
+        "target_id": "claim-no-lazy-load-lcp-image"
+      },
+      {
+        "link_type": "cites",
+        "target_id": "claim-layout-shift-harms"
+      },
+      {
+        "link_type": "cites",
+        "target_id": "claim-rwd-ships-same-code"
+      },
+      {
+        "link_type": "about",
+        "target_id": "std-core-web-vitals"
+      },
+      {
+        "link_type": "depends-on",
+        "target_id": "mobile-first-responsive-foundations"
+      }
+    ],
+    "links_in": [
+      {
+        "link_type": "depends-on",
+        "source_id": "ui-ux-defect-audit-checklist"
+      }
+    ],
+    "source_count": 4,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  },
+  {
+    "id": "baymard-com-blog-line-length-readability",
+    "path": "sources/baymard-com-blog-line-length-readability.md",
+    "sha256": "2f2bc91b82b58c161fbce31b3052eb0da133849128bfb46b58a6b4e128208692",
+    "ontology_sha256": "5cccdae269ef47a37a84893ee149358ef415897fb1b218f9cc3c4fd733934b2f",
+    "object_type": "source",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "experimental",
+    "links_out": [],
+    "links_in": [
+      {
+        "link_type": "supported-by",
+        "source_id": "claim-line-length-50-75"
+      },
+      {
+        "link_type": "supported-by",
+        "source_id": "claim-line-too-long-or-short"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 2
+  },
+  {
+    "id": "css-tricks-com-16px-or-larger-text-prevents-ios-form-zoom",
+    "path": "sources/css-tricks-com-16px-or-larger-text-prevents-ios-form-zoom.md",
+    "sha256": "5aa3e20c3a9f1069d46d0e60ebc43639399ac3e76ff1d9d3112e737347f40a7b",
+    "ontology_sha256": "5cccdae269ef47a37a84893ee149358ef415897fb1b218f9cc3c4fd733934b2f",
+    "object_type": "source",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "experimental",
+    "links_out": [],
+    "links_in": [
+      {
+        "link_type": "supported-by",
+        "source_id": "claim-ios-input-zoom-under-16px"
+      },
+      {
+        "link_type": "supported-by",
+        "source_id": "claim-never-disable-zoom"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 2
+  },
+  {
+    "id": "developer-apple-com-tutorials-data-design-human-interface",
+    "path": "sources/developer-apple-com-tutorials-data-design-human-interface.md",
+    "sha256": "c77d7f5f99f7ac85c0abfdc3a341fc23cb6e9efed5f70479b8b36a20384ec1ed",
+    "ontology_sha256": "5cccdae269ef47a37a84893ee149358ef415897fb1b218f9cc3c4fd733934b2f",
+    "object_type": "source",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "experimental",
+    "links_out": [],
+    "links_in": [
+      {
+        "link_type": "supported-by",
+        "source_id": "claim-apple-contrast-wcag-aa"
+      },
+      {
+        "link_type": "supported-by",
+        "source_id": "claim-apple-control-size-44-28"
+      },
+      {
+        "link_type": "supported-by",
+        "source_id": "claim-apple-padding-12-24pt"
+      },
+      {
+        "link_type": "supported-by",
+        "source_id": "claim-color-not-only-means"
+      },
+      {
+        "link_type": "supported-by",
+        "source_id": "claim-prefers-reduced-motion"
+      },
+      {
+        "link_type": "supported-by",
+        "source_id": "claim-wcag-resize-text-200"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 6
+  },
+  {
+    "id": "developer-chrome-com-docs-lighthouse-seo-font-size",
+    "path": "sources/developer-chrome-com-docs-lighthouse-seo-font-size.md",
+    "sha256": "0d29368281d1503e2a6725798ef9d9c90a98ae68b669f1a0e9d51a92a9b9be9c",
+    "ontology_sha256": "5cccdae269ef47a37a84893ee149358ef415897fb1b218f9cc3c4fd733934b2f",
+    "object_type": "source",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "experimental",
+    "links_out": [],
+    "links_in": [
+      {
+        "link_type": "supported-by",
+        "source_id": "claim-legible-font-size-12px"
+      },
+      {
+        "link_type": "supported-by",
+        "source_id": "claim-lighthouse-font-audit-removed"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 2
+  },
+  {
+    "id": "developer-mozilla-org-en-us-docs-learn-web-development-core",
+    "path": "sources/developer-mozilla-org-en-us-docs-learn-web-development-core.md",
+    "sha256": "6001ff84250ca68672e098df07c7bb042ff89f3622c3810d95f7aa972300b53d",
+    "ontology_sha256": "5cccdae269ef47a37a84893ee149358ef415897fb1b218f9cc3c4fd733934b2f",
+    "object_type": "source",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "experimental",
+    "links_out": [],
+    "links_in": [
+      {
+        "link_type": "supported-by",
+        "source_id": "claim-breakpoint-where-content-breaks"
+      },
+      {
+        "link_type": "supported-by",
+        "source_id": "claim-breakpoints-relative-units"
+      },
+      {
+        "link_type": "supported-by",
+        "source_id": "claim-fluid-images-max-width-100"
+      },
+      {
+        "link_type": "supported-by",
+        "source_id": "claim-mobile-first-single-column-then-enhance"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 4
+  },
+  {
+    "id": "developer-mozilla-org-en-us-docs-web-accessibility-guides",
+    "path": "sources/developer-mozilla-org-en-us-docs-web-accessibility-guides.md",
+    "sha256": "354a4a44f001bee7c967d5d2ab4fce5b1452c296a8d84479d714461cec8da5c1",
+    "ontology_sha256": "5cccdae269ef47a37a84893ee149358ef415897fb1b218f9cc3c4fd733934b2f",
+    "object_type": "source",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "experimental",
+    "links_out": [],
+    "links_in": [
+      {
+        "link_type": "supported-by",
+        "source_id": "claim-touch-targets-large-enough"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  },
+  {
+    "id": "developer-mozilla-org-en-us-docs-web-css-reference-at-rules-2",
+    "path": "sources/developer-mozilla-org-en-us-docs-web-css-reference-at-rules-2.md",
+    "sha256": "5e11db15e0f46f21c5ece2ced4c50570678d273d9b6811e9897df0a176155145",
+    "ontology_sha256": "5cccdae269ef47a37a84893ee149358ef415897fb1b218f9cc3c4fd733934b2f",
+    "object_type": "source",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "experimental",
+    "links_out": [],
+    "links_in": [
+      {
+        "link_type": "supported-by",
+        "source_id": "claim-hover-unreliable-on-touch"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  },
+  {
+    "id": "developer-mozilla-org-en-us-docs-web-css-reference-at-rules",
+    "path": "sources/developer-mozilla-org-en-us-docs-web-css-reference-at-rules.md",
+    "sha256": "c8bbb23e3f68260855f1d0ba649ed67cce55fb13cb7f4d378db26da97a7a7b2c",
+    "ontology_sha256": "5cccdae269ef47a37a84893ee149358ef415897fb1b218f9cc3c4fd733934b2f",
+    "object_type": "source",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "experimental",
+    "links_out": [],
+    "links_in": [
+      {
+        "link_type": "supported-by",
+        "source_id": "claim-prefers-reduced-motion"
+      },
+      {
+        "link_type": "supported-by",
+        "source_id": "claim-vestibular-motion-triggers"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 2
+  },
+  {
+    "id": "developer-mozilla-org-en-us-docs-web-html-guides-responsive",
+    "path": "sources/developer-mozilla-org-en-us-docs-web-html-guides-responsive.md",
+    "sha256": "32f756dbaa46688be74c2b653a26778a777ad82f2cd892f0adf2c8667f99f1ae",
+    "ontology_sha256": "5cccdae269ef47a37a84893ee149358ef415897fb1b218f9cc3c4fd733934b2f",
+    "object_type": "source",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "experimental",
+    "links_out": [],
+    "links_in": [
+      {
+        "link_type": "supported-by",
+        "source_id": "claim-responsive-images-save-bandwidth"
+      },
+      {
+        "link_type": "supported-by",
+        "source_id": "claim-srcset-sizes"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 2
+  },
+  {
+    "id": "developer-mozilla-org-en-us-docs-web-html-reference-elements",
+    "path": "sources/developer-mozilla-org-en-us-docs-web-html-reference-elements.md",
+    "sha256": "66724c8572d085c844de4c11a00c24ec1dd1045d0d993a2d7672f906e03834f3",
+    "ontology_sha256": "5cccdae269ef47a37a84893ee149358ef415897fb1b218f9cc3c4fd733934b2f",
+    "object_type": "source",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "experimental",
+    "links_out": [],
+    "links_in": [
+      {
+        "link_type": "supported-by",
+        "source_id": "claim-never-disable-zoom"
+      },
+      {
+        "link_type": "supported-by",
+        "source_id": "claim-viewport-meta-width-device-width"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 2
+  },
+  {
+    "id": "pudding-cool-process-responsive-scrollytelling",
+    "path": "sources/pudding-cool-process-responsive-scrollytelling.md",
+    "sha256": "e34813bcbb39a1356982f7abb622309e6296ae7ac6157b51164b07e9892b217d",
+    "ontology_sha256": "5cccdae269ef47a37a84893ee149358ef415897fb1b218f9cc3c4fd733934b2f",
+    "object_type": "source",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "experimental",
+    "links_out": [],
+    "links_in": [
+      {
+        "link_type": "supported-by",
+        "source_id": "claim-avoid-steppers"
+      },
+      {
+        "link_type": "supported-by",
+        "source_id": "claim-avoid-vh-in-scrollytelling"
+      },
+      {
+        "link_type": "supported-by",
+        "source_id": "claim-mobile-first-single-column-then-enhance"
+      },
+      {
+        "link_type": "supported-by",
+        "source_id": "claim-scroll-hijack-swipe"
+      },
+      {
+        "link_type": "supported-by",
+        "source_id": "claim-scrolly-keep-for-meaningful-transitions"
+      },
+      {
+        "link_type": "supported-by",
+        "source_id": "claim-scrolly-scroll-or-stack"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 6
+  },
+  {
+    "id": "support-google-com-accessibility-android-answer-7101858",
+    "path": "sources/support-google-com-accessibility-android-answer-7101858.md",
+    "sha256": "9457f6aeb404a06c60dd09ac513b1027ecd69e0e2578ded3eb4bbb4f0fcb64bf",
+    "ontology_sha256": "5cccdae269ef47a37a84893ee149358ef415897fb1b218f9cc3c4fd733934b2f",
+    "object_type": "source",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "experimental",
+    "links_out": [],
+    "links_in": [
+      {
+        "link_type": "supported-by",
+        "source_id": "claim-google-touch-target-48dp"
+      },
+      {
+        "link_type": "supported-by",
+        "source_id": "claim-touch-target-minimum-disagreement"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 2
+  },
+  {
+    "id": "web-dev-articles-accessible-tap-targets",
+    "path": "sources/web-dev-articles-accessible-tap-targets.md",
+    "sha256": "b9922115a0a6bddb9ba18699aca5f573785d18d7006ac49a0aa3cb9a8070d3b9",
+    "ontology_sha256": "5cccdae269ef47a37a84893ee149358ef415897fb1b218f9cc3c4fd733934b2f",
+    "object_type": "source",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "experimental",
+    "links_out": [],
+    "links_in": [
+      {
+        "link_type": "supported-by",
+        "source_id": "claim-coarse-pointer-query"
+      },
+      {
+        "link_type": "supported-by",
+        "source_id": "claim-google-touch-target-48dp"
+      },
+      {
+        "link_type": "supported-by",
+        "source_id": "claim-icon-padding-expands-target"
+      },
+      {
+        "link_type": "supported-by",
+        "source_id": "claim-touch-targets-spaced-8px"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 4
+  },
+  {
+    "id": "web-dev-articles-browser-level-image-lazy-loading",
+    "path": "sources/web-dev-articles-browser-level-image-lazy-loading.md",
+    "sha256": "d53d7051cf5af42a9c85a4e02510ad097164161dfe900b0c8f866e9e6071155e",
+    "ontology_sha256": "5cccdae269ef47a37a84893ee149358ef415897fb1b218f9cc3c4fd733934b2f",
+    "object_type": "source",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "experimental",
+    "links_out": [],
+    "links_in": [
+      {
+        "link_type": "supported-by",
+        "source_id": "claim-no-lazy-load-lcp-image"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  },
+  {
+    "id": "web-dev-articles-cls",
+    "path": "sources/web-dev-articles-cls.md",
+    "sha256": "d36d31834f027cb238c9e131a5fa144146c27f176f3a6b0de6ee87ea664a1286",
+    "ontology_sha256": "5cccdae269ef47a37a84893ee149358ef415897fb1b218f9cc3c4fd733934b2f",
+    "object_type": "source",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "experimental",
+    "links_out": [],
+    "links_in": [
+      {
+        "link_type": "supported-by",
+        "source_id": "claim-cwv-cls-0-1"
+      },
+      {
+        "link_type": "supported-by",
+        "source_id": "claim-layout-shift-harms"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 2
+  },
+  {
+    "id": "web-dev-articles-font-best-practices",
+    "path": "sources/web-dev-articles-font-best-practices.md",
+    "sha256": "f8cc45d5d0973fea1c3b0aad6374d67b7fd27cae3a4141972423b93b52a9c2c7",
+    "ontology_sha256": "5cccdae269ef47a37a84893ee149358ef415897fb1b218f9cc3c4fd733934b2f",
+    "object_type": "source",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "experimental",
+    "links_out": [],
+    "links_in": [
+      {
+        "link_type": "supported-by",
+        "source_id": "claim-font-display-affects-cwv"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  },
+  {
+    "id": "web-dev-articles-inp",
+    "path": "sources/web-dev-articles-inp.md",
+    "sha256": "0d43480347c7b6d495fdfa3857755abbf4c214d44f08021ea044b5d17fab4f6d",
+    "ontology_sha256": "5cccdae269ef47a37a84893ee149358ef415897fb1b218f9cc3c4fd733934b2f",
+    "object_type": "source",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "experimental",
+    "links_out": [],
+    "links_in": [
+      {
+        "link_type": "supported-by",
+        "source_id": "claim-cwv-inp-200ms"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  },
+  {
+    "id": "web-dev-articles-lcp",
+    "path": "sources/web-dev-articles-lcp.md",
+    "sha256": "6a44c392a5bbd88313e5eec4cab942aaf9f4df92d989bf5aeb559e3d182b21f4",
+    "ontology_sha256": "5cccdae269ef47a37a84893ee149358ef415897fb1b218f9cc3c4fd733934b2f",
+    "object_type": "source",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "experimental",
+    "links_out": [],
+    "links_in": [
+      {
+        "link_type": "supported-by",
+        "source_id": "claim-cwv-lcp-2-5s"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  },
+  {
+    "id": "web-dev-articles-optimize-cls",
+    "path": "sources/web-dev-articles-optimize-cls.md",
+    "sha256": "c51ef9af011429978449b8239352aa82240aec4bdfef4770d95bbb9b94aa9a04",
+    "ontology_sha256": "5cccdae269ef47a37a84893ee149358ef415897fb1b218f9cc3c4fd733934b2f",
+    "object_type": "source",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "experimental",
+    "links_out": [],
+    "links_in": [
+      {
+        "link_type": "supported-by",
+        "source_id": "claim-img-width-height-prevent-cls"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  },
+  {
+    "id": "web-dev-articles-responsive-web-design-basics",
+    "path": "sources/web-dev-articles-responsive-web-design-basics.md",
+    "sha256": "7c8193a346aab3ac8e1f424ef181d64907b4cb009fc92f4f866dd1778511e44d",
+    "ontology_sha256": "5cccdae269ef47a37a84893ee149358ef415897fb1b218f9cc3c4fd733934b2f",
+    "object_type": "source",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "experimental",
+    "links_out": [],
+    "links_in": [
+      {
+        "link_type": "supported-by",
+        "source_id": "claim-breakpoints-relative-units"
+      },
+      {
+        "link_type": "supported-by",
+        "source_id": "claim-fluid-images-max-width-100"
+      },
+      {
+        "link_type": "supported-by",
+        "source_id": "claim-no-horizontal-scroll"
+      },
+      {
+        "link_type": "supported-by",
+        "source_id": "claim-viewport-meta-width-device-width"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 4
+  },
+  {
+    "id": "web-dev-articles-vitals",
+    "path": "sources/web-dev-articles-vitals.md",
+    "sha256": "e8f3fd4f1cbbaba7e258a6ae6d6ae97184ba91758ea6d66d8b9cfc5f6aa71bcf",
+    "ontology_sha256": "5cccdae269ef47a37a84893ee149358ef415897fb1b218f9cc3c4fd733934b2f",
+    "object_type": "source",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "experimental",
+    "links_out": [],
+    "links_in": [
+      {
+        "link_type": "supported-by",
+        "source_id": "claim-cwv-75th-percentile"
+      },
+      {
+        "link_type": "supported-by",
+        "source_id": "claim-cwv-cls-0-1"
+      },
+      {
+        "link_type": "supported-by",
+        "source_id": "claim-cwv-inp-200ms"
+      },
+      {
+        "link_type": "supported-by",
+        "source_id": "claim-cwv-lcp-2-5s"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 4
+  },
+  {
+    "id": "web-dev-blog-viewport-units",
+    "path": "sources/web-dev-blog-viewport-units.md",
+    "sha256": "d22bdd70dfdbe06f689c096ed59551b72759c7f319785e85b8ad8c24b3e70995",
+    "ontology_sha256": "5cccdae269ef47a37a84893ee149358ef415897fb1b218f9cc3c4fd733934b2f",
+    "object_type": "source",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "experimental",
+    "links_out": [],
+    "links_in": [
+      {
+        "link_type": "supported-by",
+        "source_id": "claim-avoid-vh-in-scrollytelling"
+      },
+      {
+        "link_type": "supported-by",
+        "source_id": "claim-small-large-dynamic-viewport-units"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 2
+  },
+  {
+    "id": "webaim-org-articles-contrast",
+    "path": "sources/webaim-org-articles-contrast.md",
+    "sha256": "a54eeb90a43d4f2699c0372a2d0d5e324fb9f1e350093d0ceff8f79ed8b2c938",
+    "ontology_sha256": "5cccdae269ef47a37a84893ee149358ef415897fb1b218f9cc3c4fd733934b2f",
+    "object_type": "source",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "experimental",
+    "links_out": [],
+    "links_in": [
+      {
+        "link_type": "supported-by",
+        "source_id": "claim-contrast-never-rounded"
+      },
+      {
+        "link_type": "supported-by",
+        "source_id": "claim-large-text-size-in-px"
+      },
+      {
+        "link_type": "supported-by",
+        "source_id": "claim-wcag-contrast-minimum-4-5"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 3
+  },
+  {
+    "id": "webaim-org-projects-million",
+    "path": "sources/webaim-org-projects-million.md",
+    "sha256": "12ee056b3fb089cce09f86ad575cf3d219e5cd2443708043c57ff047e5cb29f0",
+    "ontology_sha256": "5cccdae269ef47a37a84893ee149358ef415897fb1b218f9cc3c4fd733934b2f",
+    "object_type": "source",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "experimental",
+    "links_out": [],
+    "links_in": [
+      {
+        "link_type": "supported-by",
+        "source_id": "claim-webaim-95-9-fail"
+      },
+      {
+        "link_type": "supported-by",
+        "source_id": "claim-webaim-form-labels-33"
+      },
+      {
+        "link_type": "supported-by",
+        "source_id": "claim-webaim-low-contrast-83-9"
+      },
+      {
+        "link_type": "supported-by",
+        "source_id": "claim-webaim-six-categories-96"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 4
+  },
+  {
+    "id": "webaim-org-techniques-alttext",
+    "path": "sources/webaim-org-techniques-alttext.md",
+    "sha256": "5ca392b7a38434471933804ade505f155eca63328f30349f4b0f040c3076b75d",
+    "ontology_sha256": "5cccdae269ef47a37a84893ee149358ef415897fb1b218f9cc3c4fd733934b2f",
+    "object_type": "source",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "experimental",
+    "links_out": [],
+    "links_in": [
+      {
+        "link_type": "supported-by",
+        "source_id": "claim-alt-text-not-redundant"
+      },
+      {
+        "link_type": "supported-by",
+        "source_id": "claim-wcag-text-alternatives"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 2
+  },
+  {
+    "id": "www-debugbear-com-docs-metrics-cumulative-layout-shift",
+    "path": "sources/www-debugbear-com-docs-metrics-cumulative-layout-shift.md",
+    "sha256": "fdf074edd0d3593f3b9cdf3c616a6a9ca439747fad01ad7d96382b18084b8ccd",
+    "ontology_sha256": "5cccdae269ef47a37a84893ee149358ef415897fb1b218f9cc3c4fd733934b2f",
+    "object_type": "source",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "experimental",
+    "links_out": [],
+    "links_in": [
+      {
+        "link_type": "supported-by",
+        "source_id": "claim-cwv-cls-0-1"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  },
+  {
+    "id": "www-debugbear-com-docs-metrics-interaction-to-next-paint",
+    "path": "sources/www-debugbear-com-docs-metrics-interaction-to-next-paint.md",
+    "sha256": "72d68a83354eddb3479fbae91585ae61bf78d792db1cd16a580dd51a6ead24f9",
+    "ontology_sha256": "5cccdae269ef47a37a84893ee149358ef415897fb1b218f9cc3c4fd733934b2f",
+    "object_type": "source",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "experimental",
+    "links_out": [],
+    "links_in": [
+      {
+        "link_type": "supported-by",
+        "source_id": "claim-cwv-inp-200ms"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  },
+  {
+    "id": "www-debugbear-com-docs-metrics-largest-contentful-paint",
+    "path": "sources/www-debugbear-com-docs-metrics-largest-contentful-paint.md",
+    "sha256": "2dd655fc21307741ff57bebe09501d76d07db2f4bf4498f99d2ef4a3505b3d04",
+    "ontology_sha256": "5cccdae269ef47a37a84893ee149358ef415897fb1b218f9cc3c4fd733934b2f",
+    "object_type": "source",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "experimental",
+    "links_out": [],
+    "links_in": [
+      {
+        "link_type": "supported-by",
+        "source_id": "claim-cwv-lcp-2-5s"
+      },
+      {
+        "link_type": "supported-by",
+        "source_id": "claim-no-lazy-load-lcp-image"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 2
+  },
+  {
+    "id": "www-gov-uk-service-manual-technology-designing-for-different",
+    "path": "sources/www-gov-uk-service-manual-technology-designing-for-different.md",
+    "sha256": "50911d9196c1044df99b7a640b0551fa038cee6a11f19b1e9dd32cb698ff9a9c",
+    "ontology_sha256": "5cccdae269ef47a37a84893ee149358ef415897fb1b218f9cc3c4fd733934b2f",
+    "object_type": "source",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "experimental",
+    "links_out": [],
+    "links_in": [
+      {
+        "link_type": "supported-by",
+        "source_id": "claim-progressive-enhancement"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  },
+  {
+    "id": "www-nngroup-com-articles-f-shaped-pattern-reading-web",
+    "path": "sources/www-nngroup-com-articles-f-shaped-pattern-reading-web.md",
+    "sha256": "5d12cbdf3b5727dda2e4d39d5f23cc15a1eb0a4637d0a428e52c63f517a45ac8",
+    "ontology_sha256": "5cccdae269ef47a37a84893ee149358ef415897fb1b218f9cc3c4fd733934b2f",
+    "object_type": "source",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "experimental",
+    "links_out": [],
+    "links_in": [
+      {
+        "link_type": "supported-by",
+        "source_id": "claim-f-pattern-mobile"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  },
+  {
+    "id": "www-nngroup-com-articles-find-navigation-mobile-even",
+    "path": "sources/www-nngroup-com-articles-find-navigation-mobile-even.md",
+    "sha256": "1a2289309406b3c3260f6eebd6cfb14033f3c6b435c51962388243e339646863",
+    "ontology_sha256": "5cccdae269ef47a37a84893ee149358ef415897fb1b218f9cc3c4fd733934b2f",
+    "object_type": "source",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "experimental",
+    "links_out": [],
+    "links_in": [
+      {
+        "link_type": "supported-by",
+        "source_id": "claim-combo-navigation-performs-better"
+      },
+      {
+        "link_type": "supported-by",
+        "source_id": "claim-hidden-navigation-degrades"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 2
+  },
+  {
+    "id": "www-nngroup-com-articles-form-design-placeholders",
+    "path": "sources/www-nngroup-com-articles-form-design-placeholders.md",
+    "sha256": "c0bd44461a92842b41273a7c1bfa239058f10a31db24f0dfb5fb42b88ada0b33",
+    "ontology_sha256": "5cccdae269ef47a37a84893ee149358ef415897fb1b218f9cc3c4fd733934b2f",
+    "object_type": "source",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "experimental",
+    "links_out": [],
+    "links_in": [
+      {
+        "link_type": "supported-by",
+        "source_id": "claim-placeholder-not-label"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  },
+  {
+    "id": "www-nngroup-com-articles-mobile-carousels",
+    "path": "sources/www-nngroup-com-articles-mobile-carousels.md",
+    "sha256": "b1ffb0a364105a4a8f4d39c38fcfe9e57ce75151d3a4c37fc42c1bc9a05724e5",
+    "ontology_sha256": "5cccdae269ef47a37a84893ee149358ef415897fb1b218f9cc3c4fd733934b2f",
+    "object_type": "source",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "experimental",
+    "links_out": [],
+    "links_in": [
+      {
+        "link_type": "supported-by",
+        "source_id": "claim-carousel-low-discoverability"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  },
+  {
+    "id": "www-nngroup-com-articles-mobile-tables",
+    "path": "sources/www-nngroup-com-articles-mobile-tables.md",
+    "sha256": "4b6dc5c152ea69df726f9d5c2d130904b12da308dbf7f8c804a756680dcc1625",
+    "ontology_sha256": "5cccdae269ef47a37a84893ee149358ef415897fb1b218f9cc3c4fd733934b2f",
+    "object_type": "source",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "experimental",
+    "links_out": [],
+    "links_in": [
+      {
+        "link_type": "supported-by",
+        "source_id": "claim-forced-rotation-annoys"
+      },
+      {
+        "link_type": "supported-by",
+        "source_id": "claim-horizontal-scroll-needs-signifier"
+      },
+      {
+        "link_type": "supported-by",
+        "source_id": "claim-mobile-table-two-columns"
+      },
+      {
+        "link_type": "supported-by",
+        "source_id": "claim-reflow-two-dimensional-exceptions"
+      },
+      {
+        "link_type": "supported-by",
+        "source_id": "claim-sticky-table-headers"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 5
+  },
+  {
+    "id": "www-nngroup-com-articles-responsive-web-design-definition",
+    "path": "sources/www-nngroup-com-articles-responsive-web-design-definition.md",
+    "sha256": "7fb48e044e0ef93df3ad118492c5d4628c7555476eb78949a0f2ff85799410d0",
+    "ontology_sha256": "5cccdae269ef47a37a84893ee149358ef415897fb1b218f9cc3c4fd733934b2f",
+    "object_type": "source",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "experimental",
+    "links_out": [],
+    "links_in": [
+      {
+        "link_type": "supported-by",
+        "source_id": "claim-content-prioritization"
+      },
+      {
+        "link_type": "supported-by",
+        "source_id": "claim-rwd-elements-reshuffle"
+      },
+      {
+        "link_type": "supported-by",
+        "source_id": "claim-rwd-not-cure-all"
+      },
+      {
+        "link_type": "supported-by",
+        "source_id": "claim-rwd-ships-same-code"
+      },
+      {
+        "link_type": "supported-by",
+        "source_id": "claim-test-real-devices-networks"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 5
+  },
+  {
+    "id": "www-nngroup-com-articles-scrolljacking-101",
+    "path": "sources/www-nngroup-com-articles-scrolljacking-101.md",
+    "sha256": "c26300e2fe0003e53cc322905fa8d392c03dd0b7752b4f160468d61701e57ce1",
+    "ontology_sha256": "5cccdae269ef47a37a84893ee149358ef415897fb1b218f9cc3c4fd733934b2f",
+    "object_type": "source",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "experimental",
+    "links_out": [],
+    "links_in": [
+      {
+        "link_type": "supported-by",
+        "source_id": "claim-scroll-hijack-swipe"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  },
+  {
+    "id": "www-nngroup-com-articles-ten-usability-heuristics",
+    "path": "sources/www-nngroup-com-articles-ten-usability-heuristics.md",
+    "sha256": "54eea5e505cb2b981386e26d0c43653040982504f35e8e420138fa9e64cc6454",
+    "ontology_sha256": "5cccdae269ef47a37a84893ee149358ef415897fb1b218f9cc3c4fd733934b2f",
+    "object_type": "source",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "experimental",
+    "links_out": [],
+    "links_in": [
+      {
+        "link_type": "supported-by",
+        "source_id": "claim-heuristic-consistency-standards"
+      },
+      {
+        "link_type": "supported-by",
+        "source_id": "claim-heuristic-error-prevention"
+      },
+      {
+        "link_type": "supported-by",
+        "source_id": "claim-heuristic-minimalist-design"
+      },
+      {
+        "link_type": "supported-by",
+        "source_id": "claim-heuristic-recognition-over-recall"
+      },
+      {
+        "link_type": "supported-by",
+        "source_id": "claim-heuristic-visibility-of-status"
+      },
+      {
+        "link_type": "supported-by",
+        "source_id": "claim-nielsen-10-heuristics"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 6
+  },
+  {
+    "id": "www-nngroup-com-articles-touch-target-size",
+    "path": "sources/www-nngroup-com-articles-touch-target-size.md",
+    "sha256": "57b78cacc2df148065ea6ca33b437bf8e56dfc160a5c11cd235a7cf504706c75",
+    "ontology_sha256": "5cccdae269ef47a37a84893ee149358ef415897fb1b218f9cc3c4fd733934b2f",
+    "object_type": "source",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "experimental",
+    "links_out": [],
+    "links_in": [
+      {
+        "link_type": "supported-by",
+        "source_id": "claim-fingertip-width"
+      },
+      {
+        "link_type": "supported-by",
+        "source_id": "claim-nng-touch-target-1cm"
+      },
+      {
+        "link_type": "supported-by",
+        "source_id": "claim-targets-big-then-spaced"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 3
+  },
+  {
+    "id": "www-nngroup-com-articles-web-form-design",
+    "path": "sources/www-nngroup-com-articles-web-form-design.md",
+    "sha256": "7d9fe2315099ac7592a4fa8062f7fc4a7585f5e5a13c1bf4dd37b3a815a7525d",
+    "ontology_sha256": "5cccdae269ef47a37a84893ee149358ef415897fb1b218f9cc3c4fd733934b2f",
+    "object_type": "source",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "experimental",
+    "links_out": [],
+    "links_in": [
+      {
+        "link_type": "supported-by",
+        "source_id": "claim-color-not-only-means"
+      },
+      {
+        "link_type": "supported-by",
+        "source_id": "claim-form-single-column"
+      },
+      {
+        "link_type": "supported-by",
+        "source_id": "claim-labels-above-fields-mobile"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 3
+  },
+  {
+    "id": "www-smashingmagazine-com-2016-09-the-thumb-zone-designing",
+    "path": "sources/www-smashingmagazine-com-2016-09-the-thumb-zone-designing.md",
+    "sha256": "116adf1d7a04e10288fff64a6605de2b077ea100228e77a9e273cee52ad317f0",
+    "ontology_sha256": "5cccdae269ef47a37a84893ee149358ef415897fb1b218f9cc3c4fd733934b2f",
+    "object_type": "source",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "experimental",
+    "links_out": [],
+    "links_in": [
+      {
+        "link_type": "supported-by",
+        "source_id": "claim-one-handed-use-49"
+      },
+      {
+        "link_type": "supported-by",
+        "source_id": "claim-thumb-driven-75"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 2
+  },
+  {
+    "id": "www-uxmatters-com-mt-archives-2013-02-how-do-users-really",
+    "path": "sources/www-uxmatters-com-mt-archives-2013-02-how-do-users-really.md",
+    "sha256": "a9b32c9d46e6fddc6b7bb2a6331001f8f83c675b8e4752faa4ab50526a62f2ae",
+    "ontology_sha256": "5cccdae269ef47a37a84893ee149358ef415897fb1b218f9cc3c4fd733934b2f",
+    "object_type": "source",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "experimental",
+    "links_out": [],
+    "links_in": [
+      {
+        "link_type": "supported-by",
+        "source_id": "claim-one-handed-use-49"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  },
+  {
+    "id": "www-w3-org-tr-wcag22",
+    "path": "sources/www-w3-org-tr-wcag22.md",
+    "sha256": "8720c9830b707964588b7fcbbf8991388f2dbcf1e3979d73569b60c668e47b0c",
+    "ontology_sha256": "5cccdae269ef47a37a84893ee149358ef415897fb1b218f9cc3c4fd733934b2f",
+    "object_type": "source",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "experimental",
+    "links_out": [],
+    "links_in": [
+      {
+        "link_type": "supported-by",
+        "source_id": "claim-color-not-only-means"
+      },
+      {
+        "link_type": "supported-by",
+        "source_id": "claim-line-length-50-75"
+      },
+      {
+        "link_type": "supported-by",
+        "source_id": "claim-wcag-animation-from-interactions"
+      },
+      {
+        "link_type": "supported-by",
+        "source_id": "claim-wcag-contrast-large-text-3-1"
+      },
+      {
+        "link_type": "supported-by",
+        "source_id": "claim-wcag-contrast-minimum-4-5"
+      },
+      {
+        "link_type": "supported-by",
+        "source_id": "claim-wcag-focus-not-obscured"
+      },
+      {
+        "link_type": "supported-by",
+        "source_id": "claim-wcag-focus-visible"
+      },
+      {
+        "link_type": "supported-by",
+        "source_id": "claim-wcag-link-purpose"
+      },
+      {
+        "link_type": "supported-by",
+        "source_id": "claim-wcag-non-text-contrast-3-1"
+      },
+      {
+        "link_type": "supported-by",
+        "source_id": "claim-wcag-orientation-not-locked"
+      },
+      {
+        "link_type": "supported-by",
+        "source_id": "claim-wcag-reflow-320"
+      },
+      {
+        "link_type": "supported-by",
+        "source_id": "claim-wcag-resize-text-200"
+      },
+      {
+        "link_type": "supported-by",
+        "source_id": "claim-wcag-target-size-enhanced-44"
+      },
+      {
+        "link_type": "supported-by",
+        "source_id": "claim-wcag-target-size-minimum-24"
+      },
+      {
+        "link_type": "supported-by",
+        "source_id": "claim-wcag-text-alternatives"
+      },
+      {
+        "link_type": "supported-by",
+        "source_id": "claim-wcag-text-spacing"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 16
+  },
+  {
+    "id": "www-w3-org-wai-standards-guidelines-wcag-new-in-22",
+    "path": "sources/www-w3-org-wai-standards-guidelines-wcag-new-in-22.md",
+    "sha256": "1125890f9f2cedd4b6d693fded699391c07d0a27e26a14481dcae1a3acf4b69d",
+    "ontology_sha256": "5cccdae269ef47a37a84893ee149358ef415897fb1b218f9cc3c4fd733934b2f",
+    "object_type": "source",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "experimental",
+    "links_out": [],
+    "links_in": [
+      {
+        "link_type": "supported-by",
+        "source_id": "claim-wcag22-nine-new-criteria"
+      },
+      {
+        "link_type": "supported-by",
+        "source_id": "claim-wcag22-parsing-removed"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 2
+  },
+  {
+    "id": "www-w3-org-wai-tutorials-forms-labels",
+    "path": "sources/www-w3-org-wai-tutorials-forms-labels.md",
+    "sha256": "77a0a0b875c75e686e608310403950ac0935a8fe4757a1cccfbbf18a918c5ee7",
+    "ontology_sha256": "5cccdae269ef47a37a84893ee149358ef415897fb1b218f9cc3c4fd733934b2f",
+    "object_type": "source",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "experimental",
+    "links_out": [],
+    "links_in": [
+      {
+        "link_type": "supported-by",
+        "source_id": "claim-form-controls-need-labels"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  },
+  {
+    "id": "www-w3-org-wai-wcag22-understanding-content-on-hover-or",
+    "path": "sources/www-w3-org-wai-wcag22-understanding-content-on-hover-or.md",
+    "sha256": "bdaac2bcd7bde484de75bbc4f000352ef9920e56f5a89d0c5f033cee2c5a5237",
+    "ontology_sha256": "5cccdae269ef47a37a84893ee149358ef415897fb1b218f9cc3c4fd733934b2f",
+    "object_type": "source",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "experimental",
+    "links_out": [],
+    "links_in": [
+      {
+        "link_type": "supported-by",
+        "source_id": "claim-hover-content-dismissible"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  },
+  {
+    "id": "www-w3-org-wai-wcag22-understanding-contrast-minimum-html",
+    "path": "sources/www-w3-org-wai-wcag22-understanding-contrast-minimum-html.md",
+    "sha256": "d78f504146f259b57ceb7ca1f5c25b576f141956f1552b54bb31beee3fbde2df",
+    "ontology_sha256": "5cccdae269ef47a37a84893ee149358ef415897fb1b218f9cc3c4fd733934b2f",
+    "object_type": "source",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "experimental",
+    "links_out": [],
+    "links_in": [
+      {
+        "link_type": "supported-by",
+        "source_id": "claim-contrast-never-rounded"
+      },
+      {
+        "link_type": "supported-by",
+        "source_id": "claim-wcag-contrast-minimum-4-5"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 2
+  },
+  {
+    "id": "www-w3-org-wai-wcag22-understanding-focus-not-obscured",
+    "path": "sources/www-w3-org-wai-wcag22-understanding-focus-not-obscured.md",
+    "sha256": "b921a3df6a74b182abee262d796f1daabae2c27a65f65ef4fecce1ef8254c584",
+    "ontology_sha256": "5cccdae269ef47a37a84893ee149358ef415897fb1b218f9cc3c4fd733934b2f",
+    "object_type": "source",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "experimental",
+    "links_out": [],
+    "links_in": [
+      {
+        "link_type": "supported-by",
+        "source_id": "claim-sticky-layers-obscure-focus"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  },
+  {
+    "id": "www-w3-org-wai-wcag22-understanding-reflow-html",
+    "path": "sources/www-w3-org-wai-wcag22-understanding-reflow-html.md",
+    "sha256": "60da13ca30553c3b6ecc14c2ff7ab6199a14c82d59d449bdda46a95c94b780f2",
+    "ontology_sha256": "5cccdae269ef47a37a84893ee149358ef415897fb1b218f9cc3c4fd733934b2f",
+    "object_type": "source",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "experimental",
+    "links_out": [],
+    "links_in": [
+      {
+        "link_type": "supported-by",
+        "source_id": "claim-reflow-two-dimensional-exceptions"
+      },
+      {
+        "link_type": "supported-by",
+        "source_id": "claim-wcag-reflow-320"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 2
+  },
+  {
+    "id": "www-w3-org-wai-wcag22-understanding-target-size-minimum-html",
+    "path": "sources/www-w3-org-wai-wcag22-understanding-target-size-minimum-html.md",
+    "sha256": "acd18b7391f4741afb1ffa474aca8f3320561a8c99f52bdbc1cc2da539ae693e",
+    "ontology_sha256": "5cccdae269ef47a37a84893ee149358ef415897fb1b218f9cc3c4fd733934b2f",
+    "object_type": "source",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "experimental",
+    "links_out": [],
+    "links_in": [
+      {
+        "link_type": "supported-by",
+        "source_id": "claim-wcag-target-size-minimum-24"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  },
+  {
+    "id": "touch-target-standards-comparison",
+    "path": "touch-target-standards-comparison.md",
+    "sha256": "dbc52419af613e414329b63eaf5d46555b7f5c8ff9436bae516d8489139eff99",
+    "ontology_sha256": "5cccdae269ef47a37a84893ee149358ef415897fb1b218f9cc3c4fd733934b2f",
+    "object_type": "comparison",
+    "superseded_by": null,
+    "domain": "web-ui-ux",
+    "trust_tier": "draft",
+    "when": [
+      "Khi c\u1ea7n ch\u1ed1t m\u1ed9t con s\u1ed1 v\u00f9ng ch\u1ea1m duy nh\u1ea5t cho design system.",
+      "Khi c\u00e1c ngu\u1ed3n chu\u1ea9n \u0111\u01b0a ra con s\u1ed1 kh\u00e1c nhau v\u00e0 c\u1ea7n l\u00fd gi\u1ea3i."
+    ],
+    "description": "So s\u00e1nh c\u00e1c ng\u01b0\u1ee1ng v\u00f9ng ch\u1ea1m c\u1ee7a W3C, Apple, Google v\u00e0 NN/g, gi\u1ea3i th\u00edch v\u00ec sao kh\u00f4ng m\u00e2u thu\u1eabn th\u1ef1c ch\u1ea5t v\u00e0 ch\u1ecdn ng\u01b0\u1ee1ng \u00e1p d\u1ee5ng cho website case study.",
+    "status": "experimental",
+    "links_out": [
+      {
+        "link_type": "cites",
+        "target_id": "claim-wcag-target-size-minimum-24"
+      },
+      {
+        "link_type": "cites",
+        "target_id": "claim-wcag-target-size-enhanced-44"
+      },
+      {
+        "link_type": "cites",
+        "target_id": "claim-apple-control-size-44-28"
+      },
+      {
+        "link_type": "cites",
+        "target_id": "claim-google-touch-target-48dp"
+      },
+      {
+        "link_type": "cites",
+        "target_id": "claim-nng-touch-target-1cm"
+      },
+      {
+        "link_type": "cites",
+        "target_id": "claim-touch-target-minimum-disagreement"
+      },
+      {
+        "link_type": "cites",
+        "target_id": "claim-fingertip-width"
+      },
+      {
+        "link_type": "cites",
+        "target_id": "claim-touch-targets-spaced-8px"
+      },
+      {
+        "link_type": "cites",
+        "target_id": "claim-icon-padding-expands-target"
+      },
+      {
+        "link_type": "cites",
+        "target_id": "claim-targets-big-then-spaced"
+      },
+      {
+        "link_type": "cites",
+        "target_id": "claim-touch-targets-large-enough"
+      },
+      {
+        "link_type": "about",
+        "target_id": "std-wcag-22"
+      },
+      {
+        "link_type": "about",
+        "target_id": "std-apple-hig"
+      },
+      {
+        "link_type": "about",
+        "target_id": "std-material-design"
+      },
+      {
+        "link_type": "depends-on",
+        "target_id": "accessibility-wcag-22-essentials"
+      },
+      {
+        "link_type": "depends-on",
+        "target_id": "touch-typography-and-layout"
+      },
+      {
+        "link_type": "compares",
+        "target_id": "accessibility-wcag-22-essentials"
+      },
+      {
+        "link_type": "compares",
+        "target_id": "touch-typography-and-layout"
+      }
+    ],
+    "links_in": [],
+    "source_count": 5,
+    "evidence_age_days": 0,
+    "links_in_count": 0
+  },
+  {
+    "id": "touch-typography-and-layout",
+    "path": "touch-typography-and-layout.md",
+    "sha256": "ff5767d2f53cf0997abc5f798e306ef3f50462c5921df35e0644f09153d79533",
+    "ontology_sha256": "5cccdae269ef47a37a84893ee149358ef415897fb1b218f9cc3c4fd733934b2f",
+    "object_type": "guide",
+    "superseded_by": null,
+    "domain": "web-ui-ux",
+    "trust_tier": "draft",
+    "when": [
+      "Khi thi\u1ebft k\u1ebf n\u00fat, link, menu, form v\u00e0 typography scale cho mobile.",
+      "Khi review l\u1ed7i ch\u1ea1m nh\u1ea7m, ch\u1eef kh\u00f3 \u0111\u1ecdc ho\u1eb7c iOS t\u1ef1 zoom \u00f4 nh\u1eadp."
+    ],
+    "description": "Quy chu\u1ea9n thao t\u00e1c ch\u1ea1m v\u00e0 ch\u1eef tr\u00ean mobile: v\u00f9ng ch\u1ea1m 48dp/44pt/1cm, kho\u1ea3ng c\u00e1ch 8px, padding icon, input \u226516px, \u0111\u1ed9 d\u00e0i d\u00f2ng 50\u201375 k\u00fd t\u1ef1, c\u1ea7m m\u00e1y m\u1ed9t tay, kh\u00f4ng d\u1ef1a v\u00e0o hover.",
+    "status": "experimental",
+    "links_out": [
+      {
+        "link_type": "cites",
+        "target_id": "claim-google-touch-target-48dp"
+      },
+      {
+        "link_type": "cites",
+        "target_id": "claim-touch-targets-spaced-8px"
+      },
+      {
+        "link_type": "cites",
+        "target_id": "claim-icon-padding-expands-target"
+      },
+      {
+        "link_type": "cites",
+        "target_id": "claim-nng-touch-target-1cm"
+      },
+      {
+        "link_type": "cites",
+        "target_id": "claim-fingertip-width"
+      },
+      {
+        "link_type": "cites",
+        "target_id": "claim-apple-control-size-44-28"
+      },
+      {
+        "link_type": "cites",
+        "target_id": "claim-apple-padding-12-24pt"
+      },
+      {
+        "link_type": "cites",
+        "target_id": "claim-touch-targets-large-enough"
+      },
+      {
+        "link_type": "cites",
+        "target_id": "claim-one-handed-use-49"
+      },
+      {
+        "link_type": "cites",
+        "target_id": "claim-thumb-driven-75"
+      },
+      {
+        "link_type": "cites",
+        "target_id": "claim-ios-input-zoom-under-16px"
+      },
+      {
+        "link_type": "cites",
+        "target_id": "claim-legible-font-size-12px"
+      },
+      {
+        "link_type": "cites",
+        "target_id": "claim-lighthouse-font-audit-removed"
+      },
+      {
+        "link_type": "cites",
+        "target_id": "claim-wcag-resize-text-200"
+      },
+      {
+        "link_type": "cites",
+        "target_id": "claim-wcag-text-spacing"
+      },
+      {
+        "link_type": "cites",
+        "target_id": "claim-line-length-50-75"
+      },
+      {
+        "link_type": "cites",
+        "target_id": "claim-hover-unreliable-on-touch"
+      },
+      {
+        "link_type": "cites",
+        "target_id": "claim-coarse-pointer-query"
+      },
+      {
+        "link_type": "cites",
+        "target_id": "claim-targets-big-then-spaced"
+      },
+      {
+        "link_type": "cites",
+        "target_id": "claim-line-too-long-or-short"
+      },
+      {
+        "link_type": "about",
+        "target_id": "std-material-design"
+      },
+      {
+        "link_type": "about",
+        "target_id": "std-apple-hig"
+      },
+      {
+        "link_type": "about",
+        "target_id": "std-wcag-22"
+      },
+      {
+        "link_type": "depends-on",
+        "target_id": "mobile-first-responsive-foundations"
+      }
+    ],
+    "links_in": [
+      {
+        "link_type": "compares",
+        "source_id": "touch-target-standards-comparison"
+      },
+      {
+        "link_type": "depends-on",
+        "source_id": "touch-target-standards-comparison"
+      },
+      {
+        "link_type": "depends-on",
+        "source_id": "ui-ux-defect-audit-checklist"
+      }
+    ],
+    "source_count": 9,
+    "evidence_age_days": 0,
+    "links_in_count": 3
+  },
+  {
+    "id": "ui-ux-defect-audit-checklist",
+    "path": "ui-ux-defect-audit-checklist.md",
+    "sha256": "220d0e3a9e7ad749419b6c33753f17469cd43c7db537bcc91bd63a7298932e1c",
+    "ontology_sha256": "5cccdae269ef47a37a84893ee149358ef415897fb1b218f9cc3c4fd733934b2f",
+    "object_type": "guide",
+    "superseded_by": null,
+    "domain": "web-ui-ux",
+    "trust_tier": "draft",
+    "when": [
+      "Ngay tr\u01b0\u1edbc khi publish ho\u1eb7c merge b\u1ea3n website case study.",
+      "Khi l\u00e0m QA gate cho Stage 6 (web QA) c\u1ee7a pipeline case study."
+    ],
+    "description": "Danh s\u00e1ch l\u1ed7i UI/UX ph\u1ed5 bi\u1ebfn nh\u1ea5t c\u00f3 b\u1eb1ng ch\u1ee9ng (WebAIM Million, W3C, Google, NN/g) v\u00e0 c\u00e1ch ki\u1ec3m t\u1eebng l\u1ed7i tr\u01b0\u1edbc khi publish: zoom, cu\u1ed9n ngang, contrast, alt, label, focus, CLS, lazy-load, vh, scroll-hijack, carousel.",
+    "status": "experimental",
+    "links_out": [
+      {
+        "link_type": "cites",
+        "target_id": "claim-webaim-95-9-fail"
+      },
+      {
+        "link_type": "cites",
+        "target_id": "claim-webaim-six-categories-96"
+      },
+      {
+        "link_type": "cites",
+        "target_id": "claim-webaim-low-contrast-83-9"
+      },
+      {
+        "link_type": "cites",
+        "target_id": "claim-webaim-form-labels-33"
+      },
+      {
+        "link_type": "cites",
+        "target_id": "claim-never-disable-zoom"
+      },
+      {
+        "link_type": "cites",
+        "target_id": "claim-no-horizontal-scroll"
+      },
+      {
+        "link_type": "cites",
+        "target_id": "claim-ios-input-zoom-under-16px"
+      },
+      {
+        "link_type": "cites",
+        "target_id": "claim-avoid-vh-in-scrollytelling"
+      },
+      {
+        "link_type": "cites",
+        "target_id": "claim-contrast-never-rounded"
+      },
+      {
+        "link_type": "cites",
+        "target_id": "claim-alt-text-not-redundant"
+      },
+      {
+        "link_type": "cites",
+        "target_id": "claim-placeholder-not-label"
+      },
+      {
+        "link_type": "cites",
+        "target_id": "claim-sticky-layers-obscure-focus"
+      },
+      {
+        "link_type": "cites",
+        "target_id": "claim-vestibular-motion-triggers"
+      },
+      {
+        "link_type": "cites",
+        "target_id": "claim-line-too-long-or-short"
+      },
+      {
+        "link_type": "cites",
+        "target_id": "claim-legible-font-size-12px"
+      },
+      {
+        "link_type": "cites",
+        "target_id": "claim-layout-shift-harms"
+      },
+      {
+        "link_type": "cites",
+        "target_id": "claim-no-lazy-load-lcp-image"
+      },
+      {
+        "link_type": "cites",
+        "target_id": "claim-rwd-ships-same-code"
+      },
+      {
+        "link_type": "cites",
+        "target_id": "claim-scroll-hijack-swipe"
+      },
+      {
+        "link_type": "cites",
+        "target_id": "claim-avoid-steppers"
+      },
+      {
+        "link_type": "cites",
+        "target_id": "claim-carousel-low-discoverability"
+      },
+      {
+        "link_type": "cites",
+        "target_id": "claim-hidden-navigation-degrades"
+      },
+      {
+        "link_type": "cites",
+        "target_id": "claim-forced-rotation-annoys"
+      },
+      {
+        "link_type": "cites",
+        "target_id": "claim-rwd-not-cure-all"
+      },
+      {
+        "link_type": "about",
+        "target_id": "std-wcag-22"
+      },
+      {
+        "link_type": "about",
+        "target_id": "std-core-web-vitals"
+      },
+      {
+        "link_type": "about",
+        "target_id": "std-viewport-meta-media-queries"
+      },
+      {
+        "link_type": "about",
+        "target_id": "std-css-viewport-units"
+      },
+      {
+        "link_type": "about",
+        "target_id": "std-nielsen-heuristics"
+      },
+      {
+        "link_type": "depends-on",
+        "target_id": "mobile-first-responsive-foundations"
+      },
+      {
+        "link_type": "depends-on",
+        "target_id": "accessibility-wcag-22-essentials"
+      },
+      {
+        "link_type": "depends-on",
+        "target_id": "touch-typography-and-layout"
+      },
+      {
+        "link_type": "depends-on",
+        "target_id": "performance-core-web-vitals"
+      },
+      {
+        "link_type": "depends-on",
+        "target_id": "usability-heuristics-and-mobile-patterns"
+      },
+      {
+        "link_type": "depends-on",
+        "target_id": "long-form-data-visual-essay-on-mobile"
+      }
+    ],
+    "links_in": [],
+    "source_count": 9,
+    "evidence_age_days": 0,
+    "links_in_count": 0
+  },
+  {
+    "id": "usability-heuristics-and-mobile-patterns",
+    "path": "usability-heuristics-and-mobile-patterns.md",
+    "sha256": "a1d58cd00d673c63325d86b3b8b530beb39b674e4e93d010563e7518b4783c0f",
+    "ontology_sha256": "5cccdae269ef47a37a84893ee149358ef415897fb1b218f9cc3c4fd733934b2f",
+    "object_type": "concept",
+    "superseded_by": null,
+    "domain": "web-ui-ux",
+    "trust_tier": "draft",
+    "when": [
+      "Khi thi\u1ebft k\u1ebf c\u1ea5u tr\u00fac th\u00f4ng tin, \u0111i\u1ec1u h\u01b0\u1edbng v\u00e0 form c\u1ee7a website case study.",
+      "Khi ch\u1ea1y heuristic evaluation tr\u01b0\u1edbc usability test."
+    ],
+    "description": "Nguy\u00ean t\u1eafc usability n\u1ec1n t\u1ea3ng (Nielsen 10 heuristics) v\u00e0 b\u1eb1ng ch\u1ee9ng NN/g v\u1ec1 \u0111\u1ecdc l\u01b0\u1edbt, \u0111i\u1ec1u h\u01b0\u1edbng \u1ea9n/hi\u1ec7n, form, carousel v\u00e0 scrolljacking tr\u00ean mobile.",
+    "status": "experimental",
+    "links_out": [
+      {
+        "link_type": "cites",
+        "target_id": "claim-nielsen-10-heuristics"
+      },
+      {
+        "link_type": "cites",
+        "target_id": "claim-heuristic-visibility-of-status"
+      },
+      {
+        "link_type": "cites",
+        "target_id": "claim-heuristic-consistency-standards"
+      },
+      {
+        "link_type": "cites",
+        "target_id": "claim-heuristic-error-prevention"
+      },
+      {
+        "link_type": "cites",
+        "target_id": "claim-heuristic-recognition-over-recall"
+      },
+      {
+        "link_type": "cites",
+        "target_id": "claim-heuristic-minimalist-design"
+      },
+      {
+        "link_type": "cites",
+        "target_id": "claim-f-pattern-mobile"
+      },
+      {
+        "link_type": "cites",
+        "target_id": "claim-hidden-navigation-degrades"
+      },
+      {
+        "link_type": "cites",
+        "target_id": "claim-combo-navigation-performs-better"
+      },
+      {
+        "link_type": "cites",
+        "target_id": "claim-form-single-column"
+      },
+      {
+        "link_type": "cites",
+        "target_id": "claim-labels-above-fields-mobile"
+      },
+      {
+        "link_type": "cites",
+        "target_id": "claim-form-controls-need-labels"
+      },
+      {
+        "link_type": "cites",
+        "target_id": "claim-color-not-only-means"
+      },
+      {
+        "link_type": "cites",
+        "target_id": "claim-placeholder-not-label"
+      },
+      {
+        "link_type": "cites",
+        "target_id": "claim-carousel-low-discoverability"
+      },
+      {
+        "link_type": "cites",
+        "target_id": "claim-scroll-hijack-swipe"
+      },
+      {
+        "link_type": "about",
+        "target_id": "std-nielsen-heuristics"
+      }
+    ],
+    "links_in": [
+      {
+        "link_type": "depends-on",
+        "source_id": "ui-ux-defect-audit-checklist"
+      }
+    ],
+    "source_count": 4,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  }
+]
