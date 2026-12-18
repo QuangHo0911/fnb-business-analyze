@@ -1,0 +1,58 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "fnb-case-study-pipeline-run-contract-v1.0.0",
+  "title": "F&B Case Study Visual Essay Pipeline Run Contract",
+  "version": "1.0.0",
+  "type": "object",
+  "required": [
+    "contractVersion",
+    "slug",
+    "brandName",
+    "projectDir",
+    "pipelineConfig",
+    "humanGates",
+    "stages",
+    "handoffReadiness"
+  ],
+  "properties": {
+    "contractVersion": { "const": "1.0.0" },
+    "slug": { "type": "string", "pattern": "^[a-z0-9-]+$" },
+    "brandName": { "type": "string", "minLength": 1 },
+    "projectDir": { "type": "string", "minLength": 1 },
+    "pipelineConfig": {
+      "type": "object",
+      "required": ["mode", "approvalMode", "illustrationStyle"],
+      "properties": {
+        "mode": { "enum": ["full_staged", "analysis_only", "resume_stage"] },
+        "approvalMode": { "enum": ["human_gate", "auto_approved"] },
+        "illustrationStyle": { "const": "japanese-ink-warm-watercolor" },
+        "visualEssayReference": { "type": "string" }
+      }
+    },
+    "humanGates": {
+      "type": "object",
+      "required": ["HUM-01", "HUM-02", "HUM-03", "HUM-04", "HUM-05", "HUM-06"],
+      "additionalProperties": {
+        "type": "object",
+        "required": ["status"],
+        "properties": {
+          "status": { "enum": ["pending", "approved", "skipped_by_mode", "auto_approved"] },
+          "approvedAt": { "type": "string" },
+          "notes": { "type": "string" }
+        }
+      }
+    },
+    "stages": {
+      "type": "object",
+      "required": ["stage1", "stage2", "stage3", "stage4", "stage5", "stage6"]
+    },
+    "handoffReadiness": {
+      "type": "object",
+      "required": ["readyToPublish", "blockingReasons"],
+      "properties": {
+        "readyToPublish": { "type": "boolean" },
+        "blockingReasons": { "type": "array", "items": { "type": "string" } }
+      }
+    }
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "fnb-stage1-profile-contract-v1.0.0",
+  "version": "1.0.0",
+  "type": "object",
+  "required": [
+    "contractVersion",
+    "brandName",
+    "legalEntity",
+    "storeFootprint",
+    "storeVariants",
+    "coreThesis",
+    "publicAnchors",
+    "correctionsLog",
+    "mediumGateMG01Passed"
+  ],
+  "properties": {
+    "contractVersion": { "const": "1.0.0" },
+    "brandName": { "type": "string", "minLength": 1 },
+    "legalEntity": {
+      "type": "object",
+      "required": ["companyName", "taxCode", "foundedYear"],
+      "properties": {
+        "companyName": { "type": "string" },
+        "taxCode": { "type": "string" },
+        "foundedYear": { "type": "integer" }
+      }
+    },
+    "storeFootprint": {
+      "type": "object",
+      "required": ["totalStores", "asOfDate", "sourceUrl"],
+      "properties": {
+        "totalStores": { "type": "integer", "minimum": 1 },
+        "asOfDate": { "type": "string" },
+        "sourceUrl": { "type": "string" }
+      }
+    },
+    "storeVariants": {
+      "type": "array",
+      "minItems": 2,
+      "items": {
+        "type": "object",
+        "required": ["id", "name", "estimatedStoreCount", "cashFlowRole"]
+      }
+    },
+    "coreThesis": { "type": "string", "minLength": 20 },
+    "publicAnchors": { "type": "array", "minItems": 2 },
+    "correctionsLog": { "type": "array" },
+    "mediumGateMG01Passed": { "type": "boolean" }
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "F&B Case Study Stage 6 Web QA Contract",
+  "type": "object",
+  "required": [
+    "contractVersion",
+    "entryHtml",
+    "stylesheets",
+    "scripts",
+    "ogImage",
+    "aiDisclosurePresent",
+    "screenshotsInspected",
+    "mediumGateMG10Passed"
+  ],
+  "properties": {
+    "contractVersion": { "const": "1.0.0" },
+    "entryHtml": { "type": "string", "minLength": 1 },
+    "stylesheets": { "type": "array", "items": { "type": "string" }, "minItems": 1 },
+    "scripts": { "type": "array", "items": { "type": "string" }, "minItems": 1 },
+    "ogImage": { "type": "string", "minLength": 1 },
+    "aiDisclosurePresent": { "type": "boolean" },
+    "screenshotsInspected": {
+      "type": "array",
+      "items": { "type": "string" },
+      "minItems": 2
+    },
+    "mediumGateMG10Passed": { "type": "boolean" }
+  }
+}

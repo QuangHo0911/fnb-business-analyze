@@ -1,0 +1,30 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "fnb-stage3-finance-contract-v1.0.0",
+  "version": "1.0.0",
+  "type": "object",
+  "required": [
+    "contractVersion",
+    "loadedLaborMultiplier",
+    "csvFiles",
+    "nonObviousLevers",
+    "mediumGatesPassed"
+  ],
+  "properties": {
+    "contractVersion": { "const": "1.0.0" },
+    "loadedLaborMultiplier": { "type": "number", "minimum": 1.25 },
+    "csvFiles": {
+      "type": "object",
+      "required": ["consolidatedPnl", "unitEconomics", "balanceSheetCashFlow"]
+    },
+    "nonObviousLevers": {
+      "type": "array",
+      "minItems": 2,
+      "items": { "type": "string" }
+    },
+    "mediumGatesPassed": {
+      "type": "object",
+      "required": ["MG-03", "MG-04", "MG-05"]
+    }
+  }
+}

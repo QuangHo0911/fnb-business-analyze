@@ -1,0 +1,40 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "fnb-stage2-demand-contract-v1.0.0",
+  "version": "1.0.0",
+  "type": "object",
+  "required": [
+    "contractVersion",
+    "posSystem",
+    "eInvoiceSystem",
+    "vatRate",
+    "estimatedDiscountRate",
+    "verifiedReceipts",
+    "variantDemand",
+    "mediumGateMG02Passed"
+  ],
+  "properties": {
+    "contractVersion": { "const": "1.0.0" },
+    "posSystem": { "type": "string" },
+    "eInvoiceSystem": { "type": "string" },
+    "vatRate": { "type": "number", "minimum": 0, "maximum": 0.2 },
+    "estimatedDiscountRate": { "type": "number", "minimum": 0, "maximum": 0.5 },
+    "verifiedReceipts": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": ["id", "type", "branch", "sourceUrl", "evidenceTier"]
+      }
+    },
+    "variantDemand": {
+      "type": "array",
+      "minItems": 2,
+      "items": {
+        "type": "object",
+        "required": ["variantId", "netAovVnd", "ordersPerActiveDay", "activeDaysPerMonth", "monthlyNetSalesMVnd"]
+      }
+    },
+    "mediumGateMG02Passed": { "type": "boolean" }
+  }
+}

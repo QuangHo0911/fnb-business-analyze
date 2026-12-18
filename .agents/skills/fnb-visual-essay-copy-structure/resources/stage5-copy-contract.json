@@ -1,0 +1,33 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "fnb-stage5-copy-contract-v1.0.0",
+  "version": "1.0.0",
+  "type": "object",
+  "required": [
+    "contractVersion",
+    "headline",
+    "stepCount",
+    "aiArtworkDisclosureIncluded",
+    "linterResults",
+    "mediumGatesPassed"
+  ],
+  "properties": {
+    "contractVersion": { "const": "1.0.0" },
+    "headline": { "type": "string", "minLength": 20 },
+    "stepCount": { "type": "integer", "minimum": 8, "maximum": 14 },
+    "aiArtworkDisclosureIncluded": { "const": true },
+    "linterResults": {
+      "type": "object",
+      "required": ["errors", "plain006", "plain007"],
+      "properties": {
+        "errors": { "const": 0 },
+        "plain006": { "const": 0 },
+        "plain007": { "const": 0 }
+      }
+    },
+    "mediumGatesPassed": {
+      "type": "object",
+      "required": ["MG-08", "MG-09"]
+    }
+  }
+}
