@@ -1,0 +1,68 @@
+Source-URL: https://digital.gov/guides/plain-language
+Fetched: 2026-12-18T14:04:06+00:00
+
+Skip to main content
+An official website of the United States government
+Here’s how you know
+Here’s how you know
+Official websites use .gov
+A .gov website belongs to an official government
+organization in the United States.
+Secure .gov websites use HTTPS
+A
+lock (
+) or https:// means you’ve safely connected to
+the .gov website. Share sensitive information only on official,
+secure websites.
+Guidance on building better digital services in government
+Menu
+Join communities
+Browse resources
+Explore guides
+Read blogs
+Search Digital.gov
+Plain language guide series
+Get started
+Plain language – content that is clear and easy to understand – is critical to helping the public to make sense of their obligations and benefits. These guides are designed to help web managers and content strategists to understand why and how to create content that readers can understand. Not only is plain language more efficient and effective. It is also the law.
+The Plain Writing Act of 2010 established the requirement that content for the public is written for its specific audience. These guides help you to understand how to create, design and test content so your specific audience understands it.
+Featured resources
+Principles of plain language
+Overview of plain language principles, writing for your audience, and the Plain Writing Act of 2010.
+Explore principles of plain language
+Writing for understanding
+An overview of how to write clear content that follows plain language guidelines.
+Explore writing for understanding
+Design for understanding
+How content design can support plain language.
+Explore design for understanding
+Test for understanding
+Learn how to test that your content is easily understandable.
+Explore test for understanding
+This content is adapted from PlainLanguage.gov
+Selections of PlainLanguage.gov content–especially those most relevant for digital teams–have been carried forward in this set of plain language guides. All of the original content from the PlainLanguage.gov website is archived in the PlainLanguage.gov GitHub repository. Specific former pages are viewable in the Guidelines section of the repository.
+Header image credit: Magnific
+Return to top
+Learn
+Join communities
+Browse resources
+Explore guides
+Read blogs
+Grow
+Contribute to Digital.gov
+Submit a GitHub issue
+Connect
+About us
+Contact us
+Site policies
+Digital.gov
+Powered by the
+U.S. General Services Administration
+About GSA
+Accessibility statement
+FOIA requests
+No FEAR Act data
+Office of the Inspector General
+Performance reports
+Privacy policy
+Looking for U.S. government information and services?
+Visit USA.gov

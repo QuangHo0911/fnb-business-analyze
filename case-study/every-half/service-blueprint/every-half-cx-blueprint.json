@@ -226,14 +226,14 @@
             { "step": "Bước 3", "actor": "Thu ngân", "text": "Gợi ý ghép cặp bánh ngọt nướng mới theo khung giờ sáng/trưa để nâng giá trị hóa đơn trung bình (AOV)." }
           ],
           "backstageSteps": [
-            { "step": "Bước 1", "actor": "Thu ngân", "text": "Châm bánh ngọt mới lên tủ kính theo khung giờ cao điểm và kiểm soát nhiệt độ bảo quản tủ lạnh sữa Meiji (2-4 độ C) cùng tồn kho Oatside." },
+            { "step": "Bước 1", "actor": "Thu ngân", "text": "Châm bánh ngọt mới lên tủ kính theo khung giờ cao điểm và kiểm soát tồn kho sữa tươi Meiji cùng sữa yến mạch Oatside." },
             { "step": "Bước 2", "actor": "Barista", "text": "Kiểm tra thông số chiết xuất đầu ca để các dòng cà phê máy (từng giảm giá ngược dòng 8%-10%) luôn giữ đồng đều chất lượng." }
           ],
           "support": [
             { "actor": "Hệ thống", "text": "Đồng bộ menu, giá bán và trạng thái hết món theo thời gian thực giữa quầy và Every Half Mobile App." }
           ],
           "failPoint": "Khách mới thấy ngợp trước tên giống hạt đặc sản hoặc món bánh/sữa yến mạch hết đột ngột giữa ca sáng khiến giảm AOV.",
-          "mitigation": "Chuẩn hóa kịch bản tư vấn 2 câu bằng ngôn ngữ vị giác gần gũi (đậm-ngậy-thanh) và thiết lập ngưỡng dự trữ Oatside Barista nhiệt độ phòng 12 tháng tại kho quán.",
+          "mitigation": "Chuẩn hóa kịch bản tư vấn 2 câu bằng ngôn ngữ vị giác gần gũi (đậm-ngậy-thanh) và thiết lập ngưỡng dự trữ tồn kho Oatside Barista ổn định tại quầy.",
           "recoveryPlaybook": {
             "trigger": "Khách phân vân lâu không chọn được món hoặc món muốn gọi tạm hết tại quầy.",
             "owner": "Barista",
@@ -740,8 +740,8 @@
         { "id": "inv-02", "item": "Trang định vị cửa hàng everyhalf.vn", "cat": "Nền tảng số", "actor": "Marketing & CRM", "action": "Cập nhật danh sách quán và tiện ích pet-friendly", "stage": "S1 · Khám phá và Tiếp cận", "cycle": "Khi mở quán mới" },
         { "id": "inv-03", "item": "Biển hiệu mặt tiền chuẩn nhận diện", "cat": "Không gian", "actor": "Quản lý ca", "action": "Kiểm tra vệ sinh và nhận diện lối vào", "stage": "S1 · Khám phá và Tiếp cận", "cycle": "Hằng ngày" },
         { "id": "inv-04", "item": "Hệ thống pha âm bàn Modbar", "cat": "Thiết bị Bar", "actor": "Barista", "action": "Phá rào cản quầy bar để tư vấn cá nhân hóa", "stage": "S2 · Đặt món và Tư vấn tại Quầy Mở", "cycle": "Bảo trì định kỳ tháng" },
-        { "id": "inv-05", "item": "Sữa yến mạch Oatside Barista 1L", "cat": "Nguyên liệu", "actor": "Barista", "action": "Phục vụ đổi sữa hạt miễn phí (hạn 12 tháng nhiệt độ phòng; mở nắp 5 ngày)", "stage": "S2 · Đặt món và Tư vấn tại Quầy Mở", "cycle": "Nhập kho theo tuần" },
-        { "id": "inv-06", "item": "Sữa tươi thanh trùng Meiji 946ml", "cat": "Nguyên liệu", "actor": "Barista", "action": "Pha chế đồ uống nền sữa tươi (trữ lạnh 2-4 độ C; mở nắp dùng 2-3 ngày)", "stage": "S2 · Đặt món và Tư vấn tại Quầy Mở", "cycle": "Giao lạnh 2-3 ngày/lần" },
+        { "id": "inv-05", "item": "Sữa yến mạch Oatside Barista 1L", "cat": "Nguyên liệu", "actor": "Barista", "action": "Phục vụ đổi sữa hạt miễn phí giảm 3.500 đ/ly COGS", "stage": "S2 · Đặt món và Tư vấn tại Quầy Mở", "cycle": "Nhập kho theo tuần" },
+        { "id": "inv-06", "item": "Sữa tươi thanh trùng Meiji 946ml", "cat": "Nguyên liệu", "actor": "Barista", "action": "Pha chế đồ uống nền sữa tươi tiêu chuẩn tại quầy", "stage": "S2 · Đặt món và Tư vấn tại Quầy Mở", "cycle": "Giao lạnh định kỳ" },
         { "id": "inv-07", "item": "Bảng menu quầy đồng giá toàn chuỗi", "cat": "Vật phẩm quầy", "actor": "Thu ngân", "action": "Hiển thị giá neo 50.000 đ và miễn phí sữa yến mạch", "stage": "S2 · Đặt món và Tư vấn tại Quầy Mở", "cycle": "Theo đợt đổi menu" },
         { "id": "inv-08", "item": "Tủ trưng bày bánh ngọt kính trong", "cat": "Thiết bị Quầy", "actor": "Thu ngân", "action": "Kích thích thị giác mua kèm bánh tại quầy gọi món", "stage": "S2 · Đặt món và Tư vấn tại Quầy Mở", "cycle": "Vệ sinh hằng ngày" },
         { "id": "inv-09", "item": "Bánh ngọt nướng mới (Croissant / Cruffin)", "cat": "Nguyên liệu", "actor": "Thu ngân", "action": "Bán chéo bữa sáng và brunch nâng AOV", "stage": "S2 · Đặt món và Tư vấn tại Quầy Mở", "cycle": "Giao mới hằng sáng" },
@@ -1103,14 +1103,14 @@
             { "step": "Step 3", "actor": "Cashier", "text": "Suggests morning/lunch pastry pairings displayed at eye level to lift average check (AOV)." }
           ],
           "backstageSteps": [
-            { "step": "Step 1", "actor": "Cashier", "text": "Replenishes fresh pastries ahead of peak waves and monitors 2-4 C cold-chain storage for Meiji alongside ambient Oatside stock." },
+            { "step": "Step 1", "actor": "Cashier", "text": "Replenishes fresh pastries ahead of peak waves and monitors Meiji fresh milk and Oatside Barista stock levels." },
             { "step": "Step 2", "actor": "Barista", "text": "Calibrates morning espresso extraction so contrarian 8%-10% price-cut core drinks maintain strict consistency." }
           ],
           "support": [
             { "actor": "System", "text": "Real-time menu, pricing, and out-of-stock sync between counter POS and Every Half Mobile App." }
           ],
           "failPoint": "First-time guests feel overwhelmed by single-origin names, or morning pastries/Oatside stock run low and cap AOV.",
-          "mitigation": "Standardize a 2-question plain-taste guide (bold, creamy, bright) and keep ample ambient 12-month Oatside Barista par stock on site.",
+          "mitigation": "Standardize a 2-question plain-taste guide (bold, creamy, bright) and keep ample Oatside Barista par stock on site.",
           "recoveryPlaybook": {
             "trigger": "Guest hesitates at menu or requested seasonal item/pastry is temporarily sold out.",
             "owner": "Barista",
@@ -1617,8 +1617,8 @@
         { "id": "inv-02", "item": "Store Locator Page everyhalf.vn", "cat": "Digital Platform", "actor": "Marketing & CRM", "action": "Publish store directory and pet-friendly tags", "stage": "S1 · Discovery & Organic Access", "cycle": "Per new store" },
         { "id": "inv-03", "item": "Brand-Standard Storefront Signage", "cat": "Space Asset", "actor": "Shift Lead", "action": "Ensure clean storefront visibility at opening", "stage": "S1 · Discovery & Organic Access", "cycle": "Daily" },
         { "id": "inv-04", "item": "Modbar Under-Counter Espresso System", "cat": "Bar Equipment", "actor": "Barista", "action": "Remove counter barrier for personal consultation", "stage": "S2 · Order & Modbar Consultation", "cycle": "Monthly maintenance" },
-        { "id": "inv-05", "item": "Oatside Barista Oat Milk 1L", "cat": "Consumable", "actor": "Barista", "action": "Deliver free oat milk swap (12-month ambient shelf life; 5 days opened)", "stage": "S2 · Order & Modbar Consultation", "cycle": "Weekly restock" },
-        { "id": "inv-06", "item": "Meiji Pasteurized Fresh Milk 946ml", "cat": "Consumable", "actor": "Barista", "action": "Craft fresh-milk drinks (2-4 C cold chain; best 2-3 days opened)", "stage": "S2 · Order & Modbar Consultation", "cycle": "Cold delivery every 2-3 days" },
+        { "id": "inv-05", "item": "Oatside Barista Oat Milk 1L", "cat": "Consumable", "actor": "Barista", "action": "Deliver free oat milk swap saving ~3,500 VND/cup COGS", "stage": "S2 · Order & Modbar Consultation", "cycle": "Weekly restock" },
+        { "id": "inv-06", "item": "Meiji Pasteurized Fresh Milk 946ml", "cat": "Consumable", "actor": "Barista", "action": "Craft standard fresh-milk espresso drinks", "stage": "S2 · Order & Modbar Consultation", "cycle": "Scheduled cold delivery" },
         { "id": "inv-07", "item": "Chain-Wide Counter Menu Board", "cat": "Counter Prop", "actor": "Cashier", "action": "Display 50k VND anchor and free oat milk policy", "stage": "S2 · Order & Modbar Consultation", "cycle": "Per menu cycle" },
         { "id": "inv-08", "item": "Glass Pastry Display Cabinet", "cat": "Counter Equipment", "actor": "Cashier", "action": "Trigger visual breakfast/brunch cross-selling", "stage": "S2 · Order & Modbar Consultation", "cycle": "Daily sanitation" },
         { "id": "inv-09", "item": "Freshly Baked Pastry (Croissant / Cruffin)", "cat": "Consumable", "actor": "Cashier", "action": "Pair baked goods to lift average order value", "stage": "S2 · Order & Modbar Consultation", "cycle": "Daily morning delivery" },

@@ -52,8 +52,8 @@
       </p>
 
       <figure class="editorial-figure">
-        <img src="assets/hero-every-half.jpg" alt="Minh họa màu nước quầy cà phê đặc sản Every Half trong sảnh văn phòng buổi sáng tại Sài Gòn" width="1280" height="720" />
-        <figcaption>Cảnh quen thuộc vào giờ cao điểm sáng tại một quầy cà phê sảnh văn phòng: khách mua nhanh ly cà phê sữa yến mạch và cầm theo tờ hóa đơn trở lại bàn làm việc.</figcaption>
+        <img src="assets/hero-every-half.jpg" alt="Minh họa màu nước quầy mở Modbar của Every Half: barista mặc tạp dề đen trao ly cà phê kem chấm tím mận cho khách văn phòng bên bảng QR và tủ bánh croissant" width="1280" height="720" />
+        <figcaption>Quầy mở lắp vòi chiết xuất âm bàn Modbar tại Every Half: không có khối máy pha lớn chắn tầm mắt, giúp barista trò chuyện trực tiếp, khách thanh toán QR nhanh và dễ chọn thêm bánh nướng hay hạt rang.</figcaption>
       </figure>
 
       <div class="prose-column">
@@ -72,7 +72,9 @@
         <a href="#act-receipts">1. Hóa đơn thật</a>
         <a href="#act-sunburst">2. Cấu trúc lãi 15%</a>
         <a href="#act-stores">3. Bức tranh 47 quán</a>
-        <a href="#act-outro">4. So sánh Starbucks</a>
+        <a href="#act-roastery">4. Tự rang &amp; Nhân xanh</a>
+        <a href="#act-cx">5. Hành trình CX</a>
+        <a href="#act-outro">6. So sánh Starbucks</a>
         <a href="#method">Nguồn dữ liệu</a>
       </nav>
     </section>
@@ -590,7 +592,321 @@
     </section>
 
     <!-- ================================================================
-         ACT 4: OUTRO, STARBUCKS BENCHMARK & METHODOLOGY (max-width: 600px)
+         ACT 4: SELF-ROASTING & GREEN BEAN SCROLLYTELLING (Steps 11-12)
+         ================================================================ -->
+    <section class="tile-wrapper" id="act-roastery">
+      <div class="viz-tile">
+        <div class="roastery-stage">
+          <div class="viz-title-bar" style="min-height: 44px; margin-bottom: 0.45rem;">
+            <h2 class="viz-static-title" id="roast-title">Bốn tầng mô hình tự rang hạt tại thị trường cà phê Việt Nam</h2>
+            <p class="viz-static-sub" id="roast-sub">Trục ngang: quy mô chuỗi (quán) · Trục dọc: giá bán lẻ trung bình/ly · Bấm vào từng chấm để soi chi tiết</p>
+          </div>
+
+          <div class="roast-svg-wrap">
+            <svg class="roast-svg" id="roast-svg" viewBox="0 0 660 300" role="img" aria-label="Biểu đồ định vị bốn tầng mô hình tự rang cà phê tại Việt Nam"></svg>
+          </div>
+
+          <!-- Interactive Break-Even Bar Strip (highlighted on Step 12) -->
+          <div class="roast-breakeven" id="roast-breakeven">
+            <div class="roast-be-item">
+              <span>Mua hạt rang sẵn</span>
+              <strong>450k–650k ₫/kg</strong>
+              <small>9.000–13.000 ₫/ly · Vốn linh hoạt</small>
+            </div>
+            <div class="roast-be-item is-focus">
+              <span>Tự rang nội địa (Every Half)</span>
+              <strong>150k–260k ₫/kg</strong>
+              <small>3.300–4.300 ₫/ly · Cần &ge; 20 quán</small>
+            </div>
+            <div class="roast-be-item">
+              <span>Nhập khẩu 100% (XLIII)</span>
+              <strong>Giá sàn + tỷ giá</strong>
+              <small>Bán 90k–300k+/ly · Khó mở chuỗi</small>
+            </div>
+          </div>
+
+          <!-- Clickable Roaster Detail Card (Pudding .store-tip) -->
+          <div class="store-tip" id="roast-tip" aria-live="polite">
+            <div class="store-tip__head">
+              <span class="store-tip__name" id="rt-name">Every Half Coffee Roasters</span>
+              <span class="store-tip__tag pill--ebit" id="rt-tier">Tầng 2 · Scale-up Specialty</span>
+            </div>
+            <div id="rt-desc" style="color: #444;">2 xưởng rang (Thảo Điền rộng hơn 600 m², điện mặt trời) dùng máy Loring S15 không khói và Giesen W6A. Lấy vùng trồng nội địa làm lõi sản lượng.</div>
+            <div class="store-tip__grid">
+              <div class="store-tip__cell">
+                <span>Quy mô chuỗi</span>
+                <strong id="rt-scale">47 cửa hàng</strong>
+              </div>
+              <div class="store-tip__cell">
+                <span>Khung giá bán</span>
+                <strong id="rt-price">50k–85k ₫/ly</strong>
+              </div>
+              <div class="store-tip__cell">
+                <span>Chiến lược nhân xanh</span>
+                <strong id="rt-bean">Nội địa 18→50 ha</strong>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="text-column">
+        <div class="step section-change" data-step="11">
+          <div class="body">
+            <span class="step-eyebrow">Hồi 4 · Bốn tầng tự rang tại Việt Nam</span>
+            <h2 class="step-heading">Cùng mở xưởng rang riêng, nhưng Every Half đứng tách biệt hẳn Highlands lẫn nhóm nhập hạt ngoại</h2>
+            <p>
+              Trên bản đồ bên cạnh, các chuỗi đại trà như <span class="pill pill--opex">Highlands (nhà máy 500 tỷ PROBAT)</span> hay Milano chạy sản lượng hàng nghìn tấn ở khu công nghiệp để bán giá bình dân. Ở cực ngược lại, <span class="pill pill--cogs">XLIII (tiền thân 43 Factory)</span> nhập trực tiếp 100% hạt micro-lot quốc tế nên giá bán lên 90.000 đến hơn 300.000 ₫ mỗi ly và khó vượt quá vài flagship.
+            </p>
+            <p>
+              Every Half lấp đúng khoảng trống giữa hai cực bằng
+              <button type="button" class="annot-btn pill--ebit" data-annot="annot-roastery" aria-expanded="false">
+                xưởng rang kép đặt ngay Thảo Điền <span class="annot-plus">+</span>
+              </button>,
+              nơi khách vừa nhìn thấy máy rang vận hành vừa mua được ly cà phê đặc sản ở khung 50.000 đến 85.000 ₫.
+            </p>
+            <div class="annotation-span" id="annot-roastery">
+              <strong>Hạ tầng rang của Every Half:</strong> Flagship Thảo Điền rộng hơn 600 m² tích hợp điện mặt trời, vận hành máy Loring S15 (đối lưu khí nóng tích hợp đốt khói nên đặt được trong khu dân cư) cùng máy Giesen W6A và Giesen W1A rang mẫu thử.
+            </div>
+          </div>
+        </div>
+
+        <div class="step" data-step="12">
+          <div class="body">
+            <span class="step-eyebrow">Ngưỡng hòa vốn &amp; Chiến lược nhân xanh</span>
+            <h2 class="step-heading">Tự mở xưởng rang chỉ thắng khi vượt ngưỡng sản lượng và kiểm soát được vốn mùa vụ</h2>
+            <p>
+              Tự mua nhân xanh và tự rang (đã cộng 14% đến 18% hao hụt bay hơi) kéo giá vốn hạt xuống còn <span class="pill pill--cogs">150.000 đến 260.000 ₫/kg</span> thay vì 450.000 đến 650.000 ₫/kg mua rang sẵn. Nhưng cái giá phải trả là chi phí máy móc, đốt khói, kho mát và
+              <button type="button" class="annot-btn pill--labor" data-annot="annot-be" aria-expanded="false">
+                ngưỡng hòa vốn sản lượng <span class="annot-plus">+</span>
+              </button>.
+            </p>
+            <div class="annotation-span" id="annot-be">
+              <strong>Bài toán hòa vốn xưởng rang:</strong> Ngay cả xưởng nhỏ máy 5 kg định phí khoảng 40 triệu ₫ mỗi tháng đã cần tối thiểu 400 kg thành phẩm mới hòa vốn. Với dàn máy Loring S15 và Giesen, xưởng chỉ tối ưu khi chuỗi đạt khoảng 20 đến 40 cửa hàng trở lên hoặc có kênh B2B và CPG bù công suất.
+            </div>
+            <p>
+              Chọn <strong>vùng trồng nội địa làm lõi</strong> (Đắk Lắk, Cầu Đất, Điện Biên cùng các giống Fine Robusta, Liberica, Starmaya, Marsellesa) giúp Every Half tránh tỷ giá USD và thuế nhập khẩu, nhưng buộc công ty phải dùng vốn gọi để ứng tiền gom hạt mỗi vụ thu hoạch tháng 11 đến tháng 2.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Visual Breather Illustration between Act 4 & Act 5 -->
+    <figure class="editorial-figure editorial-figure--compact">
+      <img src="assets/cx-third-place-cupping.jpg" alt="Minh họa màu nước không gian thứ ba của Every Half: góc bàn dài làm việc thân thiện thú cưng bên trái và bàn Cupping nếm thử cà phê cùng barista bên phải" width="1280" height="720" loading="lazy" />
+      <figcaption>Hai nhịp trải nghiệm nuôi doanh thu bền vững tại quán: không gian làm việc yên tĩnh có mảng xanh thân thiện thú cưng (trái) và các buổi Cupping giáo dục khẩu vị giúp nâng mức sẵn lòng trả (phải).</figcaption>
+    </figure>
+
+    <!-- ================================================================
+         ACT 5: CX JOURNEY & INTERACTIVE SERVICE BLUEPRINT SCROLLYTELLING (Steps 13-16)
+         ================================================================ -->
+    <section class="tile-wrapper" id="act-cx">
+      <div class="viz-tile">
+        <div class="bp-stage">
+          <div class="viz-title-bar" style="min-height: 44px; margin-bottom: 0.45rem;">
+            <h2 class="viz-static-title" id="bp-title">Lát cắt Service Blueprint: Quầy mở Modbar nâng tỷ lệ chuyển đổi và giá trị đơn</h2>
+            <p class="viz-static-sub" id="bp-sub">Cuộn từng bước bên cạnh hoặc bấm chọn chặng để soi lớp Mặt tiền, Hậu trường và Điểm gãy</p>
+          </div>
+
+          <div class="bp-tabs" role="tablist" aria-label="Chọn lát cắt Service Blueprint">
+            <button type="button" class="bp-tab is-active" data-bp="s2" role="tab" aria-selected="true">S2 · Modbar</button>
+            <button type="button" class="bp-tab" data-bp="s3" role="tab" aria-selected="false">S3 · QR &amp; Zalo</button>
+            <button type="button" class="bp-tab" data-bp="s5" role="tab" aria-selected="false">S5 · Không gian</button>
+            <button type="button" class="bp-tab" data-bp="s67" role="tab" aria-selected="false">S6–S7 · Loyalty &amp; CPG</button>
+          </div>
+
+          <div class="bp-card-live">
+            <!-- Slice 1: S2 Modbar -->
+            <article class="bp-slice is-active" id="bp-s2" role="tabpanel">
+              <div class="bp-slice__meta">
+                <span class="bp-badge bp-badge--peak">Signature Peak #1 · Cảm xúc 5/5</span>
+                <span class="bp-lever">Đòn bẩy: <strong>Conversion &amp; AOV</strong></span>
+              </div>
+              <div class="bp-lanes">
+                <div class="bp-lane">
+                  <span class="bp-lane__label">Bằng chứng &amp; Hành động khách hàng</span>
+                  <p>Nhìn thấy quầy mở Modbar không vách ngăn, bảng giá neo 50.000 ₫ và tủ bánh Croissant ngang tầm mắt; đổi miễn phí sang Oatside và dễ chọn thêm bánh sáng.</p>
+                </div>
+                <div class="bp-divider"><span>Tuyến tương tác</span></div>
+                <div class="bp-lane">
+                  <span class="bp-lane__label">Mặt tiền (Frontstage · Barista &amp; Thu ngân)</span>
+                  <p>Barista hỏi gu uống trực diện để tư vấn nâng món specialty hoặc seasonal; thu ngân chủ động giới thiệu miễn phí Oat Milk và gợi ý ghép bánh nướng.</p>
+                </div>
+                <div class="bp-divider"><span>Tuyến hữu hình</span></div>
+                <div class="bp-lane">
+                  <span class="bp-lane__label">Hậu trường &amp; Hệ thống (Backstage)</span>
+                  <p>Hạt tự rang giữ COGS ở 3.300–4.300 ₫/shot; giá sỉ Oatside thấp hơn Meiji khoảng 3.500 ₫/ly giúp quán tăng biên gộp ngay khi miễn phụ phí sữa hạt.</p>
+                </div>
+                <div class="bp-lane bp-lane--recovery">
+                  <span class="bp-lane__label">Cơ chế bảo vệ trải nghiệm</span>
+                  <p>Từng chủ động giảm giá cà phê máy 8%–10% để giữ thói quen uống hằng ngày; cam kết pha lại miễn phí nếu khách mới uống không hợp gu tư vấn.</p>
+                </div>
+              </div>
+            </article>
+
+            <!-- Slice 2: S3 Checkout & Zalo CRM -->
+            <article class="bp-slice" id="bp-s3" role="tabpanel">
+              <div class="bp-slice__meta">
+                <span class="bp-badge bp-badge--friction">Điểm ma sát CX · Cảm xúc 3/5</span>
+                <span class="bp-lever">Đòn bẩy: <strong>CRM &amp; Đơn B2B</strong></span>
+              </div>
+              <div class="bp-lanes">
+                <div class="bp-lane">
+                  <span class="bp-lane__label">Bằng chứng &amp; Hành động khách hàng</span>
+                  <p>Mở thẻ thành viên ngay trong Zalo Mini App (không tải app), quét Momo hoặc VietQR trong 10 giây; nhóm văn phòng tự quét QR trên bill lấy HĐĐT VAT 8% trong 2 giờ.</p>
+                </div>
+                <div class="bp-divider"><span>Tuyến tương tác</span></div>
+                <div class="bp-lane">
+                  <span class="bp-lane__label">Mặt tiền (Frontstage · Thu ngân)</span>
+                  <p>Thao tác trên iPOS FABi theo luồng hai tốc độ: khách mua gấp giờ sáng chỉ cần đọc số điện thoại dưới 5 giây thay vì đứng chờ xác thực OTP tại quầy.</p>
+                </div>
+                <div class="bp-divider"><span>Tuyến hữu hình</span></div>
+                <div class="bp-lane">
+                  <span class="bp-lane__label">Hậu trường &amp; Hệ thống (Backstage)</span>
+                  <p>iPOS liên thông một đối một với M-Invoice cấp Mã Cơ quan Thuế tự động cho đơn nhóm 360k–495k ₫, đồng bộ lịch sử món về CRM Zalo Mini App.</p>
+                </div>
+                <div class="bp-lane bp-lane--recovery">
+                  <span class="bp-lane__label">Điểm gãy thực tế &amp; Khắc phục</span>
+                  <p>Bỏ hẳn thẻ giấy giữa năm 2026 từng gây tranh luận về ma sát thao tác trên Threads và CafeF. Zalo Mini App không cần cài app kèm quy đổi tem cũ là van giảm ma sát bắt buộc.</p>
+                </div>
+              </div>
+            </article>
+
+            <!-- Slice 3: S5 Third Place & Cupping -->
+            <article class="bp-slice" id="bp-s5" role="tabpanel">
+              <div class="bp-slice__meta">
+                <span class="bp-badge bp-badge--peak">Signature Peak #2 · Cảm xúc 5/5</span>
+                <span class="bp-lever">Đòn bẩy: <strong>Dòng tiền 7 ngày &amp; WTP</strong></span>
+              </div>
+              <div class="bp-lanes">
+                <div class="bp-lane">
+                  <span class="bp-lane__label">Bằng chứng &amp; Hành động khách hàng</span>
+                  <p>Ngồi làm việc tại bàn dài có ổ cắm hoặc mang thú cưng tới khu sân vườn cuối tuần; khách yêu cà phê dự buổi Cupping và Workshop tại xưởng rang mở Thảo Điền.</p>
+                </div>
+                <div class="bp-divider"><span>Tuyến tương tác</span></div>
+                <div class="bp-lane">
+                  <span class="bp-lane__label">Mặt tiền (Frontstage · Quản lý ca &amp; Barista)</span>
+                  <p>Quản lý ca giữ âm lượng vừa phải, dọn bàn nhanh và chuẩn bị bát nước thú cưng; barista dẫn dắt buổi nếm thử nâng mức sẵn lòng trả cho hạt đặc sản Việt.</p>
+                </div>
+                <div class="bp-divider"><span>Tuyến hữu hình</span></div>
+                <div class="bp-lane">
+                  <span class="bp-lane__label">Hậu trường &amp; Hệ thống (Backstage)</span>
+                  <p>Xưởng rang kiểm định cupping QC trước khi giao 47 quán; xếp ca linh hoạt theo biến thể (Office cắt ca tối, Shophouse dồn lực phục vụ cả cuối tuần).</p>
+                </div>
+                <div class="bp-lane bp-lane--recovery">
+                  <span class="bp-lane__label">Điểm gãy thực tế &amp; Khắc phục</span>
+                  <p>Review thực tế ghi nhận một số chi nhánh hot bị đông và ồn giờ cao điểm cuối tuần. Phân vùng mềm bàn làm việc yên tĩnh với khu trò chuyện giúp giữ trọn cả hai tệp khách.</p>
+                </div>
+              </div>
+            </article>
+
+            <!-- Slice 4: S6-S7 Loyalty & CPG -->
+            <article class="bp-slice" id="bp-s67" role="tabpanel">
+              <div class="bp-slice__meta">
+                <span class="bp-badge bp-badge--ending">Retention &amp; Positive Ending · 5/5</span>
+                <span class="bp-lever">Đòn bẩy: <strong>Frequency &amp; CPG LTV</strong></span>
+              </div>
+              <div class="bp-lanes">
+                <div class="bp-lane">
+                  <span class="bp-lane__label">Bằng chứng &amp; Hành động khách hàng</span>
+                  <p>Theo dõi thanh tiến độ 10 tem tặng 1 và bốn hạng thành viên trên Zalo Mini App, thử món Seasonal mới, rồi mua hộp Drip Bag hoặc gói hạt 250 g tại kệ quầy mang về.</p>
+                </div>
+                <div class="bp-divider"><span>Tuyến tương tác</span></div>
+                <div class="bp-lane">
+                  <span class="bp-lane__label">Mặt tiền (Frontstage · Thu ngân &amp; Barista)</span>
+                  <p>Thu ngân gợi ý Drip Bag Smooth &amp; Creamy hoặc Sweet &amp; Smooth trùng gu ly vừa uống và chào tạm biệt ấm áp; barista xay hạt miễn phí đúng cỡ dụng cụ tại nhà.</p>
+                </div>
+                <div class="bp-divider"><span>Tuyến hữu hình</span></div>
+                <div class="bp-lane">
+                  <span class="bp-lane__label">Hậu trường &amp; Hệ thống (Backstage)</span>
+                  <p>CRM chạy song song hai động cơ: Tích tem có kỳ hạn (chỉ tính đồ uống tạo nhịp tuần) và Tích điểm 1.000 ₫ đổi 1 điểm trong 12 tháng nâng 4 hạng NEW, FRIEND, CHAMPION, SOULMATE.</p>
+                </div>
+                <div class="bp-lane bp-lane--recovery">
+                  <span class="bp-lane__label">Mở rộng doanh thu vượt trần số ghế</span>
+                  <p>Kênh CPG đa nền tảng (everyhalf.vn, Shopee, Lazada, siêu thị và thử nghiệm xuất khẩu Bắc Mỹ) mở rộng chi tiêu của khách quen cả vào những ngày không tới quán.</p>
+                </div>
+              </div>
+            </article>
+
+            <p class="bp-card__foot">
+              Xem trọn 7 chặng &amp; 28 hạng mục vận hành trong <a href="04-roastery-sourcing-and-cx-revenue-model.md">hồ sơ Tự rang &amp; CX</a> và <a href="service-blueprint/every-half-cx-blueprint.json">Service Blueprint song ngữ</a>.
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <div class="text-column">
+        <div class="step section-change" data-step="13">
+          <div class="body">
+            <span class="step-eyebrow">Hồi 5 · Hành trình CX tối ưu doanh thu</span>
+            <h2 class="step-heading">Quầy mở Modbar và chính sách miễn phí sữa yến mạch biến lần ghé đầu thành đơn hàng có biên lãi cao</h2>
+            <p>
+              Sản lượng toàn chuỗi tăng <span class="pill pill--ebit">3,44 lần trong một năm</span> nhưng Every Half hiếm khi chạy khuyến mãi giảm sâu. Điểm bùng nổ đầu tiên trên Service Blueprint nằm ngay tại chặng đặt món (S2).
+            </p>
+            <p>
+              Dùng hệ thống <span class="pill pill--cogs">Modbar âm bàn</span> bỏ đi bức tường máy pha cồng kềnh giúp barista trò chuyện thẳng với khách, kéo chuyển đổi từ món cơ bản 50.000 ₫ sang dòng specialty, bánh nướng và sữa yến mạch miễn phụ thu.
+            </p>
+          </div>
+        </div>
+
+        <div class="step" data-step="14">
+          <div class="body">
+            <span class="step-eyebrow">Điểm ma sát thanh toán &amp; Dữ liệu CRM</span>
+            <h2 class="step-heading">Chuyển từ thẻ giấy sang Zalo Mini App để giữ dữ liệu, nhưng phải trả giá bằng bài toán tốc độ</h2>
+            <p>
+              Ở chặng thanh toán (S3), bill nhiệt iPOS in sẵn mã QR xuất <span class="pill pill--opex">hóa đơn VAT 8% trong 2 giờ</span> giúp giữ mượt các đơn nhóm văn phòng trị giá 360.000 đến 495.000 ₫.
+            </p>
+            <p>
+              Tuy nhiên, khi Every Half ngừng hẳn thẻ tích điểm giấy giữa năm 2026,
+              <button type="button" class="annot-btn pill--cogs" data-annot="annot-card" aria-expanded="false">
+                ma sát thao tác tại quầy <span class="annot-plus">+</span>
+              </button>
+              đã lập tức xuất hiện trong phản hồi của khách mua nhanh.
+            </p>
+            <div class="annotation-span" id="annot-card">
+              <strong>Phản hồi thực tế trên Threads &amp; CafeF:</strong> Một bộ phận khách mua gấp giờ sáng thấy bất tiện khi phải quét mã hoặc xác thực OTP. Triển khai Zalo Mini App (không cần tải app nặng) cùng luồng đọc nhanh số điện thoại là cách cân bằng giữa tốc độ và dữ liệu CRM.
+            </div>
+          </div>
+        </div>
+
+        <div class="step" data-step="15">
+          <div class="body">
+            <span class="step-eyebrow">Không gian thứ ba &amp; Giáo dục vị giác</span>
+            <h2 class="step-heading">Thiết kế tách hai nhịp giữ dòng tiền cả tuần, còn Cupping nâng mức sẵn lòng trả</h2>
+            <p>
+              Tại chặng thưởng thức (S5), các điểm Shophouse và M Village có mảng xanh, bàn dài ổ cắm và góc <span class="pill pill--labor">thân thiện thú cưng</span> để giữ doanh thu đều cả thứ Bảy và Chủ Nhật, bù cho nhóm Office Lobby đóng cửa lúc 18 giờ.
+            </p>
+            <p>
+              Song song đó, các buổi <strong>Cupping và Workshop</strong> giúp khách hiểu hương vị hạt Việt, giảm độ nhạy cảm với giá. Rủi ro cần quản trị ở chặng này là tình trạng quá tải và ồn vào cuối tuần tại các chi nhánh đông khách.
+            </p>
+          </div>
+        </div>
+
+        <div class="step" data-step="16">
+          <div class="body">
+            <span class="step-eyebrow">Cỗ máy giữ chân không phá giá</span>
+            <h2 class="step-heading">Loyalty hai động cơ kéo tần suất uống trong tuần, còn Drip Bag mở rộng doanh thu về nhà</h2>
+            <p>
+              Thay vì tung voucher giảm 50%, Every Half dùng
+              <button type="button" class="annot-btn pill--ebit" data-annot="annot-loyalty" aria-expanded="false">
+                cơ chế Loyalty kép <span class="annot-plus">+</span>
+              </button>
+              kết hợp thực đơn mùa vụ (Seasonal, New Crop) để khách uống 4 đến 5 lần mỗi tuần luôn có lý do quay lại.
+            </p>
+            <div class="annotation-span" id="annot-loyalty">
+              <strong>Hai động cơ trên everyhalf.vn:</strong> (1) Tích tem mua 10 tặng 1 có thời hạn theo chu kỳ (chỉ tính đồ uống, tạo áp lực quay lại ngắn hạn); (2) Tích điểm 1.000 ₫ đổi 1 điểm trong 12 tháng (tính cả bánh và CPG) chia 4 hạng NEW, FRIEND, CHAMPION và SOULMATE.
+            </div>
+            <p>
+              Ở bước rời quán (S7), kệ hộp <span class="pill pill--labor">Drip Bag và túi hạt 250 g</span> ngay quầy (xay miễn phí theo dụng cụ nhà) biến khách uống tại chỗ thành khách mua lẻ đa kênh trên web, Shopee, Lazada và siêu thị.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================================================================
+         ACT 6: OUTRO, STARBUCKS BENCHMARK & METHODOLOGY (max-width: 600px)
          ================================================================ -->
     <section class="outro-wrapper" id="act-outro">
       <figure class="editorial-figure" style="margin-top: 1rem;">
@@ -677,19 +993,19 @@
           Vì Công ty Cổ phần Every Half Bean (MST 0316718291) là doanh nghiệp tư nhân chưa niêm yết, báo cáo tài chính nội bộ không được công bố công khai. Toàn bộ mô hình trong bài viết này được dựng theo phương pháp ước tính từ dưới lên (bottom-up) và phân tách minh bạch thành ba tầng dữ liệu:
         </p>
         <ul>
-          <li><strong>Tầng 1 (Dữ liệu sơ cấp đã kiểm chứng):</strong> Thông tin gọi vốn 11 triệu USD (Pre-Series A 3 triệu USD, Series A 8 triệu USD) và biên lợi nhuận cửa hàng 14%–16% lấy từ <em>DSG Consumer Partners</em>, <em>Openspace Capital</em>, <em>VIR</em>, <em>CafeF</em> và <em>VnEconomy</em>. Quy mô 47 cửa hàng xác nhận từ <code>everyhalf.vn</code>, kèm lộ trình vùng trồng 8 ha (2025) lên 18 ha (2026) và mục tiêu 50 ha. Thiết bị rang Loring S15, Giesen và máy pha La Marzocco, Modbar trích từ <em>Sprudge</em>, <em>The Investor</em> và <em>The Dot Magazine</em>. Dữ liệu vận hành gồm khung lương Barista 7–10 triệu ₫, bảng menu và giờ mở cửa trên Google Maps, cùng 5 hóa đơn công khai: <a href="https://www.scribd.com/document/832430577/10049-EveryHalf" target="_blank" rel="noopener">Scribd 10049</a>, <a href="https://www.scribd.com/document/1037360883/0316718291-1C26MAR-2399-0107087606-30-01-2026" target="_blank" rel="noopener">Scribd 2399</a>, bill Sala #120244 trên Google Maps, bill Ngô Văn Năm #200245 trên TikTok và bill Hai Bà Trưng #210231.</li>
-          <li><strong>Tầng 2 (Tham chiếu thị trường TP.HCM 2025–2026):</strong> Đơn giá sỉ sữa tươi Meiji 946 ml và Oatside Barista 1 L lấy từ đại lý nguyên liệu pha chế TP.HCM. Giá hạt cà phê nhân xanh tham chiếu thị trường Đắk Lắk và Cầu Đất. Giá thuê mặt bằng tham chiếu tại mPlaza, The Hallmark, Vinhomes Central Park và KĐT Sala, đi kèm đơn giá thi công 5–7,5 triệu ₫/m² và báo cáo Form 10-K FY2024 của Starbucks Corporation.</li>
+          <li><strong>Tầng 1 (Dữ liệu sơ cấp đã kiểm chứng):</strong> Thông tin gọi vốn 11 triệu USD (Pre-Series A 3 triệu USD, Series A 8 triệu USD) và biên lợi nhuận cửa hàng 14%–16% lấy từ <em>DSG Consumer Partners</em>, <em>Openspace Capital</em>, <em>VIR</em>, <em>CafeF</em> và <em>VnEconomy</em>. Quy mô 47 cửa hàng xác nhận từ <code>everyhalf.vn</code>, kèm lộ trình vùng trồng 8 ha (2025) lên 18 ha (2026) và mục tiêu 50 ha. Thiết bị rang Loring S15, Giesen (xưởng Thảo Điền rộng hơn 600 m²) và máy pha La Marzocco, Modbar trích từ <em>Sprudge</em>, <em>The Investor</em>, <em>Saucefish</em> và <em>The Dot Magazine</em>. Chính sách giảm giá cà phê máy 8%–10%, miễn phí sữa yến mạch, chương trình thành viên 4 hạng (NEW, FRIEND, CHAMPION, SOULMATE), tích tem 10 tặng 1 trên Zalo Mini App và phản ứng bỏ thẻ giấy trích từ <code>everyhalf.vn</code>, <em>VietnamBiz</em>, <em>Kinh Tế Đồ Uống</em>, <em>CafeF</em>, <em>OA ZBS</em> và <em>Vietcetera</em>. Dữ liệu vận hành gồm khung lương Barista 7–10 triệu ₫, bảng menu và giờ mở cửa trên Google Maps, cùng 5 hóa đơn công khai: <a href="https://www.scribd.com/document/832430577/10049-EveryHalf" target="_blank" rel="noopener">Scribd 10049</a>, <a href="https://www.scribd.com/document/1037360883/0316718291-1C26MAR-2399-0107087606-30-01-2026" target="_blank" rel="noopener">Scribd 2399</a>, bill Sala #120244 trên Google Maps, bill Ngô Văn Năm #200245 trên TikTok và bill Hai Bà Trưng #210231.</li>
+          <li><strong>Tầng 2 (Tham chiếu thị trường TP.HCM 2025–2026):</strong> Đơn giá sỉ sữa tươi Meiji 946 ml và Oatside Barista 1 L lấy từ đại lý nguyên liệu pha chế TP.HCM. Giá hạt cà phê nhân xanh tham chiếu thị trường Đắk Lắk và Cầu Đất. Dữ liệu đối chiếu 4 tầng tự rang trích từ <code>highlandscoffee.com.vn</code>, <em>Báo Lao Động</em>, <code>milanocoffee.com.vn</code>, <code>43factory.coffee</code>, <code>lavicoffee.vn</code>, <code>okkiocaffe.com</code> và tham chiếu hòa vốn xưởng rang từ <code>mayrangcafe.vn</code>, <code>lacviet.vn</code>. Giá thuê mặt bằng tham chiếu tại mPlaza, The Hallmark, Vinhomes Central Park và KĐT Sala, đi kèm đơn giá thi công 5–7,5 triệu ₫/m² và báo cáo Form 10-K FY2024 của Starbucks Corporation.</li>
           <li><strong>Tầng 3 (Giả định mô hình):</strong> Các biến số chưa có nguồn nội bộ gồm cơ cấu từng nhóm món, tỷ lệ đơn qua ứng dụng giao hàng (tạm tính 20% doanh thu với mức phí 22%) và mức chiết khấu bình quân 4%. Mô hình cũng ước tính quy mô 45 nhân sự HQ, doanh thu B2B/CPG khoảng 2 tỷ ₫ mỗi tháng và lượng tiền mặt còn lại sau Series A. Các con số ước tính có sai số dự kiến khoảng 10% đến 15% so với sổ sách thực tế.</li>
         </ul>
         <p>
-          <strong>Ghi chú hình minh họa:</strong> Ba bức tranh minh họa màu nước trong bài được tạo bằng công cụ tạo ảnh AI (<code>image-generator</code> trên Antigravity) theo phong cách <em>Japanese Ink &amp; Warm Watercolor</em> nhằm minh họa không gian quán và chuỗi giá trị cà phê; chúng không phải ảnh chụp thực tế tại cửa hàng Every Half. Toàn bộ số liệu biểu đồ và thẻ hóa đơn được dựng trực tiếp bằng mã HTML và SVG từ nguồn dẫn chứng nêu trên.
+          <strong>Ghi chú hình minh họa:</strong> Bốn bức tranh minh họa màu nước trong bài được tạo bằng công cụ tạo ảnh AI (<code>image-generator</code> trên Antigravity) theo phong cách <em>Japanese Ink &amp; Warm Watercolor</em> nhằm minh họa không gian quán, trải nghiệm khách hàng và chuỗi giá trị cà phê; chúng không phải ảnh chụp thực tế tại cửa hàng Every Half. Toàn bộ số liệu biểu đồ, lát cắt Service Blueprint và thẻ hóa đơn được dựng trực tiếp bằng mã HTML và SVG từ nguồn dẫn chứng nêu trên.
         </p>
       </aside>
 
       <footer class="site-footer">
         <span>Case Study: Every Half Coffee Roasters · Business Analyze</span>
         <span>
-          <a href="README.md">Hồ sơ dữ liệu Markdown</a> · <a href="01-monthly-financial-statements.md">BCTC chi tiết</a>
+          <a href="README.md">Hồ sơ Markdown</a> · <a href="01-monthly-financial-statements.md">BCTC chi tiết</a> · <a href="04-roastery-sourcing-and-cx-revenue-model.md">Tự rang &amp; CX</a>
         </span>
       </footer>
     </section>

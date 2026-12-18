@@ -1,0 +1,37 @@
+{
+  "run_id": "disclaimers-261218",
+  "round": 0,
+  "status": "RUNNING",
+  "budget_used": 32,
+  "budget_total": 400,
+  "remaining_budget_calls": 368,
+  "gaps": [],
+  "resolved": [],
+  "required_claim_ids": [
+    "claim-disclaimer-legal-definition",
+    "claim-disclaimer-limits-cannot-override-deception",
+    "claim-ftc-clear-conspicuous-4ps",
+    "claim-ucc-conspicuous-warranty-disclaimer",
+    "claim-plain-language-layered-disclosure",
+    "claim-vn-consumer-law-unfair-terms-void"
+  ],
+  "minimum_independent_sources": 2,
+  "last_weighted_delta": 0.7142857142857143,
+  "researcher_runtime": "antigravity-gemini",
+  "version_applicability": "not_applicable",
+  "version_reason": "Conceptual legal-communication, regulatory disclosure, and UX drafting pack with no target software library.",
+  "execution_applicability": "not_applicable",
+  "execution_reason": "Domain knowledge pack on legal disclaimers and writing frameworks with no executable codebase.",
+  "resolutions": [
+    {
+      "atom": "a12",
+      "reason": "FTC 88 FR 48092 governs endorsement/performance claims (requiring substantiated generally expected performance disclosures); generic 'results may vary' templates apply only to general educational non-reliance notices without atypical result claims."
+    },
+    {
+      "atom": "a19",
+      "reason": "UCC 1-201(10) allows contrasting typography, boxes, or capital headings without forcing walls of ALL CAPS body text, reconciling legal conspicuousness with UK GDS sentence-case readability."
+    }
+  ],
+  "consecutive_low_delta_rounds": 0,
+  "has_viable_probe_remaining": false
+}

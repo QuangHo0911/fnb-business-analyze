@@ -1,0 +1,2212 @@
+[
+  {
+    "id": "claim-all-caps-conspicuousness-vs-readability",
+    "path": "claims/claim-all-caps-conspicuousness-vs-readability.md",
+    "sha256": "039fc1a6dbb3554ee937fab526424246b04addf09e37cb33f0f62b83b97d322e",
+    "ontology_sha256": "2898ce8944e055fad54660886b55d1e095ff216695b84f5153f705cdc44408f9",
+    "object_type": "claim",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [
+      {
+        "link_type": "supported-by",
+        "target_id": "www-gov-uk-guidance-style-guide-a-to-z-of-gov-uk-style"
+      },
+      {
+        "link_type": "contradicts",
+        "target_id": "claim-ucc-conspicuous-warranty-disclaimer"
+      },
+      {
+        "link_type": "about",
+        "target_id": "fw-ucc-2-316-conspicuousness"
+      },
+      {
+        "link_type": "about",
+        "target_id": "fw-plain-language-gdpr-transparency"
+      }
+    ],
+    "links_in": [
+      {
+        "link_type": "cites",
+        "source_id": "writing-and-ux-disclaimer-frameworks"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  },
+  {
+    "id": "claim-banner-blindness-failure-mode",
+    "path": "claims/claim-banner-blindness-failure-mode.md",
+    "sha256": "cde1fa6f6dc7fffae074a5ee193e3643b5eb2671875e918d48a8cb4a61239187",
+    "ontology_sha256": "2898ce8944e055fad54660886b55d1e095ff216695b84f5153f705cdc44408f9",
+    "object_type": "claim",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [
+      {
+        "link_type": "supported-by",
+        "target_id": "www-nngroup-com-articles-banner-blindness-old-and-new"
+      },
+      {
+        "link_type": "about",
+        "target_id": "fw-progressive-layered-disclosure"
+      }
+    ],
+    "links_in": [
+      {
+        "link_type": "cites",
+        "source_id": "writing-and-ux-disclaimer-frameworks"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  },
+  {
+    "id": "claim-disclaimer-legal-definition",
+    "path": "claims/claim-disclaimer-legal-definition.md",
+    "sha256": "b7df009dc3ab03c2327db1d5b99749483ee70e8935146c7fec60e61d45521fa6",
+    "ontology_sha256": "2898ce8944e055fad54660886b55d1e095ff216695b84f5153f705cdc44408f9",
+    "object_type": "claim",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [
+      {
+        "link_type": "supported-by",
+        "target_id": "www-law-cornell-edu-wex-disclaimer"
+      },
+      {
+        "link_type": "supported-by",
+        "target_id": "www-termsfeed-com-blog-sample-disclaimer-template"
+      }
+    ],
+    "links_in": [
+      {
+        "link_type": "cites",
+        "source_id": "disclaimer-vs-waiver-vs-terms"
+      },
+      {
+        "link_type": "cites",
+        "source_id": "what-is-a-disclaimer"
+      }
+    ],
+    "source_count": 2,
+    "evidence_age_days": 0,
+    "links_in_count": 2
+  },
+  {
+    "id": "claim-disclaimer-limits-cannot-override-deception",
+    "path": "claims/claim-disclaimer-limits-cannot-override-deception.md",
+    "sha256": "d4751652b623a8613191cb723a67ec6b5353b773059cb8e147abad8c1cdd474a",
+    "ontology_sha256": "2898ce8944e055fad54660886b55d1e095ff216695b84f5153f705cdc44408f9",
+    "object_type": "claim",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [
+      {
+        "link_type": "supported-by",
+        "target_id": "www-govinfo-gov-content-pkg-fr-2023-07-26-html-2023-14795"
+      },
+      {
+        "link_type": "supported-by",
+        "target_id": "termly-io-resources-templates-disclaimer-template"
+      },
+      {
+        "link_type": "about",
+        "target_id": "fw-ftc-clear-conspicuous-4ps"
+      }
+    ],
+    "links_in": [
+      {
+        "link_type": "cites",
+        "source_id": "why-disclaimers-matter-and-limits"
+      }
+    ],
+    "source_count": 2,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  },
+  {
+    "id": "claim-disclaimer-two-core-purposes",
+    "path": "claims/claim-disclaimer-two-core-purposes.md",
+    "sha256": "d48d8d79c093f5658873820c70d22c6180fb39b84b3b64e598b525ebe009e089",
+    "ontology_sha256": "2898ce8944e055fad54660886b55d1e095ff216695b84f5153f705cdc44408f9",
+    "object_type": "claim",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [
+      {
+        "link_type": "supported-by",
+        "target_id": "www-termsfeed-com-blog-sample-disclaimer-template"
+      },
+      {
+        "link_type": "supported-by",
+        "target_id": "termly-io-resources-templates-disclaimer-template"
+      },
+      {
+        "link_type": "about",
+        "target_id": "dt-no-professional-advice"
+      }
+    ],
+    "links_in": [
+      {
+        "link_type": "cites",
+        "source_id": "what-is-a-disclaimer"
+      },
+      {
+        "link_type": "cites",
+        "source_id": "why-disclaimers-matter-and-limits"
+      }
+    ],
+    "source_count": 2,
+    "evidence_age_days": 0,
+    "links_in_count": 2
+  },
+  {
+    "id": "claim-exculpatory-gross-negligence-void",
+    "path": "claims/claim-exculpatory-gross-negligence-void.md",
+    "sha256": "4ee329eb79a8f1eb0114399efb051a70980657bd1d171323af3135c2d297e00f",
+    "ontology_sha256": "2898ce8944e055fad54660886b55d1e095ff216695b84f5153f705cdc44408f9",
+    "object_type": "claim",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [
+      {
+        "link_type": "supported-by",
+        "target_id": "www-law-cornell-edu-wex-exculpatory-clause"
+      },
+      {
+        "link_type": "about",
+        "target_id": "dt-exculpatory-liability-notice"
+      }
+    ],
+    "links_in": [
+      {
+        "link_type": "cites",
+        "source_id": "disclaimer-vs-waiver-vs-terms"
+      },
+      {
+        "link_type": "cites",
+        "source_id": "what-is-a-disclaimer"
+      },
+      {
+        "link_type": "cites",
+        "source_id": "why-disclaimers-matter-and-limits"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 3
+  },
+  {
+    "id": "claim-ftc-clear-conspicuous-4ps",
+    "path": "claims/claim-ftc-clear-conspicuous-4ps.md",
+    "sha256": "fa753cc99a4505a39762eef407ac15024874e59ec3b3a8e7b608148f2d17eac8",
+    "ontology_sha256": "2898ce8944e055fad54660886b55d1e095ff216695b84f5153f705cdc44408f9",
+    "object_type": "claim",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [
+      {
+        "link_type": "supported-by",
+        "target_id": "www-govinfo-gov-content-pkg-fr-2023-07-26-html-2023-14795"
+      },
+      {
+        "link_type": "supported-by",
+        "target_id": "www-law-cornell-edu-cfr-text-16-255-0"
+      },
+      {
+        "link_type": "about",
+        "target_id": "fw-ftc-clear-conspicuous-4ps"
+      },
+      {
+        "link_type": "about",
+        "target_id": "dt-endorsement-material-connection"
+      }
+    ],
+    "links_in": [
+      {
+        "link_type": "cites",
+        "source_id": "regulatory-and-disclosure-frameworks"
+      }
+    ],
+    "source_count": 2,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  },
+  {
+    "id": "claim-ftc-generally-expected-vs-results-not-typical",
+    "path": "claims/claim-ftc-generally-expected-vs-results-not-typical.md",
+    "sha256": "972b49b25c5d9e284076f258f5ce265743643b09c4b5655880ddd858a2ae2abf",
+    "ontology_sha256": "2898ce8944e055fad54660886b55d1e095ff216695b84f5153f705cdc44408f9",
+    "object_type": "claim",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [
+      {
+        "link_type": "supported-by",
+        "target_id": "www-govinfo-gov-content-pkg-fr-2023-07-26-html-2023-14795"
+      },
+      {
+        "link_type": "contradicts",
+        "target_id": "claim-template-results-may-vary-practice"
+      },
+      {
+        "link_type": "about",
+        "target_id": "fw-ftc-clear-conspicuous-4ps"
+      },
+      {
+        "link_type": "about",
+        "target_id": "dt-forward-looking-financial"
+      }
+    ],
+    "links_in": [
+      {
+        "link_type": "cites",
+        "source_id": "regulatory-and-disclosure-frameworks"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  },
+  {
+    "id": "claim-ftc-material-connection-disclosure",
+    "path": "claims/claim-ftc-material-connection-disclosure.md",
+    "sha256": "0de35e33b9391f6e570f5fc0f28e84d06a8ec1f4751766db7ccc9aa422cc56d2",
+    "ontology_sha256": "2898ce8944e055fad54660886b55d1e095ff216695b84f5153f705cdc44408f9",
+    "object_type": "claim",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [
+      {
+        "link_type": "supported-by",
+        "target_id": "www-law-cornell-edu-cfr-text-16-255-5"
+      },
+      {
+        "link_type": "about",
+        "target_id": "fw-ftc-clear-conspicuous-4ps"
+      },
+      {
+        "link_type": "about",
+        "target_id": "dt-endorsement-material-connection"
+      }
+    ],
+    "links_in": [
+      {
+        "link_type": "cites",
+        "source_id": "regulatory-and-disclosure-frameworks"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  },
+  {
+    "id": "claim-plain-language-layered-disclosure",
+    "path": "claims/claim-plain-language-layered-disclosure.md",
+    "sha256": "d50b73d43b7bd1208d11426a5e3faf2f9c3be7f23cc6317d66085d6637fb351c",
+    "ontology_sha256": "2898ce8944e055fad54660886b55d1e095ff216695b84f5153f705cdc44408f9",
+    "object_type": "claim",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [
+      {
+        "link_type": "supported-by",
+        "target_id": "plainlanguagenetwork-org-plain-language-what-is-plain"
+      },
+      {
+        "link_type": "supported-by",
+        "target_id": "digital-gov-guides-plain-language"
+      },
+      {
+        "link_type": "supported-by",
+        "target_id": "gdpr-info-eu-art-12-gdpr"
+      },
+      {
+        "link_type": "about",
+        "target_id": "fw-plain-language-gdpr-transparency"
+      }
+    ],
+    "links_in": [
+      {
+        "link_type": "cites",
+        "source_id": "writing-and-ux-disclaimer-frameworks"
+      }
+    ],
+    "source_count": 3,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  },
+  {
+    "id": "claim-progressive-disclosure-ux-pattern",
+    "path": "claims/claim-progressive-disclosure-ux-pattern.md",
+    "sha256": "b48a142bca4203e1dc6b28f82093d74c10ac23183ee8c122c5c943610c2f4968",
+    "ontology_sha256": "2898ce8944e055fad54660886b55d1e095ff216695b84f5153f705cdc44408f9",
+    "object_type": "claim",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [
+      {
+        "link_type": "supported-by",
+        "target_id": "www-nngroup-com-articles-progressive-disclosure"
+      },
+      {
+        "link_type": "about",
+        "target_id": "fw-progressive-layered-disclosure"
+      }
+    ],
+    "links_in": [
+      {
+        "link_type": "cites",
+        "source_id": "writing-and-ux-disclaimer-frameworks"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  },
+  {
+    "id": "claim-sec-pslra-safe-harbor-meaningful-caution",
+    "path": "claims/claim-sec-pslra-safe-harbor-meaningful-caution.md",
+    "sha256": "ce4c70fa7f4c86a9762b5beef03badd3f4eef4248c864c2958d9408632faf34f",
+    "ontology_sha256": "2898ce8944e055fad54660886b55d1e095ff216695b84f5153f705cdc44408f9",
+    "object_type": "claim",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [
+      {
+        "link_type": "supported-by",
+        "target_id": "www-law-cornell-edu-uscode-text-15-78u-5"
+      },
+      {
+        "link_type": "supported-by",
+        "target_id": "www-law-cornell-edu-wex-safe-harbor"
+      },
+      {
+        "link_type": "about",
+        "target_id": "fw-sec-pslra-safe-harbor"
+      },
+      {
+        "link_type": "about",
+        "target_id": "dt-forward-looking-financial"
+      }
+    ],
+    "links_in": [
+      {
+        "link_type": "cites",
+        "source_id": "regulatory-and-disclosure-frameworks"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  },
+  {
+    "id": "claim-template-results-may-vary-practice",
+    "path": "claims/claim-template-results-may-vary-practice.md",
+    "sha256": "1f3a697221c96229320474317055881fd4293d442e3d2aedb36ef206326a9e1a",
+    "ontology_sha256": "2898ce8944e055fad54660886b55d1e095ff216695b84f5153f705cdc44408f9",
+    "object_type": "claim",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [
+      {
+        "link_type": "supported-by",
+        "target_id": "www-termsfeed-com-blog-sample-disclaimer-template"
+      },
+      {
+        "link_type": "about",
+        "target_id": "dt-forward-looking-financial"
+      }
+    ],
+    "links_in": [
+      {
+        "link_type": "cites",
+        "source_id": "regulatory-and-disclosure-frameworks"
+      },
+      {
+        "link_type": "contradicts",
+        "source_id": "claim-ftc-generally-expected-vs-results-not-typical"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 2
+  },
+  {
+    "id": "claim-ucc-conspicuous-warranty-disclaimer",
+    "path": "claims/claim-ucc-conspicuous-warranty-disclaimer.md",
+    "sha256": "a02aaa407c52494bc1cded730fe4edf7d7bf17e352f8edeeef39388aa4add77f",
+    "ontology_sha256": "2898ce8944e055fad54660886b55d1e095ff216695b84f5153f705cdc44408f9",
+    "object_type": "claim",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [
+      {
+        "link_type": "supported-by",
+        "target_id": "www-law-cornell-edu-ucc-2-2-316"
+      },
+      {
+        "link_type": "supported-by",
+        "target_id": "www-law-cornell-edu-ucc-1-1-201"
+      },
+      {
+        "link_type": "about",
+        "target_id": "fw-ucc-2-316-conspicuousness"
+      },
+      {
+        "link_type": "about",
+        "target_id": "dt-warranty-as-is"
+      }
+    ],
+    "links_in": [
+      {
+        "link_type": "cites",
+        "source_id": "regulatory-and-disclosure-frameworks"
+      },
+      {
+        "link_type": "cites",
+        "source_id": "what-is-a-disclaimer"
+      },
+      {
+        "link_type": "contradicts",
+        "source_id": "claim-all-caps-conspicuousness-vs-readability"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 3
+  },
+  {
+    "id": "claim-ucc-express-warranty-override-failure",
+    "path": "claims/claim-ucc-express-warranty-override-failure.md",
+    "sha256": "31b0ffe6429ed4fcc518cb811f11f663261a0dbd1265cd7155c24041385074af",
+    "ontology_sha256": "2898ce8944e055fad54660886b55d1e095ff216695b84f5153f705cdc44408f9",
+    "object_type": "claim",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [
+      {
+        "link_type": "supported-by",
+        "target_id": "www-law-cornell-edu-ucc-2-2-316"
+      },
+      {
+        "link_type": "about",
+        "target_id": "fw-ucc-2-316-conspicuousness"
+      },
+      {
+        "link_type": "about",
+        "target_id": "dt-warranty-as-is"
+      }
+    ],
+    "links_in": [
+      {
+        "link_type": "cites",
+        "source_id": "what-is-a-disclaimer"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  },
+  {
+    "id": "claim-uk-consumer-notices-fairness-binding",
+    "path": "claims/claim-uk-consumer-notices-fairness-binding.md",
+    "sha256": "b5b459082764739c740c5de3802e2e41eeee9efcf8f21b75d31d738e644e6cc0",
+    "ontology_sha256": "2898ce8944e055fad54660886b55d1e095ff216695b84f5153f705cdc44408f9",
+    "object_type": "claim",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [
+      {
+        "link_type": "supported-by",
+        "target_id": "www-businesscompanion-info-en-quick-guides-consumer"
+      },
+      {
+        "link_type": "supported-by",
+        "target_id": "www-gov-uk-government-publications-unfair-contract-terms"
+      },
+      {
+        "link_type": "about",
+        "target_id": "dt-exculpatory-liability-notice"
+      }
+    ],
+    "links_in": [
+      {
+        "link_type": "cites",
+        "source_id": "disclaimer-vs-waiver-vs-terms"
+      },
+      {
+        "link_type": "cites",
+        "source_id": "why-disclaimers-matter-and-limits"
+      }
+    ],
+    "source_count": 2,
+    "evidence_age_days": 0,
+    "links_in_count": 2
+  },
+  {
+    "id": "claim-users-read-only-20-to-28-percent-benchmark",
+    "path": "claims/claim-users-read-only-20-to-28-percent-benchmark.md",
+    "sha256": "14e7c7a85a4176719db7aabf954ab7d8cc278fe04f577c4e28ad1f62a554829e",
+    "ontology_sha256": "2898ce8944e055fad54660886b55d1e095ff216695b84f5153f705cdc44408f9",
+    "object_type": "claim",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [
+      {
+        "link_type": "supported-by",
+        "target_id": "www-nngroup-com-articles-how-little-do-users-read"
+      },
+      {
+        "link_type": "about",
+        "target_id": "fw-progressive-layered-disclosure"
+      }
+    ],
+    "links_in": [
+      {
+        "link_type": "cites",
+        "source_id": "writing-and-ux-disclaimer-frameworks"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  },
+  {
+    "id": "claim-vn-consumer-law-unfair-terms-void",
+    "path": "claims/claim-vn-consumer-law-unfair-terms-void.md",
+    "sha256": "8e615a34e87e1f7381c944c6199280101d6a3f852d82a4d649b553dbdd042d5a",
+    "ontology_sha256": "2898ce8944e055fad54660886b55d1e095ff216695b84f5153f705cdc44408f9",
+    "object_type": "claim",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [
+      {
+        "link_type": "supported-by",
+        "target_id": "vi-wikisource-org-wiki-lu-e1-ba-adt-b-e1-ba-a3o-v-e1-bb-87"
+      },
+      {
+        "link_type": "supported-by",
+        "target_id": "vi-wikisource-org-wiki-b-e1-bb-99-lu-e1-ba-adt-d-c3-a2n-s-e1"
+      },
+      {
+        "link_type": "about",
+        "target_id": "dt-exculpatory-liability-notice"
+      }
+    ],
+    "links_in": [
+      {
+        "link_type": "cites",
+        "source_id": "regulatory-and-disclosure-frameworks"
+      },
+      {
+        "link_type": "cites",
+        "source_id": "why-disclaimers-matter-and-limits"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 2
+  },
+  {
+    "id": "claim-vn-contra-proferentem-ambiguity-rule",
+    "path": "claims/claim-vn-contra-proferentem-ambiguity-rule.md",
+    "sha256": "bac16e2d913ad06dda0cb80edb3a715192e8fb31e79a96c5c9a2d430b2076e37",
+    "ontology_sha256": "2898ce8944e055fad54660886b55d1e095ff216695b84f5153f705cdc44408f9",
+    "object_type": "claim",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [
+      {
+        "link_type": "supported-by",
+        "target_id": "vi-wikisource-org-wiki-lu-e1-ba-adt-b-e1-ba-a3o-v-e1-bb-87"
+      },
+      {
+        "link_type": "supported-by",
+        "target_id": "vi-wikisource-org-wiki-b-e1-bb-99-lu-e1-ba-adt-d-c3-a2n-s-e1"
+      }
+    ],
+    "links_in": [
+      {
+        "link_type": "cites",
+        "source_id": "why-disclaimers-matter-and-limits"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  },
+  {
+    "id": "claim-vn-transparency-disclosure-requirement",
+    "path": "claims/claim-vn-transparency-disclosure-requirement.md",
+    "sha256": "78a40911475a3eb63637a9532d8c703abc14fd8863acee3266eeef6e3138fb9e",
+    "ontology_sha256": "2898ce8944e055fad54660886b55d1e095ff216695b84f5153f705cdc44408f9",
+    "object_type": "claim",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [
+      {
+        "link_type": "supported-by",
+        "target_id": "vi-wikisource-org-wiki-lu-e1-ba-adt-b-e1-ba-a3o-v-e1-bb-87"
+      },
+      {
+        "link_type": "supported-by",
+        "target_id": "vi-wikisource-org-wiki-b-e1-bb-99-lu-e1-ba-adt-d-c3-a2n-s-e1"
+      },
+      {
+        "link_type": "about",
+        "target_id": "fw-plain-language-gdpr-transparency"
+      }
+    ],
+    "links_in": [
+      {
+        "link_type": "cites",
+        "source_id": "disclaimer-vs-waiver-vs-terms"
+      },
+      {
+        "link_type": "cites",
+        "source_id": "regulatory-and-disclosure-frameworks"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 2
+  },
+  {
+    "id": "claim-w3c-clear-words-anti-jargon",
+    "path": "claims/claim-w3c-clear-words-anti-jargon.md",
+    "sha256": "a041dc33ee9c20b026a8891e6ad98f2f05eee56871c14bf97a5ad4eb752d7248",
+    "ontology_sha256": "2898ce8944e055fad54660886b55d1e095ff216695b84f5153f705cdc44408f9",
+    "object_type": "claim",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [
+      {
+        "link_type": "supported-by",
+        "target_id": "www-w3-org-tr-coga-usable"
+      },
+      {
+        "link_type": "supported-by",
+        "target_id": "gdpr-info-eu-recitals-no-58"
+      },
+      {
+        "link_type": "about",
+        "target_id": "fw-plain-language-gdpr-transparency"
+      }
+    ],
+    "links_in": [
+      {
+        "link_type": "cites",
+        "source_id": "writing-and-ux-disclaimer-frameworks"
+      }
+    ],
+    "source_count": 2,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  },
+  {
+    "id": "claim-waiver-vs-disclaimer-vs-tos-distinction",
+    "path": "claims/claim-waiver-vs-disclaimer-vs-tos-distinction.md",
+    "sha256": "c4eca3128f55042dadabd0440d4f1b05610c42a32702d1cb93f8e72d15c0412b",
+    "ontology_sha256": "2898ce8944e055fad54660886b55d1e095ff216695b84f5153f705cdc44408f9",
+    "object_type": "claim",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [
+      {
+        "link_type": "supported-by",
+        "target_id": "www-law-cornell-edu-wex-waiver"
+      },
+      {
+        "link_type": "supported-by",
+        "target_id": "www-termsfeed-com-blog-sample-disclaimer-template"
+      }
+    ],
+    "links_in": [
+      {
+        "link_type": "cites",
+        "source_id": "disclaimer-vs-waiver-vs-terms"
+      }
+    ],
+    "source_count": 2,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  },
+  {
+    "id": "disclaimer-vs-waiver-vs-terms",
+    "path": "disclaimer-vs-waiver-vs-terms.md",
+    "sha256": "054844bb0085e318d2aa6c4eeaa293c49cb5875230783929bea3ff8837fb9647",
+    "ontology_sha256": "2898ce8944e055fad54660886b55d1e095ff216695b84f5153f705cdc44408f9",
+    "object_type": "comparison",
+    "superseded_by": null,
+    "domain": "legal-communications",
+    "trust_tier": "draft",
+    "when": [
+      "Khi ph\u00e2n v\u00e2n li\u1ec7u ch\u1ec9 c\u1ea7n \u0111\u1eb7t m\u1ed9t d\u00f2ng disclaimer hay b\u1eaft bu\u1ed9c ph\u1ea3i c\u00f3 clickwrap Terms of Service ho\u1eb7c Waiver c\u00f3 ch\u1eef k\u00fd.",
+      "Khi thi\u1ebft k\u1ebf ki\u1ebfn tr\u00fac t\u00e0i li\u1ec7u ph\u00e1p l\u00fd cho s\u1ea3n ph\u1ea9m s\u1ed1, d\u1ecbch v\u1ee5 ho\u1eb7c n\u1ec1n t\u1ea3ng n\u1ed9i dung."
+    ],
+    "description": "Ph\u00e2n bi\u1ec7t r\u00f5 Disclaimer \u0111\u01a1n ph\u01b0\u01a1ng v\u1edbi Waiver t\u1eeb b\u1ecf quy\u1ec1n, Terms of Service v\u00e0 Statutory Disclosure \u0111\u1ec3 ch\u1ecdn \u0111\u00fang c\u00f4ng c\u1ee5 ph\u00e1p l\u00fd.",
+    "status": "experimental",
+    "links_out": [
+      {
+        "link_type": "cites",
+        "target_id": "claim-disclaimer-legal-definition"
+      },
+      {
+        "link_type": "cites",
+        "target_id": "claim-waiver-vs-disclaimer-vs-tos-distinction"
+      },
+      {
+        "link_type": "cites",
+        "target_id": "claim-vn-transparency-disclosure-requirement"
+      },
+      {
+        "link_type": "cites",
+        "target_id": "claim-exculpatory-gross-negligence-void"
+      },
+      {
+        "link_type": "cites",
+        "target_id": "claim-uk-consumer-notices-fairness-binding"
+      },
+      {
+        "link_type": "compares",
+        "target_id": "what-is-a-disclaimer"
+      },
+      {
+        "link_type": "compares",
+        "target_id": "why-disclaimers-matter-and-limits"
+      },
+      {
+        "link_type": "about",
+        "target_id": "fw-progressive-layered-disclosure"
+      },
+      {
+        "link_type": "about",
+        "target_id": "dt-exculpatory-liability-notice"
+      }
+    ],
+    "links_in": [],
+    "source_count": 5,
+    "evidence_age_days": 0,
+    "links_in_count": 0
+  },
+  {
+    "id": "dt-endorsement-material-connection",
+    "path": "entities/dt-endorsement-material-connection.md",
+    "sha256": "99760be8a88e37dd4e19de3f093e637c2e1a6200296bfec8458bd4ffa74e232a",
+    "ontology_sha256": "2898ce8944e055fad54660886b55d1e095ff216695b84f5153f705cdc44408f9",
+    "object_type": "disclaimer-type",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [],
+    "links_in": [
+      {
+        "link_type": "about",
+        "source_id": "claim-ftc-clear-conspicuous-4ps"
+      },
+      {
+        "link_type": "about",
+        "source_id": "claim-ftc-material-connection-disclosure"
+      },
+      {
+        "link_type": "about",
+        "source_id": "regulatory-and-disclosure-frameworks"
+      },
+      {
+        "link_type": "about",
+        "source_id": "what-is-a-disclaimer"
+      }
+    ],
+    "source_count": 0,
+    "evidence_age_days": null,
+    "links_in_count": 4
+  },
+  {
+    "id": "dt-exculpatory-liability-notice",
+    "path": "entities/dt-exculpatory-liability-notice.md",
+    "sha256": "f2b8297d7fa60297a5fe5e743de68b2eeb549a1b9c7c99e36f61a4fc85f009ec",
+    "ontology_sha256": "2898ce8944e055fad54660886b55d1e095ff216695b84f5153f705cdc44408f9",
+    "object_type": "disclaimer-type",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [],
+    "links_in": [
+      {
+        "link_type": "about",
+        "source_id": "claim-exculpatory-gross-negligence-void"
+      },
+      {
+        "link_type": "about",
+        "source_id": "claim-uk-consumer-notices-fairness-binding"
+      },
+      {
+        "link_type": "about",
+        "source_id": "claim-vn-consumer-law-unfair-terms-void"
+      },
+      {
+        "link_type": "about",
+        "source_id": "disclaimer-vs-waiver-vs-terms"
+      },
+      {
+        "link_type": "about",
+        "source_id": "what-is-a-disclaimer"
+      },
+      {
+        "link_type": "about",
+        "source_id": "why-disclaimers-matter-and-limits"
+      }
+    ],
+    "source_count": 0,
+    "evidence_age_days": null,
+    "links_in_count": 6
+  },
+  {
+    "id": "dt-forward-looking-financial",
+    "path": "entities/dt-forward-looking-financial.md",
+    "sha256": "67e62b2a3181c463e52d219b6555e25079b3ec225942bb1fcd149d77db27473f",
+    "ontology_sha256": "2898ce8944e055fad54660886b55d1e095ff216695b84f5153f705cdc44408f9",
+    "object_type": "disclaimer-type",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [],
+    "links_in": [
+      {
+        "link_type": "about",
+        "source_id": "claim-ftc-generally-expected-vs-results-not-typical"
+      },
+      {
+        "link_type": "about",
+        "source_id": "claim-sec-pslra-safe-harbor-meaningful-caution"
+      },
+      {
+        "link_type": "about",
+        "source_id": "claim-template-results-may-vary-practice"
+      },
+      {
+        "link_type": "about",
+        "source_id": "regulatory-and-disclosure-frameworks"
+      },
+      {
+        "link_type": "about",
+        "source_id": "what-is-a-disclaimer"
+      }
+    ],
+    "source_count": 0,
+    "evidence_age_days": null,
+    "links_in_count": 5
+  },
+  {
+    "id": "dt-no-professional-advice",
+    "path": "entities/dt-no-professional-advice.md",
+    "sha256": "b378e2652e4f35802a6471fb0310946d6e1e30acf7d766bf3d2c52bb48f11c45",
+    "ontology_sha256": "2898ce8944e055fad54660886b55d1e095ff216695b84f5153f705cdc44408f9",
+    "object_type": "disclaimer-type",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [],
+    "links_in": [
+      {
+        "link_type": "about",
+        "source_id": "claim-disclaimer-two-core-purposes"
+      },
+      {
+        "link_type": "about",
+        "source_id": "what-is-a-disclaimer"
+      },
+      {
+        "link_type": "about",
+        "source_id": "why-disclaimers-matter-and-limits"
+      },
+      {
+        "link_type": "about",
+        "source_id": "writing-and-ux-disclaimer-frameworks"
+      }
+    ],
+    "source_count": 0,
+    "evidence_age_days": null,
+    "links_in_count": 4
+  },
+  {
+    "id": "dt-warranty-as-is",
+    "path": "entities/dt-warranty-as-is.md",
+    "sha256": "50b4c74069e971e5af518d87a9be5cdb1944d0f71314b5a36d37a516b9648dac",
+    "ontology_sha256": "2898ce8944e055fad54660886b55d1e095ff216695b84f5153f705cdc44408f9",
+    "object_type": "disclaimer-type",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [],
+    "links_in": [
+      {
+        "link_type": "about",
+        "source_id": "claim-ucc-conspicuous-warranty-disclaimer"
+      },
+      {
+        "link_type": "about",
+        "source_id": "claim-ucc-express-warranty-override-failure"
+      },
+      {
+        "link_type": "about",
+        "source_id": "regulatory-and-disclosure-frameworks"
+      },
+      {
+        "link_type": "about",
+        "source_id": "what-is-a-disclaimer"
+      }
+    ],
+    "source_count": 0,
+    "evidence_age_days": null,
+    "links_in_count": 4
+  },
+  {
+    "id": "fw-ftc-clear-conspicuous-4ps",
+    "path": "entities/fw-ftc-clear-conspicuous-4ps.md",
+    "sha256": "e8b6f9a10ac2bc72dcd2a9b4dc3682be572605fc8fa57ccebae3c24d662c66ef",
+    "ontology_sha256": "2898ce8944e055fad54660886b55d1e095ff216695b84f5153f705cdc44408f9",
+    "object_type": "framework",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [],
+    "links_in": [
+      {
+        "link_type": "about",
+        "source_id": "claim-disclaimer-limits-cannot-override-deception"
+      },
+      {
+        "link_type": "about",
+        "source_id": "claim-ftc-clear-conspicuous-4ps"
+      },
+      {
+        "link_type": "about",
+        "source_id": "claim-ftc-generally-expected-vs-results-not-typical"
+      },
+      {
+        "link_type": "about",
+        "source_id": "claim-ftc-material-connection-disclosure"
+      },
+      {
+        "link_type": "about",
+        "source_id": "regulatory-and-disclosure-frameworks"
+      },
+      {
+        "link_type": "about",
+        "source_id": "why-disclaimers-matter-and-limits"
+      }
+    ],
+    "source_count": 0,
+    "evidence_age_days": null,
+    "links_in_count": 6
+  },
+  {
+    "id": "fw-plain-language-gdpr-transparency",
+    "path": "entities/fw-plain-language-gdpr-transparency.md",
+    "sha256": "9d74fb73118d9a28dd11754bd03cd239c10c996ffb887c65326c846bb6ee60d7",
+    "ontology_sha256": "2898ce8944e055fad54660886b55d1e095ff216695b84f5153f705cdc44408f9",
+    "object_type": "framework",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [],
+    "links_in": [
+      {
+        "link_type": "about",
+        "source_id": "claim-all-caps-conspicuousness-vs-readability"
+      },
+      {
+        "link_type": "about",
+        "source_id": "claim-plain-language-layered-disclosure"
+      },
+      {
+        "link_type": "about",
+        "source_id": "claim-vn-transparency-disclosure-requirement"
+      },
+      {
+        "link_type": "about",
+        "source_id": "claim-w3c-clear-words-anti-jargon"
+      },
+      {
+        "link_type": "about",
+        "source_id": "regulatory-and-disclosure-frameworks"
+      },
+      {
+        "link_type": "about",
+        "source_id": "writing-and-ux-disclaimer-frameworks"
+      }
+    ],
+    "source_count": 0,
+    "evidence_age_days": null,
+    "links_in_count": 6
+  },
+  {
+    "id": "fw-progressive-layered-disclosure",
+    "path": "entities/fw-progressive-layered-disclosure.md",
+    "sha256": "f530d71988d6832f12c30d12d1177fcafcff5b31fc7bd3689ef2e81b789cff56",
+    "ontology_sha256": "2898ce8944e055fad54660886b55d1e095ff216695b84f5153f705cdc44408f9",
+    "object_type": "framework",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [],
+    "links_in": [
+      {
+        "link_type": "about",
+        "source_id": "claim-banner-blindness-failure-mode"
+      },
+      {
+        "link_type": "about",
+        "source_id": "claim-progressive-disclosure-ux-pattern"
+      },
+      {
+        "link_type": "about",
+        "source_id": "claim-users-read-only-20-to-28-percent-benchmark"
+      },
+      {
+        "link_type": "about",
+        "source_id": "disclaimer-vs-waiver-vs-terms"
+      },
+      {
+        "link_type": "about",
+        "source_id": "writing-and-ux-disclaimer-frameworks"
+      }
+    ],
+    "source_count": 0,
+    "evidence_age_days": null,
+    "links_in_count": 5
+  },
+  {
+    "id": "fw-sec-pslra-safe-harbor",
+    "path": "entities/fw-sec-pslra-safe-harbor.md",
+    "sha256": "b6e10ec060e683e2a127c9854c0a6279b5ac34fb6a3e1ef019276b88f9c44964",
+    "ontology_sha256": "2898ce8944e055fad54660886b55d1e095ff216695b84f5153f705cdc44408f9",
+    "object_type": "framework",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [],
+    "links_in": [
+      {
+        "link_type": "about",
+        "source_id": "claim-sec-pslra-safe-harbor-meaningful-caution"
+      },
+      {
+        "link_type": "about",
+        "source_id": "regulatory-and-disclosure-frameworks"
+      },
+      {
+        "link_type": "about",
+        "source_id": "what-is-a-disclaimer"
+      }
+    ],
+    "source_count": 0,
+    "evidence_age_days": null,
+    "links_in_count": 3
+  },
+  {
+    "id": "fw-ucc-2-316-conspicuousness",
+    "path": "entities/fw-ucc-2-316-conspicuousness.md",
+    "sha256": "dd3df9294d07e1f61a84c0723c93ad2c2af57dc00c3b51482507dd30724b17c8",
+    "ontology_sha256": "2898ce8944e055fad54660886b55d1e095ff216695b84f5153f705cdc44408f9",
+    "object_type": "framework",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [],
+    "links_in": [
+      {
+        "link_type": "about",
+        "source_id": "claim-all-caps-conspicuousness-vs-readability"
+      },
+      {
+        "link_type": "about",
+        "source_id": "claim-ucc-conspicuous-warranty-disclaimer"
+      },
+      {
+        "link_type": "about",
+        "source_id": "claim-ucc-express-warranty-override-failure"
+      },
+      {
+        "link_type": "about",
+        "source_id": "regulatory-and-disclosure-frameworks"
+      },
+      {
+        "link_type": "about",
+        "source_id": "what-is-a-disclaimer"
+      },
+      {
+        "link_type": "about",
+        "source_id": "writing-and-ux-disclaimer-frameworks"
+      }
+    ],
+    "source_count": 0,
+    "evidence_age_days": null,
+    "links_in_count": 6
+  },
+  {
+    "id": "regulatory-and-disclosure-frameworks",
+    "path": "regulatory-and-disclosure-frameworks.md",
+    "sha256": "d4db9ae272eadfed245570bb27ac6f2d7c37f72d77321e79050149893b297f5e",
+    "ontology_sha256": "2898ce8944e055fad54660886b55d1e095ff216695b84f5153f705cdc44408f9",
+    "object_type": "guide",
+    "superseded_by": null,
+    "domain": "legal-communications",
+    "trust_tier": "draft",
+    "when": [
+      "Khi so\u1ea1n th\u1ea3o disclaimer cho qu\u1ea3ng c\u00e1o, affiliate, b\u1ea3o h\u00e0nh s\u1ea3n ph\u1ea9m, ph\u00e2n t\u00edch t\u00e0i ch\u00ednh/d\u1ef1 b\u00e1o ho\u1eb7c \u0111i\u1ec1u ki\u1ec7n giao d\u1ecbch chung.",
+      "Khi ki\u1ec3m to\u00e1n tu\u00e2n th\u1ee7 ph\u00e1p l\u00fd tr\u01b0\u1edbc khi ph\u00e1t h\u00e0nh chi\u1ebfn d\u1ecbch truy\u1ec1n th\u00f4ng, b\u00e1o c\u00e1o ho\u1eb7c s\u1ea3n ph\u1ea9m s\u1ed1."
+    ],
+    "description": "H\u01b0\u1edbng d\u1eabn \u00e1p d\u1ee5ng c\u00e1c khung chu\u1ea9n quy \u0111\u1ecbnh qu\u1ed1c t\u1ebf (FTC Clear & Conspicuous 4Ps, UCC 2-316, SEC/PSLRA Safe Harbor) v\u00e0 ranh gi\u1edbi lu\u1eadt Vi\u1ec7t Nam.",
+    "status": "experimental",
+    "links_out": [
+      {
+        "link_type": "cites",
+        "target_id": "claim-ftc-clear-conspicuous-4ps"
+      },
+      {
+        "link_type": "cites",
+        "target_id": "claim-ftc-material-connection-disclosure"
+      },
+      {
+        "link_type": "cites",
+        "target_id": "claim-ucc-conspicuous-warranty-disclaimer"
+      },
+      {
+        "link_type": "cites",
+        "target_id": "claim-sec-pslra-safe-harbor-meaningful-caution"
+      },
+      {
+        "link_type": "cites",
+        "target_id": "claim-vn-transparency-disclosure-requirement"
+      },
+      {
+        "link_type": "cites",
+        "target_id": "claim-vn-consumer-law-unfair-terms-void"
+      },
+      {
+        "link_type": "cites",
+        "target_id": "claim-template-results-may-vary-practice"
+      },
+      {
+        "link_type": "cites",
+        "target_id": "claim-ftc-generally-expected-vs-results-not-typical"
+      },
+      {
+        "link_type": "depends-on",
+        "target_id": "what-is-a-disclaimer"
+      },
+      {
+        "link_type": "depends-on",
+        "target_id": "why-disclaimers-matter-and-limits"
+      },
+      {
+        "link_type": "about",
+        "target_id": "fw-ftc-clear-conspicuous-4ps"
+      },
+      {
+        "link_type": "about",
+        "target_id": "fw-ucc-2-316-conspicuousness"
+      },
+      {
+        "link_type": "about",
+        "target_id": "fw-sec-pslra-safe-harbor"
+      },
+      {
+        "link_type": "about",
+        "target_id": "fw-plain-language-gdpr-transparency"
+      },
+      {
+        "link_type": "about",
+        "target_id": "dt-warranty-as-is"
+      },
+      {
+        "link_type": "about",
+        "target_id": "dt-endorsement-material-connection"
+      },
+      {
+        "link_type": "about",
+        "target_id": "dt-forward-looking-financial"
+      }
+    ],
+    "links_in": [
+      {
+        "link_type": "depends-on",
+        "source_id": "writing-and-ux-disclaimer-frameworks"
+      }
+    ],
+    "source_count": 4,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  },
+  {
+    "id": "digital-gov-guides-plain-language",
+    "path": "sources/digital-gov-guides-plain-language.md",
+    "sha256": "48493e279993c2e69dfa4efdf7987a949ee08dab17c81fcd629e1bb5cce71cf1",
+    "ontology_sha256": "2898ce8944e055fad54660886b55d1e095ff216695b84f5153f705cdc44408f9",
+    "object_type": "source",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "experimental",
+    "links_out": [],
+    "links_in": [
+      {
+        "link_type": "supported-by",
+        "source_id": "claim-plain-language-layered-disclosure"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  },
+  {
+    "id": "gdpr-info-eu-art-12-gdpr",
+    "path": "sources/gdpr-info-eu-art-12-gdpr.md",
+    "sha256": "0e6c0ccc278753ef28f5f2cd5d5966fa8fc5450e7209c8e24f4eebf3c5efd896",
+    "ontology_sha256": "2898ce8944e055fad54660886b55d1e095ff216695b84f5153f705cdc44408f9",
+    "object_type": "source",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "experimental",
+    "links_out": [],
+    "links_in": [
+      {
+        "link_type": "supported-by",
+        "source_id": "claim-plain-language-layered-disclosure"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  },
+  {
+    "id": "gdpr-info-eu-recitals-no-58",
+    "path": "sources/gdpr-info-eu-recitals-no-58.md",
+    "sha256": "ebd388c7fb33eefe5aec1a549663e30489a6717d396cdfe1e8775539679373ae",
+    "ontology_sha256": "2898ce8944e055fad54660886b55d1e095ff216695b84f5153f705cdc44408f9",
+    "object_type": "source",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "experimental",
+    "links_out": [],
+    "links_in": [
+      {
+        "link_type": "supported-by",
+        "source_id": "claim-w3c-clear-words-anti-jargon"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  },
+  {
+    "id": "plainlanguagenetwork-org-plain-language-what-is-plain",
+    "path": "sources/plainlanguagenetwork-org-plain-language-what-is-plain.md",
+    "sha256": "60aeacb6e1bb314b79936b2fd184bd2bbbcdb878b2657c23ee4a9cad4a38e3a8",
+    "ontology_sha256": "2898ce8944e055fad54660886b55d1e095ff216695b84f5153f705cdc44408f9",
+    "object_type": "source",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "experimental",
+    "links_out": [],
+    "links_in": [
+      {
+        "link_type": "supported-by",
+        "source_id": "claim-plain-language-layered-disclosure"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  },
+  {
+    "id": "termly-io-resources-templates-disclaimer-template",
+    "path": "sources/termly-io-resources-templates-disclaimer-template.md",
+    "sha256": "122582aeb3e133b5c9f1511d7e5115d13f312c567d7327d26b972d9b514a08de",
+    "ontology_sha256": "2898ce8944e055fad54660886b55d1e095ff216695b84f5153f705cdc44408f9",
+    "object_type": "source",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "experimental",
+    "links_out": [],
+    "links_in": [
+      {
+        "link_type": "supported-by",
+        "source_id": "claim-disclaimer-limits-cannot-override-deception"
+      },
+      {
+        "link_type": "supported-by",
+        "source_id": "claim-disclaimer-two-core-purposes"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 2
+  },
+  {
+    "id": "vi-wikisource-org-wiki-b-e1-bb-99-lu-e1-ba-adt-d-c3-a2n-s-e1",
+    "path": "sources/vi-wikisource-org-wiki-b-e1-bb-99-lu-e1-ba-adt-d-c3-a2n-s-e1.md",
+    "sha256": "a6200e69095fa4ee3c6cc20c09f14cac07f85e28b3ff148b69f8aa8bdb1324c4",
+    "ontology_sha256": "2898ce8944e055fad54660886b55d1e095ff216695b84f5153f705cdc44408f9",
+    "object_type": "source",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "experimental",
+    "links_out": [],
+    "links_in": [
+      {
+        "link_type": "supported-by",
+        "source_id": "claim-vn-consumer-law-unfair-terms-void"
+      },
+      {
+        "link_type": "supported-by",
+        "source_id": "claim-vn-contra-proferentem-ambiguity-rule"
+      },
+      {
+        "link_type": "supported-by",
+        "source_id": "claim-vn-transparency-disclosure-requirement"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 3
+  },
+  {
+    "id": "vi-wikisource-org-wiki-lu-e1-ba-adt-b-e1-ba-a3o-v-e1-bb-87",
+    "path": "sources/vi-wikisource-org-wiki-lu-e1-ba-adt-b-e1-ba-a3o-v-e1-bb-87.md",
+    "sha256": "0fd648b46dcbdc63aae1c978c48008f16e3378c3c7752ffbb7c43563f294fd20",
+    "ontology_sha256": "2898ce8944e055fad54660886b55d1e095ff216695b84f5153f705cdc44408f9",
+    "object_type": "source",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "experimental",
+    "links_out": [],
+    "links_in": [
+      {
+        "link_type": "supported-by",
+        "source_id": "claim-vn-consumer-law-unfair-terms-void"
+      },
+      {
+        "link_type": "supported-by",
+        "source_id": "claim-vn-contra-proferentem-ambiguity-rule"
+      },
+      {
+        "link_type": "supported-by",
+        "source_id": "claim-vn-transparency-disclosure-requirement"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 3
+  },
+  {
+    "id": "www-businesscompanion-info-en-quick-guides-consumer",
+    "path": "sources/www-businesscompanion-info-en-quick-guides-consumer.md",
+    "sha256": "8c9d09d70368990631b765b59fa681a379932b52fd7f84786a50c583fd3e920a",
+    "ontology_sha256": "2898ce8944e055fad54660886b55d1e095ff216695b84f5153f705cdc44408f9",
+    "object_type": "source",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "experimental",
+    "links_out": [],
+    "links_in": [
+      {
+        "link_type": "supported-by",
+        "source_id": "claim-uk-consumer-notices-fairness-binding"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  },
+  {
+    "id": "www-gov-uk-government-publications-unfair-contract-terms",
+    "path": "sources/www-gov-uk-government-publications-unfair-contract-terms.md",
+    "sha256": "1b66b7cdda1fd6655b9135793ebfa335d767919ba7fe291a7c18559865922b49",
+    "ontology_sha256": "2898ce8944e055fad54660886b55d1e095ff216695b84f5153f705cdc44408f9",
+    "object_type": "source",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "experimental",
+    "links_out": [],
+    "links_in": [
+      {
+        "link_type": "supported-by",
+        "source_id": "claim-uk-consumer-notices-fairness-binding"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  },
+  {
+    "id": "www-gov-uk-guidance-style-guide-a-to-z-of-gov-uk-style",
+    "path": "sources/www-gov-uk-guidance-style-guide-a-to-z-of-gov-uk-style.md",
+    "sha256": "8bcab8915c60f1ba3d89138aed3871d93c2b74ba2cf103203fde36aa5c54d8f5",
+    "ontology_sha256": "2898ce8944e055fad54660886b55d1e095ff216695b84f5153f705cdc44408f9",
+    "object_type": "source",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "experimental",
+    "links_out": [],
+    "links_in": [
+      {
+        "link_type": "supported-by",
+        "source_id": "claim-all-caps-conspicuousness-vs-readability"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  },
+  {
+    "id": "www-govinfo-gov-content-pkg-fr-2023-07-26-html-2023-14795",
+    "path": "sources/www-govinfo-gov-content-pkg-fr-2023-07-26-html-2023-14795.md",
+    "sha256": "e1d99c9740479648f72ee745d7d7da8100c5069ff49c552b654f6fba8842b92b",
+    "ontology_sha256": "2898ce8944e055fad54660886b55d1e095ff216695b84f5153f705cdc44408f9",
+    "object_type": "source",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "experimental",
+    "links_out": [],
+    "links_in": [
+      {
+        "link_type": "supported-by",
+        "source_id": "claim-disclaimer-limits-cannot-override-deception"
+      },
+      {
+        "link_type": "supported-by",
+        "source_id": "claim-ftc-clear-conspicuous-4ps"
+      },
+      {
+        "link_type": "supported-by",
+        "source_id": "claim-ftc-generally-expected-vs-results-not-typical"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 3
+  },
+  {
+    "id": "www-law-cornell-edu-cfr-text-16-255-0",
+    "path": "sources/www-law-cornell-edu-cfr-text-16-255-0.md",
+    "sha256": "3edfd7ac318457fcd7cd33422a0323274e6a7e4c67eabddaf95f43bae2d6ec1b",
+    "ontology_sha256": "2898ce8944e055fad54660886b55d1e095ff216695b84f5153f705cdc44408f9",
+    "object_type": "source",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "experimental",
+    "links_out": [],
+    "links_in": [
+      {
+        "link_type": "supported-by",
+        "source_id": "claim-ftc-clear-conspicuous-4ps"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  },
+  {
+    "id": "www-law-cornell-edu-cfr-text-16-255-5",
+    "path": "sources/www-law-cornell-edu-cfr-text-16-255-5.md",
+    "sha256": "b164b1d9e7a6649a7a02d17cc69c35f86de9e0cafb5f14991eb3a6985332ba0f",
+    "ontology_sha256": "2898ce8944e055fad54660886b55d1e095ff216695b84f5153f705cdc44408f9",
+    "object_type": "source",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "experimental",
+    "links_out": [],
+    "links_in": [
+      {
+        "link_type": "supported-by",
+        "source_id": "claim-ftc-material-connection-disclosure"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  },
+  {
+    "id": "www-law-cornell-edu-ucc-1-1-201",
+    "path": "sources/www-law-cornell-edu-ucc-1-1-201.md",
+    "sha256": "3adf8b5b2072b0f2a5422674aecfc73c779376e118b56ff3d2a4213fef274bbf",
+    "ontology_sha256": "2898ce8944e055fad54660886b55d1e095ff216695b84f5153f705cdc44408f9",
+    "object_type": "source",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "experimental",
+    "links_out": [],
+    "links_in": [
+      {
+        "link_type": "supported-by",
+        "source_id": "claim-ucc-conspicuous-warranty-disclaimer"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  },
+  {
+    "id": "www-law-cornell-edu-ucc-2-2-316",
+    "path": "sources/www-law-cornell-edu-ucc-2-2-316.md",
+    "sha256": "d75179529114873fbdb181dff925b24b963edae40bc9ff7ef393726844d7a181",
+    "ontology_sha256": "2898ce8944e055fad54660886b55d1e095ff216695b84f5153f705cdc44408f9",
+    "object_type": "source",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "experimental",
+    "links_out": [],
+    "links_in": [
+      {
+        "link_type": "supported-by",
+        "source_id": "claim-ucc-conspicuous-warranty-disclaimer"
+      },
+      {
+        "link_type": "supported-by",
+        "source_id": "claim-ucc-express-warranty-override-failure"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 2
+  },
+  {
+    "id": "www-law-cornell-edu-uscode-text-15-78u-5",
+    "path": "sources/www-law-cornell-edu-uscode-text-15-78u-5.md",
+    "sha256": "163525582de6fefd979d62891de7eeb47f0b7d84de61171afd4cd54906ab3914",
+    "ontology_sha256": "2898ce8944e055fad54660886b55d1e095ff216695b84f5153f705cdc44408f9",
+    "object_type": "source",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "experimental",
+    "links_out": [],
+    "links_in": [
+      {
+        "link_type": "supported-by",
+        "source_id": "claim-sec-pslra-safe-harbor-meaningful-caution"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  },
+  {
+    "id": "www-law-cornell-edu-wex-disclaimer",
+    "path": "sources/www-law-cornell-edu-wex-disclaimer.md",
+    "sha256": "3e263063dd40c9bfe2c503999349159de58209086573b5be8e8eec87934e614c",
+    "ontology_sha256": "2898ce8944e055fad54660886b55d1e095ff216695b84f5153f705cdc44408f9",
+    "object_type": "source",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "experimental",
+    "links_out": [],
+    "links_in": [
+      {
+        "link_type": "supported-by",
+        "source_id": "claim-disclaimer-legal-definition"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  },
+  {
+    "id": "www-law-cornell-edu-wex-exculpatory-clause",
+    "path": "sources/www-law-cornell-edu-wex-exculpatory-clause.md",
+    "sha256": "b45e2eff2008a4ef760e345dd398f4f1676a0316a657ba947e6db994d2d497ba",
+    "ontology_sha256": "2898ce8944e055fad54660886b55d1e095ff216695b84f5153f705cdc44408f9",
+    "object_type": "source",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "experimental",
+    "links_out": [],
+    "links_in": [
+      {
+        "link_type": "supported-by",
+        "source_id": "claim-exculpatory-gross-negligence-void"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  },
+  {
+    "id": "www-law-cornell-edu-wex-safe-harbor",
+    "path": "sources/www-law-cornell-edu-wex-safe-harbor.md",
+    "sha256": "c331bfcae934f58bcf2cd89c0edefb1b44d5bc245db80e8b053f1af00bca073e",
+    "ontology_sha256": "2898ce8944e055fad54660886b55d1e095ff216695b84f5153f705cdc44408f9",
+    "object_type": "source",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "experimental",
+    "links_out": [],
+    "links_in": [
+      {
+        "link_type": "supported-by",
+        "source_id": "claim-sec-pslra-safe-harbor-meaningful-caution"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  },
+  {
+    "id": "www-law-cornell-edu-wex-waiver",
+    "path": "sources/www-law-cornell-edu-wex-waiver.md",
+    "sha256": "d64782f6398a2211a66eae4f9357c267ba5ba92d17581aa1416a46c98fb8db08",
+    "ontology_sha256": "2898ce8944e055fad54660886b55d1e095ff216695b84f5153f705cdc44408f9",
+    "object_type": "source",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "experimental",
+    "links_out": [],
+    "links_in": [
+      {
+        "link_type": "supported-by",
+        "source_id": "claim-waiver-vs-disclaimer-vs-tos-distinction"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  },
+  {
+    "id": "www-nngroup-com-articles-banner-blindness-old-and-new",
+    "path": "sources/www-nngroup-com-articles-banner-blindness-old-and-new.md",
+    "sha256": "259a506a7a3954f4ae1ffc4ca954c9c1ec33b8899ae3251ac65a4e2285f259fc",
+    "ontology_sha256": "2898ce8944e055fad54660886b55d1e095ff216695b84f5153f705cdc44408f9",
+    "object_type": "source",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "experimental",
+    "links_out": [],
+    "links_in": [
+      {
+        "link_type": "supported-by",
+        "source_id": "claim-banner-blindness-failure-mode"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  },
+  {
+    "id": "www-nngroup-com-articles-how-little-do-users-read",
+    "path": "sources/www-nngroup-com-articles-how-little-do-users-read.md",
+    "sha256": "f70a8b1d56d4eaeed7e16ec56ab316dbd4edbe2f2cc1c264b60f09579eea9c92",
+    "ontology_sha256": "2898ce8944e055fad54660886b55d1e095ff216695b84f5153f705cdc44408f9",
+    "object_type": "source",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "experimental",
+    "links_out": [],
+    "links_in": [
+      {
+        "link_type": "supported-by",
+        "source_id": "claim-users-read-only-20-to-28-percent-benchmark"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  },
+  {
+    "id": "www-nngroup-com-articles-progressive-disclosure",
+    "path": "sources/www-nngroup-com-articles-progressive-disclosure.md",
+    "sha256": "e39cba4000f26189cf231a91c42c417fd3de35dcd042c9f261414d0d52471f0d",
+    "ontology_sha256": "2898ce8944e055fad54660886b55d1e095ff216695b84f5153f705cdc44408f9",
+    "object_type": "source",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "experimental",
+    "links_out": [],
+    "links_in": [
+      {
+        "link_type": "supported-by",
+        "source_id": "claim-progressive-disclosure-ux-pattern"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  },
+  {
+    "id": "www-termsfeed-com-blog-sample-disclaimer-template",
+    "path": "sources/www-termsfeed-com-blog-sample-disclaimer-template.md",
+    "sha256": "534e9c8f83430ad787661fa74d03f70e40dd754b84a8797bb0b3eb22b39ed40e",
+    "ontology_sha256": "2898ce8944e055fad54660886b55d1e095ff216695b84f5153f705cdc44408f9",
+    "object_type": "source",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "experimental",
+    "links_out": [],
+    "links_in": [
+      {
+        "link_type": "supported-by",
+        "source_id": "claim-disclaimer-legal-definition"
+      },
+      {
+        "link_type": "supported-by",
+        "source_id": "claim-disclaimer-two-core-purposes"
+      },
+      {
+        "link_type": "supported-by",
+        "source_id": "claim-template-results-may-vary-practice"
+      },
+      {
+        "link_type": "supported-by",
+        "source_id": "claim-waiver-vs-disclaimer-vs-tos-distinction"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 4
+  },
+  {
+    "id": "www-w3-org-tr-coga-usable",
+    "path": "sources/www-w3-org-tr-coga-usable.md",
+    "sha256": "4c41cfcb00ad6bdee5bc1fb0476f2a006a8734e8f2690a09383d4c3d82d60e61",
+    "ontology_sha256": "2898ce8944e055fad54660886b55d1e095ff216695b84f5153f705cdc44408f9",
+    "object_type": "source",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "experimental",
+    "links_out": [],
+    "links_in": [
+      {
+        "link_type": "supported-by",
+        "source_id": "claim-w3c-clear-words-anti-jargon"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  },
+  {
+    "id": "what-is-a-disclaimer",
+    "path": "what-is-a-disclaimer.md",
+    "sha256": "feeebb6154da7642b65ef9865f79ec899039509e26f21566f1b76984ecc22184",
+    "ontology_sha256": "2898ce8944e055fad54660886b55d1e095ff216695b84f5153f705cdc44408f9",
+    "object_type": "concept",
+    "superseded_by": null,
+    "domain": "legal-communications",
+    "trust_tier": "draft",
+    "when": [
+      "Khi c\u1ea7n hi\u1ec3u \u0111\u00fang disclaimer l\u00e0 g\u00ec, kh\u00e1c g\u00ec v\u1edbi l\u1eddi c\u1ea3nh b\u00e1o th\u00f4ng th\u01b0\u1eddng v\u00e0 g\u1ed3m nh\u1eefng lo\u1ea1i n\u00e0o.",
+      "Khi chu\u1ea9n b\u1ecb thi\u1ebft k\u1ebf th\u00f4ng b\u00e1o mi\u1ec5n tr\u1eeb tr\u00e1ch nhi\u1ec7m cho website, \u1ee9ng d\u1ee5ng, b\u00e1o c\u00e1o ph\u00e2n t\u00edch ho\u1eb7c n\u1ed9i dung xu\u1ea5t b\u1ea3n."
+    ],
+    "description": "Gi\u1ea3i th\u00edch \u0111\u1ecbnh ngh\u0129a ph\u00e1p l\u00fd v\u00e0 ch\u1ee9c n\u0103ng c\u1ee7a disclaimer, ph\u00e2n lo\u1ea1i c\u00e1c nh\u00f3m disclaimer c\u1ed1t l\u00f5i v\u00e0 ti\u00eau chu\u1ea9n n\u1ed5i b\u1eadt (conspicuousness).",
+    "status": "experimental",
+    "links_out": [
+      {
+        "link_type": "cites",
+        "target_id": "claim-disclaimer-legal-definition"
+      },
+      {
+        "link_type": "cites",
+        "target_id": "claim-disclaimer-two-core-purposes"
+      },
+      {
+        "link_type": "cites",
+        "target_id": "claim-ucc-conspicuous-warranty-disclaimer"
+      },
+      {
+        "link_type": "cites",
+        "target_id": "claim-ucc-express-warranty-override-failure"
+      },
+      {
+        "link_type": "cites",
+        "target_id": "claim-exculpatory-gross-negligence-void"
+      },
+      {
+        "link_type": "about",
+        "target_id": "fw-ucc-2-316-conspicuousness"
+      },
+      {
+        "link_type": "about",
+        "target_id": "fw-sec-pslra-safe-harbor"
+      },
+      {
+        "link_type": "about",
+        "target_id": "dt-warranty-as-is"
+      },
+      {
+        "link_type": "about",
+        "target_id": "dt-endorsement-material-connection"
+      },
+      {
+        "link_type": "about",
+        "target_id": "dt-forward-looking-financial"
+      },
+      {
+        "link_type": "about",
+        "target_id": "dt-no-professional-advice"
+      },
+      {
+        "link_type": "about",
+        "target_id": "dt-exculpatory-liability-notice"
+      }
+    ],
+    "links_in": [
+      {
+        "link_type": "compares",
+        "source_id": "disclaimer-vs-waiver-vs-terms"
+      },
+      {
+        "link_type": "depends-on",
+        "source_id": "regulatory-and-disclosure-frameworks"
+      },
+      {
+        "link_type": "depends-on",
+        "source_id": "why-disclaimers-matter-and-limits"
+      },
+      {
+        "link_type": "depends-on",
+        "source_id": "writing-and-ux-disclaimer-frameworks"
+      }
+    ],
+    "source_count": 3,
+    "evidence_age_days": 0,
+    "links_in_count": 4
+  },
+  {
+    "id": "why-disclaimers-matter-and-limits",
+    "path": "why-disclaimers-matter-and-limits.md",
+    "sha256": "4b75179b90759c007e1b3782322040941d6a6ce72b3fc9f1886c9942741c6d78",
+    "ontology_sha256": "2898ce8944e055fad54660886b55d1e095ff216695b84f5153f705cdc44408f9",
+    "object_type": "concept",
+    "superseded_by": null,
+    "domain": "legal-communications",
+    "trust_tier": "draft",
+    "when": [
+      "Khi c\u1ea7n gi\u1ea3i th\u00edch gi\u00e1 tr\u1ecb th\u1ef1c t\u1ebf c\u1ee7a disclaimer v\u1edbi stakeholder ho\u1eb7c \u0111\u00e1nh gi\u00e1 r\u1ee7i ro ph\u00e1p l\u00fd c\u1ee7a \u0111i\u1ec1u kho\u1ea3n mi\u1ec5n tr\u1eeb.",
+      "Khi r\u00e0 so\u00e1t li\u1ec7u m\u1ed9t c\u00e2u disclaimer c\u00f3 b\u1ecb v\u00f4 hi\u1ec7u theo Lu\u1eadt BVQLNTD 2023, BLDS 2015, FTC hay UK CRA 2015 kh\u00f4ng."
+    ],
+    "description": "Ph\u00e2n t\u00edch l\u00fd do t\u1ed5 ch\u1ee9c v\u00e0 ng\u01b0\u1eddi xu\u1ea5t b\u1ea3n c\u1ea7n disclaimer, c\u00f9ng c\u00e1c gi\u1edbi h\u1ea1n ph\u00e1p l\u00fd t\u1ea1i M\u1ef9, Anh v\u00e0 Vi\u1ec7t Nam khi\u1ebfn disclaimer v\u00f4 hi\u1ec7u.",
+    "status": "experimental",
+    "links_out": [
+      {
+        "link_type": "cites",
+        "target_id": "claim-disclaimer-two-core-purposes"
+      },
+      {
+        "link_type": "cites",
+        "target_id": "claim-uk-consumer-notices-fairness-binding"
+      },
+      {
+        "link_type": "cites",
+        "target_id": "claim-disclaimer-limits-cannot-override-deception"
+      },
+      {
+        "link_type": "cites",
+        "target_id": "claim-exculpatory-gross-negligence-void"
+      },
+      {
+        "link_type": "cites",
+        "target_id": "claim-vn-consumer-law-unfair-terms-void"
+      },
+      {
+        "link_type": "cites",
+        "target_id": "claim-vn-contra-proferentem-ambiguity-rule"
+      },
+      {
+        "link_type": "depends-on",
+        "target_id": "what-is-a-disclaimer"
+      },
+      {
+        "link_type": "about",
+        "target_id": "fw-ftc-clear-conspicuous-4ps"
+      },
+      {
+        "link_type": "about",
+        "target_id": "dt-no-professional-advice"
+      },
+      {
+        "link_type": "about",
+        "target_id": "dt-exculpatory-liability-notice"
+      }
+    ],
+    "links_in": [
+      {
+        "link_type": "compares",
+        "source_id": "disclaimer-vs-waiver-vs-terms"
+      },
+      {
+        "link_type": "depends-on",
+        "source_id": "regulatory-and-disclosure-frameworks"
+      }
+    ],
+    "source_count": 7,
+    "evidence_age_days": 0,
+    "links_in_count": 2
+  },
+  {
+    "id": "writing-and-ux-disclaimer-frameworks",
+    "path": "writing-and-ux-disclaimer-frameworks.md",
+    "sha256": "6db6e4ceb1372c70f7392685410fb8f28c5f976690c62a7a3adad9868b1af7d0",
+    "ontology_sha256": "2898ce8944e055fad54660886b55d1e095ff216695b84f5153f705cdc44408f9",
+    "object_type": "guide",
+    "superseded_by": null,
+    "domain": "legal-communications",
+    "trust_tier": "draft",
+    "when": [
+      "Khi vi\u1ebft c\u00e2u ch\u1eef microcopy v\u00e0 ch\u1ecdn v\u1ecb tr\u00ed \u0111\u1eb7t disclaimer tr\u00ean giao di\u1ec7n web, mobile, b\u00e1o c\u00e1o ho\u1eb7c email.",
+      "Khi mu\u1ed1n c\u00e2n b\u1eb1ng gi\u1eefa y\u00eau c\u1ea7u n\u1ed5i b\u1eadt ph\u00e1p l\u00fd (conspicuous) v\u00e0 kh\u1ea3 n\u0103ng \u0111\u1ecdc th\u1ef1c t\u1ebf (readability)."
+    ],
+    "description": "Khung th\u1ef1c h\u00e0nh vi\u1ebft v\u00e0 tr\u00ecnh b\u00e0y disclaimer d\u1ec5 hi\u1ec3u, v\u01b0\u1ee3t qua h\u00e0nh vi \u0111\u1ecdc l\u01b0\u1edbt 20-28% v\u00e0 m\u00f9 banner (banner blindness) d\u1ef1a tr\u00ean IPLF, Digital.gov, GDPR, W3C COGA v\u00e0 NN/g.",
+    "status": "experimental",
+    "links_out": [
+      {
+        "link_type": "cites",
+        "target_id": "claim-users-read-only-20-to-28-percent-benchmark"
+      },
+      {
+        "link_type": "cites",
+        "target_id": "claim-plain-language-layered-disclosure"
+      },
+      {
+        "link_type": "cites",
+        "target_id": "claim-w3c-clear-words-anti-jargon"
+      },
+      {
+        "link_type": "cites",
+        "target_id": "claim-progressive-disclosure-ux-pattern"
+      },
+      {
+        "link_type": "cites",
+        "target_id": "claim-banner-blindness-failure-mode"
+      },
+      {
+        "link_type": "cites",
+        "target_id": "claim-all-caps-conspicuousness-vs-readability"
+      },
+      {
+        "link_type": "depends-on",
+        "target_id": "what-is-a-disclaimer"
+      },
+      {
+        "link_type": "depends-on",
+        "target_id": "regulatory-and-disclosure-frameworks"
+      },
+      {
+        "link_type": "about",
+        "target_id": "fw-ucc-2-316-conspicuousness"
+      },
+      {
+        "link_type": "about",
+        "target_id": "fw-plain-language-gdpr-transparency"
+      },
+      {
+        "link_type": "about",
+        "target_id": "fw-progressive-layered-disclosure"
+      },
+      {
+        "link_type": "about",
+        "target_id": "dt-no-professional-advice"
+      }
+    ],
+    "links_in": [],
+    "source_count": 6,
+    "evidence_age_days": 0,
+    "links_in_count": 0
+  }
+]

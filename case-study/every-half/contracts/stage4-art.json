@@ -23,6 +23,13 @@
       "zeroTextVerified": true
     },
     {
+      "slot": "cx",
+      "relativePath": "assets/cx-third-place-cupping.jpg",
+      "aspectRatio": "16:9",
+      "inspectedViaReadFile": true,
+      "zeroTextVerified": true
+    },
+    {
       "slot": "outro",
       "relativePath": "assets/outro-farm-to-cpg.jpg",
       "aspectRatio": "16:9",

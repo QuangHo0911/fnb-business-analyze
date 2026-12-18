@@ -1,0 +1,86 @@
+# case-study-content.ontology.proposal.yaml: copy to <pack-root>/ontology.yaml only after the owner approves (Rule R1)
+# Proposed pack: case-study-content
+# Question answered: Which narrative, analytical, data-storytelling, and persuasion frameworks
+# structure high-credibility case study content—how do they differ by audience goal, what evidence
+# and readability standards make a case study trustworthy, and where do case studies fail?
+version: "1"
+interfaces:
+  sourced-document:
+    properties: [title, description, when, source_attribution]
+    sections: ["## Purpose", "## When to Use / When NOT", "## Core Knowledge Content", "## Failure Modes (Mandatory)"]
+    rules: [anchors-match-cited-claims]
+  evidence-claim:
+    properties: [title, statement, claim_type, confidence, atom_ids, evidence]
+    sections: ["## Statement", "## Evidence"]
+  frozen-source:
+    properties: [title, url, kind, publisher, captures]
+    sections: ["## Capture"]
+object_types:
+  concept:
+    implements: [sourced-document]
+    properties:
+      - {name: domain, type: string}
+  guide:
+    implements: [sourced-document]
+    properties:
+      - {name: domain, type: string}
+  comparison:
+    implements: [sourced-document]
+    properties:
+      - {name: domain, type: string}
+  decision-record:
+    implements: [sourced-document]
+    properties:
+      - {name: domain, type: string}
+  claim:
+    implements: [evidence-claim]
+    folder: claims
+    properties:
+      - {name: claim_type, type: enum, values: [FACT, FAILURE_MODE, BENCHMARK, CONTRADICTION, INFERENCE]}
+      - {name: confidence, type: enum, values: [HIGH, MEDIUM, LOW]}
+      - {name: resolution, type: string}
+  source:
+    implements: [frozen-source]
+    folder: sources
+    properties:
+      - {name: kind, type: enum, values: [official, academic, vendor, practitioner, community, first-party]}
+  entity:
+    folder: entities
+  framework:
+    folder: entities
+    properties:
+      - {name: category, type: enum, values: [narrative-arc, analytical-business, data-storytelling, persuasion-conversion, evidence-readability]}
+  case-format:
+    folder: entities
+    properties:
+      - {name: primary_goal, type: enum, values: [executive-decision, analytical-editorial, b2b-conversion, academic-teaching]}
+link_types:
+  - {link_type: cites, from: sourced-document, to: claim, cardinality: many-to-many}
+  - {link_type: supported-by, from: claim, to: source, cardinality: many-to-many}
+  - {link_type: contradicts, from: claim, to: claim, cardinality: many-to-many}
+  - {link_type: compares, from: sourced-document, to: sourced-document, cardinality: many-to-many}
+  - {link_type: depends-on, from: sourced-document, to: sourced-document, cardinality: many-to-many}
+  - {link_type: about, from: [sourced-document, claim], to: [entity, framework, case-format], cardinality: many-to-many}
+extra_keys: []
+
+# Rationale & Cost (stripped when copied to ontology.yaml after approval):
+# 1. framework (folder: entities, property category enum):
+#    - Why: Authoritative writing & storytelling frameworks (HBS Case Method, SCQA/Minto Pyramid,
+#      PSR/STAR/CAR, ABT, StoryBrand/Hero's Journey, Segel & Heer Martini Glass / Narrative Vis,
+#      Inverted Pyramid & Scrollytelling, Claim-Evidence-Reasoning, PAS/BAB, Plain Language / NN/g
+#      Web Readability) are referenced across multiple documents and claims.
+#    - Cost: Every framework entity must declare a valid `category` enum value and link via `about`.
+# 2. case-format (folder: entities, property primary_goal enum):
+#    - Why: Core case-study formats (Business/Financial Analysis Case Study, Visual Data Essay,
+#      B2B Customer Case Study, Teaching/Decision Case, Social/LinkedIn Case Breakdown) anchor
+#      selection guidance and the comparison document.
+#    - Cost: Every case-format entity must declare a valid `primary_goal` enum value and link via `about`.
+# 3. Proposed 5 documents (kebab-case):
+#    - what-makes-a-case-study-work (concept): Anatomy of a case study (protagonist, tension, evidence, takeaway) & universal failure modes
+#    - narrative-and-business-case-frameworks (guide): SCQA/Pyramid, HBS Teaching Case, PSR/STAR/CAR, ABT, StoryBrand
+#    - data-storytelling-and-visual-essay-frameworks (guide): Segel & Heer Narrative Visualization (Martini Glass, Slideshow, Drill-Down), Inverted Pyramid, Scrollytelling, CER
+#    - persuasion-evidence-and-readability-frameworks (guide): PAS/BAB, Proof Hierarchy, Web Scannability (NN/g & Plain Language), Bias Control & Caveat Framing
+#    - comparing-case-study-frameworks (comparison): Choosing frameworks across Business Analysis, Visual Essay, B2B Customer Case, and Teaching Case
+# 4. Target library / code applicability (Rule R13):
+#    - version_applicability: not_applicable (editorial, storytelling & research-writing knowledge pack; no software library)
+#    - execution_applicability: not_applicable (conceptual & editorial knowledge pack; no executable codebase)

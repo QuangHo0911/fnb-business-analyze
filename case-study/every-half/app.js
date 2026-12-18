@@ -545,9 +545,256 @@
         renderUnitChart();
       }
     }
+
+    // ACT 4: Self-Roasting 4-Tier SVG Positioning Map (Steps 11-12)
+    if (stepIdx >= 11 && stepIdx <= 12) {
+      const roastTitle = document.getElementById('roast-title');
+      const roastSub = document.getElementById('roast-sub');
+      const roastBe = document.getElementById('roast-breakeven');
+      if (stepIdx === 11) {
+        roastTitle.textContent = 'Every Half đứng tách biệt giữa nhà máy công nghiệp và nhóm nhập hạt ngoại';
+        roastSub.textContent = 'Trục ngang: quy mô chuỗi · Trục dọc: giá bán lẻ/ly · Bấm vào từng chấm để soi chi tiết';
+        if (roastBe) roastBe.classList.remove('is-visible');
+        renderRoasteryMap('everyhalf', false);
+        updateRoastTip('everyhalf');
+      } else {
+        roastTitle.textContent = 'Tự rang giảm 5.000–8.000 ₫/ly nhưng cần vượt ngưỡng hòa vốn 20+ quán';
+        roastSub.textContent = 'Vùng tô đậm bên phải là ngưỡng quy mô đủ nuôi dàn máy Loring S15 & Giesen';
+        if (roastBe) roastBe.classList.add('is-visible');
+        renderRoasteryMap('everyhalf', true);
+        updateRoastTip('everyhalf');
+      }
+    }
+
+    // ACT 5: Sticky Service Blueprint 4-Slice Sync (Steps 13-16)
+    if (stepIdx >= 13 && stepIdx <= 16) {
+      const mapSlice = { 13: 's2', 14: 's3', 15: 's5', 16: 's67' };
+      activateBpSlice(mapSlice[stepIdx]);
+    }
   }
 
-  // Observe every scrolly step card
+  /* ------------------------------------------------------------------------
+     ACT 4: 4-TIER ROASTERY POSITIONING SVG MAP
+     ------------------------------------------------------------------------ */
+  const ROASTERS = [
+    {
+      id: 'milano',
+      label: 'Milano',
+      name: 'Milano Coffee',
+      tier: 'Tầng 1 · Công nghiệp Nhượng quyền',
+      tierClass: 'pill--opex',
+      x: 590, y: 238, r: 22, color: '#94a3b8',
+      scale: '2.000–2.500 điểm',
+      price: '15k–30k ₫/ly',
+      bean: 'Robusta công nghiệp',
+      desc: 'Nhà máy KCN Tây Bắc Củ Chi rộng hơn 6.000 m² đạt FSSC 22000, công suất 840–1.500 tấn/năm nuôi mạng lưới nhượng quyền bình dân.'
+    },
+    {
+      id: 'highlands',
+      label: 'Highlands',
+      name: 'Highlands Coffee',
+      tier: 'Tầng 1 · Công nghiệp Mass',
+      tierClass: 'pill--opex',
+      x: 520, y: 196, r: 25, color: '#658dc6',
+      scale: '800–900+ quán',
+      price: '29k–65k ₫/ly',
+      bean: 'Blend công nghiệp lớn',
+      desc: 'Nhà máy Cái Mép (KCN Phú Mỹ II) vốn 500 tỷ ₫ rộng 24.000 m², dây chuyền PROBAT Đức công suất 10.000→75.000 tấn/năm.'
+    },
+    {
+      id: 'everyhalf',
+      label: 'Every Half',
+      name: 'Every Half Coffee Roasters',
+      tier: 'Tầng 2 · Scale-up Affordable Specialty',
+      tierClass: 'pill--ebit',
+      x: 365, y: 158, r: 24, color: '#6e58a0',
+      scale: '47 cửa hàng',
+      price: '50k–85k ₫/ly',
+      bean: 'Nội địa 18→50 ha + nhập',
+      desc: '2 xưởng rang (Flagship Thảo Điền > 600 m², điện mặt trời) dùng Loring S15 không khói và Giesen W6A. Lấy Fine Robusta & Arabica nội địa làm lõi.'
+    },
+    {
+      id: 'laviet',
+      label: 'Là Việt',
+      name: 'Là Việt Coffee',
+      tier: 'Tầng 3 · Boutique Nông sản',
+      tierClass: 'pill--labor',
+      x: 235, y: 175, r: 16, color: '#8dc665',
+      scale: '~10 cửa hàng',
+      price: '45k–75k ₫/ly',
+      bean: 'Arabica Cầu Đất',
+      desc: 'Xưởng rang mở lớn tại 200 Nguyễn Công Trứ (Đà Lạt), gắn chặt vùng nguyên liệu Cầu Đất và phát triển mạnh kênh bán sỉ B2B.'
+    },
+    {
+      id: 'bosgaurus',
+      label: 'Bosgaurus / Okkio',
+      name: 'Bosgaurus & Okkio Caffe',
+      tier: 'Tầng 3 · Boutique Craft',
+      tierClass: 'pill--cogs',
+      x: 155, y: 122, r: 15, color: '#f5ba84',
+      scale: '3–5 cửa hàng',
+      price: '65k–150k ₫/ly',
+      bean: 'Nội địa + Nhập chọn lọc',
+      desc: 'Rang mẻ nhỏ thủ công (small-batch) tại TP.HCM, đầu tư sâu vào kiến trúc boutique và trải nghiệm thưởng thức nghệ nhân.'
+    },
+    {
+      id: 'xliii',
+      label: 'XLIII (43 Factory)',
+      name: 'XLIII Coffee (43 Factory)',
+      tier: 'Tầng 3 · Ultra-Specialty Nhập khẩu',
+      tierClass: 'pill--cogs',
+      x: 140, y: 62, r: 17, color: '#f37043',
+      scale: '3–4 flagship',
+      price: '90k–300k+ ₫/ly',
+      bean: '100% micro-lot nhập khẩu',
+      desc: 'Máy rang đặt phòng kính ngay tại flagship (Đà Nẵng, HCM, HN), nhập trực tiếp 100% hạt micro-lot Panama/Ethiopia/Kenya, minh bạch tuyệt đối.'
+    }
+  ];
+
+  function updateRoastTip(id) {
+    const r = ROASTERS.find(item => item.id === id) || ROASTERS[2];
+    const rtName = document.getElementById('rt-name');
+    if (!rtName) return;
+    rtName.textContent = r.name;
+    const tag = document.getElementById('rt-tier');
+    tag.textContent = r.tier;
+    tag.className = 'store-tip__tag ' + r.tierClass;
+    document.getElementById('rt-desc').textContent = r.desc;
+    document.getElementById('rt-scale').textContent = r.scale;
+    document.getElementById('rt-price').textContent = r.price;
+    document.getElementById('rt-bean').textContent = r.bean;
+  }
+
+  function renderRoasteryMap(activeId, showBreakEven) {
+    const svg = document.getElementById('roast-svg');
+    if (!svg) return;
+    const ns = 'http://www.w3.org/2000/svg';
+    svg.innerHTML = '';
+
+    const el = (tag, attrs, text) => {
+      const node = document.createElementNS(ns, tag);
+      Object.entries(attrs || {}).forEach(([k, v]) => node.setAttribute(k, v));
+      if (text !== undefined) node.textContent = text;
+      return node;
+    };
+
+    // Grid & Axes
+    [70, 145, 220].forEach(gy => {
+      svg.appendChild(el('line', { x1: 68, y1: gy, x2: 635, y2: gy, stroke: '#ececec', 'stroke-width': 1 }));
+    });
+    svg.appendChild(el('line', { x1: 68, y1: 26, x2: 68, y2: 264, stroke: '#bdbdbd', 'stroke-width': 1.2 }));
+    svg.appendChild(el('line', { x1: 68, y1: 264, x2: 635, y2: 264, stroke: '#bdbdbd', 'stroke-width': 1.2 }));
+
+    // Break-even Scale Zone (>= 20 stores for industrial/Loring roastery)
+    if (showBreakEven) {
+      svg.appendChild(el('rect', {
+        x: 300, y: 26, width: 335, height: 238,
+        fill: 'rgba(110, 88, 160, 0.07)', stroke: '#6e58a0', 'stroke-dasharray': '4 3', 'stroke-width': 1
+      }));
+      svg.appendChild(el('text', {
+        x: 310, y: 42, fill: '#4f3d78', 'font-size': 11, 'font-weight': 600, 'font-family': 'Be Vietnam Pro, sans-serif'
+      }, 'Vùng vượt ngưỡng hòa vốn xưởng rang lớn (>= 20 quán)'));
+    } else {
+      // Highlight Every Half White Space oval
+      svg.appendChild(el('ellipse', {
+        cx: 365, cy: 158, rx: 72, ry: 42,
+        fill: 'rgba(110, 88, 160, 0.08)', stroke: '#6e58a0', 'stroke-dasharray': '4 3', 'stroke-width': 1.2
+      }));
+      svg.appendChild(el('text', {
+        x: 365, y: 108, 'text-anchor': 'middle', fill: '#4f3d78', 'font-size': 10.5, 'font-weight': 600, 'font-family': 'Be Vietnam Pro, sans-serif'
+      }, 'Khoảng trống Affordable Specialty'));
+    }
+
+    // Y-axis labels
+    [
+      { y: 74, txt: '200k+' },
+      { y: 149, txt: '70k' },
+      { y: 224, txt: '30k' }
+    ].forEach(t => {
+      svg.appendChild(el('text', {
+        x: 60, y: t.y, 'text-anchor': 'end', fill: '#666', 'font-size': 10.5, 'font-family': 'JetBrains Mono, monospace'
+      }, t.txt));
+    });
+
+    // X-axis labels
+    [
+      { x: 140, txt: '3–5 quán' },
+      { x: 235, txt: '~10 quán' },
+      { x: 365, txt: '47 quán' },
+      { x: 520, txt: '800+ quán' },
+      { x: 605, txt: '2.000+' }
+    ].forEach(t => {
+      svg.appendChild(el('text', {
+        x: t.x, y: 282, 'text-anchor': 'middle', fill: '#666', 'font-size': 10.5, 'font-family': 'JetBrains Mono, monospace'
+      }, t.txt));
+    });
+
+    // Bubbles
+    ROASTERS.forEach(r => {
+      const isSelected = r.id === activeId;
+      const g = el('g', { class: 'roast-bubble', tabindex: 0, role: 'button', 'aria-label': r.name });
+      g.appendChild(el('circle', {
+        cx: r.x, cy: r.y, r: r.r,
+        fill: r.color,
+        'fill-opacity': isSelected ? '0.92' : '0.68',
+        stroke: isSelected ? '#1a1a1a' : '#ffffff',
+        'stroke-width': isSelected ? '2.5' : '1.5'
+      }));
+      const labelY = r.y > 210 ? r.y - r.r - 7 : r.y + r.r + 14;
+      g.appendChild(el('text', {
+        x: r.x, y: labelY, 'text-anchor': 'middle',
+        fill: isSelected ? '#000' : '#333',
+        'font-size': isSelected ? '11.5' : '10.5',
+        'font-weight': isSelected ? '700' : '500',
+        'font-family': 'Be Vietnam Pro, sans-serif'
+      }, r.label));
+      const selectHandler = () => {
+        renderRoasteryMap(r.id, showBreakEven);
+        updateRoastTip(r.id);
+      };
+      g.addEventListener('click', selectHandler);
+      g.addEventListener('keydown', e => {
+        if (e.key === 'Enter' || e.key === ' ') {
+          e.preventDefault();
+          selectHandler();
+        }
+      });
+      svg.appendChild(g);
+    });
+  }
+
+  /* ------------------------------------------------------------------------
+     ACT 5: STICKY SERVICE BLUEPRINT 4-SLICE ENGINE
+     ------------------------------------------------------------------------ */
+  const BP_TITLES = {
+    s2: 'Lát cắt S2 · Quầy mở Modbar và miễn phí Oat Milk nâng chuyển đổi & AOV',
+    s3: 'Lát cắt S3 · iPOS + M-Invoice giữ đơn B2B, Zalo Mini App giải ma sát bỏ thẻ giấy',
+    s5: 'Lát cắt S5 · Không gian 2 nhịp giữ dòng tiền 7 ngày, Cupping nâng mức sẵn lòng trả',
+    s67: 'Lát cắt S6–S7 · Loyalty kép kéo tần suất tuần, Drip Bag mở rộng doanh thu ngoài quán'
+  };
+
+  const bpTabs = document.querySelectorAll('.bp-tab');
+  const bpSlices = document.querySelectorAll('.bp-slice');
+
+  function activateBpSlice(key) {
+    const targetId = 'bp-' + key;
+    const bpTitle = document.getElementById('bp-title');
+    if (bpTitle && BP_TITLES[key]) bpTitle.textContent = BP_TITLES[key];
+    bpTabs.forEach(t => {
+      const active = t.dataset.bp === key;
+      t.classList.toggle('is-active', active);
+      t.setAttribute('aria-selected', active ? 'true' : 'false');
+    });
+    bpSlices.forEach(slice => {
+      slice.classList.toggle('is-active', slice.id === targetId);
+    });
+  }
+
+  bpTabs.forEach(tab => {
+    tab.addEventListener('click', () => activateBpSlice(tab.dataset.bp));
+  });
+
+  // Observe every scrolly step card (Steps 0..16)
   const steps = document.querySelectorAll('.step[data-step]');
   const observer = new IntersectionObserver(
     entries => {
@@ -569,4 +816,7 @@
   updateStoreTip(STORES.find(s => s.name === 'SALA Sarica/Sarina'));
   renderUnitChart();
   updateScaleSimulator();
+  renderRoasteryMap('everyhalf', false);
+  updateRoastTip('everyhalf');
+  activateBpSlice('s2');
 })();

@@ -2532,7 +2532,7 @@
                 {
                   "step": "Bước 1",
                   "actor": "Thu ngân",
-                  "text": "Châm bánh ngọt mới lên tủ kính theo khung giờ cao điểm và kiểm soát nhiệt độ bảo quản tủ lạnh sữa Meiji (2-4 độ C) cùng tồn kho Oatside."
+                  "text": "Châm bánh ngọt mới lên tủ kính theo khung giờ cao điểm và kiểm soát tồn kho sữa tươi Meiji cùng sữa yến mạch Oatside."
                 },
                 {
                   "step": "Bước 2",
@@ -2547,7 +2547,7 @@
                 }
               ],
               "failPoint": "Khách mới thấy ngợp trước tên giống hạt đặc sản hoặc món bánh/sữa yến mạch hết đột ngột giữa ca sáng khiến giảm AOV.",
-              "mitigation": "Chuẩn hóa kịch bản tư vấn 2 câu bằng ngôn ngữ vị giác gần gũi (đậm-ngậy-thanh) và thiết lập ngưỡng dự trữ Oatside Barista nhiệt độ phòng 12 tháng tại kho quán.",
+              "mitigation": "Chuẩn hóa kịch bản tư vấn 2 câu bằng ngôn ngữ vị giác gần gũi (đậm-ngậy-thanh) và thiết lập ngưỡng dự trữ tồn kho Oatside Barista ổn định tại quầy.",
               "recoveryPlaybook": {
                 "trigger": "Khách phân vân lâu không chọn được món hoặc món muốn gọi tạm hết tại quầy.",
                 "owner": "Barista",
@@ -3280,7 +3280,7 @@
               "item": "Sữa yến mạch Oatside Barista 1L",
               "cat": "Nguyên liệu",
               "actor": "Barista",
-              "action": "Phục vụ đổi sữa hạt miễn phí (hạn 12 tháng nhiệt độ phòng; mở nắp 5 ngày)",
+              "action": "Phục vụ đổi sữa hạt miễn phí giảm 3.500 đ/ly COGS",
               "stage": "S2 · Đặt món và Tư vấn tại Quầy Mở",
               "cycle": "Nhập kho theo tuần"
             },
@@ -3289,9 +3289,9 @@
               "item": "Sữa tươi thanh trùng Meiji 946ml",
               "cat": "Nguyên liệu",
               "actor": "Barista",
-              "action": "Pha chế đồ uống nền sữa tươi (trữ lạnh 2-4 độ C; mở nắp dùng 2-3 ngày)",
+              "action": "Pha chế đồ uống nền sữa tươi tiêu chuẩn tại quầy",
               "stage": "S2 · Đặt món và Tư vấn tại Quầy Mở",
-              "cycle": "Giao lạnh 2-3 ngày/lần"
+              "cycle": "Giao lạnh định kỳ"
             },
             {
               "id": "inv-07",
@@ -3916,7 +3916,7 @@
                 {
                   "step": "Step 1",
                   "actor": "Cashier",
-                  "text": "Replenishes fresh pastries ahead of peak waves and monitors 2-4 C cold-chain storage for Meiji alongside ambient Oatside stock."
+                  "text": "Replenishes fresh pastries ahead of peak waves and monitors Meiji fresh milk and Oatside Barista stock levels."
                 },
                 {
                   "step": "Step 2",
@@ -3931,7 +3931,7 @@
                 }
               ],
               "failPoint": "First-time guests feel overwhelmed by single-origin names, or morning pastries/Oatside stock run low and cap AOV.",
-              "mitigation": "Standardize a 2-question plain-taste guide (bold, creamy, bright) and keep ample ambient 12-month Oatside Barista par stock on site.",
+              "mitigation": "Standardize a 2-question plain-taste guide (bold, creamy, bright) and keep ample Oatside Barista par stock on site.",
               "recoveryPlaybook": {
                 "trigger": "Guest hesitates at menu or requested seasonal item/pastry is temporarily sold out.",
                 "owner": "Barista",
@@ -4664,7 +4664,7 @@
               "item": "Oatside Barista Oat Milk 1L",
               "cat": "Consumable",
               "actor": "Barista",
-              "action": "Deliver free oat milk swap (12-month ambient shelf life; 5 days opened)",
+              "action": "Deliver free oat milk swap saving ~3,500 VND/cup COGS",
               "stage": "S2 · Order & Modbar Consultation",
               "cycle": "Weekly restock"
             },
@@ -4673,9 +4673,9 @@
               "item": "Meiji Pasteurized Fresh Milk 946ml",
               "cat": "Consumable",
               "actor": "Barista",
-              "action": "Craft fresh-milk drinks (2-4 C cold chain; best 2-3 days opened)",
+              "action": "Craft standard fresh-milk espresso drinks",
               "stage": "S2 · Order & Modbar Consultation",
-              "cycle": "Cold delivery every 2-3 days"
+              "cycle": "Scheduled cold delivery"
             },
             {
               "id": "inv-07",
