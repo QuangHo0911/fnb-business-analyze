@@ -1,0 +1,1759 @@
+{
+  "defaultLang": "vi",
+  "locales": {
+    "vi": {
+      "lang": "vi",
+      "title": "Service Blueprint — Hành trình Trải nghiệm Khách hàng & Tối ưu Doanh thu Every Half",
+      "subtitle": "Bản đồ dịch vụ CX-first ghi nhận 7 chặng trải nghiệm của Every Half Coffee Roasters (47 cửa hàng) cùng các cơ chế tối ưu Traffic, Conversion, AOV, Frequency và CPG LTV từ nguồn dẫn chứng thực tế.",
+      "businessModel": "Affordable Specialty Coffee (Farm-to-Cup, Đa biến thể mặt bằng + CPG)",
+      "location": "TP.HCM, Hà Nội, Đà Nẵng, Hội An, Đà Lạt, Bình Dương (47 cửa hàng)",
+      "offPeakLabel": "Giờ thấp điểm",
+      "peakLabel": "Giờ cao điểm",
+      "peakDescription": "07:30-09:30, 12:00-13:30 ngày thường và 09:00-16:00 cuối tuần",
+      "timeUnit": "phút",
+      "stayPhaseNote": "Chặng S5 (Thưởng thức tại quán) là pha lưu trú tùy chọn; khách văn phòng mang đi kết thúc hành trình sau 4-8 phút.",
+      "kpis": [
+        {
+          "label": "Cấu trúc hành trình",
+          "valueOffPeak": "7 chặng · 2 Peak",
+          "valuePeak": "7 chặng · 2 Peak",
+          "accent": "default"
+        },
+        {
+          "label": "Luồng mang đi nhanh",
+          "valueOffPeak": "4 - 6 phút",
+          "valuePeak": "8 - 13 phút",
+          "accent": "dynamic"
+        },
+        {
+          "label": "Đòn bẩy doanh thu",
+          "valueOffPeak": "Store EBIT 15,25%",
+          "valuePeak": "Đơn tăng 3,44x YoY",
+          "accent": "primary"
+        }
+      ],
+      "experiencePromise": {
+        "headline": "Mang đến ly cà phê đặc sản Việt Nam chuẩn xưởng rang trong không gian mở tối giản, mức giá tiếp cận hằng ngày, miễn phí sữa yến mạch và luồng đặt-tích điểm liền mạch để khách uống ngon mỗi ngày không gặp rào cản.",
+        "pillars": [
+          "Giá neo 50.000 đ kết hợp miễn phí Oat Milk xóa điểm đau giá của specialty",
+          "Quầy mở Modbar cá nhân hóa tư vấn giúp nâng đơn tự nhiên không ép bán",
+          "Loyalty kép (Tích tem 10 tặng 1 cùng 4 hạng thành viên) kéo tần suất không phá giá",
+          "Mở rộng ngoài 4 bức tường quán sang hạt rang và Drip Bag để tăng LTV"
+        ],
+        "antiPatterns": [
+          "Không đốt ngân sách tung voucher giảm sâu đại trà làm giảm giá trị hạt đặc sản",
+          "Không bắt khách xếp hàng dài mà thiếu phản hồi tiến độ hoặc bị ép tải app nặng khi mua gấp",
+          "Không thu phụ phí 10.000-15.000 đ cho sữa yến mạch khiến khách e ngại khi đổi gu"
+        ]
+      },
+      "targetPersonas": [
+        {
+          "name": "Dân văn phòng giờ hành chính (Office Commuter)",
+          "jtbd": "Mua nhanh ly cà phê thật giá 50.000-70.000 đ 4-5 lần/tuần tại sảnh tòa nhà, thỉnh thoảng đặt đơn nhóm lấy HĐĐT VAT 8%.",
+          "edgeOutcome": "Gấp giờ họp hoặc hết chỗ ngồi: chuyển ngay sang đặt trước pick-up trên Every Half App hoặc quầy Express."
+        },
+        {
+          "name": "Tri thức đô thị và Cư dân/Expat (Third-Place Worker)",
+          "jtbd": "Tìm không gian xanh, yên tĩnh, có bàn dài, ổ cắm và thân thiện thú cưng để làm việc hoặc thư giãn cuối tuần.",
+          "edgeOutcome": "Chi nhánh trung tâm quá đông ồn cuối tuần: Quản lý ca hướng dẫn khu yên hơn hoặc gợi ý đổi sang mang đi/Drip Bag."
+        },
+        {
+          "name": "Người mới với Specialty và Lối sống lành mạnh",
+          "jtbd": "Muốn uống đồ ngon ít đường hoặc không dùng sữa bò nhưng ngại cà phê đặc sản quá chua, đắt hoặc khó gọi món.",
+          "edgeOutcome": "Dị ứng lactose hoặc hạn chế caffeine: đổi miễn phí sang Oatside Barista hoặc chọn Matcha, Houjicha, Kombucha."
+        },
+        {
+          "name": "Người sành cà phê và Home Brewer",
+          "jtbd": "Khám phá vùng trồng Đắk Lắk, Cầu Đất, Điện Biên, nếm mẻ hạt New Crop, dự Workshop/Cupping và mua hạt về tự pha.",
+          "edgeOutcome": "Hết lô hạt New Crop giới hạn: Barista tư vấn lô hạt tương đương profile hương vị và lưu Zalo nhắc khi có mẻ rang mới."
+        }
+      ],
+      "actors": [
+        { "name": "Barista", "label": "Barista / Pha chế", "color": "c1" },
+        { "name": "Thu ngân", "label": "Thu ngân / Quầy gọi món", "color": "c5" },
+        { "name": "Quản lý ca", "label": "Quản lý ca / Vận hành quán", "color": "c2" },
+        { "name": "Xưởng rang", "label": "Xưởng rang và Chuỗi cung ứng", "color": "c3" },
+        { "name": "Marketing & CRM", "label": "Marketing, Loyalty và CPG", "color": "c4" },
+        { "name": "Hệ thống", "label": "Nền tảng số (iPOS / Zalo / App)", "color": "c6" }
+      ],
+      "stages": [
+        {
+          "id": 1,
+          "code": "S1",
+          "name": "1. Khám phá và Tiếp cận",
+          "en": "Discovery & Organic Access",
+          "goal": "Tìm quán cà phê đặc sản gần nơi làm việc/sinh sống có chất lượng đáng tin cậy, dễ ghé mỗi ngày (Tối ưu Traffic tự nhiên và giảm CAC).",
+          "timeOffPeak": "1 - 2 phút",
+          "timePeak": "1 - 2 phút",
+          "maxOff": 2,
+          "maxPeak": 2,
+          "isStayPhase": false,
+          "isBottleneck": false,
+          "cxRole": "hygiene",
+          "emotion": 3,
+          "emotionNote": "Tin tưởng nhanh nhờ điểm đánh giá 4,8/5 trên Google Maps và vị trí ngay sảnh văn phòng hoặc khuôn viên M Village.",
+          "peakEndTag": "Hygiene · Traffic hữu cơ",
+          "waitDesign": {
+            "preProcessAck": "Hiển thị rõ giờ mở cửa thực tế trên Google Maps (Office 07:00-18:00; Shophouse 07:00-21:30) tránh khách đi nhầm.",
+            "occupiedStrategy": "Hình ảnh thực tế không gian xanh, bảng menu công khai và giải thưởng Fine Robusta giúp khách chốt ý định trước khi bước vào.",
+            "explanationCopy": "Ghi rõ lịch nghỉ Chủ Nhật của các điểm sảnh văn phòng đặc thù như The Hallmark.",
+            "completionFeedback": "Khách nhận diện mặt tiền tối giản hoặc lối vào cộng sinh M Village và bước tới quầy ngay."
+          },
+          "physicalEvidence": [
+            "Mặt tiền tối giản tích hợp mảng xanh hoặc sảnh văn phòng hạng A",
+            "Không gian cộng sinh sẵn bãi xe trong khuôn viên M Village / Somerset",
+            "Biển hiệu nhận diện Every Half gọn gàng, sạch mắt"
+          ],
+          "digitalEvidence": [
+            "Hồ sơ Google Maps đạt trung bình 4,8/5 sao toàn chuỗi",
+            "Danh sách 47 cửa hàng và giờ mở cửa trên everyhalf.vn",
+            "Truyền thông về Huy chương Vàng Global Coffee Awards 2025 và Flavour Awards"
+          ],
+          "customerFlows": [
+            {
+              "label": "Kịch bản A: Tìm kiếm trực tuyến",
+              "connectorBefore": null,
+              "color": "c1",
+              "steps": [
+                { "num": 1, "text": "Tra cứu Google Maps hoặc đọc review về không gian làm việc và hạt cà phê đặc sản gần khu vực." },
+                { "num": 2, "text": "Kiểm tra điểm 4,8/5, giờ mở cửa thực tế và quyết định ghé quán." }
+              ]
+            },
+            {
+              "label": "Kịch bản B: Tệp khách cố định tại tòa nhà / khu cư dân",
+              "connectorBefore": "hoặc",
+              "color": "c4",
+              "steps": [
+                { "num": 1, "text": "Dân văn phòng tại mPlaza, The Hallmark hoặc cư dân Vinhomes, Sala, M Village đi ngang sảnh trên đường làm việc hằng ngày." },
+                { "num": 2, "text": "Ghé thẳng vào quán theo thói quen sáng/trưa mà không cần xem quảng cáo." }
+              ]
+            }
+          ],
+          "frontstageSteps": [
+            { "step": "Bước 1", "actor": "Quản lý ca", "text": "Kiểm tra vệ sinh mặt tiền, độ sáng bảng hiệu và tình trạng lối vào/bãi xe trước giờ mở cửa 07:00." }
+          ],
+          "backstageSteps": [
+            { "step": "Bước 1", "actor": "Marketing & CRM", "text": "Cập nhật chính xác giờ mở cửa từng biến thể, ảnh thực tế và phản hồi đánh giá trên Google Business Profile cho toàn bộ 47 quán." },
+            { "step": "Bước 2", "actor": "Marketing & CRM", "text": "Đồng bộ danh sách điểm bán, trạng thái pet-friendly và thông tin xưởng rang trên trang định vị everyhalf.vn." }
+          ],
+          "support": [
+            { "actor": "Marketing & CRM", "text": "Chiến lược bất động sản lai (Office Lobby, Shophouse, Hospitality) giúp tối ưu lưu lượng lặp lại tự nhiên thay cho ngân sách quảng cáo đại trà." }
+          ],
+          "failPoint": "Khách đến chi nhánh văn phòng (như The Hallmark hoặc mPlaza) sau 18:00 hoặc Chủ Nhật bị đóng cửa ngoài dự kiến.",
+          "mitigation": "Đồng bộ chặt giờ mở cửa đặc thù của từng biến thể lên Google Maps, everyhalf.vn và thông báo gợi ý chi nhánh Shophouse lân cận mở đến 21:30.",
+          "recoveryPlaybook": {
+            "trigger": "Khách phản ánh trên Google Maps hoặc inbox về việc quán đóng cửa sớm hơn khung giờ chuỗi thông thường.",
+            "owner": "Marketing & CRM",
+            "sla": "Trong vòng 24 giờ",
+            "action": "Xin lỗi rõ ràng, xác nhận khung giờ hành chính đặc thù của điểm Office Lobby và gửi đường dẫn 2 chi nhánh gần nhất mở tới 21:30.",
+            "compensation": "Gửi mã ưu đãi dùng thử đồ uống trên Zalo Mini App cho lần ghé kế tiếp."
+          },
+          "inventoryMapping": [
+            {
+              "actor": "Marketing & CRM",
+              "action": "Quản trị hồ sơ địa điểm và uy tín đánh giá hữu cơ",
+              "items": [
+                "Tài khoản Google Business Profile",
+                "Trang định vị cửa hàng everyhalf.vn"
+              ],
+              "catalogIds": ["inv-01", "inv-02"]
+            },
+            {
+              "actor": "Quản lý ca",
+              "action": "Đảm bảo nhận diện mặt tiền mở cửa đúng chuẩn",
+              "items": [
+                "Biển hiệu mặt tiền chuẩn nhận diện"
+              ],
+              "catalogIds": ["inv-03"]
+            }
+          ]
+        },
+        {
+          "id": 2,
+          "code": "S2",
+          "name": "2. Đặt món và Tư vấn tại Quầy Mở",
+          "en": "Order & Modbar Consultation",
+          "goal": "Chọn đúng món hợp gu với mức giá dễ tiếp cận, không bị thu phụ phí sữa hạt và dễ dàng ghép thêm bánh ngọt (Tối ưu Conversion và AOV).",
+          "timeOffPeak": "1 - 2 phút",
+          "timePeak": "2 - 4 phút",
+          "maxOff": 2,
+          "maxPeak": 4,
+          "isStayPhase": false,
+          "isBottleneck": false,
+          "cxRole": "signature-peak",
+          "emotion": 5,
+          "emotionNote": "Ấn tượng mạnh khi barista đứng sau quầy Modbar mở tư vấn thân thiện, giá cà phê sữa giữ 50.000 đ và đổi sữa yến mạch hoàn toàn miễn phí.",
+          "peakEndTag": "Signature Peak #1 · Chuyển đổi & AOV",
+          "waitDesign": {
+            "preProcessAck": "Thu ngân và Barista chào mắt trong vòng 5 giây khi khách tiến tới quầy mở không vách ngăn.",
+            "occupiedStrategy": "Tủ bánh ngọt nướng mới đặt ngay tầm mắt bên cạnh menu giúp khách tự quyết định mua kèm bữa sáng trước khi tới lượt.",
+            "explanationCopy": "Menu ghi rõ giá neo 50.000 đ, ghi chú đổi sữa yến mạch miễn phí và nốt hương đơn giản thay vì thuật ngữ hàn lâm.",
+            "completionFeedback": "Thu ngân nhắc lại đúng món, loại sữa đã chọn và mức đường/đá để khách an tâm."
+          },
+          "physicalEvidence": [
+            "Quầy bar mở lắp đặt hệ thống Modbar âm bàn phá rào cản barista-khách",
+            "Bảng menu đồng giá rõ ràng: Cà phê đen/sữa 50.000 đ, Latte 70.000 đ, Matcha 80.000 đ",
+            "Tủ bánh ngọt nướng mới trưng bày Croissant, Cruffin kem chanh, Sausage Puff"
+          ],
+          "digitalEvidence": [
+            "Menu đặt trước pick-up trên Every Half App có sẵn tùy chọn miễn phí Oat Milk",
+            "Mô tả hương vị thân thiện cho dòng Fine Robusta, Arabica và món Seasonal"
+          ],
+          "customerFlows": [
+            {
+              "label": "Kịch bản A: Gọi món trực tiếp tại quầy mở",
+              "connectorBefore": null,
+              "color": "c1",
+              "steps": [
+                { "num": 1, "text": "Trao đổi nhanh với Barista/Thu ngân về gu uống (đậm Fine Robusta, nhẹ nhàng hay không caffeine)." },
+                { "num": 2, "text": "Chọn đổi miễn phí sang sữa yến mạch Oatside Barista mà không bị cộng phụ thu 10.000-15.000 đ." },
+                { "num": 3, "text": "Nhìn tủ bánh nướng ngay quầy và gọi thêm Croissant/Cruffin cho bữa sáng hoặc brunch." }
+              ]
+            },
+            {
+              "label": "Kịch bản B: Đặt trước Pick-up qua App",
+              "connectorBefore": "hoặc",
+              "color": "c5",
+              "steps": [
+                { "num": 1, "text": "Mở Every Half App trên đường tới văn phòng, chọn chi nhánh, món quen và tùy chọn Oat Milk miễn phí." },
+                { "num": 2, "text": "Xác nhận đơn đặt trước để bỏ qua hàng chờ gọi món giờ cao điểm." }
+              ]
+            }
+          ],
+          "frontstageSteps": [
+            { "step": "Bước 1", "actor": "Barista", "text": "Tương tác trực diện qua quầy Modbar mở, hỏi gu khẩu vị và gợi ý món specialty, seasonal hoặc nâng cấp hạt phù hợp (tìm coffee soulmate)." },
+            { "step": "Bước 2", "actor": "Thu ngân", "text": "Chủ động giới thiệu chính sách đổi miễn phí sữa yến mạch Oatside Barista (vừa chiều khách vừa tiết kiệm khoảng 3.500 đ/ly giá vốn so với sữa tươi Meiji)." },
+            { "step": "Bước 3", "actor": "Thu ngân", "text": "Gợi ý ghép cặp bánh ngọt nướng mới theo khung giờ sáng/trưa để nâng giá trị hóa đơn trung bình (AOV)." }
+          ],
+          "backstageSteps": [
+            { "step": "Bước 1", "actor": "Thu ngân", "text": "Châm bánh ngọt mới lên tủ kính theo khung giờ cao điểm và kiểm soát nhiệt độ bảo quản tủ lạnh sữa Meiji (2-4 độ C) cùng tồn kho Oatside." },
+            { "step": "Bước 2", "actor": "Barista", "text": "Kiểm tra thông số chiết xuất đầu ca để các dòng cà phê máy (từng giảm giá ngược dòng 8%-10%) luôn giữ đồng đều chất lượng." }
+          ],
+          "support": [
+            { "actor": "Hệ thống", "text": "Đồng bộ menu, giá bán và trạng thái hết món theo thời gian thực giữa quầy và Every Half Mobile App." }
+          ],
+          "failPoint": "Khách mới thấy ngợp trước tên giống hạt đặc sản hoặc món bánh/sữa yến mạch hết đột ngột giữa ca sáng khiến giảm AOV.",
+          "mitigation": "Chuẩn hóa kịch bản tư vấn 2 câu bằng ngôn ngữ vị giác gần gũi (đậm-ngậy-thanh) và thiết lập ngưỡng dự trữ Oatside Barista nhiệt độ phòng 12 tháng tại kho quán.",
+          "recoveryPlaybook": {
+            "trigger": "Khách phân vân lâu không chọn được món hoặc món muốn gọi tạm hết tại quầy.",
+            "owner": "Barista",
+            "sla": "Dưới 30 giây tại quầy",
+            "action": "Đề xuất ngay 1 món thay thế sát profile vị nhất (ví dụ Cold Brew trái cây hoặc Oat Latte) và cam kết pha lại miễn phí nếu khách uống không hợp gu.",
+            "compensation": "Đổi ly mới miễn phí ngay lập tức nếu khách không hài lòng hương vị tư vấn."
+          },
+          "inventoryMapping": [
+            {
+              "actor": "Barista",
+              "action": "Tư vấn trực diện tại quầy mở và chuẩn bị nguồn sữa cho món nền sữa",
+              "items": [
+                "Hệ thống pha âm bàn Modbar",
+                "Sữa yến mạch Oatside Barista 1L",
+                "Sữa tươi thanh trùng Meiji 946ml"
+              ],
+              "catalogIds": ["inv-04", "inv-05", "inv-06"]
+            },
+            {
+              "actor": "Thu ngân",
+              "action": "Trình bày thực đơn đồng giá và bán chéo bánh ngọt tại quầy",
+              "items": [
+                "Bảng menu quầy đồng giá toàn chuỗi",
+                "Tủ trưng bày bánh ngọt kính trong",
+                "Bánh ngọt nướng mới (Croissant / Cruffin)"
+              ],
+              "catalogIds": ["inv-07", "inv-08", "inv-09"]
+            },
+            {
+              "actor": "Hệ thống",
+              "action": "Tiếp nhận đơn đặt trước pick-up từ xa",
+              "items": [
+                "Ứng dụng di động Every Half Pick-up"
+              ],
+              "catalogIds": ["inv-10"]
+            }
+          ]
+        },
+        {
+          "id": 3,
+          "code": "S3",
+          "name": "3. Thanh toán, HĐĐT và Ghi nhận Thành viên",
+          "en": "Checkout, VAT Invoice & CRM Capture",
+          "goal": "Thanh toán nhanh không tiền mặt, tích điểm/tích tem mượt mà không mất thời gian và tự xuất hóa đơn VAT 8% khi cần (Giữ đơn B2B AOV cao và khóa dữ liệu CRM).",
+          "timeOffPeak": "0,5 - 1 phút",
+          "timePeak": "1 - 2 phút",
+          "maxOff": 1,
+          "maxPeak": 2,
+          "isStayPhase": false,
+          "isBottleneck": true,
+          "cxRole": "hygiene",
+          "emotion": 3,
+          "emotionNote": "Thuận tiện với thanh toán QR và tự xuất HĐĐT trong 2 giờ, nhưng dễ sinh ma sát nếu khách mua nhanh bị vướng bước quét Zalo/OTP sau khi bỏ thẻ giấy.",
+          "peakEndTag": "Hygiene · Giảm ma sát thanh toán & CRM",
+          "waitDesign": {
+            "preProcessAck": "Màn hình POS và bảng QR thanh toán hiển thị số tiền chính xác ngay khi chốt món (dưới 1 giây).",
+            "occupiedStrategy": "Khách mở sẵn mã thành viên trên Zalo Mini App trong lúc thu ngân nhập món, không phải tải ứng dụng mới.",
+            "explanationCopy": "Thu ngân giải thích rõ 1 chạm mở Zalo Mini App giúp giữ đủ tem mua 10 tặng 1 không lo mất thẻ giấy.",
+            "completionFeedback": "Bill nhiệt iPOS in ngay mã số thứ tự đơn, mã QR xuất HĐĐT trong 2 giờ và tin nhắn xác nhận cộng điểm/tem."
+          },
+          "physicalEvidence": [
+            "Bảng mã QR thanh toán Momo / VietQR đặt gọn ngay mặt quầy",
+            "Bill nhiệt in từ iPOS.vn có sẵn mã số đơn và mã QR xuất hóa đơn điện tử trong 2 giờ"
+          ],
+          "digitalEvidence": [
+            "Giao diện thẻ thành viên trên Zalo Mini App (không cần cài app độc lập)",
+            "Hóa đơn GTGT khởi tạo từ máy tính tiền M-Invoice (VAT 8%) gửi về email doanh nghiệp"
+          ],
+          "customerFlows": [
+            {
+              "label": "Kịch bản A: Khách thành viên quét Zalo Mini App / App",
+              "connectorBefore": null,
+              "color": "c1",
+              "steps": [
+                { "num": 1, "text": "Đưa mã thành viên trên Zalo Mini App hoặc đọc số điện thoại để tích đồng thời điểm (1.000đ = 1 điểm) và tem đồ uống." },
+                { "num": 2, "text": "Quét mã Momo QR hoặc chuyển khoản VietQR thanh toán trong 10 giây." }
+              ]
+            },
+            {
+              "label": "Kịch bản B: Khách vãng lai mua nhanh không dùng app",
+              "connectorBefore": "hoặc",
+              "color": "c4",
+              "steps": [
+                { "num": 1, "text": "Bỏ qua bước đăng ký app để ưu tiên tốc độ, thanh toán trực tiếp qua QR hoặc tiền mặt." }
+              ]
+            },
+            {
+              "label": "Nhánh mở rộng: Khách nhóm văn phòng / B2B cần hóa đơn đỏ",
+              "connectorBefore": "↓ rẽ nhánh",
+              "color": "c2",
+              "steps": [
+                { "num": 1, "text": "Cầm bill nhiệt iPOS có sẵn mã QR M-Invoice và tự điền mã số thuế công ty trên điện thoại trong vòng 2 giờ để nhận HĐĐT VAT 8%." }
+              ]
+            }
+          ],
+          "frontstageSteps": [
+            { "step": "Bước 1", "actor": "Thu ngân", "text": "Nhập đơn trên máy iPOS FABi; ưu tiên nhập số điện thoại nhanh cho khách đang vội thay vì bắt đứng chờ xác thực OTP tại quầy." },
+            { "step": "Bước 2", "actor": "Thu ngân", "text": "Xác nhận thanh toán QR, in bill nhiệt kèm hướng dẫn xuất HĐĐT VAT 8% tự động cho đơn nhóm văn phòng." }
+          ],
+          "backstageSteps": [
+            { "step": "Bước 1", "actor": "Hệ thống", "text": "Liên thông 1-1 giữa đơn bán lẻ iPOS và phần mềm M-Invoice để cấp Mã Cơ quan Thuế (MCCQT) tức thời." },
+            { "step": "Bước 2", "actor": "Hệ thống", "text": "Ghi nhận lịch sử món uống, chi nhánh và cộng điểm/tem vào hồ sơ CRM trên Zalo Mini App." }
+          ],
+          "support": [
+            { "actor": "Hệ thống", "text": "Hạ tầng tích hợp iPOS FABi, cổng thanh toán QR, M-Invoice và Zalo Mini App (giải pháp thay thẻ giấy từ giữa năm 2026)." }
+          ],
+          "failPoint": "Ma sát chuyển đổi khi bỏ thẻ giấy truyền thống: khách mua nhanh thấy phiền nếu phải quét mã, đăng nhập hoặc xác thực OTP giữa giờ cao điểm (ghi nhận thực tế trên Threads và CafeF).",
+          "mitigation": "Luồng 2 tốc độ tại quầy: cho phép tích điểm chỉ bằng đọc số điện thoại dưới 5 giây trong giờ cao điểm, đẩy bước kích hoạt Zalo Mini App về sau qua tin nhắn hoặc mã QR in trên bill.",
+          "recoveryPlaybook": {
+            "trigger": "Khách khó chịu vì không dùng được thẻ giấy cũ hoặc mạng yếu không tải được Zalo Mini App tại quầy.",
+            "owner": "Thu ngân",
+            "sla": "Dưới 20 giây tại quầy",
+            "action": "Hoàn tất thanh toán ngay không giữ khách lại quầy, ghi nhận số điện thoại để hệ thống cộng bù điểm/tem thủ công sau ca.",
+            "compensation": "Quy đổi trọn vẹn số tem còn lại trên thẻ giấy cũ sang tài khoản số và tặng 1 tem khởi động."
+          },
+          "inventoryMapping": [
+            {
+              "actor": "Thu ngân",
+              "action": "Ghi nhận đơn hàng, thanh toán không tiền mặt và in hóa đơn nhiệt",
+              "items": [
+                "Máy POS cảm ứng iPOS FABi",
+                "Bảng mã QR thanh toán Momo / VietQR",
+                "Cuộn giấy in nhiệt K80"
+              ],
+              "catalogIds": ["inv-11", "inv-12", "inv-13"]
+            },
+            {
+              "actor": "Hệ thống",
+              "action": "Phát hành hóa đơn điện tử VAT 8% và đồng bộ thẻ thành viên số",
+              "items": [
+                "Phần mềm hóa đơn điện tử M-Invoice",
+                "Nền tảng Zalo Mini App thành viên"
+              ],
+              "catalogIds": ["inv-14", "inv-15"]
+            }
+          ]
+        },
+        {
+          "id": 4,
+          "code": "S4",
+          "name": "4. Chờ pha chế và Quan sát Chiết xuất",
+          "en": "Wait & Craft Theater",
+          "goal": "Nhận ly cà phê chuẩn vị nhanh chóng, đồng thời cảm nhận sự chỉn chu thủ công thay vì sốt ruột chờ đợi (Bảo toàn thông lượng Peak và kích thích mua kèm CPG).",
+          "timeOffPeak": "2 - 3 phút",
+          "timePeak": "5 - 8 phút",
+          "maxOff": 3,
+          "maxPeak": 8,
+          "isStayPhase": false,
+          "isBottleneck": true,
+          "cxRole": "hygiene",
+          "emotion": 4,
+          "emotionNote": "Thời gian chờ trở nên thú vị khi quan sát barista chiết xuất trực tiếp trên máy La Marzocco/Modbar và ngắm kệ hạt rang ngay cạnh quầy.",
+          "peakEndTag": "Hygiene · Điểm nghẽn giờ cao điểm",
+          "waitDesign": {
+            "preProcessAck": "Trao thẻ số hoặc hiển thị tiến độ ngay sau thanh toán kèm thời gian chờ dự kiến trung thực nếu hàng đợi trên 5 ly.",
+            "occupiedStrategy": "Khu vực chờ nhìn trực diện quá trình xay hạt, chiết xuất espresso và đặt cạnh kệ trưng bày hạt rang/Drip Bag để khách đọc vùng trồng.",
+            "explanationCopy": "Khi hàng đợi trên 5 phút vào cao điểm sáng tại mPlaza/The Hallmark, Thu ngân chủ động báo rõ thời gian dự kiến trước khi khách thanh toán.",
+            "completionFeedback": "Barista gọi tên/số đơn kèm xác nhận đúng loại sữa (Oat Milk / sữa tươi) và hướng dẫn khu vực ống hút, giấy ăn."
+          },
+          "physicalEvidence": [
+            "Hương cà phê mới xay từ máy Mahlkonig và tiếng đánh sữa trực tiếp tại quầy mở",
+            "Ly mang đi hoặc ly thủy tinh trình bày sạch đẹp, in tối giản đúng nhận diện Every Half",
+            "Thẻ số chờ gọn gàng đặt trên bàn hoặc cầm tay"
+          ],
+          "digitalEvidence": [
+            "Thông báo sẵn sàng lấy món trên Every Half App đối với đơn đặt trước pick-up"
+          ],
+          "customerFlows": [
+            {
+              "label": "Kịch bản A: Khách chờ mang đi (Office Lobby)",
+              "connectorBefore": null,
+              "color": "c5",
+              "steps": [
+                { "num": 1, "text": "Đứng khu vực nhận món, quan sát thao tác pha chế và xem kệ Drip Bag/hạt rang trưng bày." },
+                { "num": 2, "text": "Nhận ly khi được gọi tên, kiểm tra nhanh nắp đậy và rời quán tới văn phòng." }
+              ]
+            },
+            {
+              "label": "Kịch bản B: Khách ngồi bàn tại quán (Shophouse / Nhà phố)",
+              "connectorBefore": "hoặc",
+              "color": "c1",
+              "steps": [
+                { "num": 1, "text": "Cầm thẻ số về chỗ ngồi, mở laptop kết nối Wi-Fi trong lúc chờ pha chế." },
+                { "num": 2, "text": "Nhận đồ uống từ nhân viên mang ra bàn hoặc tới quầy lấy khi có báo hiệu." }
+              ]
+            }
+          ],
+          "frontstageSteps": [
+            { "step": "Bước 1", "actor": "Barista", "text": "Tách luồng pha chế giờ cao điểm: 1 barista chuyên shot espresso trên La Marzocco/Modbar, 1 barista chuyên đánh sữa Oatside/Meiji và hoàn thiện ly." },
+            { "step": "Bước 2", "actor": "Thu ngân", "text": "Chuẩn bị sẵn ly mang đi, kiểm tra chéo nhãn món (nhất là ghi chú Oat Milk/ít đá) và bàn giao thẻ số hoặc trao ly đúng khách." }
+          ],
+          "backstageSteps": [
+            { "step": "Bước 1", "actor": "Barista", "text": "Hiệu chuẩn độ mịn máy xay Mahlkonig đầu ca và giữa ca để giữ tốc độ chiết xuất ổn định dù lưu lượng lên tới 240-290 đơn/ngày (như Sala, Ngô Văn Năm)." },
+            { "step": "Bước 2", "actor": "Barista", "text": "Gom đơn app giao hàng và đơn pick-up vào hàng đợi riêng theo mốc giờ hẹn để không làm tắc khách đứng trực tiếp tại quầy." }
+          ],
+          "support": [
+            { "actor": "Hệ thống", "text": "SOP chuẩn hóa vận hành chuỗi từ đội ngũ cựu lãnh đạo The Coffee House giúp giảm phụ thuộc vào tay nghề cá nhân từng barista." }
+          ],
+          "failPoint": "Nghẽn cổ chai pha chế vào giờ cao điểm sáng (08:00-09:00) tại các sảnh văn phòng hạng A hoặc trưa cuối tuần tại Sala/Vinhomes làm tăng thời gian chờ quá 8 phút và dễ nhầm sữa bò/Oat Milk.",
+          "mitigation": "Chuẩn hóa tem dán phân biệt sữa bò/Oat Milk ngay từ máy POS, tách rõ phân vai Barista theo 2 làn (Espresso vs Milk/Finishing) và khuyến khích khách văn phòng dùng tính năng đặt trước pick-up.",
+          "recoveryPlaybook": {
+            "trigger": "Thời gian chờ vượt 8 phút trong giờ cao điểm hoặc pha nhầm loại sữa (Meiji thay vì Oatside).",
+            "owner": "Barista",
+            "sla": "Pha lại ưu tiên dưới 90 giây",
+            "action": "Xin lỗi trực tiếp ngay lập tức, đẩy đơn lên đầu hàng chiết xuất để làm lại ly mới chuẩn xác mà không hỏi lại hóa đơn.",
+            "compensation": "Tặng thêm 1 tem thành viên hoặc voucher giảm giá lần kế tiếp qua Zalo Mini App."
+          },
+          "inventoryMapping": [
+            {
+              "actor": "Barista",
+              "action": "Xay hạt, chiết xuất chuẩn xác và quản lý thứ tự trả món",
+              "items": [
+                "Máy pha La Marzocco Linea PB / Strada",
+                "Máy xay cà phê Mahlkonig E80 Supreme",
+                "Thẻ số chờ đặt bàn / rung báo món"
+              ],
+              "catalogIds": ["inv-16", "inv-17", "inv-18"]
+            },
+            {
+              "actor": "Thu ngân",
+              "action": "Đóng gói ly mang đi đúng nhãn món cho khách",
+              "items": [
+                "Ly mang đi in nhận diện Every Half"
+              ],
+              "catalogIds": ["inv-19"]
+            }
+          ]
+        },
+        {
+          "id": 5,
+          "code": "S5",
+          "name": "5. Thưởng thức và Không gian Thứ ba",
+          "en": "Dine-in, Third Place & Craft Education",
+          "goal": "Thưởng thức ly cà phê sạch, ổn định trong không gian đúng mục đích (làm việc tập trung, thư giãn cuối tuần hoặc học hỏi về hạt) nhằm nâng mức sẵn lòng trả (WTP) và giữ doanh thu cả 7 ngày.",
+          "timeOffPeak": "45 - 90 phút",
+          "timePeak": "30 - 60 phút",
+          "maxOff": 90,
+          "maxPeak": 60,
+          "isStayPhase": true,
+          "isBottleneck": true,
+          "cxRole": "signature-peak",
+          "emotion": 5,
+          "emotionNote": "Cảm giác đang ngồi ở một quán indie xanh mát, yên tĩnh có gu riêng chứ không phải chuỗi công nghiệp, đặc biệt tại các buổi Cupping/Workshop xưởng rang.",
+          "peakEndTag": "Signature Peak #2 · Không gian & Giáo dục vị giác",
+          "waitDesign": {
+            "preProcessAck": "Wi-Fi tốc độ cao (như pass coffeelovers in sẵn trên bill) và ổ cắm dễ tìm ngay khi khách chọn bàn.",
+            "occupiedStrategy": "Không gian mở nhiều ánh sáng tự nhiên, cây xanh, khu pet-friendly và xưởng rang mở tại Thảo Điền giữ cảm xúc dễ chịu suốt thời gian ngồi.",
+            "explanationCopy": "Thông báo lịch tổ chức Workshop/Cupping cuối tuần rõ ràng tại quầy và fanpage để khách chủ động đăng ký.",
+            "completionFeedback": "Khách hoàn thành công việc hoặc buổi nếm thử với cảm nhận rõ sự khác biệt giữa cà phê đặc sản Việt Nam và cà phê công nghiệp."
+          },
+          "physicalEvidence": [
+            "Không gian thiết kế riêng theo từng mặt bằng: gỗ sáng, thép tối giản, nhiều cây xanh",
+            "Bàn dài làm việc có ổ cắm điện và khu vực ngoài trời thân thiện thú cưng",
+            "Xưởng rang mở với máy Loring S15 / Giesen tại Flagship Thảo Điền",
+            "Hương vị ly cà phê ổn định giữa các chi nhánh (điểm Google 4,8/5)"
+          ],
+          "digitalEvidence": [
+            "Mạng Wi-Fi ổn định phục vụ làm việc trực tuyến",
+            "Nội dung kể chuyện vùng trồng Đắk Lắk, Cầu Đất, Điện Biên và lịch Workshop/Cupping"
+          ],
+          "customerFlows": [
+            {
+              "label": "Kịch bản A: Khách ngồi làm việc hoặc tụ tập cuối tuần (Shophouse / M Village)",
+              "connectorBefore": null,
+              "color": "c1",
+              "steps": [
+                { "num": 1, "text": "Chọn bàn dài có ổ cắm để làm việc hoặc ngồi khu sân vườn pet-friendly cùng thú cưng." },
+                { "num": 2, "text": "Thưởng thức cà phê cùng bánh ngọt; khi ngồi lâu trên 2 giờ dễ phát sinh đơn gọi thêm nước thứ hai." }
+              ]
+            },
+            {
+              "label": "Kịch bản B: Tham gia Workshop / Cupping tại Flagship Roastery",
+              "connectorBefore": "hoặc",
+              "color": "c3",
+              "steps": [
+                { "num": 1, "text": "Quan sát xưởng rang mở và nghe barista chia sẻ về giống Fine Robusta, Liberica, Starmaya và phương pháp sơ chế." },
+                { "num": 2, "text": "Trực tiếp nếm thử (cupping) nhiều mẻ hạt khác nhau, nâng gu thưởng thức và sẵn sàng chi cao hơn cho hạt đặc sản." }
+              ]
+            }
+          ],
+          "frontstageSteps": [
+            { "step": "Bước 1", "actor": "Quản lý ca", "text": "Điều phối không gian, giữ nhiệt độ điều hòa, âm lượng nhạc vừa phải, dọn bàn nhanh và chuẩn bị nước cho thú cưng tại điểm pet-friendly." },
+            { "step": "Bước 2", "actor": "Barista", "text": "Trực tiếp dẫn dắt các buổi Cupping/Workshop pha thủ công (Pour-over, Aeropress), chuyển hóa khách phổ thông thành khách sành trung thành." }
+          ],
+          "backstageSteps": [
+            { "step": "Bước 1", "actor": "Xưởng rang", "text": "Vận hành rang xay chuẩn hóa trên máy Loring S15 và Giesen W6A tại 2 xưởng rang, kiểm định mẫu (cupping QC) trước khi phân phối tới 47 cửa hàng." },
+            { "step": "Bước 2", "actor": "Quản lý ca", "text": "Điều chỉnh công suất nhân sự và giờ mở cửa theo đặc thù từng variant (Office cắt ca tối; Shophouse dồn ca cuối tuần) để tối ưu doanh thu trên chi phí." }
+          ],
+          "support": [
+            { "actor": "Xưởng rang", "text": "Chuỗi cung ứng tích hợp dọc Farm-to-Cup hợp tác trực tiếp với nông hộ (mở rộng từ 8 ha lên 18 ha năm 2026, hướng tới 50 ha) bảo chứng chất lượng đồng nhất." }
+          ],
+          "failPoint": "Các chi nhánh trung tâm hoặc Shophouse hot bị quá tải chỗ ngồi và ồn ào vào giờ cao điểm cuối tuần, làm giảm giá trị 'ốc đảo làm việc yên tĩnh' (ghi nhận từ review khách hàng).",
+          "mitigation": "Phân vùng mềm chỗ ngồi (bàn dài làm việc yên tĩnh vs khu trò chuyện/ngoài trời), bổ sung bảng gợi ý lịch mở cửa 47 chi nhánh lân cận và tối ưu tốc độ dọn bàn luân chuyển ghế.",
+          "recoveryPlaybook": {
+            "trigger": "Khách làm việc phàn nàn hết chỗ ngồi, thiếu ổ cắm hoặc khu vực quá ồn giờ cao điểm cuối tuần.",
+            "owner": "Quản lý ca",
+            "sla": "Trong vòng 3 phút",
+            "action": "Chủ động điều phối ghép bàn trống gần ổ cắm hoặc chuyển sang góc yên tĩnh hơn; nếu hết chỗ hoàn toàn, hỗ trợ đóng ly mang đi và chỉ đường tới điểm Every Half gần nhất.",
+            "compensation": "Nâng cấp đá/ly mang đi tiện lợi kèm mã ưu đãi trên Zalo Mini App cho buổi làm việc tiếp theo."
+          },
+          "inventoryMapping": [
+            {
+              "actor": "Quản lý ca",
+              "action": "Duy trì tiện nghi không gian làm việc và trải nghiệm pet-friendly",
+              "items": [
+                "Hệ thống bàn dài làm việc có ổ cắm",
+                "Bát nước dành riêng cho thú cưng"
+              ],
+              "catalogIds": ["inv-20", "inv-21"]
+            },
+            {
+              "actor": "Barista",
+              "action": "Tổ chức buổi nếm thử Cupping và Workshop pha chế thủ công",
+              "items": [
+                "Bộ dụng cụ Cupping / Pour-over thủ công"
+              ],
+              "catalogIds": ["inv-22"]
+            },
+            {
+              "actor": "Xưởng rang",
+              "action": "Rang chuẩn hóa hạt đặc sản cho toàn bộ 47 cửa hàng",
+              "items": [
+                "Máy rang Loring S15 / Giesen W6A"
+              ],
+              "catalogIds": ["inv-23"]
+            }
+          ]
+        },
+        {
+          "id": 6,
+          "code": "S6",
+          "name": "6. Tái mua và Vòng lặp Thành viên",
+          "en": "Loyalty Loop & Seasonal Habit",
+          "goal": "Quay lại uống đều đặn 4-5 lần/tuần với cảm giác luôn có món mới để thử và quyền lợi tích lũy xứng đáng (Tối ưu Frequency và Retention mà không phá giá).",
+          "timeOffPeak": "2 - 5 phút",
+          "timePeak": "2 - 5 phút",
+          "maxOff": 5,
+          "maxPeak": 5,
+          "isStayPhase": false,
+          "isBottleneck": false,
+          "cxRole": "hygiene",
+          "emotion": 4,
+          "emotionNote": "Hào hứng theo dõi tiến độ tem (gần đủ 10 tem tặng 1), thăng hạng từ FRIEND lên CHAMPION/SOULMATE và chờ các mẻ hạt New Crop theo mùa.",
+          "peakEndTag": "Hygiene · Loyalty kép kéo tần suất",
+          "waitDesign": {
+            "preProcessAck": "Số điểm và số tem mới cập nhật ngay trên Zalo Mini App trong vòng vài giây sau khi thanh toán.",
+            "occupiedStrategy": "Hiển thị thanh tiến độ 10 tem và khoảng cách lên hạng tiếp theo tạo động lực quay lại tự nhiên.",
+            "explanationCopy": "Thể lệ minh bạch trên everyhalf.vn: điểm có hạn 12 tháng tự trừ điểm cũ trước; mỗi chu kỳ 10 tem có hạn riêng từ tem đầu tiên.",
+            "completionFeedback": "Thông báo tự động khi đủ 10 tem đổi thưởng, lên hạng thành viên mới hoặc tới tháng sinh nhật."
+          },
+          "physicalEvidence": [
+            "Bảng giới thiệu món nước mùa vụ (Seasonal) và thẻ thông tin lô hạt New Crop tại quầy"
+          ],
+          "digitalEvidence": [
+            "Thanh tiến độ Tích tem (Mua 10 tặng 1) trên Zalo Mini App và Every Half App",
+            "Hồ sơ 4 hạng thành viên (NEW, FRIEND, CHAMPION, SOULMATE) và lịch sử tích điểm 1.000đ = 1 điểm",
+            "Tin nhắn thông báo voucher sinh nhật, quà nâng hạng và ra mắt món Seasonal"
+          ],
+          "customerFlows": [
+            {
+              "label": "Kịch bản A: Vòng lặp ngắn hạn — Đua đủ 10 tem tặng 1",
+              "connectorBefore": null,
+              "color": "c5",
+              "steps": [
+                { "num": 1, "text": "Kiểm tra thấy đã tích 7-8 tem trên Zalo Mini App và chu kỳ sắp hết hạn." },
+                { "num": 2, "text": "Chủ động ghé Every Half thêm 2-3 lần trong tuần để hoàn thành 10 tem và đổi món thưởng." }
+              ]
+            },
+            {
+              "label": "Kịch bản B: Vòng lặp dài hạn — Nâng hạng và Thử món theo mùa",
+              "connectorBefore": "hoặc",
+              "color": "c1",
+              "steps": [
+                { "num": 1, "text": "Nhận thông báo ra mắt lô hạt New Crop hoặc đồ uống Seasonal (hoa mộc tê, cold brew trái cây, pumpkin milk)." },
+                { "num": 2, "text": "Ghé quán dùng thử cùng voucher nâng hạng/sinh nhật thuộc bậc FRIEND, CHAMPION hoặc SOULMATE." }
+              ]
+            }
+          ],
+          "frontstageSteps": [
+            { "step": "Bước 1", "actor": "Marketing & CRM", "text": "Gửi thông báo cá nhân hóa qua Zalo Mini App nhắc tiến độ tem sắp hoàn thành, ưu đãi nâng hạng và lịch ra mắt món Seasonal." }
+          ],
+          "backstageSteps": [
+            { "step": "Bước 1", "actor": "Xưởng rang", "text": "Thu mua và lên lịch ra mắt luân phiên các lô hạt New Crop theo vụ thu hoạch để giữ sự tươi mới cho khách uống hằng ngày." },
+            { "step": "Bước 2", "actor": "Marketing & CRM", "text": "Phân tích dữ liệu mua lặp từ hệ thống CRM 4 hạng để tối ưu tỷ lệ quay lại thay vì chạy khuyến mãi đại trà." }
+          ],
+          "support": [
+            { "actor": "Hệ thống", "text": "Động cơ tách bạch 2 cơ chế trên nền tảng thành viên: Tích tem tính theo ly nước hợp lệ và Tích điểm tính theo tổng tiền thực trả (kéo cả bánh và CPG)." }
+          ],
+          "failPoint": "Khách quên hạn sử dụng chu kỳ 10 tem hoặc quên đổi voucher sinh nhật dẫn tới hụt hẫng khi mở app.",
+          "mitigation": "Kích hoạt nhắc tự động trước 7 ngày hết hạn chu kỳ tem và cơ chế tự động trừ điểm cũ trước trong hạn 12 tháng.",
+          "recoveryPlaybook": {
+            "trigger": "Khách hạng CHAMPION hoặc SOULMATE phản ánh bị trễ hạn đổi tem/voucher trong vòng 48 giờ.",
+            "owner": "Marketing & CRM",
+            "sla": "Trong vòng 12 giờ qua Zalo OA",
+            "action": "Kiểm tra lịch sử giao dịch trên CRM và cấp gia hạn 1 lần duy nhất (7 ngày) để bảo vệ trải nghiệm khách trung thành.",
+            "compensation": "Gia hạn hiệu lực phần thưởng hoặc tặng mã đồ uống tương đương vào ví thành viên."
+          },
+          "inventoryMapping": [
+            {
+              "actor": "Marketing & CRM",
+              "action": "Vận hành cơ chế phân hạng thành viên và tung chiến dịch món theo mùa",
+              "items": [
+                "Hệ thống CRM phân 4 hạng thành viên",
+                "Bộ tài liệu ra mắt thực đơn mùa vụ"
+              ],
+              "catalogIds": ["inv-24", "inv-25"]
+            },
+            {
+              "actor": "Xưởng rang",
+              "action": "Cung ứng luân phiên các mẻ hạt mùa vụ mới cho toàn chuỗi",
+              "items": [
+                "Lô hạt mùa vụ New Crop vùng trồng"
+              ],
+              "catalogIds": ["inv-26"]
+            }
+          ]
+        },
+        {
+          "id": 7,
+          "code": "S7",
+          "name": "7. Ngoài quán (CPG) và Chào tạm biệt",
+          "en": "Beyond-the-Cafe CPG & Positive Ending",
+          "goal": "Mang đúng gu cà phê Every Half về nhà, lên văn phòng hoặc đi du lịch và rời quán với ấn tượng ấm áp (Mở rộng doanh thu CPG ngoài giới hạn số ghế và giờ mở cửa).",
+          "timeOffPeak": "1 - 3 phút",
+          "timePeak": "1 - 3 phút",
+          "maxOff": 3,
+          "maxPeak": 3,
+          "isStayPhase": false,
+          "isBottleneck": false,
+          "cxRole": "positive-ending",
+          "emotion": 5,
+          "emotionNote": "Kết thúc trọn vẹn: vừa rời quán với lời chào thân thiện, vừa có thể cầm về hộp Drip Bag hoặc gói hạt rang đúng gu vừa uống.",
+          "peakEndTag": "Positive Ending · Mở rộng CPG & LTV",
+          "waitDesign": {
+            "preProcessAck": "Kệ CPG trưng bày rõ mã màu và profile vị (Smooth & Creamy, Sweet & Smooth) giúp khách chọn gói phù hợp dưới 30 giây.",
+            "occupiedStrategy": "Khách quét mã hướng dẫn pha trên bao bì hoặc nhờ Barista xay hạt miễn phí đúng cỡ máy pha tại nhà.",
+            "explanationCopy": "Thông tin vùng trồng, ngày rang và hướng dẫn pha in minh bạch trên bao bì túi hạt và hộp Drip Bag.",
+            "completionFeedback": "Thu ngân gửi lời chào ấm áp, xác nhận tích điểm trọn gói (bao gồm cả đơn CPG) và nhắc khách có thể đặt lại nhanh trên everyhalf.vn hoặc Shopee/Lazada."
+          },
+          "physicalEvidence": [
+            "Kệ bán lẻ trưng bày hộp Drip Bag (Smooth & Creamy, Sweet & Smooth) và túi hạt rang 250g ngay cạnh quầy",
+            "Bao bì cà phê thẩm mỹ cao mang đúng bộ màu thương hiệu Every Half (tím mận, xanh olive, cam đất)",
+            "Lời chào tạm biệt chủ động và không gian quầy sạch sẽ khi khách rời đi"
+          ],
+          "digitalEvidence": [
+            "Gian hàng chính hãng Every Half trên everyhalf.vn, Shopee, Lazada và kênh TMĐT quốc tế",
+            "Điểm tích lũy cộng thêm từ hóa đơn mua hạt/Drip Bag trên Zalo Mini App"
+          ],
+          "customerFlows": [
+            {
+              "label": "Kịch bản A: Mua kèm CPG mang về ngay tại quầy",
+              "connectorBefore": null,
+              "color": "c2",
+              "steps": [
+                { "num": 1, "text": "Uống ưng ý tại quán, ghé kệ quầy chọn hộp Drip Bag pha nhanh hoặc gói hạt 250g." },
+                { "num": 2, "text": "Nhờ Barista xay sẵn theo dụng cụ ở nhà (phin, pour-over, máy espresso), thanh toán tích điểm và rời quán." }
+              ]
+            },
+            {
+              "label": "Kịch bản B: Đặt mua lại CPG đa kênh khi ở nhà hoặc đi công tác",
+              "connectorBefore": "hoặc",
+              "color": "c4",
+              "steps": [
+                { "num": 1, "text": "Tìm lại đúng dòng hạt đã uống trên website everyhalf.vn, Shopee, Lazada hoặc hệ thống siêu thị." },
+                { "num": 2, "text": "Đặt giao tận nhà để duy trì thói quen uống cà phê Every Half cả những ngày không tới quán." }
+              ]
+            }
+          ],
+          "frontstageSteps": [
+            { "step": "Bước 1", "actor": "Thu ngân", "text": "Gợi ý dòng Drip Bag hoặc túi hạt 250g trùng profile hương vị ly khách vừa khen, thực hiện thanh toán tích điểm đầy đủ và gửi lời chào tạm biệt ấm áp." },
+            { "step": "Bước 2", "actor": "Barista", "text": "Hỗ trợ xay hạt miễn phí đúng cỡ theo dụng cụ khách dùng tại nhà và chia sẻ ngắn gọn tỷ lệ pha ngon nhất." }
+          ],
+          "backstageSteps": [
+            { "step": "Bước 1", "actor": "Xưởng rang", "text": "Đóng gói sản phẩm CPG (hạt rang, Drip Bag) theo chuẩn xuất khẩu và châm hàng định kỳ cho 47 quán cùng kho TMĐT/siêu thị." },
+            { "step": "Bước 2", "actor": "Marketing & CRM", "text": "Vận hành gian hàng đa kênh (everyhalf.vn, Shopee, Lazada, siêu thị, thử nghiệm xuất khẩu Bắc Mỹ) để biến người uống tại quán thành khách hàng CPG dài hạn." }
+          ],
+          "support": [
+            { "actor": "Marketing & CRM", "text": "Chiến lược mở rộng trụ cột doanh thu thứ hai (B2B và CPG đóng gói, nguồn vốn Series A 8 triệu USD) giúp tăng LTV không bị trần diện tích cửa hàng." }
+          ],
+          "failPoint": "Khách mua gói hạt về nhà nhưng chọn nhầm cỡ xay hoặc pha không ra vị ngon như tại quán khiến không mua lại CPG.",
+          "mitigation": "Barista luôn hỏi dụng cụ pha tại nhà trước khi xay, gắn thẻ hướng dẫn tỷ lệ pha đơn giản và khuyến nghị Drip Bag cho khách chưa có thiết bị pha chế.",
+          "recoveryPlaybook": {
+            "trigger": "Khách nhắn Zalo OA phản ánh gói hạt bị xay sai cỡ hoặc bao bì Drip Bag bị lỗi đóng gói.",
+            "owner": "Marketing & CRM",
+            "sla": "Phản hồi dưới 4 giờ, đổi mới trong 24-48 giờ",
+            "action": "Xác nhận lô sản xuất qua ảnh chụp bao bì và gửi đổi gói mới đúng cỡ xay tận tay khách không thu phí vận chuyển.",
+            "compensation": "Tặng kèm 2 gói Drip Bag dùng thử dòng hạt mới của xưởng rang."
+          },
+          "inventoryMapping": [
+            {
+              "actor": "Thu ngân",
+              "action": "Trưng bày và bán chéo sản phẩm đóng gói CPG tại điểm kết thúc hành trình",
+              "items": [
+                "Hộp cà phê túi lọc Drip Bag Every Half",
+                "Túi cà phê hạt rang nguyên bản 250g"
+              ],
+              "catalogIds": ["inv-27", "inv-28"]
+            }
+          ]
+        }
+      ],
+      "inventoryCatalog": [
+        { "id": "inv-01", "item": "Tài khoản Google Business Profile", "cat": "Nền tảng số", "actor": "Marketing & CRM", "action": "Quản trị đánh giá 4,8/5 và giờ mở cửa 47 điểm", "stage": "S1 · Khám phá và Tiếp cận", "cycle": "Hằng tuần" },
+        { "id": "inv-02", "item": "Trang định vị cửa hàng everyhalf.vn", "cat": "Nền tảng số", "actor": "Marketing & CRM", "action": "Cập nhật danh sách quán và tiện ích pet-friendly", "stage": "S1 · Khám phá và Tiếp cận", "cycle": "Khi mở quán mới" },
+        { "id": "inv-03", "item": "Biển hiệu mặt tiền chuẩn nhận diện", "cat": "Không gian", "actor": "Quản lý ca", "action": "Kiểm tra vệ sinh và nhận diện lối vào", "stage": "S1 · Khám phá và Tiếp cận", "cycle": "Hằng ngày" },
+        { "id": "inv-04", "item": "Hệ thống pha âm bàn Modbar", "cat": "Thiết bị Bar", "actor": "Barista", "action": "Phá rào cản quầy bar để tư vấn cá nhân hóa", "stage": "S2 · Đặt món và Tư vấn tại Quầy Mở", "cycle": "Bảo trì định kỳ tháng" },
+        { "id": "inv-05", "item": "Sữa yến mạch Oatside Barista 1L", "cat": "Nguyên liệu", "actor": "Barista", "action": "Phục vụ đổi sữa hạt miễn phí (hạn 12 tháng nhiệt độ phòng; mở nắp 5 ngày)", "stage": "S2 · Đặt món và Tư vấn tại Quầy Mở", "cycle": "Nhập kho theo tuần" },
+        { "id": "inv-06", "item": "Sữa tươi thanh trùng Meiji 946ml", "cat": "Nguyên liệu", "actor": "Barista", "action": "Pha chế đồ uống nền sữa tươi (trữ lạnh 2-4 độ C; mở nắp dùng 2-3 ngày)", "stage": "S2 · Đặt món và Tư vấn tại Quầy Mở", "cycle": "Giao lạnh 2-3 ngày/lần" },
+        { "id": "inv-07", "item": "Bảng menu quầy đồng giá toàn chuỗi", "cat": "Vật phẩm quầy", "actor": "Thu ngân", "action": "Hiển thị giá neo 50.000 đ và miễn phí sữa yến mạch", "stage": "S2 · Đặt món và Tư vấn tại Quầy Mở", "cycle": "Theo đợt đổi menu" },
+        { "id": "inv-08", "item": "Tủ trưng bày bánh ngọt kính trong", "cat": "Thiết bị Quầy", "actor": "Thu ngân", "action": "Kích thích thị giác mua kèm bánh tại quầy gọi món", "stage": "S2 · Đặt món và Tư vấn tại Quầy Mở", "cycle": "Vệ sinh hằng ngày" },
+        { "id": "inv-09", "item": "Bánh ngọt nướng mới (Croissant / Cruffin)", "cat": "Nguyên liệu", "actor": "Thu ngân", "action": "Bán chéo bữa sáng và brunch nâng AOV", "stage": "S2 · Đặt món và Tư vấn tại Quầy Mở", "cycle": "Giao mới hằng sáng" },
+        { "id": "inv-10", "item": "Ứng dụng di động Every Half Pick-up", "cat": "Nền tảng số", "actor": "Hệ thống", "action": "Nhận đơn đặt trước lấy nhanh tránh xếp hàng", "stage": "S2 · Đặt món và Tư vấn tại Quầy Mở", "cycle": "Vận hành 24/7" },
+        { "id": "inv-11", "item": "Máy POS cảm ứng iPOS FABi", "cat": "Thiết bị IT", "actor": "Thu ngân", "action": "Nhập đơn, tách loại sữa và liên thông hóa đơn", "stage": "S3 · Thanh toán, HĐĐT và Ghi nhận Thành viên", "cycle": "Kiểm tra đầu ca" },
+        { "id": "inv-12", "item": "Bảng mã QR thanh toán Momo / VietQR", "cat": "Vật phẩm quầy", "actor": "Thu ngân", "action": "Thanh toán không tiền mặt nhanh dưới 10 giây", "stage": "S3 · Thanh toán, HĐĐT và Ghi nhận Thành viên", "cycle": "Kiểm tra đầu ca" },
+        { "id": "inv-13", "item": "Cuộn giấy in nhiệt K80", "cat": "Vật tư tiêu hao", "actor": "Thu ngân", "action": "In bill thứ tự đơn và mã QR xuất HĐĐT", "stage": "S3 · Thanh toán, HĐĐT và Ghi nhận Thành viên", "cycle": "Bổ sung theo tuần" },
+        { "id": "inv-14", "item": "Phần mềm hóa đơn điện tử M-Invoice", "cat": "Nền tảng số", "actor": "Hệ thống", "action": "Phát hành HĐĐT máy tính tiền VAT 8% tự động", "stage": "S3 · Thanh toán, HĐĐT và Ghi nhận Thành viên", "cycle": "Đồng bộ liên tục" },
+        { "id": "inv-15", "item": "Nền tảng Zalo Mini App thành viên", "cat": "Nền tảng số", "actor": "Hệ thống", "action": "Tích điểm và tích tem không cần cài app nặng", "stage": "S3 · Thanh toán, HĐĐT và Ghi nhận Thành viên", "cycle": "Vận hành 24/7" },
+        { "id": "inv-16", "item": "Máy pha La Marzocco Linea PB / Strada", "cat": "Thiết bị Bar", "actor": "Barista", "action": "Chiết xuất espresso công suất cao ổn định giờ cao điểm", "stage": "S4 · Chờ pha chế và Quan sát Chiết xuất", "cycle": "Vệ sinh cuối ca" },
+        { "id": "inv-17", "item": "Máy xay cà phê Mahlkonig E80 Supreme", "cat": "Thiết bị Bar", "actor": "Barista", "action": "Xay định lượng chính xác giữ tốc độ ra món", "stage": "S4 · Chờ pha chế và Quan sát Chiết xuất", "cycle": "Hiệu chuẩn đầu ca" },
+        { "id": "inv-18", "item": "Thẻ số chờ đặt bàn / rung báo món", "cat": "Vật phẩm quầy", "actor": "Barista", "action": "Quản lý hàng đợi rõ ràng và trả món đúng khách", "stage": "S4 · Chờ pha chế và Quan sát Chiết xuất", "cycle": "Kiểm đếm cuối ngày" },
+        { "id": "inv-19", "item": "Ly mang đi in nhận diện Every Half", "cat": "Vật tư tiêu hao", "actor": "Thu ngân", "action": "Đóng gói đồ uống mang đi đồng bộ nhận diện", "stage": "S4 · Chờ pha chế và Quan sát Chiết xuất", "cycle": "Nhập kho theo tuần" },
+        { "id": "inv-20", "item": "Hệ thống bàn dài làm việc có ổ cắm", "cat": "Không gian", "actor": "Quản lý ca", "action": "Phục vụ tệp khách tri thức đô thị ngồi làm việc", "stage": "S5 · Thưởng thức và Không gian Thứ ba", "cycle": "Kiểm tra an toàn tuần" },
+        { "id": "inv-21", "item": "Bát nước dành riêng cho thú cưng", "cat": "Không gian", "actor": "Quản lý ca", "action": "Phục vụ khách cuối tuần tại chi nhánh pet-friendly", "stage": "S5 · Thưởng thức và Không gian Thứ ba", "cycle": "Rửa vệ sinh hằng ngày" },
+        { "id": "inv-22", "item": "Bộ dụng cụ Cupping / Pour-over thủ công", "cat": "Thiết bị Bar", "actor": "Barista", "action": "Tổ chức Workshop và buổi nếm thử giáo dục khẩu vị", "stage": "S5 · Thưởng thức và Không gian Thứ ba", "cycle": "Theo lịch Workshop" },
+        { "id": "inv-23", "item": "Máy rang Loring S15 / Giesen W6A", "cat": "Thiết bị Xưởng", "actor": "Xưởng rang", "action": "Tự chủ rang xay chuẩn hóa giảm COGS hạt 5.000-8.000 đ/ly", "stage": "S5 · Thưởng thức và Không gian Thứ ba", "cycle": "Rang hằng tuần" },
+        { "id": "inv-24", "item": "Hệ thống CRM phân 4 hạng thành viên", "cat": "Nền tảng số", "actor": "Marketing & CRM", "action": "Vận hành hạng NEW/FRIEND/CHAMPION/SOULMATE và tích tem", "stage": "S6 · Tái mua và Vòng lặp Thành viên", "cycle": "Báo cáo hằng tuần" },
+        { "id": "inv-25", "item": "Bộ tài liệu ra mắt thực đơn mùa vụ", "cat": "Marketing", "actor": "Marketing & CRM", "action": "Truyền thông món Seasonal kéo lý do quay lại", "stage": "S6 · Tái mua và Vòng lặp Thành viên", "cycle": "Theo quý / mùa" },
+        { "id": "inv-26", "item": "Lô hạt mùa vụ New Crop vùng trồng", "cat": "Nguyên liệu", "actor": "Xưởng rang", "action": "Cung ứng luân phiên hương vị mới từ nông hộ trực tiếp", "stage": "S6 · Tái mua và Vòng lặp Thành viên", "cycle": "Theo vụ thu hoạch" },
+        { "id": "inv-27", "item": "Hộp cà phê túi lọc Drip Bag Every Half", "cat": "Hàng bán lẻ CPG", "actor": "Thu ngân", "action": "Bán mang về cho nhu cầu văn phòng và du lịch", "stage": "S7 · Ngoài quán (CPG) và Chào tạm biệt", "cycle": "Châm kệ hằng tuần" },
+        { "id": "inv-28", "item": "Túi cà phê hạt rang nguyên bản 250g", "cat": "Hàng bán lẻ CPG", "actor": "Thu ngân", "action": "Bán lẻ cho Home Brewer mở rộng doanh thu ngoài quán", "stage": "S7 · Ngoài quán (CPG) và Chào tạm biệt", "cycle": "Châm kệ hằng tuần" }
+      ],
+      "failPoints": [
+        {
+          "stage": "S1 · Khám phá",
+          "title": "Lệch kỳ vọng giờ đóng cửa ở điểm Office Lobby",
+          "impact": "Khách vãng lai đến các tòa nhà như The Hallmark sau 18:00 hoặc Chủ Nhật gặp quán đóng cửa, tạo trải nghiệm hụt hẫng.",
+          "fix": "Ghim chính xác giờ mở cửa đặc thù lên Google Maps, everyhalf.vn và gợi ý 2 điểm Shophouse lân cận mở đến 21:30."
+        },
+        {
+          "stage": "S3 · Thanh toán & CRM",
+          "title": "Ma sát tâm lý khi bỏ thẻ giấy sang Zalo Mini App",
+          "impact": "Khách mua gấp giờ sáng thấy phiền khi phải quét mã hoặc xác thực OTP (từng gây tranh luận trên Threads và CafeF).",
+          "fix": "Áp dụng luồng 2 tốc độ: tích điểm bằng đọc số điện thoại dưới 5 giây tại quầy, kích hoạt Zalo Mini App về sau không giữ hàng chờ."
+        },
+        {
+          "stage": "S4 · Chờ pha chế",
+          "title": "Nghẽn pha chế giờ cao điểm và nhầm sữa Oat Milk",
+          "impact": "Thời gian chờ vượt 8 phút làm mất khách văn phòng gấp giờ họp; nhầm sữa bò cho khách dị ứng lactose phá vỡ Peak #1.",
+          "fix": "Tách 2 làn barista (Espresso vs Milk), in rõ nhãn Oat Milk từ iPOS và đẩy mạnh luồng đặt trước pick-up trên App."
+        },
+        {
+          "stage": "S5 · Không gian thứ ba",
+          "title": "Quá tải và ồn vào cuối tuần tại chi nhánh hot",
+          "impact": "Ảnh hưởng định vị ốc đảo yên tĩnh để làm việc của tệp tri thức đô thị (ghi nhận từ review thực tế).",
+          "fix": "Phân vùng mềm khu bàn dài làm việc với khu trò chuyện, tối ưu tốc độ dọn bàn và điều phối sang khu yên hơn khi cần."
+        },
+        {
+          "stage": "S7 · CPG ngoài quán",
+          "title": "Khách mua hạt về nhà pha không ngon bằng tại quán",
+          "impact": "Giảm tỷ lệ mua lại mảng CPG đóng gói và lãng phí cơ hội mở rộng LTV.",
+          "fix": "Barista hỏi dụng cụ pha trước khi xay miễn phí, đính kèm hướng dẫn tỷ lệ pha và gợi ý Drip Bag cho người chưa có máy."
+        }
+      ],
+      "cxScorecard": [
+        {
+          "metric": "Điểm hài lòng Google Maps toàn chuỗi",
+          "category": "CSAT / Uy tín hữu cơ",
+          "baseline": "4,8 / 5,0 sao (47 quán)",
+          "target": "Duy trì >= 4,8 / 5,0 khi mở rộng lên 60+ quán",
+          "cadence": "Hằng tháng",
+          "owner": "Quản lý ca"
+        },
+        {
+          "metric": "Tốc độ hoàn tất đơn mang đi giờ cao điểm",
+          "category": "Hiệu suất luồng Express",
+          "baseline": "6 - 10 phút (giờ cao điểm Office)",
+          "target": "<= 5 phút tại Office Lobby (90% đơn)",
+          "cadence": "Hằng tuần",
+          "owner": "Barista"
+        },
+        {
+          "metric": "Tỷ lệ gắn kèm bánh ngọt và món giá cao (AOV Lift)",
+          "category": "Tối ưu AOV",
+          "baseline": "Net AOV ước 95.000 - 115.000 đ/bill",
+          "target": "Tăng tỷ lệ đính kèm bánh ngọt lên >= 20% đơn sáng",
+          "cadence": "Hằng tuần",
+          "owner": "Thu ngân"
+        },
+        {
+          "metric": "Tỷ lệ đơn hàng định danh qua Zalo Mini App / App",
+          "category": "Chuyển đổi CRM & Retention",
+          "baseline": "Đang chuyển đổi từ thẻ giấy (giữa 2026)",
+          "target": ">= 65% tổng hóa đơn bán lẻ được gắn ID thành viên",
+          "cadence": "Hằng tuần",
+          "owner": "Marketing & CRM"
+        },
+        {
+          "metric": "Tỷ lệ hoàn thành chu kỳ 10 tem tặng 1",
+          "category": "Tần suất quay lại (Frequency)",
+          "baseline": "Tăng trưởng đơn toàn chuỗi 3,44x YoY",
+          "target": ">= 45% thành viên kích hoạt tem hoàn tất trong hạn",
+          "cadence": "Hằng tháng",
+          "owner": "Marketing & CRM"
+        },
+        {
+          "metric": "Tỷ trọng doanh thu CPG và B2B (Hạt / Drip Bag)",
+          "category": "Mở rộng LTV ngoài quán",
+          "baseline": "~9,1% tổng doanh thu (ước 2 tỷ/tháng)",
+          "target": "Nâng lên 12% - 15% tổng doanh thu sau Series A",
+          "cadence": "Hằng quý",
+          "owner": "Xưởng rang"
+        }
+      ],
+      "validationPlan": [
+        {
+          "stage": "S2",
+          "dropOffSignal": "Tỷ lệ gọi bánh ngọt hoặc chuyển sang Oat Milk thấp hơn mức trung bình chuỗi tại chi nhánh mới",
+          "researchQuestion": "Cách bố trí tủ bánh hoặc câu tư vấn tại quầy Modbar có đang bỏ lỡ nhu cầu bữa sáng của dân văn phòng không?",
+          "method": "Quan sát 50 lượt order giờ sáng (07:30-09:00) kết hợp phỏng vấn nhanh 5 khách tại quầy",
+          "cadence": "2 tuần/lần"
+        },
+        {
+          "stage": "S3",
+          "dropOffSignal": "Tỷ lệ khách từ chối tích điểm Zalo Mini App trên 35% hoặc hàng chờ thanh toán ùn quá 3 phút",
+          "researchQuestion": "Bước nào trong luồng bỏ thẻ giấy sang Zalo Mini App gây ma sát nhiều nhất cho người mua nhanh?",
+          "method": "Đo thời gian thao tác (time-motion) tại quầy POS giờ cao điểm kết hợp kiểm tra tỷ lệ hoàn tất đăng ký trên Mini App",
+          "cadence": "Hằng tuần"
+        },
+        {
+          "stage": "S4",
+          "dropOffSignal": "Thời gian chờ pha chế vượt 8 phút hoặc phát sinh khiếu nại nhầm sữa Oat Milk / Meiji",
+          "researchQuestion": "Điểm nghẽn nằm ở máy xay, tách làn sữa hay sự dồn đơn từ app giao hàng?",
+          "method": "Đối chiếu timestamp in bill iPOS với thời điểm trả món tại mPlaza và Sala trong 3 ngày cao điểm",
+          "cadence": "2 tuần/lần"
+        },
+        {
+          "stage": "S7",
+          "dropOffSignal": "Khách mua gói hạt 250g/Drip Bag lần đầu nhưng không mua lại trong 45 ngày",
+          "researchQuestion": "Khách gặp khó ở bước chọn cỡ xay, hướng dẫn pha tại nhà hay kênh đặt mua lại online?",
+          "method": "Khảo sát 1 câu qua Zalo OA sau 14 ngày mua CPG kết hợp kiểm tra đánh giá trên gian hàng Shopee/Lazada",
+          "cadence": "Hằng tháng"
+        }
+      ]
+    },
+    "en": {
+      "lang": "en",
+      "title": "Service Blueprint — Every Half Customer Experience Journey & Revenue Optimization",
+      "subtitle": "CX-first service blueprint mapping Every Half Coffee Roasters' 7-stage journey (47 stores) and evidence-backed mechanisms driving Traffic, Conversion, AOV, Frequency, and CPG LTV.",
+      "businessModel": "Affordable Specialty Coffee (Farm-to-Cup, Hybrid Store Formats + CPG)",
+      "location": "HCMC, Hanoi, Da Nang, Hoi An, Da Lat, Binh Duong (47 Stores)",
+      "offPeakLabel": "Off-peak",
+      "peakLabel": "Peak Hours",
+      "peakDescription": "7:30-9:30 AM, 12:00-1:30 PM weekdays & 9:00 AM-4:00 PM weekends",
+      "timeUnit": "min",
+      "stayPhaseNote": "Stage S5 (Dine-in & Third Place) is an optional dwell phase; office takeaway guests finish in 4-8 min.",
+      "kpis": [
+        {
+          "label": "Blueprint Structure",
+          "valueOffPeak": "7 Stages · 2 Peaks",
+          "valuePeak": "7 Stages · 2 Peaks",
+          "accent": "default"
+        },
+        {
+          "label": "Express Takeaway Flow",
+          "valueOffPeak": "4 - 6 min",
+          "valuePeak": "8 - 13 min",
+          "accent": "dynamic"
+        },
+        {
+          "label": "Revenue Outcome",
+          "valueOffPeak": "15.25% Store EBIT",
+          "valuePeak": "3.44x YoY Orders",
+          "accent": "primary"
+        }
+      ],
+      "experiencePromise": {
+        "headline": "Deliver roastery-grade Vietnamese specialty coffee in an open, minimalist space at everyday pricing with free oat milk and seamless order-loyalty flow so guests enjoy great coffee daily with zero friction.",
+        "pillars": [
+          "50k VND price anchor plus free Oat Milk removes specialty cost friction",
+          "Open Modbar counter enables personal barista consultation that lifts AOV organically",
+          "Dual-engine loyalty (10-stamp card plus 4 membership tiers) drives frequency without discounting",
+          "Counter-to-home CPG expansion (whole beans and Drip Bags) grows customer LTV beyond seats"
+        ],
+        "antiPatterns": [
+          "Never burn margin on blanket deep discounts that erode specialty craft equity",
+          "Never trap hurried commuters in slow OTP/app-download gates at checkout",
+          "Never charge 10k-15k VND oat milk surcharges that penalize daily lifestyle choices"
+        ]
+      },
+      "targetPersonas": [
+        {
+          "name": "Weekday Office Commuter",
+          "jtbd": "Grab reliable 50k-70k VND specialty coffee 4-5 times/week in office lobbies, plus occasional team orders requiring 8% VAT e-invoices.",
+          "edgeOutcome": "Rushing before a meeting or no seats available: switch immediately to Every Half App pre-order pick-up or express takeaway."
+        },
+        {
+          "name": "Urban Knowledge Worker & Resident/Expat",
+          "jtbd": "Enjoy real coffee in a calm, green, sunlit space with long tables, power outlets, and pet-friendly weekend seating.",
+          "edgeOutcome": "Hotspot store crowded or noisy on weekends: Shift Lead guides guest to quieter seating zone or quick takeaway/Drip Bag option."
+        },
+        {
+          "name": "Specialty Newcomer & Wellness-Oriented Guest",
+          "jtbd": "Want cleaner, less sugary or dairy-free drinks without feeling intimidated by high specialty prices or technical jargon.",
+          "edgeOutcome": "Lactose-intolerant or avoiding caffeine: swap free to Oatside Barista or choose Matcha, Houjicha, or Kombucha with zero surcharge."
+        },
+        {
+          "name": "Coffee Enthusiast & Home Brewer",
+          "jtbd": "Explore Vietnamese terroir (Dak Lak, Cau Dat, Dien Bien), taste seasonal New Crop lots, join Cupping/Workshops, and brew at home.",
+          "edgeOutcome": "Limited New Crop lot sold out: Barista recommends closest flavor-profile bean and registers Zalo alert for the next roast batch."
+        }
+      ],
+      "actors": [
+        { "name": "Barista", "label": "Barista / Craft", "color": "c1" },
+        { "name": "Cashier", "label": "Cashier / Order Counter", "color": "c5" },
+        { "name": "Shift Lead", "label": "Shift Lead / Store Ops", "color": "c2" },
+        { "name": "Roastery Team", "label": "Roastery & Supply Chain", "color": "c3" },
+        { "name": "Marketing & CRM", "label": "Marketing, Loyalty & CPG", "color": "c4" },
+        { "name": "System", "label": "Digital Stack (iPOS / Zalo / App)", "color": "c6" }
+      ],
+      "stages": [
+        {
+          "id": 1,
+          "code": "S1",
+          "name": "1. Discovery & Organic Access",
+          "en": "Pre-Visit Traffic Engine",
+          "goal": "Find a trustworthy neighborhood or office specialty coffee shop easy to visit daily (Optimizes organic Traffic and lowers CAC).",
+          "timeOffPeak": "1 - 2 min",
+          "timePeak": "1 - 2 min",
+          "maxOff": 2,
+          "maxPeak": 2,
+          "isStayPhase": false,
+          "isBottleneck": false,
+          "cxRole": "hygiene",
+          "emotion": 3,
+          "emotionNote": "High upfront trust driven by 4.8/5 Google Maps rating across stores and seamless placement inside offices and M Village.",
+          "peakEndTag": "Hygiene · Organic Traffic",
+          "waitDesign": {
+            "preProcessAck": "Accurate format-specific operating hours displayed on Google Maps (Office 07:00-18:00; Shophouse 07:00-21:30).",
+            "occupiedStrategy": "Authentic photos of green minimalist interiors, transparent counter menus, and Fine Robusta awards validate quality pre-visit.",
+            "explanationCopy": "Explicit Sunday closure notices for pure Grade-A office lobbies like The Hallmark.",
+            "completionFeedback": "Guest spots minimalist signage or symbiotic M Village courtyard and walks straight to the open bar."
+          },
+          "physicalEvidence": [
+            "Minimalist greenery storefront or Grade-A office tower lobby kiosk",
+            "Symbiotic M Village / Somerset courtyard with shared parking",
+            "Clean Every Half brand signage"
+          ],
+          "digitalEvidence": [
+            "4.8/5 average Google Maps rating across the 47-store network",
+            "Live 47-store directory and opening hours on everyhalf.vn",
+            "Press recognition for Global Coffee Awards 2025 Gold Medal and Flavour Awards"
+          ],
+          "customerFlows": [
+            {
+              "label": "Scenario A: Online Discovery",
+              "connectorBefore": null,
+              "color": "c1",
+              "steps": [
+                { "num": 1, "text": "Searches Google Maps or social reviews for nearby specialty coffee and quiet workspaces." },
+                { "num": 2, "text": "Checks 4.8/5 rating and opening hours, then navigates to the store." }
+              ]
+            },
+            {
+              "label": "Scenario B: Captive Building / Residential Audience",
+              "connectorBefore": "or",
+              "color": "c4",
+              "steps": [
+                { "num": 1, "text": "Office worker (mPlaza, The Hallmark) or resident (Vinhomes, Sala, M Village) passes lobby daily." },
+                { "num": 2, "text": "Steps directly in as part of daily morning or post-lunch routine with zero paid ad spend." }
+              ]
+            }
+          ],
+          "frontstageSteps": [
+            { "step": "Step 1", "actor": "Shift Lead", "text": "Inspects storefront cleanliness, signage illumination, and entrance access before 07:00 opening." }
+          ],
+          "backstageSteps": [
+            { "step": "Step 1", "actor": "Marketing & CRM", "text": "Maintains accurate store-variant hours, photos, and review responses on Google Business Profile across all 47 stores." },
+            { "step": "Step 2", "actor": "Marketing & CRM", "text": "Updates store directory, pet-friendly tags, and roastery details on everyhalf.vn." }
+          ],
+          "support": [
+            { "actor": "Marketing & CRM", "text": "Hybrid real-estate portfolio (Office Lobby, Shophouse, Hospitality) captures natural repeat footfall instead of bidding on expensive street corners." }
+          ],
+          "failPoint": "Walk-in guests arrive at Grade-A office stores (The Hallmark, mPlaza) after 18:00 or on Sundays and find the kiosk closed.",
+          "mitigation": "Enforce strict variant-level hour sync on Google Maps and everyhalf.vn with nearby 21:30 Shophouse store suggestions.",
+          "recoveryPlaybook": {
+            "trigger": "Guest posts a Google Maps comment or message about unexpected early office-lobby closure.",
+            "owner": "Marketing & CRM",
+            "sla": "Within 24 hours",
+            "action": "Apologize clearly, clarify office-tower operating hours, and share links to the 2 nearest stores open until 21:30.",
+            "compensation": "Issue a complimentary drink discount voucher via Zalo Mini App for the next visit."
+          },
+          "inventoryMapping": [
+            {
+              "actor": "Marketing & CRM",
+              "action": "Manage local discovery listings and organic rating equity",
+              "items": [
+                "Google Business Profile Account",
+                "Store Locator Page everyhalf.vn"
+              ],
+              "catalogIds": ["inv-01", "inv-02"]
+            },
+            {
+              "actor": "Shift Lead",
+              "action": "Maintain clean storefront brand visibility at opening",
+              "items": [
+                "Brand-Standard Storefront Signage"
+              ],
+              "catalogIds": ["inv-03"]
+            }
+          ]
+        },
+        {
+          "id": 2,
+          "code": "S2",
+          "name": "2. Order & Modbar Consultation",
+          "en": "Conversion & AOV Engine",
+          "goal": "Pick a tailored drink at accessible daily pricing with free oat milk and easy pastry pairing (Optimizes Conversion and AOV).",
+          "timeOffPeak": "1 - 2 min",
+          "timePeak": "2 - 4 min",
+          "maxOff": 2,
+          "maxPeak": 4,
+          "isStayPhase": false,
+          "isBottleneck": false,
+          "cxRole": "signature-peak",
+          "emotion": 5,
+          "emotionNote": "Delighted by barrier-free Modbar barista guidance, 50k VND anchor coffee, and zero surcharge for Oatside Barista milk.",
+          "peakEndTag": "Signature Peak #1 · Conversion & AOV",
+          "waitDesign": {
+            "preProcessAck": "Cashier and Barista make eye contact and greet within 5 seconds across the barrier-free open counter.",
+            "occupiedStrategy": "Eye-level glass pastry cabinet right beside the menu board sparks spontaneous breakfast pairing while queuing.",
+            "explanationCopy": "Menu highlights the 50k VND anchor, free oat milk swap, and plain-language flavor cues instead of intimidating jargon.",
+            "completionFeedback": "Cashier verbally repeats drink selection, milk choice, and ice/sugar level for clear confirmation."
+          },
+          "physicalEvidence": [
+            "Open counter fitted with under-counter Modbar espresso system removing physical barriers",
+            "Clear chain-wide menu board: 50k VND anchor coffee, 70k Latte, 80k Matcha",
+            "Freshly baked pastry cabinet showcasing Croissants, Lemon Cruffins, and Sausage Puffs"
+          ],
+          "digitalEvidence": [
+            "Every Half App pre-order menu with zero-surcharge Oat Milk option",
+            "Approachable tasting notes for Fine Robusta, Arabica, and seasonal specials"
+          ],
+          "customerFlows": [
+            {
+              "label": "Scenario A: Direct Counter Consultation",
+              "connectorBefore": null,
+              "color": "c1",
+              "steps": [
+                { "num": 1, "text": "Chats briefly with Barista/Cashier across open Modbar counter about flavor preference." },
+                { "num": 2, "text": "Swaps free to Oatside Barista oat milk without paying the usual 10k-15k VND surcharge." },
+                { "num": 3, "text": "Adds a freshly baked Croissant or Cruffin from the counter display for breakfast or brunch." }
+              ]
+            },
+            {
+              "label": "Scenario B: Mobile App Pre-Order Pick-up",
+              "connectorBefore": "or",
+              "color": "c5",
+              "steps": [
+                { "num": 1, "text": "Opens Every Half App en route to the office, picks store, usual drink, and free Oat Milk." },
+                { "num": 2, "text": "Submits pick-up order ahead of time to skip the peak ordering queue." }
+              ]
+            }
+          ],
+          "frontstageSteps": [
+            { "step": "Step 1", "actor": "Barista", "text": "Engages directly over the open Modbar bar, asks taste preferences, and guides guests toward specialty, seasonal, or handbrew tiers." },
+            { "step": "Step 2", "actor": "Cashier", "text": "Highlights free Oatside Barista milk swap (delighting guests while actually cutting ~3,500 VND/cup milk COGS vs Meiji)." },
+            { "step": "Step 3", "actor": "Cashier", "text": "Suggests morning/lunch pastry pairings displayed at eye level to lift average check (AOV)." }
+          ],
+          "backstageSteps": [
+            { "step": "Step 1", "actor": "Cashier", "text": "Replenishes fresh pastries ahead of peak waves and monitors 2-4 C cold-chain storage for Meiji alongside ambient Oatside stock." },
+            { "step": "Step 2", "actor": "Barista", "text": "Calibrates morning espresso extraction so contrarian 8%-10% price-cut core drinks maintain strict consistency." }
+          ],
+          "support": [
+            { "actor": "System", "text": "Real-time menu, pricing, and out-of-stock sync between counter POS and Every Half Mobile App." }
+          ],
+          "failPoint": "First-time guests feel overwhelmed by single-origin names, or morning pastries/Oatside stock run low and cap AOV.",
+          "mitigation": "Standardize a 2-question plain-taste guide (bold, creamy, bright) and keep ample ambient 12-month Oatside Barista par stock on site.",
+          "recoveryPlaybook": {
+            "trigger": "Guest hesitates at menu or requested seasonal item/pastry is temporarily sold out.",
+            "owner": "Barista",
+            "sla": "Under 30 seconds at counter",
+            "action": "Recommend the closest flavor alternative immediately and offer a no-questions-asked remake if it misses their taste.",
+            "compensation": "Complimentary instant drink remake if taste consultation does not match guest expectation."
+          },
+          "inventoryMapping": [
+            {
+              "actor": "Barista",
+              "action": "Consult directly across open bar and stock milk bases for espresso drinks",
+              "items": [
+                "Modbar Under-Counter Espresso System",
+                "Oatside Barista Oat Milk 1L",
+                "Meiji Pasteurized Fresh Milk 946ml"
+              ],
+              "catalogIds": ["inv-04", "inv-05", "inv-06"]
+            },
+            {
+              "actor": "Cashier",
+              "action": "Present transparent pricing and cross-sell fresh pastries at checkout",
+              "items": [
+                "Chain-Wide Counter Menu Board",
+                "Glass Pastry Display Cabinet",
+                "Freshly Baked Pastry (Croissant / Cruffin)"
+              ],
+              "catalogIds": ["inv-07", "inv-08", "inv-09"]
+            },
+            {
+              "actor": "System",
+              "action": "Accept advance pick-up orders from commuters",
+              "items": [
+                "Every Half Mobile Pick-up App"
+              ],
+              "catalogIds": ["inv-10"]
+            }
+          ]
+        },
+        {
+          "id": 3,
+          "code": "S3",
+          "name": "3. Checkout, VAT Invoice & CRM Capture",
+          "en": "Frictionless Pay & Data Capture",
+          "goal": "Pay cashlessly in seconds, earn loyalty points/stamps effortlessly, and self-issue 8% VAT e-invoices (Protects high-AOV B2B group orders and CRM capture).",
+          "timeOffPeak": "0.5 - 1 min",
+          "timePeak": "1 - 2 min",
+          "maxOff": 1,
+          "maxPeak": 2,
+          "isStayPhase": false,
+          "isBottleneck": true,
+          "cxRole": "hygiene",
+          "emotion": 3,
+          "emotionNote": "Smooth QR payment and 2-hour self-service VAT invoicing, though retiring paper stamp cards created onboarding friction for hurried guests.",
+          "peakEndTag": "Hygiene · Payment & CRM Friction Control",
+          "waitDesign": {
+            "preProcessAck": "POS customer display and QR payment stand show exact total under 1 second.",
+            "occupiedStrategy": "Guest pulls up Zalo Mini App barcode while cashier rings order with zero app-store download required.",
+            "explanationCopy": "Cashier explains one-tap Zalo Mini App protects 10-stamp progress permanently compared to paper cards.",
+            "completionFeedback": "iPOS thermal receipt prints order sequence, 2-hour M-Invoice VAT QR, and instant digital point/stamp confirmation."
+          },
+          "physicalEvidence": [
+            "Counter Momo / VietQR cashless payment stand",
+            "iPOS.vn thermal receipt featuring order number and 2-hour e-invoice QR code"
+          ],
+          "digitalEvidence": [
+            "Zero-install Zalo Mini App loyalty card interface",
+            "M-Invoice cash-register 8% VAT e-invoice emailed directly to corporate buyers"
+          ],
+          "customerFlows": [
+            {
+              "label": "Scenario A: Member Scans Zalo Mini App / App",
+              "connectorBefore": null,
+              "color": "c1",
+              "steps": [
+                { "num": 1, "text": "Scans Zalo Mini App barcode or gives phone number to earn both points (1,000 VND = 1 pt) and drink stamps." },
+                { "num": 2, "text": "Completes cashless Momo QR or VietQR transfer in 10 seconds." }
+              ]
+            },
+            {
+              "label": "Scenario B: Hurried Walk-in Skipping App",
+              "connectorBefore": "or",
+              "color": "c4",
+              "steps": [
+                { "num": 1, "text": "Skips loyalty registration to maximize speed and pays directly via QR or cash." }
+              ]
+            },
+            {
+              "label": "Branch: Corporate / Team Order Requiring VAT Invoice",
+              "connectorBefore": "↓ branch",
+              "color": "c2",
+              "steps": [
+                { "num": 1, "text": "Scans M-Invoice QR code printed on the thermal receipt within 2 hours to self-issue an 8% VAT e-invoice." }
+              ]
+            }
+          ],
+          "frontstageSteps": [
+            { "step": "Step 1", "actor": "Cashier", "text": "Enters order on iPOS FABi; uses 5-second phone-number lookup for hurried guests instead of holding the queue for OTP verification." },
+            { "step": "Step 2", "actor": "Cashier", "text": "Confirms QR payment and hands thermal receipt noting self-service 8% VAT e-invoice QR for office group orders." }
+          ],
+          "backstageSteps": [
+            { "step": "Step 1", "actor": "System", "text": "Syncs retail iPOS receipts 1-to-1 with M-Invoice to issue sequential Tax Authority Codes (MCCQT)." },
+            { "step": "Step 2", "actor": "System", "text": "Logs drink preferences, store visit, and awards both points and stamps inside the Zalo Mini App CRM." }
+          ],
+          "support": [
+            { "actor": "System", "text": "Integrated stack linking iPOS FABi, QR payment rails, M-Invoice, and Zalo Mini App (deployed mid-2026 to replace paper stamp cards)." }
+          ],
+          "failPoint": "Transition friction after discontinuing paper stamp cards: hurried guests resented scanning QR codes or waiting for OTP verification (documented on Threads and CafeF).",
+          "mitigation": "Operate a two-speed counter protocol: capture phone number in under 5 seconds during peaks and defer Zalo Mini App activation via post-purchase link.",
+          "recoveryPlaybook": {
+            "trigger": "Guest expresses frustration over retired paper cards or slow mobile network blocking Zalo Mini App at checkout.",
+            "owner": "Cashier",
+            "sla": "Under 20 seconds at counter",
+            "action": "Complete payment immediately without delaying the guest, log phone number for manual post-shift point/stamp credit.",
+            "compensation": "Transfer all remaining paper stamps into digital balance plus 1 goodwill starter stamp."
+          },
+          "inventoryMapping": [
+            {
+              "actor": "Cashier",
+              "action": "Process orders, cashless QR payments, and thermal receipts",
+              "items": [
+                "iPOS FABi Touchscreen POS Terminal",
+                "Momo / VietQR Counter Payment Stand",
+                "K80 Thermal Receipt Paper Roll"
+              ],
+              "catalogIds": ["inv-11", "inv-12", "inv-13"]
+            },
+            {
+              "actor": "System",
+              "action": "Issue 8% VAT e-invoices and synchronize digital membership",
+              "items": [
+                "M-Invoice E-Invoice Software",
+                "Zalo Mini App Loyalty Platform"
+              ],
+              "catalogIds": ["inv-14", "inv-15"]
+            }
+          ]
+        },
+        {
+          "id": 4,
+          "code": "S4",
+          "name": "4. Wait & Craft Theater",
+          "en": "Peak Throughput & Active Wait",
+          "goal": "Receive a consistently crafted cup quickly while watching live barista craft rather than waiting idly (Protects peak throughput and primes CPG add-ons).",
+          "timeOffPeak": "2 - 3 min",
+          "timePeak": "5 - 8 min",
+          "maxOff": 3,
+          "maxPeak": 8,
+          "isStayPhase": false,
+          "isBottleneck": true,
+          "cxRole": "hygiene",
+          "emotion": 4,
+          "emotionNote": "Occupied wait watching precision extraction on La Marzocco/Modbar while browsing adjacent whole-bean and Drip Bag shelves.",
+          "peakEndTag": "Hygiene · Peak Production Bottleneck",
+          "waitDesign": {
+            "preProcessAck": "Hand over table number tent or queue confirmation immediately with an honest ETA when queue exceeds 5 cups.",
+            "occupiedStrategy": "Waiting zone faces live espresso grinding/steaming and sits beside retail bean and Drip Bag origin displays.",
+            "explanationCopy": "When weekday office peak exceeds 5 minutes (mPlaza/The Hallmark), Cashier proactively communicates ETA before checkout.",
+            "completionFeedback": "Barista calls order/name, verbally confirms milk type (Oat Milk / fresh milk), and points to pickup condiments."
+          },
+          "physicalEvidence": [
+            "Freshly ground espresso aroma from Mahlkonig grinders and visible open-bar steaming",
+            "Clean minimalist Every Half branded takeaway cup or dine-in glassware",
+            "Neat table number tent or pickup pager"
+          ],
+          "digitalEvidence": [
+            "Ready-for-pickup alert inside Every Half Mobile App for advance orders"
+          ],
+          "customerFlows": [
+            {
+              "label": "Scenario A: Office Lobby Takeaway Wait",
+              "connectorBefore": null,
+              "color": "c5",
+              "steps": [
+                { "num": 1, "text": "Stands at pickup counter watching live craft and browsing Drip Bag and bean packaging." },
+                { "num": 2, "text": "Collects drink on call-out, checks secure lid, and heads back to office." }
+              ]
+            },
+            {
+              "label": "Scenario B: Dine-in Table Wait (Shophouse / Townhouse)",
+              "connectorBefore": "or",
+              "color": "c1",
+              "steps": [
+                { "num": 1, "text": "Places table tent at chosen seat and connects laptop to store Wi-Fi." },
+                { "num": 2, "text": "Receives drink via table runner or picks up when notified." }
+              ]
+            }
+          ],
+          "frontstageSteps": [
+            { "step": "Step 1", "actor": "Barista", "text": "Splits peak bar roles: one barista pulls shots on La Marzocco/Modbar while a second steams Oatside/Meiji milk and finishes cups." },
+            { "step": "Step 2", "actor": "Cashier", "text": "Pre-stages branded takeaway cups, cross-checks Oat Milk/ice stickers, and hands off accurately." }
+          ],
+          "backstageSteps": [
+            { "step": "Step 1", "actor": "Barista", "text": "Calibrates Mahlkonig grind settings at shift open and mid-shift to sustain 240-290 orders/day volume (Sala, Ngo Van Nam) with consistent taste." },
+            { "step": "Step 2", "actor": "Barista", "text": "Batches delivery-app and scheduled mobile pick-up tickets on a parallel lane so walk-in queues stay moving." }
+          ],
+          "support": [
+            { "actor": "System", "text": "Chain-standardized SOPs built by former The Coffee House leaders ensure consistent extraction without relying on individual hero baristas." }
+          ],
+          "failPoint": "Morning peak bar congestion (08:00-09:00) in office towers or weekend rushes at Sala/Vinhomes pushes waits past 8 minutes and risks dairy/oat milk mix-ups.",
+          "mitigation": "Print bold Oat Milk stickers from iPOS, enforce dual-lane bar division during peak windows, and steer repeat commuters to mobile pick-up.",
+          "recoveryPlaybook": {
+            "trigger": "Wait exceeds 8 minutes during peak or dairy milk is mistakenly used instead of Oatside.",
+            "owner": "Barista",
+            "sla": "Priority remake under 90 seconds",
+            "action": "Apologize immediately, move the remake to the front of the espresso queue, and deliver a fresh verified cup without asking for the receipt.",
+            "compensation": "Add 1 bonus loyalty stamp or digital drink voucher via Zalo Mini App."
+          },
+          "inventoryMapping": [
+            {
+              "actor": "Barista",
+              "action": "Grind, extract consistently at volume, and manage queue handoff",
+              "items": [
+                "La Marzocco Linea PB / Strada Espresso Machine",
+                "Mahlkonig E80 Supreme Coffee Grinder",
+                "Table Number Tent / Order Pager"
+              ],
+              "catalogIds": ["inv-16", "inv-17", "inv-18"]
+            },
+            {
+              "actor": "Cashier",
+              "action": "Package labeled takeaway drinks accurately",
+              "items": [
+                "Every Half Branded Take-Away Cup"
+              ],
+              "catalogIds": ["inv-19"]
+            }
+          ]
+        },
+        {
+          "id": 5,
+          "code": "S5",
+          "name": "5. Dine-in, Third Place & Craft Education",
+          "en": "7-Day Space Utility & WTP Lift",
+          "goal": "Enjoy clean, consistent coffee in a purpose-built space (focus work, weekend hangout, or sensory learning) that lifts willingness to pay and sustains 7-day revenue.",
+          "timeOffPeak": "45 - 90 min",
+          "timePeak": "30 - 60 min",
+          "maxOff": 90,
+          "maxPeak": 60,
+          "isStayPhase": true,
+          "isBottleneck": true,
+          "cxRole": "signature-peak",
+          "emotion": 5,
+          "emotionNote": "Feels like a calm, plant-filled indie sanctuary rather than an industrial chain, elevated further by open-roastery Cupping and Workshops.",
+          "peakEndTag": "Signature Peak #2 · Third Place & Craft",
+          "waitDesign": {
+            "preProcessAck": "Fast Wi-Fi credentials printed right on the receipt and accessible power outlets along work tables.",
+            "occupiedStrategy": "Natural daylight, light timber, greenery, pet-friendly patios, and the open Thao Dien roastery foster relaxed dwell time.",
+            "explanationCopy": "Clear weekend Cupping and Workshop schedules displayed at counter and social channels.",
+            "completionFeedback": "Guest finishes work or tasting session appreciating the tangible craft gap between specialty Vietnamese beans and mass-market coffee."
+          },
+          "physicalEvidence": [
+            "Site-specific minimalist interior: light wood, brushed steel, abundant greenery",
+            "Long coworking tables with power outlets and pet-friendly outdoor seating",
+            "Open roastery theater featuring Loring S15 / Giesen roasters in Thao Dien",
+            "Consistent cup quality across all 47 stores (4.8/5 Google rating)"
+          ],
+          "digitalEvidence": [
+            "Reliable high-speed store Wi-Fi for remote work",
+            "Direct-trade farm storytelling (Dak Lak, Cau Dat, Dien Bien) and Workshop/Cupping event posts"
+          ],
+          "customerFlows": [
+            {
+              "label": "Scenario A: Coworking or Weekend Hangout (Shophouse / M Village)",
+              "connectorBefore": null,
+              "color": "c1",
+              "steps": [
+                { "num": 1, "text": "Settles at a powered long table for focused work or enjoys a pet-friendly patio on weekends." },
+                { "num": 2, "text": "Pairs coffee with pastry; extended stays over 2 hours naturally trigger second-drink add-ons." }
+              ]
+            },
+            {
+              "label": "Scenario B: Roastery Cupping or Brewing Workshop",
+              "connectorBefore": "or",
+              "color": "c3",
+              "steps": [
+                { "num": 1, "text": "Watches live roasting and learns about Fine Robusta, Liberica, Starmaya, and fermentation methods." },
+                { "num": 2, "text": "Tastes multiple lots side-by-side, elevating palate appreciation and willingness to pay." }
+              ]
+            }
+          ],
+          "frontstageSteps": [
+            { "step": "Step 1", "actor": "Shift Lead", "text": "Maintains ambient AC, moderate music volume, swift table bussing, and fresh pet water bowls at pet-friendly branches." },
+            { "step": "Step 2", "actor": "Barista", "text": "Hosts approachable Cupping and manual-brewing Workshops (Pour-over, Aeropress) turning casual drinkers into brand advocates." }
+          ],
+          "backstageSteps": [
+            { "step": "Step 1", "actor": "Roastery Team", "text": "Roasts standardized profiles on Loring S15 and Giesen W6A across 2 roasteries with QC cupping before distributing to 47 stores." },
+            { "step": "Step 2", "actor": "Shift Lead", "text": "Matches shift staffing to each store format (cutting evening shifts at office lobbies; concentrating weekend labor at shophouses)." }
+          ],
+          "support": [
+            { "actor": "Roastery Team", "text": "Vertically integrated Farm-to-Cup direct sourcing (scaling partner farms from 8 ha to 18 ha in 2026 toward 50 ha) safeguards quality and lowers bean COGS." }
+          ],
+          "failPoint": "Popular urban and Shophouse branches become overcrowded and noisy during weekend peaks, eroding the calm workspace promise (reported in customer reviews).",
+          "mitigation": "Soft-zone seating (quiet coworking long tables vs social/patio areas), accelerate table bussing, and surface nearby quieter branches.",
+          "recoveryPlaybook": {
+            "trigger": "Working guest reports no available seat, missing power outlet, or excessive noise during weekend peak.",
+            "owner": "Shift Lead",
+            "sla": "Within 3 minutes",
+            "action": "Proactively relocate guest to an open powered seat or quieter corner; if fully occupied, assist with takeaway packaging and direct to nearest Every Half.",
+            "compensation": "Provide takeaway cup transfer plus a Zalo Mini App drink voucher for their next work session."
+          },
+          "inventoryMapping": [
+            {
+              "actor": "Shift Lead",
+              "action": "Maintain coworking utility and pet-friendly hospitality amenities",
+              "items": [
+                "Long Coworking Table With Power Outlets",
+                "Pet-Friendly Water Bowl"
+              ],
+              "catalogIds": ["inv-20", "inv-21"]
+            },
+            {
+              "actor": "Barista",
+              "action": "Deliver sensory Cupping and manual brewing Workshops",
+              "items": [
+                "Manual Cupping / Pour-Over Kit"
+              ],
+              "catalogIds": ["inv-22"]
+            },
+            {
+              "actor": "Roastery Team",
+              "action": "Roast standardized specialty beans cutting bean COGS by 5k-8k VND/cup",
+              "items": [
+                "Loring S15 / Giesen W6A Coffee Roaster"
+              ],
+              "catalogIds": ["inv-23"]
+            }
+          ]
+        },
+        {
+          "id": 6,
+          "code": "S6",
+          "name": "6. Loyalty Loop & Seasonal Habit",
+          "en": "Frequency & Retention Engine",
+          "goal": "Return 4-5 times/week with fresh seasonal discoveries and rewarding cumulative perks (Drives Frequency and Retention without discounting).",
+          "timeOffPeak": "2 - 5 min",
+          "timePeak": "2 - 5 min",
+          "maxOff": 5,
+          "maxPeak": 5,
+          "isStayPhase": false,
+          "isBottleneck": false,
+          "cxRole": "hygiene",
+          "emotion": 4,
+          "emotionNote": "Motivated by visible progress toward 10-stamp free drink rewards, climbing from FRIEND to CHAMPION/SOULMATE, and awaiting seasonal New Crop menus.",
+          "peakEndTag": "Hygiene · Dual-Engine Loyalty",
+          "waitDesign": {
+            "preProcessAck": "Updated points and drink stamps appear in Zalo Mini App within seconds of checkout.",
+            "occupiedStrategy": "Visual 10-stamp progress bar and next-tier meter create natural goal-gradient pull between visits.",
+            "explanationCopy": "Transparent rules on everyhalf.vn: points valid 12 months with FIFO expiry; each 10-stamp cycle carries a defined validity window from stamp 1.",
+            "completionFeedback": "Automated alerts for completed 10-stamp rewards, tier upgrades, and birthday vouchers."
+          },
+          "physicalEvidence": [
+            "Countertop Seasonal drink cards and New Crop single-origin tasting cards"
+          ],
+          "digitalEvidence": [
+            "Buy-10-Get-1 digital stamp tracker inside Zalo Mini App and Every Half App",
+            "4-tier membership dashboard (NEW, FRIEND, CHAMPION, SOULMATE) at 1,000 VND = 1 point",
+            "Targeted birthday, tier-upgrade, and Seasonal launch notifications"
+          ],
+          "customerFlows": [
+            {
+              "label": "Scenario A: Short-Term Loop — Time-Bound 10-Stamp Sprint",
+              "connectorBefore": null,
+              "color": "c5",
+              "steps": [
+                { "num": 1, "text": "Notices 7-8 accumulated stamps in Zalo Mini App with cycle expiry approaching." },
+                { "num": 2, "text": "Intentionally visits 2-3 more times that week to complete 10 stamps and redeem the reward." }
+              ]
+            },
+            {
+              "label": "Scenario B: Long-Term Loop — Tier Perks & Seasonal Novelty",
+              "connectorBefore": "or",
+              "color": "c1",
+              "steps": [
+                { "num": 1, "text": "Receives launch notice for a New Crop harvest lot or seasonal drink (osmanthus, fruit cold brew, pumpkin milk)." },
+                { "num": 2, "text": "Returns to sample the new menu using FRIEND, CHAMPION, or SOULMATE tier/birthday perks." }
+              ]
+            }
+          ],
+          "frontstageSteps": [
+            { "step": "Step 1", "actor": "Marketing & CRM", "text": "Sends personalized Zalo Mini App nudges for near-complete stamp cards, tier upgrades, and Seasonal menu drops." }
+          ],
+          "backstageSteps": [
+            { "step": "Step 1", "actor": "Roastery Team", "text": "Sources and schedules rotating New Crop micro-lots across harvest seasons to prevent menu fatigue among daily drinkers." },
+            { "step": "Step 2", "actor": "Marketing & CRM", "text": "Analyzes cohort repeat frequency across the 4 CRM tiers to retain heavy users without blanket price promos." }
+          ],
+          "support": [
+            { "actor": "System", "text": "Dual-engine loyalty ledger separating beverage-only stamp counts from spend-based points (which reward pastries and CPG too)." }
+          ],
+          "failPoint": "Guests miss their 10-stamp cycle deadline or forget birthday vouchers, causing avoidable disappointment.",
+          "mitigation": "Trigger automated 7-day expiry reminders on Zalo Mini App and apply FIFO point deduction across the 12-month validity window.",
+          "recoveryPlaybook": {
+            "trigger": "CHAMPION or SOULMATE member reports missing a stamp/voucher deadline within 48 hours.",
+            "owner": "Marketing & CRM",
+            "sla": "Within 12 hours via Zalo OA",
+            "action": "Verify transaction history in CRM and grant a one-time 7-day grace extension to protect high-LTV loyalty.",
+            "compensation": "Reissue expired reward or deposit an equivalent drink voucher into member wallet."
+          },
+          "inventoryMapping": [
+            {
+              "actor": "Marketing & CRM",
+              "action": "Operate 4-tier membership retention engine and seasonal menu launches",
+              "items": [
+                "4-Tier Loyalty CRM Engine",
+                "Seasonal Menu Launch Kit"
+              ],
+              "catalogIds": ["inv-24", "inv-25"]
+            },
+            {
+              "actor": "Roastery Team",
+              "action": "Supply rotating seasonal direct-trade New Crop lots chain-wide",
+              "items": [
+                "Direct-Trade New Crop Coffee Lot"
+              ],
+              "catalogIds": ["inv-26"]
+            }
+          ]
+        },
+        {
+          "id": 7,
+          "code": "S7",
+          "name": "7. Beyond-the-Cafe CPG & Positive Ending",
+          "en": "Omnichannel CPG LTV Expansion",
+          "goal": "Bring Every Half's coffee ritual home, to the office, or on trips while leaving with a warm goodbye (Expands CPG revenue beyond store seat and hour limits).",
+          "timeOffPeak": "1 - 3 min",
+          "timePeak": "1 - 3 min",
+          "maxOff": 3,
+          "maxPeak": 3,
+          "isStayPhase": false,
+          "isBottleneck": false,
+          "cxRole": "positive-ending",
+          "emotion": 5,
+          "emotionNote": "Warm, memorable closure: leaves with a genuine goodbye and an optional box of Drip Bags or 250g beans matching the exact cup just enjoyed.",
+          "peakEndTag": "Positive Ending · CPG LTV Expansion",
+          "waitDesign": {
+            "preProcessAck": "Color-coded retail shelves (Smooth & Creamy, Sweet & Smooth) let guests pick a CPG match under 30 seconds.",
+            "occupiedStrategy": "Guests scan brew guides on packaging or watch Barista custom-grind beans free for their home brewer.",
+            "explanationCopy": "Origin, roast date, and simple brew ratios printed transparently on every bean bag and Drip Bag box.",
+            "completionFeedback": "Cashier delivers warm farewell, confirms loyalty points earned on CPG spend, and notes easy online reorder on everyhalf.vn or Shopee/Lazada."
+          },
+          "physicalEvidence": [
+            "Counter-side retail shelf displaying Drip Bag boxes (Smooth & Creamy, Sweet & Smooth) and 250g bean bags",
+            "Distinctive Every Half brand packaging in plum violet, olive green, and terracotta accents",
+            "Warm staff farewell and tidy exit counter"
+          ],
+          "digitalEvidence": [
+            "Official Every Half storefronts on everyhalf.vn, Shopee, Lazada, and cross-border e-commerce",
+            "Loyalty points credited for CPG purchases in Zalo Mini App"
+          ],
+          "customerFlows": [
+            {
+              "label": "Scenario A: Impulse CPG Purchase at Counter",
+              "connectorBefore": null,
+              "color": "c2",
+              "steps": [
+                { "num": 1, "text": "Enjoys in-store cup and picks a matching Drip Bag box or 250g whole-bean bag at the counter shelf." },
+                { "num": 2, "text": "Has Barista custom-grind for home phin, pour-over, or espresso, earns points, and exits warmly." }
+              ]
+            },
+            {
+              "label": "Scenario B: Omnichannel CPG Reorder at Home or Travel",
+              "connectorBefore": "or",
+              "color": "c4",
+              "steps": [
+                { "num": 1, "text": "Reorders favorite beans or Drip Bags via everyhalf.vn, Shopee, Lazada, or modern-trade supermarkets." },
+                { "num": 2, "text": "Maintains daily Every Half coffee habit even on days without visiting a cafe." }
+              ]
+            }
+          ],
+          "frontstageSteps": [
+            { "step": "Step 1", "actor": "Cashier", "text": "Recommends the Drip Bag or 250g bean bag matching the flavor profile the guest praised, credits full points, and bids a warm farewell." },
+            { "step": "Step 2", "actor": "Barista", "text": "Offers complimentary custom grinding matched to the guest's home equipment with a quick brew ratio tip." }
+          ],
+          "backstageSteps": [
+            { "step": "Step 1", "actor": "Roastery Team", "text": "Packs export-ready CPG whole beans and Drip Bags, restocking 47 stores alongside e-commerce and supermarket channels." },
+            { "step": "Step 2", "actor": "Marketing & CRM", "text": "Operates omnichannel CPG storefronts (everyhalf.vn, Shopee, Lazada, modern trade, North America e-commerce pilots) converting cafe guests into multi-channel buyers." }
+          ],
+          "support": [
+            { "actor": "Marketing & CRM", "text": "Second revenue engine (B2B and CPG backed by $8M Series A) unlocks high-LTV growth uncapped by store seats or operating hours." }
+          ],
+          "failPoint": "Guest buys whole beans home but selects the wrong grind size or struggles to replicate cafe taste, hurting CPG repeat orders.",
+          "mitigation": "Barista always confirms home brew gear before grinding, includes a simple ratio guide, and steers equipment-free guests to Drip Bags.",
+          "recoveryPlaybook": {
+            "trigger": "Guest messages Zalo OA reporting wrong grind size or damaged Drip Bag seal.",
+            "owner": "Marketing & CRM",
+            "sla": "Reply under 4 hours, replacement within 24-48 hours",
+            "action": "Verify roast batch photo and ship a fresh replacement in the exact grind size at zero shipping cost.",
+            "compensation": "Include 2 complimentary Drip Bag samplers from the latest roastery lot."
+          },
+          "inventoryMapping": [
+            {
+              "actor": "Cashier",
+              "action": "Merchandise and cross-sell packaged CPG at journey exit",
+              "items": [
+                "Every Half Drip Bag Coffee Box",
+                "250g Whole Bean Specialty Coffee Bag"
+              ],
+              "catalogIds": ["inv-27", "inv-28"]
+            }
+          ]
+        }
+      ],
+      "inventoryCatalog": [
+        { "id": "inv-01", "item": "Google Business Profile Account", "cat": "Digital Platform", "actor": "Marketing & CRM", "action": "Manage 4.8/5 ratings and hours across 47 stores", "stage": "S1 · Discovery & Organic Access", "cycle": "Weekly" },
+        { "id": "inv-02", "item": "Store Locator Page everyhalf.vn", "cat": "Digital Platform", "actor": "Marketing & CRM", "action": "Publish store directory and pet-friendly tags", "stage": "S1 · Discovery & Organic Access", "cycle": "Per new store" },
+        { "id": "inv-03", "item": "Brand-Standard Storefront Signage", "cat": "Space Asset", "actor": "Shift Lead", "action": "Ensure clean storefront visibility at opening", "stage": "S1 · Discovery & Organic Access", "cycle": "Daily" },
+        { "id": "inv-04", "item": "Modbar Under-Counter Espresso System", "cat": "Bar Equipment", "actor": "Barista", "action": "Remove counter barrier for personal consultation", "stage": "S2 · Order & Modbar Consultation", "cycle": "Monthly maintenance" },
+        { "id": "inv-05", "item": "Oatside Barista Oat Milk 1L", "cat": "Consumable", "actor": "Barista", "action": "Deliver free oat milk swap (12-month ambient shelf life; 5 days opened)", "stage": "S2 · Order & Modbar Consultation", "cycle": "Weekly restock" },
+        { "id": "inv-06", "item": "Meiji Pasteurized Fresh Milk 946ml", "cat": "Consumable", "actor": "Barista", "action": "Craft fresh-milk drinks (2-4 C cold chain; best 2-3 days opened)", "stage": "S2 · Order & Modbar Consultation", "cycle": "Cold delivery every 2-3 days" },
+        { "id": "inv-07", "item": "Chain-Wide Counter Menu Board", "cat": "Counter Prop", "actor": "Cashier", "action": "Display 50k VND anchor and free oat milk policy", "stage": "S2 · Order & Modbar Consultation", "cycle": "Per menu cycle" },
+        { "id": "inv-08", "item": "Glass Pastry Display Cabinet", "cat": "Counter Equipment", "actor": "Cashier", "action": "Trigger visual breakfast/brunch cross-selling", "stage": "S2 · Order & Modbar Consultation", "cycle": "Daily sanitation" },
+        { "id": "inv-09", "item": "Freshly Baked Pastry (Croissant / Cruffin)", "cat": "Consumable", "actor": "Cashier", "action": "Pair baked goods to lift average order value", "stage": "S2 · Order & Modbar Consultation", "cycle": "Daily morning delivery" },
+        { "id": "inv-10", "item": "Every Half Mobile Pick-up App", "cat": "Digital Platform", "actor": "System", "action": "Capture advance commuter pick-up orders", "stage": "S2 · Order & Modbar Consultation", "cycle": "24/7 uptime" },
+        { "id": "inv-11", "item": "iPOS FABi Touchscreen POS Terminal", "cat": "IT Hardware", "actor": "Cashier", "action": "Ring orders, milk modifiers, and invoice sync", "stage": "S3 · Checkout, VAT Invoice & CRM Capture", "cycle": "Shift-open check" },
+        { "id": "inv-12", "item": "Momo / VietQR Counter Payment Stand", "cat": "Counter Prop", "actor": "Cashier", "action": "Enable sub-10s cashless QR checkout", "stage": "S3 · Checkout, VAT Invoice & CRM Capture", "cycle": "Shift-open check" },
+        { "id": "inv-13", "item": "K80 Thermal Receipt Paper Roll", "cat": "Consumable", "actor": "Cashier", "action": "Print order number and 2-hour VAT QR", "stage": "S3 · Checkout, VAT Invoice & CRM Capture", "cycle": "Weekly restock" },
+        { "id": "inv-14", "item": "M-Invoice E-Invoice Software", "cat": "Digital Platform", "actor": "System", "action": "Generate 8% VAT cash-register e-invoices", "stage": "S3 · Checkout, VAT Invoice & CRM Capture", "cycle": "Continuous sync" },
+        { "id": "inv-15", "item": "Zalo Mini App Loyalty Platform", "cat": "Digital Platform", "actor": "System", "action": "Run zero-install points and digital stamp cards", "stage": "S3 · Checkout, VAT Invoice & CRM Capture", "cycle": "24/7 uptime" },
+        { "id": "inv-16", "item": "La Marzocco Linea PB / Strada Espresso Machine", "cat": "Bar Equipment", "actor": "Barista", "action": "Sustain high-volume consistent espresso shots", "stage": "S4 · Wait & Craft Theater", "cycle": "Daily backflush" },
+        { "id": "inv-17", "item": "Mahlkonig E80 Supreme Coffee Grinder", "cat": "Bar Equipment", "actor": "Barista", "action": "Deliver precision dosing at peak throughput", "stage": "S4 · Wait & Craft Theater", "cycle": "Shift-open dial-in" },
+        { "id": "inv-18", "item": "Table Number Tent / Order Pager", "cat": "Counter Prop", "actor": "Barista", "action": "Track active wait queue and accurate delivery", "stage": "S4 · Wait & Craft Theater", "cycle": "End-of-day count" },
+        { "id": "inv-19", "item": "Every Half Branded Take-Away Cup", "cat": "Consumable", "actor": "Cashier", "action": "Serve labeled takeaway drinks on brand", "stage": "S4 · Wait & Craft Theater", "cycle": "Weekly restock" },
+        { "id": "inv-20", "item": "Long Coworking Table With Power Outlets", "cat": "Space Asset", "actor": "Shift Lead", "action": "Support focused remote work dwell sessions", "stage": "S5 · Dine-in, Third Place & Craft Education", "cycle": "Weekly safety check" },
+        { "id": "inv-21", "item": "Pet-Friendly Water Bowl", "cat": "Space Asset", "actor": "Shift Lead", "action": "Host weekend pet owners comfortably", "stage": "S5 · Dine-in, Third Place & Craft Education", "cycle": "Daily wash" },
+        { "id": "inv-22", "item": "Manual Cupping / Pour-Over Kit", "cat": "Bar Equipment", "actor": "Barista", "action": "Host Workshops and tastings that lift WTP", "stage": "S5 · Dine-in, Third Place & Craft Education", "cycle": "Per workshop" },
+        { "id": "inv-23", "item": "Loring S15 / Giesen W6A Coffee Roaster", "cat": "Roastery Equipment", "actor": "Roastery Team", "action": "In-house roasting saving 5k-8k VND/cup bean COGS", "stage": "S5 · Dine-in, Third Place & Craft Education", "cycle": "Weekly roast batches" },
+        { "id": "inv-24", "item": "4-Tier Loyalty CRM Engine", "cat": "Digital Platform", "actor": "Marketing & CRM", "action": "Operate NEW/FRIEND/CHAMPION/SOULMATE tiers and stamps", "stage": "S6 · Loyalty Loop & Seasonal Habit", "cycle": "Weekly review" },
+        { "id": "inv-25", "item": "Seasonal Menu Launch Kit", "cat": "Marketing Asset", "actor": "Marketing & CRM", "action": "Promote seasonal drops to renew visit curiosity", "stage": "S6 · Loyalty Loop & Seasonal Habit", "cycle": "Quarterly / seasonal" },
+        { "id": "inv-26", "item": "Direct-Trade New Crop Coffee Lot", "cat": "Consumable", "actor": "Roastery Team", "action": "Supply rotating single-origin harvests chain-wide", "stage": "S6 · Loyalty Loop & Seasonal Habit", "cycle": "Per harvest season" },
+        { "id": "inv-27", "item": "Every Half Drip Bag Coffee Box", "cat": "Retail CPG SKU", "actor": "Cashier", "action": "Sell convenient office/travel specialty packs", "stage": "S7 · Beyond-the-Cafe CPG & Positive Ending", "cycle": "Weekly shelf restock" },
+        { "id": "inv-28", "item": "250g Whole Bean Specialty Coffee Bag", "cat": "Retail CPG SKU", "actor": "Cashier", "action": "Convert cafe drinkers into home brewers", "stage": "S7 · Beyond-the-Cafe CPG & Positive Ending", "cycle": "Weekly shelf restock" }
+      ],
+      "failPoints": [
+        {
+          "stage": "S1 · Discovery",
+          "title": "Mismatched Office-Lobby Closing Hours",
+          "impact": "Walk-in guests arriving at office towers like The Hallmark after 18:00 or on Sundays encounter closed shutters.",
+          "fix": "Sync format-specific hours strictly on Google Maps and everyhalf.vn, surfacing 2 nearby Shophouses open until 21:30."
+        },
+        {
+          "stage": "S3 · Checkout & CRM",
+          "title": "Paper-Card Retirement & Digital Onboarding Friction",
+          "impact": "Hurried commuters disliked scanning QR codes or waiting for OTP verification (debated on Threads and CafeF).",
+          "fix": "Run a two-speed checkout flow: 5-second phone lookup at the counter and deferred Zalo Mini App onboarding post-checkout."
+        },
+        {
+          "stage": "S4 · Craft Wait",
+          "title": "Peak Bar Congestion & Oat Milk Mix-Up Risk",
+          "impact": "Waits above 8 minutes deter time-pressed office workers; dairy mix-ups break trust for lactose-sensitive guests.",
+          "fix": "Split Espresso vs Milk bar lanes during peaks, print bold Oat Milk POS labels, and promote mobile pick-up."
+        },
+        {
+          "stage": "S5 · Third Place",
+          "title": "Weekend Peak Crowding & Acoustic Noise",
+          "impact": "Undermines the calm workspace sanctuary positioning at popular branches (noted in customer reviews).",
+          "fix": "Soft-zone quiet coworking tables away from social seating, speed up bussing, and guide overflow guests smoothly."
+        },
+        {
+          "stage": "S7 · CPG Exit",
+          "title": "Suboptimal Home Brew Experience Hurting CPG Repeat",
+          "impact": "Wrong grind size or unclear home recipe lowers repeat purchase of 250g bean bags.",
+          "fix": "Barista confirms home brewer before free grinding, attaches ratio cards, and recommends Drip Bags for beginners."
+        }
+      ],
+      "cxScorecard": [
+        {
+          "metric": "Chain-Wide Google Maps Rating",
+          "category": "CSAT / Organic Trust",
+          "baseline": "4.8 / 5.0 stars (47 stores)",
+          "target": "Maintain >= 4.8 / 5.0 while scaling to 60+ stores",
+          "cadence": "Monthly",
+          "owner": "Shift Lead"
+        },
+        {
+          "metric": "Peak Express Takeaway Completion Time",
+          "category": "Throughput Efficiency",
+          "baseline": "6 - 10 min (office peaks)",
+          "target": "<= 5 min at Office Lobbies (90% of orders)",
+          "cadence": "Weekly",
+          "owner": "Barista"
+        },
+        {
+          "metric": "Pastry Attach Rate & AOV Lift",
+          "category": "AOV Optimization",
+          "baseline": "Est. Net AOV 95k - 115k VND/bill",
+          "target": ">= 20% pastry attach rate on morning orders",
+          "cadence": "Weekly",
+          "owner": "Cashier"
+        },
+        {
+          "metric": "Identified Member Order Share (Zalo Mini App / App)",
+          "category": "CRM Capture & Retention",
+          "baseline": "Migrating off paper cards (mid-2026)",
+          "target": ">= 65% of retail orders linked to member ID",
+          "cadence": "Weekly",
+          "owner": "Marketing & CRM"
+        },
+        {
+          "metric": "10-Stamp Cycle Completion Rate",
+          "category": "Visit Frequency",
+          "baseline": "3.44x YoY chain order volume growth",
+          "target": ">= 45% of active stamp starters complete within cycle",
+          "cadence": "Monthly",
+          "owner": "Marketing & CRM"
+        },
+        {
+          "metric": "CPG & B2B Share of Total Revenue",
+          "category": "Beyond-the-Cafe LTV",
+          "baseline": "~9.1% of revenue (est. 2B VND/mo)",
+          "target": "12% - 15% of total revenue post-Series A",
+          "cadence": "Quarterly",
+          "owner": "Roastery Team"
+        }
+      ],
+      "validationPlan": [
+        {
+          "stage": "S2",
+          "dropOffSignal": "Lower pastry attach or Oat Milk swap uptake at newly opened branches versus chain average",
+          "researchQuestion": "Are counter pastry sightlines or Modbar prompts missing morning commuter breakfast habits?",
+          "method": "Observe 50 morning orders (07:30-09:00) plus 5 quick counter intercept interviews",
+          "cadence": "Bi-weekly"
+        },
+        {
+          "stage": "S3",
+          "dropOffSignal": "Over 35% of guests decline Zalo Mini App scan or checkout queues exceed 3 minutes",
+          "researchQuestion": "Which exact step in the post-paper-card digital loyalty flow creates friction for hurried buyers?",
+          "method": "Peak POS time-motion timing combined with Zalo Mini App activation funnel drop-off check",
+          "cadence": "Weekly"
+        },
+        {
+          "stage": "S4",
+          "dropOffSignal": "Drink wait times exceed 8 minutes or Oat Milk vs Meiji mix-ups occur",
+          "researchQuestion": "Is peak delay driven by grinder bottlenecks, milk steaming, or delivery-app order surges?",
+          "method": "Compare iPOS ticket timestamps against handoff times at mPlaza and Sala across 3 peak days",
+          "cadence": "Bi-weekly"
+        },
+        {
+          "stage": "S7",
+          "dropOffSignal": "First-time 250g bean or Drip Bag buyers do not reorder within 45 days",
+          "researchQuestion": "Are home brewers blocked by grind mismatch, brewing guidance, or online reorder friction?",
+          "method": "1-question Zalo OA check-in 14 days post-CPG purchase plus Shopee/Lazada review audit",
+          "cadence": "Monthly"
+        }
+      ]
+    }
+  }
+}

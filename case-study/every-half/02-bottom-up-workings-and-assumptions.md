@@ -45,9 +45,9 @@ Every Half **đồng giá cốt lõi trên toàn hệ thống** (không phân c�
 - **Hạt Specialty Arabica (Cầu Đất / Điện Biên):** Nhân xanh `130k–190k/kg` → **`200k–260k/kg`** hạt rang tới quán (**`~4.300 đ / 19g`**).
   - *So sánh đối thủ:* Quán độc lập mua hạt rang sẵn `450k–650k/kg` tốn `9.000–13.000 đ/ly` → Every Half tiết kiệm **`5.000–8.000 đ/ly`**.
 - **Nghịch lý Sữa (Meiji vs. Oatside):**
-  - Sữa tươi thanh trùng **Meiji 946ml**: sỉ `50.000–55.000 đ/hộp` ≈ **`53–56 đ/ml`** (`~9.700 đ / 180ml`), hạn 7–14 ngày.
-  - Sữa yến mạch **Oatside Barista 1L**: sỉ chuỗi (≥5 thùng) `33.500–35.000 đ/hộp` ≈ **`34–35 đ/ml`** (`~6.200 đ / 180ml`), hạn 12 tháng.
-  - → Miễn phí đổi sang Oat Milk giúp Every Half **giảm `~3.500 đ/ly` COGS** và cắt hao hụt sữa hết hạn!
+  - Sữa tươi thanh trùng **Meiji 946ml**: sỉ `50.000–55.000 đ/hộp` ≈ **`53–56 đ/ml`** (`~9.700 đ / 180ml`).
+  - Sữa yến mạch **Oatside Barista 1L**: sỉ chuỗi (≥5 thùng) `33.500–35.000 đ/hộp` ≈ **`34–35 đ/ml`** (`~6.200 đ / 180ml`).
+  - → Miễn phí đổi sang Oat Milk giúp Every Half **giảm trực tiếp `~3.500 đ/ly` COGS**.
 - **Bột Matcha Nhật (Uji/Culinary chuẩn):** `500k–1,2tr/kg` (chọn mức `~1,0–1,1tr/kg` → `5.000–5.500 đ / 5g`).
 - **Bánh ngọt (Pastries):** Nhập sỉ artisan / bake-off `18k–24k/cái`, cộng hao hụt hủy cuối ngày `10%–12%` → **`~22.500 đ/cái`**.
 - **Bao bì + Đá + Nước RO:** Bình quân mang đi & uống tại quán **`~3.200 đ/ly`** (túi bánh `1.500 đ`).

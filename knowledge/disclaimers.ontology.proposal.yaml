@@ -1,0 +1,85 @@
+# disclaimers.ontology.proposal.yaml: copy to <pack-root>/ontology.yaml only after the owner approves (Rule R1)
+# Proposed pack: disclaimers
+# Question answered: What legally and practically defines a disclaimer, why do organizations and
+# publishers need disclaimers (and where do disclaimers fail to protect them), and which regulatory,
+# legal-drafting, and UX frameworks govern how to write, place, and audit an effective disclaimer?
+version: "1"
+interfaces:
+  sourced-document:
+    properties: [title, description, when, source_attribution]
+    sections: ["## Purpose", "## When to Use / When NOT", "## Core Knowledge Content", "## Failure Modes (Mandatory)"]
+    rules: [anchors-match-cited-claims]
+  evidence-claim:
+    properties: [title, statement, claim_type, confidence, atom_ids, evidence]
+    sections: ["## Statement", "## Evidence"]
+  frozen-source:
+    properties: [title, url, kind, publisher, captures]
+    sections: ["## Capture"]
+object_types:
+  concept:
+    implements: [sourced-document]
+    properties:
+      - {name: domain, type: string}
+  guide:
+    implements: [sourced-document]
+    properties:
+      - {name: domain, type: string}
+  comparison:
+    implements: [sourced-document]
+    properties:
+      - {name: domain, type: string}
+  decision-record:
+    implements: [sourced-document]
+    properties:
+      - {name: domain, type: string}
+  claim:
+    implements: [evidence-claim]
+    folder: claims
+    properties:
+      - {name: claim_type, type: enum, values: [FACT, FAILURE_MODE, BENCHMARK, CONTRADICTION, INFERENCE]}
+      - {name: confidence, type: enum, values: [HIGH, MEDIUM, LOW]}
+      - {name: resolution, type: string}
+  source:
+    implements: [frozen-source]
+    folder: sources
+    properties:
+      - {name: kind, type: enum, values: [official, academic, vendor, practitioner, community, first-party]}
+  entity:
+    folder: entities
+  framework:
+    folder: entities
+    properties:
+      - {name: category, type: enum, values: [regulatory-standard, legal-doctrine, drafting-ux-framework]}
+  disclaimer-type:
+    folder: entities
+    properties:
+      - {name: enforcement_basis, type: enum, values: [statutory-mandate, contract-notice, tort-reliance-defense]}
+link_types:
+  - {link_type: cites, from: sourced-document, to: claim, cardinality: many-to-many}
+  - {link_type: supported-by, from: claim, to: source, cardinality: many-to-many}
+  - {link_type: contradicts, from: claim, to: claim, cardinality: many-to-many}
+  - {link_type: compares, from: sourced-document, to: sourced-document, cardinality: many-to-many}
+  - {link_type: depends-on, from: sourced-document, to: sourced-document, cardinality: many-to-many}
+  - {link_type: about, from: [sourced-document, claim], to: [entity, framework, disclaimer-type], cardinality: many-to-many}
+extra_keys: []
+
+# Rationale & Cost (stripped when copied to ontology.yaml after approval):
+# 1. framework (folder: entities, property category enum):
+#    - Why: Authoritative drafting, placement, and compliance frameworks (FTC 4Ps Clear & Conspicuous,
+#      UCC § 2-316 Conspicuousness, SEC Plain English / Safe Harbor, Plain Language Guidelines,
+#      Layered Disclosure / Just-in-Time UX) are referenced across multiple documents and claims.
+#    - Cost: Every framework entity must declare a valid `category` enum value and link via `about`.
+# 2. disclaimer-type (folder: entities, property enforcement_basis enum):
+#    - Why: Core disclaimer categories (No-Professional-Advice, Endorsement/Affiliate Disclosure,
+#      Warranty/As-Is, Forward-Looking/Financial Analysis, AI/Methodology Disclosure) anchor the
+#      definition, risk-limits, framework-application, and comparison documents.
+#    - Cost: Every disclaimer-type entity must declare a valid `enforcement_basis` enum value and link via `about`.
+# 3. Proposed 5 documents (kebab-case):
+#    - what-is-a-disclaimer (concept): Legal/functional definition, core taxonomy, conspicuousness test
+#    - why-disclaimers-matter-and-limits (concept): Risk mitigation, reasonable reliance, statutory mandates, and legal limits/failure modes
+#    - regulatory-and-disclosure-frameworks (guide): FTC 4Ps, UCC § 2-316, SEC Safe Harbor, EU/UK & VN statutory boundaries
+#    - writing-and-ux-disclaimer-frameworks (guide): Plain Language, Layered/Just-in-Time UX, 4-part drafting architecture, comprehension testing
+#    - disclaimer-vs-waiver-vs-terms (comparison): Unilateral disclaimer vs bilateral waiver/release vs ToS vs mandatory statutory disclosure
+# 4. Target library / code applicability (Rule R13):
+#    - version_applicability: not_applicable (legal-communication & UX knowledge pack; no software library)
+#    - execution_applicability: not_applicable (conceptual & drafting knowledge pack; no executable codebase)
