@@ -1348,15 +1348,6 @@ const fmtVnd = (n, dec = 1) => Number(n).toLocaleString('vi-VN', {
 });
 const fmtInt = (n) => Math.round(Number(n)).toLocaleString('vi-VN');
 
-function tierBadge(tierStr) {
-  const t = String(tierStr || '');
-  if (!t || t === 'Derived') return `<span class="tier-tag">Tính toán</span>`;
-  let cls = 'tier-tag--t2';
-  if (t.startsWith('T1')) cls = 'tier-tag--t1';
-  else if (t === 'T3') cls = 'tier-tag--t3';
-  return `<span class="tier-tag ${cls}">${t}</span>`;
-}
-
 function escapeHtml(s) {
   return String(s ?? '')
     .replace(/&/g, '&amp;')
@@ -1611,7 +1602,6 @@ function renderAllTables() {
       <td>${escapeHtml(r.Section === 'Subtotal' ? 'Tổng phụ' : r.Section === 'Total_CapEx' ? 'Tổng' : r.Section)}</td>
       <td>${escapeHtml(r.Item_VI)}</td>
       <td class="num">${fmtVnd(r.Base_70m2_M_VND, 1)}</td>
-      <td>${tierBadge(r.Evidence_Tier)}</td>
       <td>${escapeHtml(r.Notes)}</td>
     </tr>`;
   }).join('');
@@ -1626,7 +1616,6 @@ function renderAllTables() {
       <td class="num">${escapeHtml(r.Area_m2)} m²</td>
       <td class="num">${fmtVnd(r.Monthly_M_VND, 2)}</td>
       <td>${escapeHtml(r.P_L_Treatment || r['P&L_Treatment'])}</td>
-      <td>${tierBadge(r.Evidence_Tier)}</td>
     </tr>`;
   }).join('');
 
@@ -1641,7 +1630,6 @@ function renderAllTables() {
       <td class="num">${fmtVnd(r.Employer_SI_21_5pct_M_VND, 2)}</td>
       <td class="num">${fmtVnd(r.Accrual_13th_8_33pct_M_VND, 2)}</td>
       <td class="num">${fmtVnd(r.Loaded_Total_M_VND, 2)}</td>
-      <td>${tierBadge(r.Evidence_Tier)}</td>
     </tr>`;
   }).join('');
 
@@ -1656,7 +1644,6 @@ function renderAllTables() {
       <td>${escapeHtml(r.Item_VI)}</td>
       <td>${escapeHtml(r.Driver_Basis)}</td>
       <td class="num">${unitLabel}</td>
-      <td>${tierBadge(r.Evidence_Tier)}</td>
       <td>${escapeHtml(r.Notes)}</td>
     </tr>`;
   }).join('');
@@ -1687,7 +1674,7 @@ function renderAllTables() {
       </div>
       <div class="table-scroll">
         <table class="fin-table">
-          <thead><tr><th>#</th><th>Nhóm</th><th>Hạng mục (1 item = 1 dòng)</th><th class="num">Cơ sở (Tr)</th><th>Tầng</th><th>Ghi chú</th></tr></thead>
+          <thead><tr><th>#</th><th>Nhóm</th><th>Hạng mục (1 item = 1 dòng)</th><th class="num">Cơ sở (Tr)</th><th>Ghi chú</th></tr></thead>
           <tbody>${capexBody}</tbody>
         </table>
       </div>
@@ -1700,7 +1687,7 @@ function renderAllTables() {
       </div>
       <div class="table-scroll">
         <table class="fin-table">
-          <thead><tr><th>#</th><th>Khoản mục</th><th class="num">Đơn giá</th><th class="num">Diện tích</th><th class="num">Tr/tháng</th><th>Hạch toán</th><th>Tầng</th></tr></thead>
+          <thead><tr><th>#</th><th>Khoản mục</th><th class="num">Đơn giá</th><th class="num">Diện tích</th><th class="num">Tr/tháng</th><th>Hạch toán</th></tr></thead>
           <tbody>${rentBody}</tbody>
         </table>
       </div>
@@ -1713,7 +1700,7 @@ function renderAllTables() {
       </div>
       <div class="table-scroll">
         <table class="fin-table">
-          <thead><tr><th>#</th><th>Vị trí và phân ca</th><th class="num">Giờ/tháng</th><th class="num">Gross</th><th class="num">BHXH 21,5%</th><th class="num">T13 8,33%</th><th class="num">Loaded (Tr)</th><th>Tầng</th></tr></thead>
+          <thead><tr><th>#</th><th>Vị trí và phân ca</th><th class="num">Giờ/tháng</th><th class="num">Gross</th><th class="num">BHXH 21,5%</th><th class="num">T13 8,33%</th><th class="num">Loaded (Tr)</th></tr></thead>
           <tbody>${laborBody}</tbody>
         </table>
       </div>
@@ -1726,7 +1713,7 @@ function renderAllTables() {
       </div>
       <div class="table-scroll">
         <table class="fin-table">
-          <thead><tr><th>#</th><th>Khoản mục</th><th>Định mức</th><th class="num">Giá trị Cơ sở</th><th>Tầng</th><th>Ghi chú</th></tr></thead>
+          <thead><tr><th>#</th><th>Khoản mục</th><th>Định mức</th><th class="num">Giá trị Cơ sở</th><th>Ghi chú</th></tr></thead>
           <tbody>${opexBody}</tbody>
         </table>
       </div>
