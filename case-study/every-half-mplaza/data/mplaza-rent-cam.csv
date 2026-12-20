@@ -1,0 +1,7 @@
+Row_ID,Line_Item_VI,Unit_Rate,Area_m2,Monthly_M_VND,P&L_Treatment,Evidence_Tier,Notes
+1,"Tiền thuê cơ sở (Base Rent, chưa VAT)","55,0 USD/m2/tháng",70,97.79,Store Occupancy (P&L),T2+T3,Khối đế mPlaza từ 45+ USD/m2 (JLL); chọn 55 USD cho Unit 10C
+2,"Phí quản lý chung (CAM, chưa VAT)","7,0 USD/m2/tháng",70,12.45,Store Occupancy (P&L),T2,"6,5-7,5 USD/m2/tháng chuẩn LEED Platinum (Savills/SaigonOffice)"
+RENT_EX,Tổng chi phí mặt bằng trên P&L (chưa VAT),"62,0 USD/m2/tháng",70,110.24,Store Occupancy (P&L),Derived,Dùng làm tử số điểm hòa vốn P&L
+3,Thuế GTGT đầu vào mặt bằng (VAT 10%),10%,70,11.02,Thuế GTGT khấu trừ (BS),T1(Luật),Doanh nghiệp kê khai VAT khấu trừ không tính vào chi phí P&L
+RENT_IN,Tổng tiền mặt trả hàng tháng (quy đổi từ kỳ quý),"68,2 USD/m2/tháng",70,121.26,Cash Flow (trả theo quý),Derived,"Thanh toán 3 tháng/lần (~363,7 tr/quý)"
+DEP_3M,"Tiền đặt cọc 3 tháng (thuê + CAM, chưa VAT)",3 tháng,70,330.7,Tài sản dài hạn (BS),T2,Hoàn trả cuối kỳ hạn hợp đồng 3-5 năm

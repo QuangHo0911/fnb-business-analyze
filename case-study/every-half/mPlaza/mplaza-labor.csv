@@ -1,0 +1,11 @@
+Row_ID,Position_VI,Hours_Per_Month,Gross_M_VND,Employer_SI_21_5pct_M_VND,Accrual_13th_8_33pct_M_VND,Loaded_Total_M_VND,Evidence_Tier,Notes
+1,Store Manager (SM - Quản lý cửa hàng),208,14.50,3.12,1.21,18.83,T2(salary)+T3(headcount),Tin tuyển Every Half ghi Thỏa thuận; proxy chuỗi cà phê TP.HCM
+2,Shift Supervisor (Giám sát ca),208,10.80,2.32,0.90,14.02,T2(salary)+T3(headcount),Tin tuyển Every Half ghi Thỏa thuận; proxy F&B TP.HCM
+3,Barista Full-time #1 (ca sáng / mở cửa),208,8.50,1.83,0.71,11.04,T1(salary)+T3(headcount),Repo S10: 7-10 tr; tin tuyển hiện tại 6-9 tr tùy vùng
+4,Barista Full-time #2 (ca trưa-chiều / đóng cửa),208,8.50,1.83,0.71,11.04,T1(salary)+T3(headcount),Repo S10: 7-10 tr; tin tuyển hiện tại 6-9 tr tùy vùng
+5,Barista Part-time #1 (cao điểm sáng 07:30-11:30),130,3.90,0.00,0.00,3.90,T1(rate)+T3(hours),"Tin tuyển ghi 28k-33k/giờ -> dùng 30k/giờ (viecoday, chotca)"
+6,Barista Part-time #2 (cao điểm trưa 10:30-14:30),130,3.90,0.00,0.00,3.90,T1(rate)+T3(hours),"Tin tuyển ghi 28k-33k/giờ -> dùng 30k/giờ (viecoday, chotca)"
+7,Barista Part-time #3 (giao ca / chiều / bù nghỉ FT),140,4.20,0.00,0.00,4.20,T1(rate)+T3(hours),"Tin tuyển ghi 28k-33k/giờ -> dùng 30k/giờ (viecoday, chotca)"
+BASE_TOTAL,TỔNG LƯƠNG CƠ SỞ (chưa gồm KPCĐ 2%),1232,54.30,9.09,3.52,66.92,Derived,~41.1 giờ công/ngày; cộng KPCĐ 2% FT (+0.85 tr) = 67.77 tr
+LOW_SCENARIO,Kịch bản Thấp (1 SM + 3 FT + 250h PT),1082,,,,58.78,T2+T3,~36.1 giờ công/ngày
+HIGH_SCENARIO,Kịch bản Cao (1 SM + 1 Sup + 3 FT + 500h PT),1540,,,,82.25,T2+T3,~51.3 giờ công/ngày

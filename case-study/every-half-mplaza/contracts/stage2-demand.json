@@ -1,0 +1,64 @@
+{
+  "contractVersion": "1.0.0",
+  "posSystem": "iPOS.vn + M-INVOICE",
+  "vatRate": 0.08,
+  "avgDiscountRate": 0.04,
+  "focusBranchReceiptGap": "0 public thermal receipts or VAT e-invoices found online specifically for mPlaza (Unit 10C); chain POS/e-invoice system verified via other branches below.",
+  "verifiedReceipts": [
+    {
+      "branch": "mPlaza (39 Lê Duẩn, Q.1, TP.HCM) — Counter Menu & 7 Real Photos",
+      "date": "2026-12-20",
+      "sourceUrl": "https://www.google.com/maps/search/Every+Half+Coffee+Roasters+mPlaza+39+Le+Duan",
+      "evidenceTier": "T1",
+      "note": "73 Google reviews (4.9 stars), ~24 seats, La Marzocco bar, pastry tags 45k-75k, free milk swap, hours 7 AM-6 PM daily (contradicts everyhalf.vn 07:00-21:30); no Popular Times shown."
+    },
+    {
+      "branch": "All-branch Uniform Online CPG Catalog (everyhalf.vn)",
+      "date": "2026-12-20",
+      "sourceUrl": "https://www.everyhalf.vn/product",
+      "evidenceTier": "T1",
+      "note": "27 CPG/merch SKUs uniform pricing nationwide; drink/pastry menu verified uniform across 4 HCMC branches (mPlaza, Thi Sách, Saigon Riverside, Sala)."
+    },
+    {
+      "branch": "Ngô Văn Năm (Q1, TP.HCM) — Chain System Proof Only",
+      "date": "2025-02-11",
+      "sourceUrl": "https://www.scribd.com/document/832430577/10049-EveryHalf",
+      "evidenceTier": "T1",
+      "note": "E-invoice 1C25MVN #10049, MCCQT M1-25-LY0RV-00000044285, M-INVOICE, VAT 8% (B2B 5-cup order excluded from retail AOV)."
+    },
+    {
+      "branch": "Ngọc Hà (Ba Đình, Hà Nội) — Chain System Proof Only",
+      "date": "2026-01-30",
+      "sourceUrl": "https://www.scribd.com/document/1037360883/0316718291-1C26MAR-2399-0107087606-30-01-2026",
+      "evidenceTier": "T1",
+      "note": "E-invoice 1C26MAR #2399, MCCQT M1-26-LY0RV-00000108665, M-INVOICE, VAT 8% (B2B 8-cup order excluded from retail AOV)."
+    }
+  ],
+  "variantDemand": [
+    {
+      "variantId": "M_BREAKEVEN",
+      "label": "mPlaza EBIT=0 Break-Even (Base Case, 30 days/month)",
+      "netAovVnd": 96000,
+      "ordersPerActiveDay": 119,
+      "activeDaysPerMonth": 30,
+      "monthlyNetSalesMVnd": 343.8
+    },
+    {
+      "variantId": "M_REF_370",
+      "label": "mPlaza at Old V1 Reference Revenue (370M Net)",
+      "netAovVnd": 96000,
+      "ordersPerActiveDay": 128,
+      "activeDaysPerMonth": 30,
+      "monthlyNetSalesMVnd": 370.0
+    },
+    {
+      "variantId": "M_TARGET_15",
+      "label": "mPlaza at 15% Store EBIT Target (DSG Benchmark)",
+      "netAovVnd": 96000,
+      "ordersPerActiveDay": 155,
+      "activeDaysPerMonth": 30,
+      "monthlyNetSalesMVnd": 445.4
+    }
+  ],
+  "mediumGateMG02Passed": true
+}

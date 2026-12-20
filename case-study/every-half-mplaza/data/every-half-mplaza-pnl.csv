@@ -1,0 +1,24 @@
+Line_Code,Line_Item_VI,Line_Item_EN,Monthly_VND_Billion,Annualized_VND_Billion,Pct_of_Total_Net_Revenue,Starbucks_FY2024_Pct,Evidence_Tier,Notes
+1,Tổng Doanh thu thuần (mPlaza hòa vốn),Total Net Revenues,0.3438,4.1256,100.0%,100.0%,Derived,"119 bill/ngày x 30 ngày x Net AOV 96.000đ (VAT 8%, CK 4%)"
+1a,  Doanh thu bán lẻ tại mPlaza Unit 10C,  Company-Operated Store Revenue,0.3438,4.1256,100.0%,82.0%,Derived,Điểm hòa vốn EBIT = 0 (Cơ sở)
+1b,  Doanh thu B2B và CPG phân bổ riêng,  B2B & CPG Packaged Revenue,0.0,0.0,0.0%,18.0%,T3,"Standalone store P&L, chưa gộp CPG chuỗi"
+2,Giá vốn hàng bán (Actual COGS),Product and Distribution Costs,-0.0985,-1.182,-28.7%,-30.9%,T2+T3,"28,66% DT thuần (24,72% lý thuyết + 3,94% hao hụt)"
+2a,  COGS bán lẻ cửa hàng,  Retail Store COGS,-0.0985,-1.182,-28.7%,,T2+T3,Theo 30 món menu baseline trong mplaza-cogs-menu.csv
+2b,  COGS B2B và CPG,  B2B & CPG COGS,0.0,0.0,0.0%,,T3,Không phát sinh ở cấp cửa hàng đơn lẻ
+3,Lợi nhuận gộp (Gross Profit),Gross Profit,0.2453,2.9436,71.3%,69.1%,Derived,Net Sales - Actual COGS
+4,Chi phí vận hành cửa hàng (Store OpEx),Store Operating Expenses,-0.2155,-2.586,-62.7%,-42.0%,T1+T2+T3,Tổng 4a + 4b + 4c (định phí mặt bằng chiếm tỷ trọng lớn)
+4a,  Nhân sự cửa hàng (Total Loaded Labor),  Store Loaded Labor,-0.0669,-0.8028,-19.5%,,T1+T2+T3,"1 SM + 1 Sup + 2 FT + 400h PT (hệ số 1,30x FT)"
+4b,  Tiền thuê mặt bằng và CAM (chưa VAT),  Store Occupancy & Rent,-0.1102,-1.3224,-32.1%,,T2+T3,"70 m2 x (55 + 7) USD/m2 x 25.400 (dòng tiền gồm VAT là 121,2 tr)"
+4c,  OpEx kiểm soát được (Định + Biến phí),  Store Controllable OpEx,-0.0384,-0.4608,-11.2%,,T2+T3,"19,25 tr định phí + 19,12 tr biến phí (5,56% DT)"
+5,Chi phí vận hành khác,Other Operating Expenses,0.0,0.0,0.0%,-1.5%,T3,Không phát sinh ở cấp cửa hàng đơn lẻ
+5_SUB,TỔNG PHỤ: Store / Contribution EBITDA,Store EBITDA (Pre-D&A),0.0298,0.3576,8.7%,25.6%,Derived,"Vừa đủ bù khấu hao CapEx (29,8 tr/tháng)"
+6,Khấu hao tài sản cố định (D&A),Depreciation and Amortization,-0.0298,-0.3576,-8.7%,-4.2%,T1+T2,"CapEx 1.431,0 tr chia 48 tháng"
+6a,  Khấu hao cửa hàng mPlaza Unit 10C,  Store Depreciation,-0.0298,-0.3576,-8.7%,,T1+T2,43 hạng mục thiết bị & fit-out + 5% dự phòng
+6b,  Khấu hao xưởng rang và HQ,  Roastery & HQ Depreciation,0.0,0.0,0.0%,,T3,"Standalone store P&L, chưa phân bổ xưởng rang/HQ"
+7,Chi phí Quản lý chung (G&A / HQ),General and Administrative Expenses,0.0,0.0,0.0%,-7.0%,T3,"Standalone store P&L, chưa phân bổ HQ"
+8,STORE EBIT (Lợi nhuận hoạt động cửa hàng),Operating Income (Store EBIT),0.0,0.0,0.0%,15.0%,Derived,Đúng điểm hòa vốn EBIT = 0
+8_MEMO,Chỉ tiêu bổ sung: Store EBITDA,Store EBITDA (EBIT + D&A),0.0298,0.3576,8.7%,19.2%,Derived,Tiền tạo ra trước khấu hao
+9,Thu nhập tài chính ròng,Net Interest Income,0.0,0.0,0.0%,,T3,Standalone store P&L
+10,Lợi nhuận trước thuế (EBT),Earnings Before Tax (EBT),0.0,0.0,0.0%,,Derived,
+11,Thuế TNDN (CIT 20%),Corporate Income Tax (20%),0.0,0.0,0.0%,,Derived,EBIT = 0
+12,LỢI NHUẬN RÒNG CỬA HÀNG (Store Net Income),Net Income,0.0,0.0,0.0%,10.4%,Derived,"Tại 370 tr Net -> EBIT = +17,2 tr (4,7%); 445,4 tr -> +15,0%"

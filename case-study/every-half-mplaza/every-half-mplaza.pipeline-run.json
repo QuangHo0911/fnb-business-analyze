@@ -1,0 +1,75 @@
+{
+  "contractVersion": "1.0.0",
+  "slug": "every-half-mplaza",
+  "brandName": "Every Half mPlaza",
+  "projectDir": "/Users/apple/fnb-business-analyze/case-study/every-half-mplaza",
+  "createdAt": "2026-12-20T17:13:15.724Z",
+  "pipelineConfig": {
+    "mode": "full_staged",
+    "approvalMode": "auto_approved",
+    "illustrationStyle": "japanese-ink-warm-watercolor",
+    "visualEssayReference": "https://pudding.cool/2020/10/police-misconduct/"
+  },
+  "humanGates": {
+    "HUM-01": {
+      "status": "approved",
+      "approvedAt": "2026-12-21T00:22:37+07:00",
+      "notes": "Approved by user (ok); continuing in human_gate mode."
+    },
+    "HUM-02": {
+      "status": "auto_approved",
+      "approvedAt": "2026-12-21T00:23:48+07:00",
+      "notes": "User replied 'auto' enabling auto_approved through Stage 6."
+    },
+    "HUM-03": {
+      "status": "auto_approved",
+      "approvedAt": "2026-12-21T00:23:48+07:00",
+      "notes": "Auto-approved after Stage 3 HG-03 & HG-04 pass."
+    },
+    "HUM-04": {
+      "status": "auto_approved",
+      "approvedAt": "2026-12-21T00:27:00+07:00",
+      "notes": "Auto-approved after MG-07 read_file pixel inspection of all 3 illustrations."
+    },
+    "HUM-05": {
+      "status": "auto_approved",
+      "approvedAt": "2026-12-21T00:27:00+07:00",
+      "notes": "Auto-approved after Stage 5 HG-06 pass (0 errors, 0 PLAIN006, 0 PLAIN007)."
+    },
+    "HUM-06": {
+      "status": "auto_approved",
+      "approvedAt": "2026-12-21T00:32:30+07:00",
+      "notes": "Auto-approved after Stage 6 HG-07..HG-11 pass, MG-10 visual inspection of Desktop and Mobile screenshots, SVG/copy fixes, and Stage 5 HTML re-lint."
+    }
+  },
+  "stages": {
+    "stage1": {
+      "status": "passed",
+      "contractPath": "contracts/stage1-profile.json"
+    },
+    "stage2": {
+      "status": "passed",
+      "contractPath": "contracts/stage2-demand.json"
+    },
+    "stage3": {
+      "status": "passed",
+      "contractPath": "contracts/stage3-finance.json"
+    },
+    "stage4": {
+      "status": "passed",
+      "contractPath": "contracts/stage4-art.json"
+    },
+    "stage5": {
+      "status": "passed",
+      "contractPath": "contracts/stage5-copy.json"
+    },
+    "stage6": {
+      "status": "passed",
+      "contractPath": "contracts/stage6-web-qa.json"
+    }
+  },
+  "handoffReadiness": {
+    "readyToPublish": true,
+    "blockingReasons": []
+  }
+}

@@ -1,0 +1,23 @@
+Statement,Section,Line_Item_VI,Line_Item_EN,Amount_VND_Billion,Share_or_Metric,Evidence_Tier,Notes
+Balance Sheet (TT99/2025),Current Assets,Tiền mặt vốn lưu động chi nhánh,Operating Cash Buffer,0.1,5.1%,T3,Đệm tiền mặt lẻ & thanh toán nhanh
+Balance Sheet (TT99/2025),Current Assets,Phải thu ngắn hạn (QR/App T+1..T+3),Accounts Receivable,0.02,1.0%,T3,Tiền đối soát ứng dụng & cổng QR
+Balance Sheet (TT99/2025),Current Assets,Hàng tồn kho tại quán,Inventory,0.05,2.5%,T2+T3,"Hạt rang, sữa, bánh, bao bì, CPG kệ trái"
+Balance Sheet (TT99/2025),Current Assets,Trả trước NH & VAT đầu vào khấu trừ,Prepaid & VAT Deductible,0.03,1.5%,T3,Gồm VAT 10% thuê mặt bằng tạm chờ khấu trừ
+Balance Sheet (TT99/2025),Non-Current Assets,TSCĐ hữu hình ròng (CapEx đầu kỳ),Net PP&E,1.431,72.9%,T1+T2,43 hạng mục thiết bị & fit-out + 5% dự phòng
+Balance Sheet (TT99/2025),Non-Current Assets,Tiền đặt cọc mặt bằng 3 tháng (chưa VAT),Long-term Security Deposit,0.3307,16.9%,T2,Hoàn trả cuối kỳ hạn hợp đồng 3-5 năm
+Balance Sheet (TT99/2025),TOTAL ASSETS,TỔNG CỘNG TÀI SẢN,TOTAL ASSETS,1.9617,100.0%,Balanced,
+Balance Sheet (TT99/2025),Liabilities,Phải trả người bán (AP),Accounts Payable,0.06,3.1%,T3,Công nợ sữa/bánh/bao bì 15-30 ngày
+Balance Sheet (TT99/2025),Liabilities,Phải trả người lao động & trích trước T13,Accrued Payroll & Benefits,0.055,2.8%,T2+T3,Lương cuối tháng + BHXH + trích T13
+Balance Sheet (TT99/2025),Liabilities,Thuế GTGT phải nộp (8%),Taxes Payable,0.02,1.0%,T1+T3,
+Balance Sheet (TT99/2025),Liabilities,Doanh thu chưa thực hiện / thẻ tích điểm,Deferred Revenue,0.01,0.5%,T3,
+Balance Sheet (TT99/2025),Equity,Vốn đầu tư cấp cho chi nhánh (HQ cấp),Branch Invested Equity,1.8167,92.6%,Derived,"CapEx 1,4310 + Cọc 0,3307 + WC ròng 0,0550"
+Balance Sheet (TT99/2025),Equity,Lợi nhuận giữ lại (tại hòa vốn),Retained Earnings,0.0,0.0%,Derived,
+Balance Sheet (TT99/2025),TOTAL L&E,TỔNG CỘNG NGUỒN VỐN,TOTAL LIABILITIES & EQUITY,1.9617,100.0%,Balanced,"Assets = Liab (0,1450) + Equity (1,8167)"
+Monthly Cash Flow,Operating (OCF),Store EBITDA (tại hòa vốn EBIT=0),Store EBITDA,0.0298,Monthly,Derived,"EBIT (0,0000) + D&A (0,0298)"
+Monthly Cash Flow,Operating (OCF),Lãi tiền gửi,Interest Received,0.0,Monthly,T3,Standalone store
+Monthly Cash Flow,Operating (OCF),Biến động vốn lưu động & thuế,Working Capital & Tax,0.0,Monthly,T3,Trạng thái ổn định
+Monthly Cash Flow,Operating (OCF),TỔNG DÒNG TIỀN HOẠT ĐỘNG (OCF),Total Operating Cash Flow,0.0298,Monthly,Derived,
+Monthly Cash Flow,Investing (CFI),Maintenance CapEx (~1% DT),Maintenance CapEx,-0.0034,Monthly,T2,Bảo trì thay thế thiết bị nhỏ
+Monthly Cash Flow,Investing (CFI),Expansion CapEx,Expansion CapEx,0.0,Monthly,Derived,Đã chi đầu kỳ
+Monthly Cash Flow,Investing (CFI),TỔNG DÒNG TIỀN ĐẦU TƯ (CFI),Total Investing Cash Flow,-0.0034,Monthly,Derived,
+Monthly Cash Flow,Free Cash Flow,DÒNG TIỀN TỰ DO (FCF),Free Cash Flow (OCF + CFI),0.0264,Monthly,Derived,Dương nhẹ dù EBIT = 0 nhờ lá chắn khấu hao

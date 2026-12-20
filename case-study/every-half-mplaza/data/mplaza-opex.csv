@@ -1,0 +1,34 @@
+Row_ID,Section,Item_VI,Driver_Basis,Base_Value,Unit,Evidence_Tier,Notes
+E1,Electricity_kWh,"Máy pha La Marzocco 2G (4,6 kW, bật ~11,5h)",20 kWh/ngày,1.91,M_VND_exVAT,T1(item)+T2(EVN),EVN 01/11/2026 ban ngày ~3.177 đ/kWh
+E2,Electricity_kWh,2x Anfim + 1x Single-dose,"0,7 kWh/ngày",0.07,M_VND_exVAT,T1(item)+T2(EVN),"Xay on-demand, chạy ngắt quãng"
+E3,Electricity_kWh,"Tủ trưng bày bánh 1,2m (24/7)",9 kWh/ngày,0.86,M_VND_exVAT,T1(item)+T2(EVN),EVN 01/11/2026 24h ~3.188 đ/kWh
+E4,Electricity_kWh,Máy làm đá công nghiệp (24/7),4 kWh/ngày,0.38,M_VND_exVAT,T1(item)+T2(EVN),Trong phòng STAFF ONLY
+E5,Electricity_kWh,2x Bàn mát inox âm quầy (24/7),8 kWh/ngày,0.77,M_VND_exVAT,T2(EVN),~4 kWh/ngày/tủ
+E6,Electricity_kWh,Tủ Kegerator 4 keg (24/7),4 kWh/ngày,0.38,M_VND_exVAT,T1(system)+T2(EVN),Giữ 2-4°C cho 4 keg
+E7,Electricity_kWh,Boiler nước nóng 95°C (~11h),"4,5 kWh/ngày",0.43,M_VND_exVAT,T1(item)+T2(EVN),Tắt sau giờ đóng cửa
+E8,Electricity_kWh,Đèn trần L-shape + spotlight + 4 màn hình tap + POS/loa,7 kWh/ngày,0.67,M_VND_exVAT,T1(visual)+T2(EVN),Tổng 1.716 kWh/tháng
+E_SUM,Electricity_Subtotal,Tổng điện thiết bị và chiếu sáng,1.716 kWh/tháng,5.47,M_VND_exVAT,Derived,Khớp F1
+F1,Fixed_OpEx,Tiền điện thiết bị và chiếu sáng,1.716 kWh/tháng,5.47,M_VND_exVAT,T2,"Tổng E1..E8, EVN 01/11/2026 hạ áp KD"
+F2,Fixed_OpEx,Phụ phí điện lạnh / HVAC riêng (ngoài CAM),10 kWh/ngày,0.95,M_VND_exVAT,T2+T3,Dự phòng nếu tòa tính riêng phần lạnh
+F3,Fixed_OpEx,Nước sạch + thoát nước thải (SAWACO),35 m3/tháng,0.97,M_VND_exVAT,T2,27.690 đ/m3 chưa VAT (sawaco.com.vn)
+F4,Fixed_OpEx,Internet cáp quang doanh nghiệp,1 gói,0.5,M_VND_exVAT,T2,Viettel PRO / FPT Biz
+F5,Fixed_OpEx,Phần mềm bán hàng iPOS FABi,1 cửa hàng,0.25,M_VND_exVAT,T1(sys)+T2(price),Thuê bao ~250k/quán/tháng
+F6,Fixed_OpEx,Thuê máy POS ngân hàng,1 máy,0.15,M_VND_exVAT,T2,Miễn nếu đạt doanh số thẻ
+F7,Fixed_OpEx,Nạp khí Nitơ (N2) thực phẩm (4 vòi Nitro),1-2 bình,0.4,M_VND_exVAT,T1(sys)+T2(price),"180-250k/10L, 250-400k/40L"
+F8,Fixed_OpEx,Bột vệ sinh máy pha Urnex Cafiza & Rinza,tháng,0.55,M_VND_exVAT,T2,"Cafiza 210-350k, Rinza 300-350k/L"
+F9,Fixed_OpEx,Nước rửa ly / hóa chất vệ sinh HoReCa,tháng,0.5,M_VND_exVAT,T2,"Can 3,6-5L + tẩy ố ly"
+F10,Fixed_OpEx,"Khăn giấy rút, giấy cuộn lớn & khăn microfiber",tháng,1.0,M_VND_exVAT,T2,Phục vụ khách và lau quầy
+F11,Fixed_OpEx,Dịch vụ diệt côn trùng định kỳ (<100 m2),1 lần/tháng,0.7,M_VND_exVAT,T2,Gói tháng chuẩn F&B
+F12,Fixed_OpEx,"Bảo trì định kỳ La Marzocco, Anfim, máy đá, bàn mát",phân bổ/tháng,1.0,M_VND_exVAT,T2,Gói bảo dưỡng 3-6 tháng
+F13,Fixed_OpEx,Thay lõi lọc Pentair Everpure / RO,phân bổ/tháng,0.5,M_VND_exVAT,T2,Lõi tinh 6-12 tháng + lõi thô
+F14,Fixed_OpEx,Bảo hiểm cháy nổ bắt buộc (tòa hạng A),"0,15%/năm",0.19,M_VND_exVAT,T2,"0,15%/năm x (CapEx + tồn kho) / 12"
+F15,Fixed_OpEx,Bảo hiểm trách nhiệm công cộng (tòa hạng A),phân bổ/tháng,0.7,M_VND_exVAT,T3,Ước gói F&B hạng A ~8-9 tr/năm
+F16,Fixed_OpEx,Gửi xe máy tháng nhân viên mPlaza,4 xe,1.92,M_VND_exVAT,T2,480.000 đ/xe/tháng tại mPlaza
+F17,Fixed_OpEx,Rác thải và vật tư vệ sinh nhỏ,tháng,0.5,M_VND_exVAT,T3,"Túi rác, cọ, găng tay"
+F18,Fixed_OpEx,Marketing/sampling cục bộ & đồng phục hao mòn,tháng,2.0,M_VND_exVAT,T3,Tách riêng khỏi ngân sách MKT HQ
+F19,Fixed_OpEx,Dự phòng sửa chữa lặt vặt,tháng,1.0,M_VND_exVAT,T3,"Bóng đèn, ron cao su, vòi nước"
+F_SUM,Fixed_OpEx_Total,TỔNG ĐỊNH PHÍ OpEx (chưa VAT),,19.25,M_VND_exVAT,Derived,
+V1,Variable_OpEx,Hoa hồng ứng dụng giao hàng,20% DT x 24% phí,4.8,Pct_Net_Sales,T2+T3,Bình quân phí sàn giao hàng tại VN
+V2,Variable_OpEx,Phí thanh toán quẹt thẻ / QR cổng,bình quân,0.5,Pct_Net_Sales,T2+T3,"Thẻ F&B 1,2-1,4%, Napas 0,5-0,88%, VietQR tĩnh ~0%"
+V3,Variable_OpEx,Phí xuất HĐĐT M-Invoice,~250đ/HĐ,0.26,Pct_Net_Sales,T1(sys)+T2(price),250đ / Net AOV 96.000đ
+V_SUM,Variable_OpEx_Total,TỔNG BIẾN PHÍ OpEx (% Net Sales),,5.56,Pct_Net_Sales,Derived,

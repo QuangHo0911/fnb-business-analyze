@@ -1,0 +1,38 @@
+{
+  "contractVersion": "1.0.0",
+  "slug": "every-half-mplaza",
+  "stage": 6,
+  "stageName": "web-qa",
+  "verifiedAt": "2026-12-21T00:32:30+07:00",
+  "mediumGateMG10Passed": true,
+  "aiDisclosurePresent": true,
+  "ogImagePresent": true,
+  "zeroRawEmojis": true,
+  "zeroJsOrImageErrors": true,
+  "zeroMobileOverflow": true,
+  "laptopVerticalClippingPassed": true,
+  "interactiveSmokeTestsPassed": 10,
+  "forbiddenTermsExcluded": true,
+  "baseCaseOnly": true,
+  "allFiveTablesRendered": true,
+  "screenshotsInspected": [
+    "/Users/apple/.gemini/antigravity/brain/2a9abb4f-3783-44a0-a386-0de27b28c68b/scratch/qa-mplaza/desktop_1440_top.png",
+    "/Users/apple/.gemini/antigravity/brain/2a9abb4f-3783-44a0-a386-0de27b28c68b/scratch/qa-mplaza/mobile_390_top.png",
+    "/Users/apple/.gemini/antigravity/brain/2a9abb4f-3783-44a0-a386-0de27b28c68b/scratch/qa-mplaza/v2_floorplan.png",
+    "/Users/apple/.gemini/antigravity/brain/2a9abb4f-3783-44a0-a386-0de27b28c68b/scratch/qa-mplaza/v2_coststack.png",
+    "/Users/apple/.gemini/antigravity/brain/2a9abb4f-3783-44a0-a386-0de27b28c68b/scratch/qa-mplaza/v2_breakeven.png",
+    "/Users/apple/.gemini/antigravity/brain/2a9abb4f-3783-44a0-a386-0de27b28c68b/scratch/qa-mplaza/v2_mobile_breakeven.png",
+    "/Users/apple/.gemini/antigravity/brain/2a9abb4f-3783-44a0-a386-0de27b28c68b/scratch/qa-mplaza/v2_tables_labor.png",
+    "/Users/apple/.gemini/antigravity/brain/2a9abb4f-3783-44a0-a386-0de27b28c68b/scratch/qa-mplaza/v2_method.png",
+    "/Users/apple/.gemini/antigravity/brain/2a9abb4f-3783-44a0-a386-0de27b28c68b/scratch/qa-mplaza/desktop_mid_art.png",
+    "/Users/apple/.gemini/antigravity/brain/2a9abb4f-3783-44a0-a386-0de27b28c68b/scratch/qa-mplaza/desktop_outro_art.png"
+  ],
+  "fixesAppliedAfterVisualInspection": [
+    "Floor plan SVG bottom caption shifted below outer border (viewBox 600x274, y=261).",
+    "Cost stack SVG clamped negative zero (-0,0% -> 0,0%) and redistributed 7 legend coordinates across 600px.",
+    "Break-even SVG switched Math.ceil to Math.round (119b, 155b matching prose) with white stroke halo for mobile legibility.",
+    "Table 3 Hours_Per_Month total formatted with Vietnamese thousands separator (1.232).",
+    "Method AI disclosure phrasing cleaned up to natural Vietnamese without internal tool jargon."
+  ],
+  "notes": "Stage 6 HG-07..HG-11 and Stage 5 index.html re-lint (0 errors, 0 PLAIN006, 0 PLAIN007) both passed. Zero forbidden terms found."
+}

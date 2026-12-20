@@ -1,0 +1,47 @@
+{
+  "contractVersion": "1.0.0",
+  "accountingStandard": "USAR Store-Level (Single Branch Base Case) + VAS TT99/2025 Balance Sheet",
+  "currency": "VND_BILLION",
+  "loadedLaborMultiplier": 1.30,
+  "csvFiles": {
+    "consolidatedPnl": "data/every-half-mplaza-pnl.csv",
+    "unitEconomics": "data/every-half-mplaza-channel-economics.csv",
+    "balanceSheetCashFlow": "data/every-half-mplaza-balance-sheet-cashflow.csv"
+  },
+  "detailedBaseCsvFiles": {
+    "capex": "data/mplaza-capex.csv",
+    "rentCam": "data/mplaza-rent-cam.csv",
+    "labor": "data/mplaza-labor.csv",
+    "opex": "data/mplaza-opex.csv",
+    "cogsMenu": "data/mplaza-cogs-menu.csv"
+  },
+  "headlineMetrics": {
+    "totalCapexM": 1431.0,
+    "deposit3mM": 330.7,
+    "rentCamExVatM": 110.24,
+    "loadedLaborM": 66.92,
+    "fixedOpexM": 19.25,
+    "monthlyDaM": 29.8,
+    "totalFixedInclDaM": 226.17,
+    "actualCogsPct": 28.66,
+    "variableOpexPct": 5.56,
+    "contributionMarginPct": 65.78,
+    "breakEvenEbitda0NetM": 298.5,
+    "breakEvenEbit0NetM": 343.8,
+    "breakEvenBillsPerDay30d": 119,
+    "target15PctEbitNetM": 445.4,
+    "target15PctBillsPerDay30d": 155,
+    "storeEbitAt370MM": 17.2,
+    "storeEbitAt370MPct": 4.7
+  },
+  "nonObviousLevers": [
+    "Free Oatside Barista milk swap saves ~3,500 VND/cup vs Meiji fresh milk, lowering Latte COGS from 27.6% to 22.0% and Matcha Latte from 25.6% to 20.7%.",
+    "Closing at 18:00 avoids nearly the entire EVN peak tariff window (17:30-22:30 at 5,313 VND/kWh vs 3,089 VND/kWh normal rate under the 01/11/2026 tariff).",
+    "At EBIT break-even (343.8M VND, 80% counter / 20% delivery), the 24% delivery app commission (-16.5M/month) pushes allocated delivery EBIT to -13.22M, subsidized by counter sales (+13.22M)."
+  ],
+  "mediumGatesPassed": {
+    "MG-03": true,
+    "MG-04": true,
+    "MG-05": true
+  }
+}

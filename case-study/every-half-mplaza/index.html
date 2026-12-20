@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Quán cà phê đông giờ trưa chưa chắc lời dày: tính ngược chi phí Every Half mPlaza</title>
+  <meta name="description" content="Phân tích ngược chi phí kịch bản cơ sở của Every Half mPlaza (Unit 10C, Quận 1) qua 3 bước: quan sát hiện trường, tra đơn giá thị trường và chia biên đóng góp để ra số hóa đơn hòa vốn mỗi ngày.">
+  <meta property="og:title" content="Quán cà phê đông giờ trưa chưa chắc lời dày: tính ngược chi phí Every Half mPlaza">
+  <meta property="og:description" content="Mô hình cơ sở bottom-up đầy đủ 5 bảng tính CapEx, mặt bằng, lương, OpEx và giá vốn cho chi nhánh Every Half mPlaza (70 m2, 343,8 triệu hòa vốn mỗi tháng).">
+  <meta property="og:image" content="assets/hero-every-half-mplaza.jpg">
+  <meta property="og:type" content="article">
+  <!-- Vietnamese-Complete Web Fonts: Lora (Editorial Serif) + Be Vietnam Pro (UI Sans) + JetBrains Mono -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&family=JetBrains+Mono:wght@400;500;600;700&family=Lora:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="progress-bar" id="progressBar" aria-hidden="true"></div>
+
+  <header class="masthead">
+    <a class="masthead__brand" href="../every-half/">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <path d="M17 8h1a4 4 0 1 1 0 8h-1"></path>
+        <path d="M3 8h14v9a4 4 0 0 1-4 4H7a4 4 0 0 1-4-4Z"></path>
+        <line x1="6" y1="2" x2="6" y2="4"></line>
+        <line x1="10" y1="2" x2="10" y2="4"></line>
+        <line x1="14" y1="2" x2="14" y2="4"></line>
+      </svg>
+      <span>F&amp;B Business Analyze</span>
+    </a>
+    <span class="masthead__meta">Visual Essay · Base Case · 12/2026</span>
+  </header>
+
+  <main>
+    <!-- HERO / ACT 1 -->
+    <section class="hero">
+      <p class="hero__kicker">Every Half Coffee Roasters · Chi nhánh mPlaza (Unit 10C)</p>
+      <h1 class="hero__title">Quán cà phê đông giờ trưa chưa chắc lời dày: tính ngược chi phí Every Half mPlaza</h1>
+      <p class="hero__deck">Từ sự tò mò mỗi lần ghé quán, bài viết đi qua ba bước tính ngược để ước lượng chi nhánh Every Half mPlaza tốn 226,2 triệu định phí mỗi tháng và cần 119 hóa đơn mỗi ngày để hòa vốn.</p>
+      <div class="hero__meta">
+        <span>Đơn vị: VNĐ (chưa VAT ở chi phí P&amp;L)</span>
+        <span>·</span>
+        <span>Phạm vi: Kịch bản Cơ sở (70 m²)</span>
+        <span>·</span>
+        <span>Dữ liệu công khai, không phải sổ nội bộ</span>
+      </div>
+      <figure class="editorial-figure">
+        <img src="assets/hero-every-half-mplaza.jpg" alt="Minh họa màu nước không gian quầy bar mở inox và khu bàn ghế gỗ của chi nhánh cà phê sảnh văn phòng Every Half mPlaza" width="1280" height="720">
+        <figcaption>Minh họa không gian quầy bar mở và dãy 24 chỗ ngồi tại góc sảnh văn phòng tầng trệt mPlaza Saigon. Nguồn ảnh: minh họa AI theo phong cách mực bút và màu nước ấm.</figcaption>
+      </figure>
+    </section>
+
+    <section class="kpi-strip" aria-label="Bốn chỉ số cơ sở chính của Every Half mPlaza">
+      <article class="kpi-card">
+        <div class="kpi-card__label">CapEx đầu tư ban đầu</div>
+        <div class="kpi-card__val">1,43 tỷ</div>
+        <div class="kpi-card__sub">43 hạng mục và 5% dự phòng; thêm cọc 330,7 triệu</div>
+      </article>
+      <article class="kpi-card">
+        <div class="kpi-card__label">Định phí cả khấu hao</div>
+        <div class="kpi-card__val">226,2 tr</div>
+        <div class="kpi-card__sub">Thuê 110,2 tr, lương 66,9 tr, OpEx 19,3 tr, D&amp;A 29,8 tr</div>
+      </article>
+      <article class="kpi-card">
+        <div class="kpi-card__label">Hòa vốn EBIT mỗi ngày</div>
+        <div class="kpi-card__val kpi-card__val--plum">119 bill</div>
+        <div class="kpi-card__sub">343,8 tr doanh thu thuần tháng (Net AOV 96.000đ)</div>
+      </article>
+      <article class="kpi-card">
+        <div class="kpi-card__label">Đạt biên 15% chuẩn chuỗi</div>
+        <div class="kpi-card__val">155 bill</div>
+        <div class="kpi-card__sub">445,4 tr doanh thu thuần tháng; hoàn vốn 14,7 tháng</div>
+      </article>
+    </section>
+
+    <section class="prose">
+      <p>Mỗi lần ghé một quán cà phê mới, mình hay tự hỏi thực chất mỗi tháng quán tốn bao nhiêu tiền và phải bán tới mức nào mới hòa vốn rồi có lời. Nếu chỉ nhìn hàng khách xếp dài giờ trưa, người ngoài rất dễ đoán quán đang lời dày mà quên mất phần tiền mặt bằng và máy móc nằm sau quầy.</p>
+      <p>Bài viết này lấy chi nhánh Every Half mPlaza ở Quận 1 làm ví dụ thực tế cho một khung nhẩm áp dụng được ở mọi quán cà phê. Toàn bộ con số trong bài là ước tính cơ sở từ dữ liệu công khai và ảnh chụp tại quán chứ không phải báo cáo nội bộ của công ty.</p>
+    </section>
+
+    <section class="step-cards" aria-label="Ba bước tính ngược chi phí quán cà phê">
+      <article class="step-mini">
+        <div class="step-mini__num">1</div>
+        <h3>Quan sát hiện trường và ảnh chụp</h3>
+        <p>Ước diện tích sàn, số chỗ ngồi, dàn thiết bị quầy bar, giờ mở cửa và số nhân viên đứng ca lúc thường lẫn giờ cao điểm.</p>
+      </article>
+      <article class="step-mini">
+        <div class="step-mini__num">2</div>
+        <h3>Tra đơn giá thị trường từng khoản</h3>
+        <p>Ghép giá thuê mặt bằng, lương đầy đủ gồm bảo hiểm xã hội và lương tháng 13, CapEx, điện nước và giá vốn theo menu đồng giá.</p>
+      </article>
+      <article class="step-mini">
+        <div class="step-mini__num">3</div>
+        <h3>Chia biên đóng góp ra số bill ngày</h3>
+        <p>Lấy tổng định phí chia cho phần tiền giữ lại sau giá vốn và biến phí để ra ngưỡng hòa vốn EBIT và mục tiêu lợi nhuận 15%.</p>
+      </article>
+    </section>
+
+    <!-- ACT 2: STEP 1 OBSERVATION -->
+    <div class="act-header">
+      <div class="act-header__tag">Hồi 2 · Bước 1 trong 3</div>
+      <h2 class="act-header__title">Quan sát bảy ảnh thực tế để dựng lại mặt bằng 70 m² và nhịp ca của Unit 10C</h2>
+    </div>
+
+    <div class="tile-wrapper" id="act2Scrolly">
+      <div class="viz-tile">
+        <div class="viz-stage">
+          <div class="viz-stage__head">
+            <div>
+              <h3 class="viz-stage__title">Sơ đồ bốn khu vực thực tế của Every Half mPlaza (Unit 10C)</h3>
+              <p class="viz-stage__sub">Diện tích cơ sở ước 70 m² · Ngang ~5,0 đến 5,8 m · Sâu ~11 đến 14 m</p>
+            </div>
+          </div>
+          <div class="tab-row" role="tablist" aria-label="Chọn khu vực quan sát">
+            <button type="button" class="receipt-tab is-active" data-zone="espresso">Quầy máy pha</button>
+            <button type="button" class="receipt-tab" data-zone="taps">4 vòi Nitro và kho</button>
+            <button type="button" class="receipt-tab" data-zone="seating">24 chỗ ngồi</button>
+            <button type="button" class="receipt-tab" data-zone="staff">Nhân sự và ca</button>
+          </div>
+          <div class="svg-wrap" id="floorPlanWrap"></div>
+          <div class="zone-detail-box" id="zoneDetailBox"></div>
+          <p class="viz-stage__source">Nguồn: Quan sát 7 ảnh thực tế trên Google Maps chi nhánh Every Half mPlaza và đánh giá khách hàng (12/2026).</p>
+        </div>
+      </div>
+
+      <div class="steps-col">
+        <article class="step is-active" data-step="2" data-zone="espresso">
+          <div class="step__label">Khu vực 1 · Mặt quầy chính</div>
+          <h3>Quầy mở inox lắp bộ máy chuyên dụng vượt xa kiểu kiosk nhỏ</h3>
+          <p>Bên trong hành lang sảnh tầng trệt mPlaza, phía sau quầy inox xước là một máy pha La Marzocco hai họng đen nhám, hai máy xay Anfim Milano, một máy xay đơn liều nằm ngang và tủ kính trưng bày bánh ngọt 1,2 mét.</p>
+          <p>Chính bộ máy này báo hiệu vốn đầu tư ban đầu phải cao hơn nhiều so với một quầy cà phê mang đi giản lược.</p>
+        </article>
+        <article class="step" data-step="3" data-zone="taps">
+          <div class="step__label">Khu vực 2 · Vòi lạnh và kho phụ</div>
+          <h3>Bốn vòi lạnh có màn hình và phòng STAFF ONLY giữ máy làm đá</h3>
+          <p>Dọc phần cuối quầy bar đặt bốn vòi rót Cold Brew và Nitro kèm màn hình xanh hiển thị từng dòng hạt, phía sau rèm là phòng kho phụ đặt máy làm đá công nghiệp và tủ đồ nhân viên.</p>
+          <p>Hệ thống lạnh âm quầy và đường nước thoát kèm bẫy mỡ inox là các hạng mục bắt buộc làm đội chi phí thi công trong tòa nhà hạng A.</p>
+        </article>
+        <article class="step" data-step="4" data-zone="seating">
+          <div class="step__label">Khu vực 3 · Hành lang bàn ghế</div>
+          <h3>Dãy bàn tròn và ghế băng dài tạo khoảng 24 chỗ ngồi</h3>
+          <p>Dọc bức tường ốp gỗ đối diện quầy bar là các bàn tròn nhỏ đi cùng ghế cong khung kim loại và ghế băng cuối phòng, khớp với nhận xét khoảng 24 chỗ ngồi của khách quen.</p>
+          <p>Vì vừa cần đủ lối đi phục vụ vừa cần kho phụ phía sau, diện tích cơ sở của phòng 10C rơi vào khoảng 70 m².</p>
+        </article>
+        <article class="step" data-step="5" data-zone="staff">
+          <div class="step__label">Khu vực 4 · Nhịp ca 07:00 đến 18:00</div>
+          <h3>Lúc giao ca cao điểm trưa có 5 đến 6 người, ca thường giữ 2 đến 3 người</h3>
+          <p>Trong ảnh giờ đông khi khách xếp hàng, có năm đến sáu nhân sự mặc áo trắng tạp dề navy và áo đen thương hiệu cùng làm việc. Các ảnh giờ thường chỉ còn từ một đến ba người đứng quầy.</p>
+          <p>Google Maps ghi giờ mở từ 7 giờ sáng đến 6 giờ chiều cả tuần, còn website chính thức ghi tới 9 giờ 30 tối nên chi nhánh cần một cuộc gọi xác minh giờ thật.</p>
+        </article>
+      </div>
+    </div>
+
+    <!-- ACT 3: STEP 2 COST STACK -->
+    <div class="act-header">
+      <div class="act-header__tag">Hồi 3 · Bước 2 trong 3</div>
+      <h2 class="act-header__title">Ghép đơn giá thị trường thành 226,2 triệu định phí mỗi tháng và 34,2% biến phí</h2>
+    </div>
+
+    <div class="tile-wrapper" id="act3Scrolly">
+      <div class="viz-tile">
+        <div class="viz-stage">
+          <div class="viz-stage__head">
+            <div>
+              <h3 class="viz-stage__title">Mặt bằng và lương chiếm phần lớn doanh thu ở ba mốc bán hàng</h3>
+              <p class="viz-stage__sub">Đơn vị: Triệu VNĐ / tháng (chưa VAT, kịch bản Cơ sở 70 m²)</p>
+            </div>
+          </div>
+          <div class="tab-row" aria-label="Chọn đòn bẩy vận hành ẩn">
+            <button type="button" class="annot-btn is-active" data-lever="oat">Nghịch lý Oat Milk</button>
+            <button type="button" class="annot-btn" data-lever="evn">Né điện cao điểm</button>
+            <button type="button" class="annot-btn" data-lever="app">Sức ép phí giao hàng</button>
+          </div>
+          <div class="svg-wrap" id="costStackWrap"></div>
+          <div class="zone-detail-box" id="leverDetailBox"></div>
+          <p class="viz-stage__source">Nguồn: Mô hình tổng hợp từ 5 file CSV trong thư mục data/ của case study Every Half mPlaza (12/2026).</p>
+        </div>
+      </div>
+
+      <div class="steps-col">
+        <article class="step is-active" data-step="6" data-lever="oat">
+          <div class="step__label">Đầu tư ban đầu và khấu hao</div>
+          <h3>CapEx 1,43 tỷ đồng tạo ra 29,8 triệu khấu hao mỗi tháng</h3>
+          <p>Toàn bộ 30 dòng thiết bị hết 714,9 triệu đồng, còn 13 dòng thiết kế, thi công tòa hạng A và nội thất rời hết 648,0 triệu đồng. Cộng thêm 5 phần trăm dự phòng thi công đêm và phòng cháy chữa cháy, tổng CapEx đạt 1.431,0 triệu đồng.</p>
+          <p>Chia theo kỳ hạn thuê 48 tháng, chi nhánh gánh 29,8 triệu khấu hao mỗi tháng. Khoản đặt cọc 3 tháng là 330,7 triệu đồng được hạch toán riêng vào tài sản dài hạn.</p>
+        </article>
+        <article class="step" data-step="7" data-lever="evn">
+          <div class="step__label">Định phí tiền mặt hằng tháng</div>
+          <h3>Thuê 110,2 triệu, lương 66,9 triệu và OpEx cố định 19,3 triệu</h3>
+          <p>Tại khối đế mPlaza Saigon, đơn giá thuê cơ sở 55 USD và phí quản lý 7 USD mỗi mét vuông chưa VAT tạo thành 110,24 triệu đồng mỗi tháng. Doanh nghiệp khấu trừ thuế giá trị gia tăng nên khoản thuế 10 phần trăm chỉ nằm ở dòng tiền trả theo quý.</p>
+          <p>Lương đầy đủ cho bảy vị trí gồm bảo hiểm xã hội và trích trước lương tháng 13 hết 66,92 triệu đồng. Khi đóng cửa lúc 18 giờ, chi nhánh né gần hết khung điện cao điểm mới từ 17 giờ 30 của EVN.</p>
+        </article>
+        <article class="step" data-step="8" data-lever="app">
+          <div class="step__label">Menu đồng giá và phí kênh bán</div>
+          <h3>Giá vốn thực tế còn 28,66%, nhưng hoa hồng giao hàng bào mòn biên</h3>
+          <p>Kiểm chứng bảng giá niêm yết đồng giá tại bốn chi nhánh Thành phố Hồ Chí Minh cho thấy mPlaza không bán đắt hơn nơi khác. Đồ uống cốt lõi nằm trong khoảng 50.000 đến 85.000 đồng, bánh ngọt từ 60.000 đến 70.000 đồng.</p>
+          <p>Chính sách miễn phí đổi sữa yến mạch Oatside tiết kiệm khoảng 3.500 đồng mỗi ly so với sữa tươi Meiji. Tuy vậy, ở mức hòa vốn 343,8 triệu, riêng hoa hồng ứng dụng giao hàng 24 phần trăm đã lấy đi 16,5 triệu đồng.</p>
+        </article>
+      </div>
+    </div>
+
+    <figure class="editorial-figure">
+      <img src="assets/mid-reverse-costing.jpg" alt="Minh họa màu nước tĩnh vật gồm ly latte, bánh croissant, sổ tay vẽ mặt bằng tối giản, thước gỗ, bút máy và hộp cà phê màu cam đất" width="1280" height="720" loading="lazy">
+      <figcaption>Từ bản vẽ mặt bằng nháp trên sổ tay, mọi khoản chi phí tại quầy đều quy đổi được về định phí hằng tháng và biên đóng góp trên từng ly nước. Nguồn ảnh: minh họa AI.</figcaption>
+    </figure>
+
+    <!-- ACT 4: STEP 3 BREAK-EVEN SIMULATOR -->
+    <div class="act-header">
+      <div class="act-header__tag">Hồi 4 · Bước 3 trong 3</div>
+      <h2 class="act-header__title">Thử kéo số hóa đơn mỗi ngày để xem mPlaza khi nào lỗ, hòa vốn và đạt biên 15%</h2>
+    </div>
+
+    <div class="tile-wrapper" id="act4Scrolly">
+      <div class="viz-tile">
+        <div class="viz-stage">
+          <div class="viz-stage__head">
+            <div>
+              <h3 class="viz-stage__title">Store EBIT và thời gian hoàn vốn đổi nhanh theo số hóa đơn mỗi ngày</h3>
+              <p class="viz-stage__sub">Đường doanh thu ròng sau biến phí cắt đường tổng định phí 226,2 tr tại đúng 119 bill</p>
+            </div>
+          </div>
+          <div class="sim-controls">
+            <label class="sim-control-group" for="billSlider">
+              <span>Bill/ngày: <strong id="billSliderVal">119</strong></span>
+              <input id="billSlider" class="scale-range" type="range" min="80" max="200" step="1" value="119">
+            </label>
+            <label class="sim-control-group" for="daysSelect">
+              <span>Số ngày:</span>
+              <select id="daysSelect" class="madlib-select">
+                <option value="30" selected>30 ngày/tháng</option>
+                <option value="26">26 ngày (nghỉ CN)</option>
+              </select>
+            </label>
+            <label class="sim-control-group" for="aovSelect">
+              <span>Net AOV:</span>
+              <select id="aovSelect" class="control-select">
+                <option value="96000" selected>96.000đ (cơ sở)</option>
+                <option value="108000">108.000đ (có bánh)</option>
+                <option value="115000">115.000đ (đơn nhóm)</option>
+              </select>
+            </label>
+          </div>
+          <div class="sim-readout" id="simReadout"></div>
+          <div class="svg-wrap" id="breakevenWrap"></div>
+          <p class="viz-stage__source">Nguồn: Công thức cơ sở Tổng định phí 226,17 tr chia biên đóng góp 65,78%. Kéo thanh trượt để thử các mốc khác.</p>
+        </div>
+      </div>
+
+      <div class="steps-col">
+        <article class="step is-active" data-step="9">
+          <div class="step__label">Ngưỡng sống còn</div>
+          <h3>119 hóa đơn mỗi ngày mới đủ chạm điểm hòa vốn EBIT</h3>
+          <p>Lấy tổng định phí 226,17 triệu chia cho biên đóng góp 65,78 phần trăm, chi nhánh phải đạt 343,8 triệu doanh thu thuần mỗi tháng mới không bị lỗ kế toán.</p>
+          <p>Với giá trị đơn hàng trung bình thuần 96.000 đồng và mở đủ 30 ngày, mỗi ngày quán cần bán 119 hóa đơn. Nếu thực tế nghỉ Chủ nhật chỉ mở 26 ngày, ngưỡng hòa vốn tăng lên 138 hóa đơn mỗi ngày.</p>
+        </article>
+        <article class="step" data-step="10">
+          <div class="step__label">Đối chiếu biên lợi nhuận chuỗi</div>
+          <h3>Bán 370 triệu mới lãi 4,7%, muốn đạt 15% phải chạm 155 hóa đơn</h3>
+          <p>Nếu một tháng quán đạt 370 triệu doanh thu thuần, lợi nhuận hoạt động mới ở mức 17,2 triệu đồng hay 4,7 phần trăm doanh thu, thấp hơn rất nhiều cảm giác quán đông giờ trưa.</p>
+          <p>Để đạt biên 15 phần trăm như mức công bố cho cửa hàng trưởng thành của Every Half, chi nhánh cần bán khoảng 445,4 triệu đồng mỗi tháng, tức 155 hóa đơn mỗi ngày, khi đó thời gian hoàn vốn CapEx rút còn 14,7 tháng.</p>
+        </article>
+      </div>
+    </div>
+
+    <!-- FULL 5 DETAILED TABLES (BASE CASE ONLY) -->
+    <section class="tables-section" id="tables">
+      <div class="tables-intro">
+        <div class="act-header__tag">Hồ sơ số liệu đầy đủ · Chỉ kịch bản Cơ sở</div>
+        <h2 class="act-header__title">Năm bảng tính chi tiết tách từng dòng một hạng mục để bạn tự kiểm tra</h2>
+        <p>Toàn bộ năm bảng dưới đây hiển thị trọn vẹn kịch bản cơ sở cho Every Half mPlaza ở quy mô 70 m² mà không gộp chung các khoản nhỏ. Trên điện thoại, vuốt ngang bên trong từng bảng để xem đủ cột số liệu.</p>
+      </div>
+      <div class="tbl-nav" role="navigation" aria-label="Nhảy nhanh tới từng bảng tính">
+        <button type="button" class="tbl-nav-btn is-active" data-target="tbl-capex">1. CapEx &amp; D&amp;A (43 dòng)</button>
+        <button type="button" class="tbl-nav-btn" data-target="tbl-rent">2. Mặt bằng (Rent + CAM)</button>
+        <button type="button" class="tbl-nav-btn" data-target="tbl-labor">3. Bảng lương (7 vị trí)</button>
+        <button type="button" class="tbl-nav-btn" data-target="tbl-opex">4. OpEx (8 điện + 19 định + 3 biến)</button>
+        <button type="button" class="tbl-nav-btn" data-target="tbl-cogs">5. % COGS Menu (30 món)</button>
+      </div>
+
+      <div id="allTablesMount"></div>
+    </section>
+
+    <figure class="editorial-figure">
+      <img src="assets/outro-office-horizon.jpg" alt="Minh họa màu nước nhìn qua cửa kính sảnh văn phòng ra hàng cây Sài Gòn buổi chiều muộn với hai ly gốm và cuốn sổ tay" width="1280" height="720" loading="lazy">
+      <figcaption>Khi hiểu rõ ba bước tính ngược, mỗi ly cà phê buổi chiều ở trung tâm Sài Gòn đều kể lại câu chuyện rất cụ thể về mặt bằng, nhân sự và biên lợi nhuận. Nguồn ảnh: minh họa AI.</figcaption>
+    </figure>
+
+    <!-- METHOD & AI DISCLOSURE -->
+    <section class="method-box" id="method">
+      <h2>Về dữ liệu, phương pháp và minh bạch hình minh họa</h2>
+      <p>Case study này trình bày kịch bản cơ sở ước tính ngược từ dữ liệu công khai và bảy ảnh chụp thực tế của chi nhánh Every Half mPlaza, không phải báo cáo tài chính nội bộ của doanh nghiệp. Các con số tài chính gắn nhãn ba tầng gồm T1 là dữ liệu thực tế kiểm chứng trực tiếp, T2 là tham chiếu thị trường Việt Nam giai đoạn 2025 đến 2026 và T3 là giả định vận hành.</p>
+      <ul>
+        <li><strong>Dữ liệu đã xác minh trực tiếp:</strong> Hồ sơ chi nhánh và danh mục 27 sản phẩm CPG trên everyhalf.vn, hồ sơ Google Maps gồm 73 đánh giá và giờ mở cửa hiển thị, đối chiếu bảng giá menu niêm yết đồng giá tại bốn chi nhánh Thành phố Hồ Chí Minh, cùng bảy ảnh chụp thực tế không gian và thiết bị.</li>
+        <li><strong>Ba việc kiểm chứng nhanh khi ghé quán:</strong> Gọi số 0838 999 057 chốt giờ đóng cửa thật giữa 18 giờ và 21 giờ 30, mua một ly cuối ngày đọc bốn số cuối mã đơn trên bill nhiệt iPOS, và đếm gạch sàn để khóa diện tích thật của phòng 10C.</li>
+        <li><strong>Minh bạch hình minh họa AI:</strong> Ba tranh minh họa màu nước trong bài được tạo bằng công cụ AI tạo hình theo phong cách mực bút và màu nước ấm hòa vào nền giấy #F9F9F9. Ảnh hoàn toàn không chứa chữ hay logo và chỉ minh họa bối cảnh câu chuyện, không phải ảnh chụp thực địa hay bản vẽ kỹ thuật.</li>
+      </ul>
+      <p>Dữ liệu CSV gốc đi kèm dự án: <a href="data/mplaza-capex.csv">CapEx</a>, <a href="data/mplaza-rent-cam.csv">Mặt bằng</a>, <a href="data/mplaza-labor.csv">Bảng lương</a>, <a href="data/mplaza-opex.csv">OpEx</a>, <a href="data/mplaza-cogs-menu.csv">COGS Menu</a> và <a href="01-monthly-financial-statements.md">Báo cáo đầy đủ</a>.</p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    F&amp;B Business Analyze · Nghiên cứu độc lập Every Half mPlaza (Unit 10C) · Dữ liệu lưu tại repository GitHub
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>

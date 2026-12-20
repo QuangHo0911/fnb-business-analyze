@@ -1,0 +1,52 @@
+Row_ID,Section,Item_VI,Base_70m2_M_VND,Evidence_Tier,Notes
+1,Thiết bị,Máy pha espresso La Marzocco 2G (đen nhám),310.0,T1(hình ảnh)+T2(giá),"Dòng Linea PB 2G tham khảo (lamarzoccovietnam, kiennambarista)"
+2,Thiết bị,Máy xay espresso Anfim Milano #1,49.0,T1(hình ảnh)+T2(giá),"Dòng Pratica tham khảo (kiennambarista, phadincoffee)"
+3,Thiết bị,Máy xay espresso Anfim Milano #2,49.0,T1(hình ảnh)+T2(giá),"Dòng Pratica tham khảo (kiennambarista, phadincoffee)"
+4,Thiết bị,Máy xay single-dose nằm ngang,40.0,T1(hình ảnh)+T2(giá),"Phân khúc Mazzer Philos / Option-O Lagom P64 (homebarista, ditek)"
+5,Thiết bị,Tủ mát giữ lạnh Kegerator (âm quầy),17.0,T1(hệ thống)+T2(giá),"Giữ 4 keg lạnh 2-4°C (ducminhhoreca, kegoutlet)"
+6,Thiết bị,Bộ 4 keg inox 19L (đựng Cold Brew),6.0,T1(hệ thống)+T2(giá),"1,5 tr/keg"
+7,Thiết bị,Bình khí Nitơ (N2) và van giảm áp đa cổng,3.0,T1(hệ thống)+T2(giá),Đồng hồ chỉnh áp riêng từng vòi
+8,Thiết bị,Tháp và 4 vòi rót Cold Brew/Nitro inox 304,14.0,T1(hình ảnh)+T2(giá),Inox 304 chống ăn mòn axit cà phê (kegoutlet)
+9,Thiết bị,Bộ 4 màn hình hiển thị vị trên vòi tap,10.0,T1(hình ảnh)+T2(giá),"2,5 tr/màn hình"
+10,Thiết bị,"Tủ kính trưng bày bánh ngọt 1,2m",32.0,T1(hình ảnh)+T2(giá),"Cỡ 1,2m phổ thông - cao cấp (dienmaybigstar, meta)"
+11,Thiết bị,Máy làm đá công nghiệp (phòng STAFF ONLY),70.0,T1(hình ảnh)+T2(giá),"Hoshizaki / Scotsman ~80-100 kg/ngày (beptoancau, thienbinhgroup)"
+12,Thiết bị,"Bàn mát inox âm quầy #1 (1,5-1,8m)",29.0,T2,"Berjaya 1,8m (anybuy, tanlocphat)"
+13,Thiết bị,"Bàn mát inox âm quầy #2 (1,5-1,8m)",29.0,T2,"Berjaya 1,8m (anybuy, tanlocphat)"
+14,Thiết bị,Máy đun nước nóng tự động 95°C (Water Boiler),4.5,T1(hình ảnh)+T2(giá),Dòng thương mại quầy bar
+15,Thiết bị,Hệ lọc nước RO / Pentair Everpure,7.0,T2,"Bảo vệ nồi hơi La Marzocco (karofivietnam, daiquangcoffeemaker)"
+16,Thiết bị,Ấm đun cổ ngỗng #1 (Hario Buono / Fellow Stagg),3.0,T1(hình ảnh)+T2(giá),"Ấm điện chuyên dụng pour-over (icup, fellow.vn)"
+17,Thiết bị,Ấm đun cổ ngỗng #2 (Hario Buono / Fellow Stagg),3.0,T1(hình ảnh)+T2(giá),"Ấm điện chuyên dụng pour-over (icup, fellow.vn)"
+18,Thiết bị,Bồn rửa inox âm quầy (trạm pour-over),2.5,T1(hình ảnh)+T2(giá),Inox 304 có khay thoát nước
+19,Thiết bị,Vòi nước lọc / rửa âm quầy,1.5,T1(hình ảnh)+T2(giá),Vòi cổ ngỗng inox tại trạm bar
+20,Thiết bị,Cân điện tử pha chế #1,2.0,T2,"Hario / Brewista / Timemore (icup, sieuthicafe)"
+21,Thiết bị,Cân điện tử pha chế #2,2.0,T2,"Hario / Brewista / Timemore (icup, sieuthicafe)"
+22,Thiết bị,Phễu V60 và bình server thủy tinh (pour-over),2.5,T1(hình ảnh)+T2(giá),Kệ sau quầy thấy 3+ bộ phễu/server
+23,Thiết bị,Dụng cụ barista espresso (tamper/ca sữa/knock box),5.0,T2+T3,Bộ phụ kiện quầy bar tiêu chuẩn
+24,Thiết bị,Máy tính tiền POS / iPad kèm giá đỡ quầy,7.5,T1(hình ảnh)+T2(giá),iPOS / iPad + stand (ipos.vn)
+25,Thiết bị,Máy in bill nhiệt khổ K80 (LAN/USB),1.5,T1(bill)+T2(giá),"iPOS iTP76/86, Xprinter (posapp.vn)"
+26,Thiết bị,Ngăn kéo đựng tiền thu ngân tự động,1.1,T2,iCD-410 (ipos.vn)
+27,Thiết bị,Máy quẹt thẻ / QR động / Soundbox,0.8,T1(thiết bị)+T2(giá),Thiết bị QR động / báo tiền về
+28,Thiết bị,Hệ thống Camera an ninh,5.0,T1(camera)+T3(giá),Camera gắn trần tại quầy & kho
+29,Thiết bị,Hệ thống Wifi doanh nghiệp (Router/AP),3.0,T2+T3,Chịu tải khách & POS/app
+30,Thiết bị,Hệ thống loa và ampli nhạc nền,5.0,T2+T3,Loa âm trần / gắn tường
+SUB_A,Subtotal,"Tổng phụ A - Thiết bị quầy bar, kho phụ và công nghệ",714.9,Derived,
+31,Thiết kế & Thi công,Thiết kế (kiến trúc + 3D + bản vẽ MEP/PCCC),18.0,T2,~250k/m2 x 70 m2 (thegioisonsi)
+32,Thiết kế & Thi công,"Thi công phần thô, sàn, tường ốp gỗ, vách STAFF ONLY",190.0,T2+T3,"Chuẩn khối đế hạng A, gồm phụ phí thi công đêm"
+33,Thiết kế & Thi công,Trần thạch cao và dải đèn chữ L thiết kế riêng,55.0,T1(hình ảnh)+T2(giá),Dải đèn trần chữ L chạy dọc quầy
+34,Thiết kế & Thi công,Hệ quầy bar đảo inox xước và kệ trưng bày tường,95.0,T1(hình ảnh)+T2(giá),Đảo bar inox và kệ gỗ âm tường
+35,Thiết kế & Thi công,"Hệ thống điện 3 pha, tủ điện và đèn spotlight",45.0,T2,Đáp ứng tải đồng thời máy pha/đá/tủ lạnh
+36,Thiết kế & Thi công,Hệ thống cấp thoát nước và bẫy mỡ inox 304,30.0,T2,Bẫy mỡ bắt buộc tại tòa nhà hạng A (dedcor.vn)
+37,Thiết kế & Thi công,Hệ thống điều hòa (HVAC / đấu nối Chiller-VRV),45.0,T2,Đấu nối hệ lạnh trung tâm tòa nhà
+38,Thiết kế & Thi công,"Hệ thống PCCC (sprinkler, báo khói, chống cháy lan)",35.0,T2,Theo thẩm duyệt PCCC tòa nhà
+39,Thiết kế & Thi công,Biển hiệu logo và nhận diện mặt tiền sảnh,30.0,T2+T3,Khung gỗ mặt tiền & logo chữ EH
+40,Nội thất rời,Bàn tròn gỗ và ghế cong khung kim loại (~24 chỗ),50.0,T1(số ghế)+T2(giá),Khớp đánh giá & ảnh ~24 chỗ ngồi
+41,Nội thất rời,Ghế băng dài (banquette) cuối quán,22.0,T1(hình ảnh)+T2(giá),Cuối lối đi khu bàn ghế
+42,Nội thất rời,"Decor (khung tranh, cây xanh, đèn tường, rèm)",15.0,T1(hình ảnh)+T3(giá),"6+ tranh tường, chậu cây kệ sau, rèm kho"
+43,Nội thất rời,"Ly gốm/thủy tinh, khay bưng và kệ merch ban đầu",18.0,T1(hình ảnh)+T3(giá),"Ly tại chỗ, khay phục vụ & kệ hàng trái"
+SUB_B,Subtotal,"Tổng phụ B - Thiết kế, thi công Grade A và nội thất rời",648.0,Derived,
+SUB_AB,Subtotal,Tổng phụ CapEx (A + B),1362.9,Derived,
+CONT_5,Contingency,Dự phòng phát sinh thi công đêm và PCCC (5%),68.1,T3,5% trên tổng phụ (A + B)
+TOT_CAPEX,Total_CapEx,TỔNG CapEx ĐẦU TƯ BAN ĐẦU,1431.0,Derived,Không gồm tiền cọc mặt bằng
+DEP_3M,Balance_Sheet_Only,"Tiền đặt cọc 3 tháng (thuê + CAM, chưa VAT)",330.7,T2,Ghi Tài sản dài hạn trên Balance Sheet
+UPFRONT,Cash_Outlay,Tổng tiền mặt ban đầu (CapEx + Cọc 3 tháng),1761.7,Derived,
+DA_48,Monthly_DA,Khấu hao mỗi tháng (kỳ hạn 48 tháng),29.8,Derived,"1.431,0 / 48 = 29,8 tr/tháng"

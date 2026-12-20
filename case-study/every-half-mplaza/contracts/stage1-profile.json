@@ -1,0 +1,57 @@
+{
+  "contractVersion": "1.0.0",
+  "slug": "every-half-mplaza",
+  "brandName": "Every Half mPlaza",
+  "focusBranch": {
+    "storeCode": "STORE #31",
+    "unit": "Phòng 10C, Tầng Trệt",
+    "building": "mPlaza Saigon, 39 Lê Duẩn, P. Bến Nghé (P. Sài Gòn), Q.1, TP.HCM",
+    "estimatedAreaM2": 70,
+    "seatingCapacity": 24,
+    "googleRating": 4.9,
+    "googleReviewCount": 73,
+    "phone": "0838 999 057"
+  },
+  "legalEntity": {
+    "companyName": "CÔNG TY CỔ PHẦN EVERY HALF BEAN",
+    "taxCode": "0316718291",
+    "foundedYear": 2021
+  },
+  "storeFootprint": {
+    "totalStores": 47,
+    "asOfDate": "2026-12-21",
+    "sourceUrl": "https://www.everyhalf.vn/en/location",
+    "regions": {
+      "TP.HCM": 34,
+      "Hà Nội": 8,
+      "Đà Nẵng & Hội An": 3,
+      "Đà Lạt & Bình Dương": 2
+    }
+  },
+  "storeVariants": [
+    { "variantId": "V1", "name": "Office Lobby & Takeaway (Target: mPlaza Unit 10C)", "estimatedStoreCount": 10 },
+    { "variantId": "V2A", "name": "Shophouse Tier A 2-Floor", "estimatedStoreCount": 4 },
+    { "variantId": "V2B", "name": "Shophouse Standard", "estimatedStoreCount": 10 },
+    { "variantId": "V3", "name": "Townhouse Core & Flagship", "estimatedStoreCount": 11 },
+    { "variantId": "V4", "name": "Hospitality & New Kiosks", "estimatedStoreCount": 12 }
+  ],
+  "coreThesis": "Applying a 3-step reverse-costing framework (observe site/photos -> benchmark market rates -> divide fixed costs by contribution margin) to Every Half mPlaza (Unit 10C, ~70 m2 Base Case) shows that Grade A rent/CAM and specialty CapEx lift Store EBIT break-even to 343.8M VND/month (~119 bills/day), leaving only 4.7% margin at 370M VND and requiring 445.4M VND (~155 bills/day) to hit DSG's 15% mature store EBIT benchmark.",
+  "publicAnchors": [
+    {
+      "metric": "Total Disclosed Funding",
+      "value": "11M USD (Pre-Series A 3M + Series A 8M, Openspace & DSG)",
+      "source": "DSG Consumer Partners / Openspace Capital / VIR (2025-2026)"
+    },
+    {
+      "metric": "Mature Store Operating Margin",
+      "value": "Mid-teens (14%-16%) Store EBIT",
+      "source": "DSG Consumer Partners Series A announcement (07/2026)"
+    },
+    {
+      "metric": "mPlaza Branch Storefront Profile",
+      "value": "STORE #31, Unit 10C, 4.9 stars / 73 reviews, ~24 seats, La Marzocco bar",
+      "source": "https://www.everyhalf.vn/page/store & Google Maps (12/2026)"
+    }
+  ],
+  "mediumGateMG01Passed": true
+}

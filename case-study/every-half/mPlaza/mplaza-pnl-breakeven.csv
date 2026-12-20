@@ -1,0 +1,26 @@
+Metric,Low_60m2,Base_70m2,High_80m2,Unit,Notes
+Area_Estimate_m2,60,70,80,m2,Ước từ 7 ảnh Google Maps & ~24 chỗ ngồi
+Base_Rent_Plus_CAM_USD_per_m2_exVAT,51.5,62.0,82.0,USD/m2/mo,45+6.5 / 55+7.0 / 75+7.0 USD (JLL/Savills/CBRE)
+Rent_CAM_exVAT_M_VND,78.5,110.2,166.6,M_VND/mo,Chuẩn P&L (VAT đầu vào khấu trừ)
+Rent_CAM_inclVAT10_M_VND,86.4,121.2,183.3,M_VND/mo,Dòng tiền thực chi (theo quý)
+Loaded_Labor_M_VND,58.78,66.92,82.25,M_VND/mo,1 SM + 1 Sup + 2 FT + 400h PT (Base)
+Fixed_OpEx_exVAT_M_VND,11.66,19.25,30.19,M_VND/mo,19 dòng chưa VAT (mplaza-opex.csv)
+Cash_Fixed_Total_M_VND,148.94,196.37,279.04,M_VND/mo,Rent(exVAT) + Labor + Fixed OpEx
+Total_CapEx_M_VND,950.9,1431.0,1997.8,M_VND,43 dòng + 5% dự phòng (mplaza-capex.csv)
+Deposit_3m_exVAT_M_VND,235.5,330.7,499.9,M_VND,"Ghi Balance Sheet, không khấu hao"
+Monthly_DA_M_VND,15.8,29.8,55.5,M_VND/mo,Khấu hao 60 / 48 / 36 tháng
+Total_Fixed_Incl_DA_M_VND,164.74,226.17,334.54,M_VND/mo,Cash Fixed + D&A
+Actual_COGS_Pct,27.16%,28.66%,30.16%,Pct_Net_Sales,Từ mplaza-cogs-menu.csv
+Variable_OpEx_Pct,2.76%,5.56%,9.16%,Pct_Net_Sales,App + Card/QR + M-Invoice
+Contribution_Margin_Pct,70.08%,65.78%,60.68%,Pct_Net_Sales,100% - COGS% - VarOpEx%
+BreakEven_EBITDA0_Net_M_VND,212.5,298.5,459.9,M_VND/mo,Cash Fixed / CM%
+BreakEven_EBIT0_Net_M_VND,235.1,343.8,551.3,M_VND/mo,Total Fixed / CM%
+BreakEven_EBIT0_Gross_M_VND,264.5,386.8,620.2,M_VND/mo,Net x 1.08 / 0.96
+BE_EBIT0_Bills_Per_Day_30d_96k,82,119,191,bills/day,"30 ngày/tháng, Net AOV 96,000đ"
+BE_EBIT0_Bills_Per_Day_26d_96k,94,138,221,bills/day,"26 ngày/tháng, Net AOV 96,000đ"
+Net_Sales_For_15pct_Store_EBIT,299.1,445.4,732.4,M_VND/mo,Mốc quán trưởng thành DSG (14-16%)
+Bills_Per_Day_15pct_EBIT_30d_96k,104,155,254,bills/day,"30 ngày/tháng, Net AOV 96,000đ"
+At_V1_370M_Store_EBITDA_M_VND,110.4,47.0,-54.5,M_VND/mo,Đối chiếu mốc doanh thu V1 = 370 tr
+At_V1_370M_Store_EBIT_M_VND,94.6,17.2,-110.0,M_VND/mo,Đối chiếu mốc V1 (V1 giả định +75.85 tr / 20.5%)
+At_V1_370M_Store_EBIT_Pct,25.6%,4.6%,-29.7%,Pct_Net_Sales,
+At_V1_370M_Payback_Months,8.6,30.4,N/A (EBITDA<=0),months,CapEx / Store EBITDA tại 370 tr Net

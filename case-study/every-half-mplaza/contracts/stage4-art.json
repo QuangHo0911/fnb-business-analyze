@@ -1,0 +1,46 @@
+{
+  "contractVersion": "1.0.0",
+  "houseStyle": "japanese-ink-warm-watercolor",
+  "auditedUrls": [
+    "https://www.everyhalf.vn",
+    "https://www.everyhalf.vn/product",
+    "https://www.google.com/maps/search/Every+Half+Coffee+Roasters+mPlaza+39+Le+Duan"
+  ],
+  "brandHexColors": [
+    "#F9F9F9",
+    "#F6F6F3",
+    "#6E58A0",
+    "#8C5E3C",
+    "#F37043",
+    "#7B9F65",
+    "#4A6FA5",
+    "#231F20"
+  ],
+  "illustrations": [
+    {
+      "role": "hero",
+      "relativePath": "assets/hero-every-half-mplaza.jpg",
+      "inspectedViaReadFile": true,
+      "zeroTextVerified": true,
+      "notes": "mPlaza Unit 10C lobby corner cafe with walnut paneling, stainless steel bar, 2-group espresso machine, 2 commercial grinders, 4 draft taps, pastry case, linear ceiling light, white tee + navy apron baristas, plum-violet/terracotta accents, organic #F9F9F9 fade."
+    },
+    {
+      "role": "mid",
+      "relativePath": "assets/mid-reverse-costing.jpg",
+      "inspectedViaReadFile": true,
+      "zeroTextVerified": true,
+      "notes": "Overhead editorial still life symbolizing 3-step reverse costing: latte, croissant, blank sketchbook with floor-plan sketch lines, ruler, fountain pen, plum-violet takeaway cup, terracotta coffee bag, sage cloth."
+    },
+    {
+      "role": "outro",
+      "relativePath": "assets/outro-office-horizon.jpg",
+      "inspectedViaReadFile": true,
+      "zeroTextVerified": true,
+      "notes": "Late-afternoon view from Grade-A lobby window looking toward leafy Saigon street with office workers and takeaway cups, stoneware tumblers and blank notebook on walnut counter."
+    }
+  ],
+  "mediumGatesPassed": {
+    "MG-06": true,
+    "MG-07": true
+  }
+}

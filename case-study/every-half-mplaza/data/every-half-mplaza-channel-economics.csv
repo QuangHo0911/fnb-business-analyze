@@ -1,0 +1,4 @@
+Variant_ID,Variant_Name,Store_Count,Net_Sales_M_VND,COGS_M_VND,COGS_Pct,Gross_Profit_M_VND,Labor_M_VND,Labor_Pct,Prime_Cost_Pct,Controllable_OpEx_M_VND,Occupancy_Rent_M_VND,Rent_Pct,Store_EBITDA_M_VND,Store_EBITDA_Pct,Depreciation_M_VND,Store_EBIT_M_VND,Store_EBIT_Pct,CapEx_Per_Store_M_VND,Payback_Months,Evidence_Anchor
+V1_COUNTER,mPlaza Unit 10C - Kênh tại quầy (80% DT),1,275.04,-78.8,28.7%,196.24,-53.52,19.5%,48.1%,-17.5,-88.16,32.1%,37.06,13.5%,-23.84,13.22,4.8%,1144.8,30.9,"Tỷ trọng giả định 80% [T3], không chịu hoa hồng app"
+V2_DELIVERY,mPlaza Unit 10C - Kênh ứng dụng giao hàng (20% DT),1,68.76,-19.7,28.7%,49.06,-13.38,19.5%,48.1%,-20.9,-22.04,32.1%,-7.26,-10.6%,-5.96,-13.22,-19.2%,286.2,0.0,"Gánh phí sàn 24% (16,5 tr/tháng) tại điểm hòa vốn"
+PORTFOLIO_TOTAL,Tổng chi nhánh mPlaza Unit 10C (1 cửa hàng),1,343.8,-98.5,28.7%,245.3,-66.9,19.5%,48.1%,-38.4,-110.2,32.1%,29.8,8.7%,-29.8,0.0,0.0%,1431.0,48.0,Khớp điểm hòa vốn EBIT = 0 (119 bill/ngày x 30 ngày)

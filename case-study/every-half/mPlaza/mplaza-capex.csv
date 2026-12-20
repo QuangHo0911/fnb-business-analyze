@@ -1,0 +1,52 @@
+Row_ID,Section,Item_VI,Low_60m2_M_VND,Base_70m2_M_VND,High_80m2_M_VND,Evidence_Tier,Notes
+1,Equipment,Máy pha espresso La Marzocco 2G (đen nhám),220.0,310.0,365.0,T1(item)+T2(price),"Linea Classic S / Linea PB / Linea PB X (lamarzoccovietnam, kiennambarista)"
+2,Equipment,Máy xay espresso Anfim Milano #1,40.5,49.0,86.0,T1(item)+T2(price),"Luna / Pratica / SP II+ (kiennambarista, phadincoffee, baristashop)"
+3,Equipment,Máy xay espresso Anfim Milano #2,40.5,49.0,86.0,T1(item)+T2(price),"Luna / Pratica / SP II+ (kiennambarista, phadincoffee, baristashop)"
+4,Equipment,Máy xay single-dose nằm ngang,19.0,40.0,45.0,T1(item)+T2(price),"Sculptor 078S / Mazzer Philos - Lagom P64 (vietblend, homebarista, ditek)"
+5,Equipment,Tủ mát giữ lạnh Kegerator (âm quầy),12.0,17.0,25.0,T1(system)+T2(price),"Giữ 4 keg ở 2-4°C (ducminhhoreca, kegoutlet)"
+6,Equipment,Bộ 4 keg inox 19L (đựng Cold Brew),4.0,6.0,9.0,T1(system)+T2(price),~1.0-2.25 tr/keg
+7,Equipment,Bình khí Nitơ (N2) và van giảm áp đa cổng,2.0,3.0,4.0,T1(system)+T2(price),Đồng hồ chỉnh áp riêng từng vòi
+8,Equipment,Tháp và 4 vòi rót Cold Brew/Nitro inox 304,6.0,14.0,20.0,T1(item)+T2(price),Vòi inox chống ăn mòn axit cà phê (kegoutlet)
+9,Equipment,Bộ 4 màn hình hiển thị vị trên vòi tap,6.0,10.0,12.0,T1(item)+T2(price),~1.5-3.0 tr/màn hình
+10,Equipment,Tủ kính trưng bày bánh ngọt 1.2m,25.0,32.0,42.0,T1(item)+T2(price),"BigCool/Snow Village -> TurboGold/Berjaya (dienmaybigstar, meta)"
+11,Equipment,Máy làm đá công nghiệp (phòng STAFF ONLY),45.0,70.0,95.0,T1(item)+T2(price),"Hoshizaki / Scotsman 50-120 kg/ngày (beptoancau, thienbinhgroup)"
+12,Equipment,Bàn mát inox âm quầy #1 (1.5-1.8m),26.0,29.0,39.0,T2,"Berjaya 1.5-1.8m -> Hoshizaki (anybuy, tanlocphat)"
+13,Equipment,Bàn mát inox âm quầy #2 (1.5-1.8m),26.0,29.0,39.0,T2,"Berjaya 1.5-1.8m -> Hoshizaki (anybuy, tanlocphat)"
+14,Equipment,Máy đun nước nóng tự động 95°C (Water Boiler),2.5,4.5,6.0,T1(item)+T2(price),Unibar / Fest / công nghiệp
+15,Equipment,Hệ lọc nước RO / Pentair Everpure,3.5,7.0,12.0,T2,"Pentair 2.8-4.5 tr -> RO 4.5-12 tr (karofivietnam, daiquangcoffeemaker)"
+16,Equipment,Ấm đun cổ ngỗng #1 (Hario Buono / Fellow Stagg),1.0,3.0,5.0,T1(item)+T2(price),"Ấm bếp 0.9-1.25 tr -> điện EKG/Pro 3.9-5.5 tr (icup, fellow.vn)"
+17,Equipment,Ấm đun cổ ngỗng #2 (Hario Buono / Fellow Stagg),1.0,3.0,5.0,T1(item)+T2(price),"Ấm bếp 0.9-1.25 tr -> điện EKG/Pro 3.9-5.5 tr (icup, fellow.vn)"
+18,Equipment,Bồn rửa inox âm quầy (trạm pour-over),2.0,2.5,3.5,T1(item)+T2(price),Gia công inox 304 có khay thoát nước
+19,Equipment,Vòi nước lọc / rửa âm quầy,1.0,1.5,2.5,T1(item)+T2(price),Vòi cổ ngỗng inox tại trạm bar
+20,Equipment,Cân điện tử pha chế #1,1.1,2.0,6.0,T2,Timemore 1.1 tr -> Hario/Brewista 1.6-2.3 tr -> Acaia 6+ tr
+21,Equipment,Cân điện tử pha chế #2,1.1,2.0,6.0,T2,Timemore 1.1 tr -> Hario/Brewista 1.6-2.3 tr -> Acaia 6+ tr
+22,Equipment,Phễu V60 và bình server thủy tinh (pour-over),1.5,2.5,4.0,T1(item)+T2(price),Kệ sau quầy thấy 3+ bộ phễu/server
+23,Equipment,Dụng cụ barista espresso (tamper/ca sữa/knock box),3.0,5.0,8.0,T2+T3,Bộ phụ kiện quầy bar tiêu chuẩn
+24,Equipment,Máy tính tiền POS / iPad kèm giá đỡ quầy,5.8,7.5,10.0,T1(item)+T2(price),iPOS 5.8-8.5 tr / iPad + stand (ipos.vn)
+25,Equipment,Máy in bill nhiệt khổ K80 (LAN/USB),1.0,1.5,1.8,T1(bill)+T2(price),"iPOS iTP76/86, Xprinter (posapp.vn, shopee)"
+26,Equipment,Ngăn kéo đựng tiền thu ngân tự động,0.8,1.1,1.4,T2,iCD-410 0.8-1.4 tr (ipos.vn)
+27,Equipment,Máy quẹt thẻ / QR động / Soundbox,0.3,0.8,1.5,T1(terminal)+T2(price),Soundbox 0.3-1 tr (mPOS NH ký quỹ riêng)
+28,Equipment,Hệ thống Camera an ninh,3.0,5.0,8.0,T1(cam)+T3(price),Thấy camera gắn trần trong ảnh 2 & 7
+29,Equipment,Hệ thống Wifi doanh nghiệp (Router/AP),2.0,3.0,5.0,T2+T3,Chịu tải khách & POS/App
+30,Equipment,Hệ thống loa và ampli nhạc nền,3.0,5.0,8.0,T2+T3,Loa âm trần / gắn tường
+SUB_A,Subtotal,"Tổng phụ A - Thiết bị quầy bar, kho phụ và công nghệ",505.6,714.9,960.7,Derived,
+31,Design_Fitout,Thiết kế (kiến trúc + 3D + bản vẽ MEP/PCCC),0.0,18.0,32.0,T2,250-400k/m2; Low giả định miễn khi thi công trọn gói (thegioisonsi)
+32,Design_Fitout,"Thi công phần thô, sàn, tường ốp gỗ, vách STAFF ONLY",120.0,190.0,275.0,T2+T3,"Khối đế hạng A 5.0-9.5 tr/m2 x 60/70/80 m2, gồm thi công đêm"
+33,Design_Fitout,Trần thạch cao và dải đèn chữ L thiết kế riêng,35.0,55.0,80.0,T1(visual)+T2(price),"Thấy rõ đèn trần chữ L trong ảnh 1, 3, 7"
+34,Design_Fitout,Hệ quầy bar đảo inox xước và kệ trưng bày tường,65.0,95.0,130.0,T1(visual)+T2(price),"Thấy rõ đảo inox & kệ gỗ tường trong ảnh 1, 3, 7"
+35,Design_Fitout,"Hệ thống điện 3 pha, tủ điện và đèn spotlight",30.0,45.0,65.0,T2,Bắt buộc điện 3 pha chạy đồng thời máy pha/đá/bánh/lạnh
+36,Design_Fitout,Hệ thống cấp thoát nước và bẫy mỡ inox 304,20.0,30.0,45.0,T2,Bẫy mỡ inox 304 bắt buộc tại tòa hạng A (dedcor.vn)
+37,Design_Fitout,Hệ thống điều hòa (HVAC / đấu nối Chiller-VRV),25.0,45.0,70.0,T2,Đấu nối Chiller/VRV trung tâm tòa nhà
+38,Design_Fitout,"Hệ thống PCCC (sprinkler, báo khói, chống cháy lan)",20.0,35.0,55.0,T2,Bắt buộc giữ/di dời theo thẩm duyệt PCCC tòa nhà
+39,Design_Fitout,Biển hiệu logo và nhận diện mặt tiền sảnh,15.0,30.0,40.0,T2+T3,Khung gỗ mặt tiền & logo chữ EH
+40,Furniture_Decor,Bàn tròn gỗ và ghế cong khung kim loại (~24 chỗ),35.0,50.0,70.0,T1(qty)+T2(price),"Review & ảnh 1, 3 khớp ~24 chỗ"
+41,Furniture_Decor,Ghế băng dài (banquette) cuối quán,15.0,22.0,32.0,T1(visual)+T2(price),Thấy rõ cuối phòng ảnh 1
+42,Furniture_Decor,"Decor (khung tranh, cây xanh, đèn tường, rèm)",10.0,15.0,22.0,T1(visual)+T3(price),"6+ tranh tường, chậu cây kệ sau, rèm phòng kho"
+43,Furniture_Decor,"Ly gốm/thủy tinh, khay bưng và kệ merch ban đầu",10.0,18.0,26.0,T1(visual)+T3(price),Ly/khay phục vụ tại chỗ & display merch kệ trái
+SUB_B,Subtotal,"Tổng phụ B - Thiết kế, thi công Grade A và nội thất rời",400.0,648.0,942.0,Derived,
+SUB_AB,Subtotal,Tổng phụ CapEx (A + B),905.6,1362.9,1902.7,Derived,
+CONT_5,Contingency,Dự phòng phát sinh thi công đêm/PCCC (5%),45.3,68.1,95.1,T3,5% trên tổng phụ (A + B)
+TOT_CAPEX,Total_CapEx,TỔNG CapEx ĐẦU TƯ BAN ĐẦU (khấu hao P&L),950.9,1431.0,1997.8,Derived,Không gồm tiền đặt cọc mặt bằng
+DEP_3M,Balance_Sheet_Only,"Tiền đặt cọc 3 tháng (thuê + CAM, chưa VAT)",235.5,330.7,499.9,T2,"Ghi Tài sản dài hạn trên Balance Sheet, không khấu hao"
+UPFRONT,Cash_Outlay,Tổng tiền mặt ban đầu (CapEx + Cọc 3 tháng),1186.4,1761.7,2497.7,Derived,
+DA_MO,Monthly_DA,Khấu hao tháng (60 / 48 / 36 tháng theo kỳ hạn thuê),15.8,29.8,55.5,Derived,"Base CapEx: 36m=39.8, 48m=29.8, 60m=23.9 tr/tháng"
