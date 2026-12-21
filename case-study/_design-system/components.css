@@ -585,6 +585,187 @@ samp {
   }
 }
 
+/* 6b. Custom Select Menu  [data-slot="select"] (progressive enhancement via components.js)
+   Source: registry/new-york-v4/ui/select.tsx
+     Trigger: rounded-md border border-input bg-card px-3 h-9 (mobile 44px) shadow-xs
+     Content: fixed popover clamped to viewport, rounded-md border p-1 bg-popover shadow-md
+     Item: rounded-sm py-1.5 pl-2 pr-8 text-sm, right-aligned Lucide check icon
+     Chevron icon: Lucide chevron-down (R-012)
+   ========================================================================== */
+.ui-select-menu {
+  position: relative;
+  display: inline-flex;
+  min-width: 0;
+  max-width: 100%;
+  vertical-align: middle;
+}
+
+.ui-select-menu__native {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+  pointer-events: none;
+}
+
+.ui-select-menu__trigger {
+  display: inline-flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--sp-2);
+  width: 100%;
+  max-width: 100%;
+  min-height: var(--tap-min);    /* mobile >= 44px */
+  padding: var(--sp-2) var(--sp-3);
+  border: 1px solid var(--input);
+  border-radius: var(--radius-md); /* 6px */
+  background-color: var(--card);
+  color: var(--foreground);
+  font-family: var(--font-sans);
+  font-size: var(--fs-ui);       /* 16px floor prevents iOS zoom */
+  font-weight: var(--fw-regular);
+  line-height: var(--lh-ui);
+  box-shadow: var(--shadow-xs);
+  text-align: left;
+  cursor: pointer;
+  outline: none;
+  transition: border-color 0.15s ease, background-color 0.15s ease, box-shadow 0.15s ease;
+}
+
+.ui-select-menu__trigger:hover:not(:disabled) {
+  background-color: var(--muted);
+}
+
+.ui-select-menu__trigger:active:not(:disabled) {
+  background-color: var(--border);
+}
+
+.ui-select-menu__trigger:focus-visible,
+.ui-select-menu__trigger[aria-expanded='true'] {
+  border-color: var(--ring);
+  box-shadow: 0 0 0 3px var(--navy-200);
+}
+
+.ui-select-menu__trigger:disabled {
+  cursor: not-allowed;
+  opacity: 0.5;
+}
+
+.ui-select-menu__value {
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.ui-select-menu__chevron {
+  width: 16px;
+  height: 16px;
+  flex-shrink: 0;
+  color: var(--muted-foreground);
+  opacity: 0.7;
+  transition: transform 0.16s ease;
+}
+
+.ui-select-menu__trigger[aria-expanded='true'] .ui-select-menu__chevron {
+  transform: rotate(180deg);
+}
+
+.ui-select-menu__content {
+  position: fixed;
+  z-index: var(--z-popover);
+  min-width: 192px;
+  max-width: calc(100vw - 16px);
+  max-height: min(300px, 50svh);
+  overflow-y: auto;
+  padding: var(--sp-1);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  background-color: var(--popover);
+  color: var(--popover-foreground);
+  box-shadow: var(--shadow-md);
+}
+
+.ui-select-menu__content[hidden] {
+  display: none;
+}
+
+.ui-select-menu__item {
+  position: relative;
+  display: flex;
+  width: 100%;
+  align-items: center;
+  min-height: var(--tap-min);    /* mobile >= 44px */
+  padding: var(--sp-2) var(--sp-8) var(--sp-2) var(--sp-2);
+  border: 0;
+  border-radius: var(--radius-sm);
+  background: transparent;
+  color: var(--popover-foreground);
+  font-family: var(--font-sans);
+  font-size: var(--fs-base);
+  line-height: var(--lh-ui);
+  text-align: left;
+  cursor: pointer;
+  outline: none;
+}
+
+.ui-select-menu__item:hover,
+.ui-select-menu__item:focus-visible {
+  background-color: var(--accent);
+  color: var(--accent-foreground);
+}
+
+.ui-select-menu__item:active:not(:disabled) {
+  background-color: var(--navy-200);
+  color: var(--accent-foreground);
+}
+
+.ui-select-menu__item[aria-selected='true'] {
+  font-weight: var(--fw-medium);
+}
+
+.ui-select-menu__item:disabled {
+  cursor: not-allowed;
+  opacity: 0.5;
+}
+
+.ui-select-menu__check {
+  position: absolute;
+  right: 8px;
+  top: 50%;
+  transform: translateY(-50%);
+  display: inline-flex;
+  width: 14px;
+  height: 14px;
+  align-items: center;
+  justify-content: center;
+  opacity: 0;
+  color: var(--primary);
+  pointer-events: none;
+}
+
+.ui-select-menu__item[aria-selected='true'] .ui-select-menu__check {
+  opacity: 1;
+}
+
+@media (min-width: 40em) {
+  .ui-select-menu__trigger {
+    min-height: 0;
+    height: 36px;                /* h-9 = 36px */
+    padding: 4px var(--sp-3);
+  }
+
+  .ui-select-menu__item {
+    min-height: 32px;
+    padding: 6px var(--sp-8) 6px var(--sp-2);
+  }
+}
+
 /* ==========================================================================
    7. Slider  [data-slot="slider"]
    Source: registry/new-york-v4/ui/slider.tsx
@@ -598,6 +779,10 @@ samp {
   appearance: none;
   width: 100%;
   height: var(--tap-min);
+  min-height: var(--tap-min);
+  margin: 0;
+  padding: 0;
+  border: 0;
   background: transparent;
   cursor: pointer;
   outline: none;

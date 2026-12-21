@@ -9,6 +9,28 @@
 (function () {
   'use strict';
 
+  function dsColor(name, fallback) {
+    const v = getComputedStyle(document.documentElement).getPropertyValue(name).trim();
+    return v || fallback;
+  }
+
+  const tocMenu = document.getElementById('toc-menu');
+  const desktopMQ = window.matchMedia('(min-width: 64em)');
+  const syncToc = () => {
+    if (!tocMenu) return;
+    if (desktopMQ.matches) tocMenu.setAttribute('open', '');
+    else tocMenu.removeAttribute('open');
+  };
+  syncToc();
+  desktopMQ.addEventListener('change', syncToc);
+  document.querySelectorAll('.chapter-nav__link').forEach((a) => {
+    a.addEventListener('click', () => {
+      document.querySelectorAll('.chapter-nav__link').forEach((l) => l.classList.remove('is-active'));
+      a.classList.add('is-active');
+      if (!desktopMQ.matches && tocMenu) tocMenu.removeAttribute('open');
+    });
+  });
+
   /* ------------------------------------------------------------------------
      1. DATA MODEL (100% reconciled with 01-monthly-financial-statements.md)
      ------------------------------------------------------------------------ */
@@ -16,32 +38,32 @@
     avg: {
       name: 'Bình quân 47 cửa hàng',
       cogs: 30.5, labor: 18.5, rent: 15.5, opex: 14.5, da: 5.75,
-      rev: 425.5, payback: '12,5 tháng', color: '#5bb6d2'
+      rev: 425.5, payback: '12,5 tháng', token: '--c-data-opex'
     },
     office: {
       name: 'Office Lobby (mPlaza, The Hallmark...)',
       cogs: 29.5, labor: 16.6, rent: 15.0, opex: 12.4, da: 6.0,
-      rev: 370.0, payback: '8,2 tháng', color: '#f5ba84'
+      rev: 370.0, payback: '8,2 tháng', token: '--c-data-cogs'
     },
     shophouseA: {
       name: 'Shophouse Hạng A 2 tầng (Sala, Vinhomes CP)',
       cogs: 31.0, labor: 18.1, rent: 16.0, opex: 14.0, da: 5.8,
-      rev: 700.0, payback: '13,3 tháng', color: '#5bb6d2'
+      rev: 700.0, payback: '13,3 tháng', token: '--c-data-opex'
     },
     shophouseStd: {
       name: 'Shophouse Tiêu chuẩn (Midtown, Celadon, Times City...)',
       cogs: 31.0, labor: 19.0, rent: 16.0, opex: 15.0, da: 6.1,
-      rev: 410.0, payback: '15,4 tháng', color: '#658dc6'
+      rev: 410.0, payback: '15,4 tháng', token: '--c-data-ebit'
     },
     townhouse: {
       name: 'Nhà phố lõi & Flagship (Ngô Văn Năm, Thảo Điền...)',
       cogs: 31.0, labor: 18.5, rent: 16.0, opex: 15.0, da: 5.5,
-      rev: 580.0, payback: '13,5 tháng', color: '#9c89b8'
+      rev: 580.0, payback: '13,5 tháng', token: '--c-data-hq'
     },
     kiosk: {
       name: 'Cộng sinh Khách sạn & Kiosk mới (M Village, Ngọc Hà...)',
       cogs: 29.5, labor: 20.5, rent: 13.9, opex: 15.8, da: 5.5,
-      rev: 251.7, payback: '12,9 tháng', color: '#8dc665'
+      rev: 251.7, payback: '12,9 tháng', token: '--c-data-labor'
     }
   };
 
@@ -61,7 +83,7 @@
     { name: 'IFC Tower Tây Hồ Tây', addr: '6 Hoàng Minh Thảo, Tây Hồ Tây', city: 'Hà Nội', variant: 'office', hours: '07:00–17:00', closeEarly: true, rev: 390, ebit: 22.0, anchor: 'Cắt ca sớm 17:00' },
 
     // 4 Shophouse Tier A (2-floor high volume)
-    { name: 'SALA Sarica/Sarina', addr: 'C1 Sarina, 62 Hoàng Thế Thiện, TP. Thủ Đức', city: 'TP.HCM', variant: 'shophouseA', hours: '07:00–21:30 (7 ngày)', closeEarly: false, rev: 720, ebit: 15.3, anchor: 'Bill thật #120244 (18:25 T7)' },
+    { name: 'SALA Sarica/Sarina', addr: 'C1 Sarina, 62 Hoàng Thế Thiện, TP. Thủ Đức', city: 'TP.HCM', variant: 'shophouseA', hours: '07:00–21:30 (7 ngày)', closeEarly: false, rev: 720, ebit: 15.3, anchor: 'Bill thật số 120244 (18:25 T7)' },
     { name: 'Vinhomes Central Park', addr: 'Park 4, 208 Nguyễn Hữu Cảnh, Bình Thạnh', city: 'TP.HCM', variant: 'shophouseA', hours: '07:00–21:30 (7 ngày)', closeEarly: false, rev: 740, ebit: 15.5, anchor: 'Maps 4,8★ (379 rv / 13 th)' },
     { name: 'Saigon Pearl', addr: '92 Nguyễn Hữu Cảnh, Bình Thạnh', city: 'TP.HCM', variant: 'shophouseA', hours: '07:00–21:30 (7 ngày)', closeEarly: false, rev: 660, ebit: 14.6, anchor: 'Khu cư dân & Expat cao cấp' },
     { name: 'Tống Hữu Định (Thảo Điền)', addr: '36 Tống Hữu Định, TP. Thủ Đức', city: 'TP.HCM', variant: 'shophouseA', hours: '07:00–21:30 (7 ngày)', closeEarly: false, rev: 680, ebit: 14.9, anchor: 'Trục Expat Thảo Điền' },
@@ -79,8 +101,8 @@
     { name: 'Midori Park The Ten', addr: 'B1-07 Lý Thái Tổ, TP. Mới', city: 'Tỉnh khác', variant: 'shophouseStd', hours: '07:00–21:30', closeEarly: false, rev: 380, ebit: 12.2, anchor: 'KĐT chuyên gia Nhật, Bình Dương' },
 
     // 11 Townhouse Core & Flagship Roastery
-    { name: 'Ngô Văn Năm', addr: '19A Ngô Văn Năm, Quận 1', city: 'TP.HCM', variant: 'townhouse', hours: '07:00–21:30', closeEarly: false, rev: 680, ebit: 15.2, anchor: 'Bill #200245 + HĐ #10049' },
-    { name: 'Centec (Hai Bà Trưng)', addr: 'Hẻm 145 Hai Bà Trưng, Quận 3', city: 'TP.HCM', variant: 'townhouse', hours: '07:00–21:30', closeEarly: false, rev: 640, ebit: 14.6, anchor: 'Bill thật #210231 (iPOS)' },
+    { name: 'Ngô Văn Năm', addr: '19A Ngô Văn Năm, Quận 1', city: 'TP.HCM', variant: 'townhouse', hours: '07:00–21:30', closeEarly: false, rev: 680, ebit: 15.2, anchor: 'Bill số 200245 + HĐ số 10049' },
+    { name: 'Centec (Hai Bà Trưng)', addr: 'Hẻm 145 Hai Bà Trưng, Quận 3', city: 'TP.HCM', variant: 'townhouse', hours: '07:00–21:30', closeEarly: false, rev: 640, ebit: 14.6, anchor: 'Bill thật số 210231 (iPOS)' },
     { name: 'Roastery Thảo Điền', addr: '01 Đường số 10, Thảo Điền (Flagship)', city: 'TP.HCM', variant: 'townhouse', hours: '07:00–21:30', closeEarly: false, rev: 650, ebit: 14.3, anchor: 'Xưởng rang mở Loring S15' },
     { name: 'Tú Xương', addr: '6E Tú Xương, Quận 3', city: 'TP.HCM', variant: 'townhouse', hours: '07:00–21:30', closeEarly: false, rev: 600, ebit: 14.0, anchor: 'Biệt thự sân vườn trung tâm' },
     { name: 'Hồ Con Rùa', addr: '10 Công trường Quốc Tế, Quận 3', city: 'TP.HCM', variant: 'townhouse', hours: '07:00–21:30', closeEarly: false, rev: 610, ebit: 14.3, anchor: 'Vị trí điểm nhấn trung tâm' },
@@ -99,7 +121,7 @@
     { name: 'Nguyễn Văn Thương', addr: '75 Nguyễn Văn Thương, P. Thạnh Mỹ Tây', city: 'TP.HCM', variant: 'kiosk', hours: '07:00–21:30', closeEarly: false, rev: 270, ebit: 15.4, anchor: 'Danh sách chính thức everyhalf.vn' },
     { name: 'Thi Sách', addr: '26 Thi Sách, P. Sài Gòn (Q.1)', city: 'TP.HCM', variant: 'kiosk', hours: '07:00–21:30', closeEarly: false, rev: 225, ebit: 13.5, anchor: 'Danh sách chính thức everyhalf.vn' },
     { name: 'Hanoi Tower Thợ Nhuộm', addr: '69 Thợ Nhuộm, Hoàn Kiếm', city: 'Hà Nội', variant: 'kiosk', hours: '07:00–21:30', closeEarly: false, rev: 275, ebit: 15.2, anchor: 'Cộng sinh căn hộ dịch vụ' },
-    { name: 'Ngọc Hà Kiosk', addr: '19C Ngọc Hà, Ba Đình', city: 'Hà Nội', variant: 'kiosk', hours: '07:00–21:30', closeEarly: false, rev: 220, ebit: 13.8, anchor: 'HĐ thật #2399 (~80 đơn/ngày)' },
+    { name: 'Ngọc Hà Kiosk', addr: '19C Ngọc Hà, Ba Đình', city: 'Hà Nội', variant: 'kiosk', hours: '07:00–21:30', closeEarly: false, rev: 220, ebit: 13.8, anchor: 'HĐ thật số 2399 (~80 đơn/ngày)' },
     { name: 'Châu Long', addr: '34 Châu Long, Ba Đình', city: 'Hà Nội', variant: 'kiosk', hours: '07:30–21:30', closeEarly: false, rev: 230, ebit: 14.0, anchor: 'Nhà phố quy mô gọn HN' },
     { name: 'Làng Lụa Hội An', addr: '28 Nguyễn Tất Thành, Hội An Tây', city: 'Đà Nẵng', variant: 'kiosk', hours: '07:00–20:30', closeEarly: false, rev: 215, ebit: 14.2, anchor: 'Cộng sinh khuôn viên du lịch' },
     { name: 'Vincom Đà Nẵng', addr: '910A Ngô Quyền, An Hải', city: 'Đà Nẵng', variant: 'kiosk', hours: '07:00–21:30', closeEarly: false, rev: 205, ebit: 13.2, anchor: 'Danh sách chính thức everyhalf.vn' },
@@ -107,11 +129,11 @@
   ];
 
   const VARIANT_LABELS = {
-    office: { label: 'Office Lobby', color: '#f5ba84' },
-    shophouseA: { label: 'Shophouse Hạng A', color: '#5bb6d2' },
-    shophouseStd: { label: 'Shophouse Tiêu chuẩn', color: '#658dc6' },
-    townhouse: { label: 'Nhà phố & Flagship', color: '#9c89b8' },
-    kiosk: { label: 'Khách sạn & Kiosk mới', color: '#8dc665' }
+    office: { label: 'Office Lobby', token: '--c-data-cogs' },
+    shophouseA: { label: 'Shophouse Hạng A', token: '--c-data-opex' },
+    shophouseStd: { label: 'Shophouse Tiêu chuẩn', token: '--c-data-ebit' },
+    townhouse: { label: 'Nhà phố & Flagship', token: '--c-data-hq' },
+    kiosk: { label: 'Khách sạn & Kiosk mới', token: '--c-data-labor' }
   };
 
   /* ------------------------------------------------------------------------
@@ -140,12 +162,12 @@
      ------------------------------------------------------------------------ */
   const docSala = document.getElementById('doc-sala');
   const docMinv = document.getElementById('doc-minvoice');
-  const receiptTabs = document.querySelectorAll('.receipt-tab');
+  const receiptTabs = document.querySelectorAll('#act-receipts .receipt-tab');
 
   function showReceipt(key) {
     const isSala = key === 'sala';
-    docSala.style.display = isSala ? 'block' : 'none';
-    docMinv.style.display = isSala ? 'none' : 'block';
+    docSala.hidden = !isSala;
+    docMinv.hidden = isSala;
     receiptTabs.forEach(t => {
       const active = t.dataset.doc === key;
       t.classList.toggle('is-active', active);
@@ -213,20 +235,26 @@
     const rOut2 = 198;
 
     const innerSlices = [
-      { id: 'cogs', label: 'Giá vốn (COGS)', val: cogs, color: '#f5ba84' },
-      { id: 'labor', label: 'Nhân sự quán', val: labor, color: '#8dc665' },
-      { id: 'opex', label: 'Mặt bằng & OpEx', val: +(rent + opex).toFixed(2), color: '#658dc6' },
-      { id: 'da', label: 'Khấu hao', val: da, color: '#b8c6d6' },
-      { id: 'ebit', label: 'Lãi tại quán (Store EBIT)', val: Math.max(0.5, ebit), color: '#5bb6d2' }
+      { id: 'cogs', label: 'Giá vốn (COGS)', val: cogs, color: dsColor('--c-data-cogs', 'currentColor') },
+      { id: 'labor', label: 'Nhân sự quán', val: labor, color: dsColor('--c-data-labor', 'currentColor') },
+      { id: 'opex', label: 'Mặt bằng & OpEx', val: +(rent + opex).toFixed(2), color: dsColor('--c-data-opex', 'currentColor') },
+      { id: 'da', label: 'Khấu hao', val: da, color: dsColor('--c-data-da', 'currentColor') },
+      { id: 'ebit', label: 'Lãi tại quán (Store EBIT)', val: Math.max(0.5, ebit), color: dsColor('--c-data-ebit', 'currentColor') }
     ];
 
     // Outer breakdown slices for COGS and Occupancy/OpEx
     const outerSlices = [
-      { parent: 'cogs', label: 'Hạt & sữa', val: +(cogs * 0.62).toFixed(2), color: 'rgba(245, 186, 132, 0.72)' },
-      { parent: 'cogs', label: 'Bánh, bao bì, hao hụt', val: +(cogs * 0.38).toFixed(2), color: 'rgba(245, 186, 132, 0.42)' },
-      { parent: 'opex', label: 'Mặt bằng', val: rent, color: 'rgba(101, 141, 198, 0.75)' },
-      { parent: 'opex', label: 'Điện, app, POS', val: opex, color: 'rgba(101, 141, 198, 0.42)' }
+      { parent: 'cogs', label: 'Hạt & sữa', val: +(cogs * 0.62).toFixed(2), color: dsColor('--c-data-cogs', 'currentColor'), baseOp: 0.72 },
+      { parent: 'cogs', label: 'Bánh, bao bì, hao hụt', val: +(cogs * 0.38).toFixed(2), color: dsColor('--c-data-cogs', 'currentColor'), baseOp: 0.42 },
+      { parent: 'opex', label: 'Mặt bằng', val: rent, color: dsColor('--c-data-opex', 'currentColor'), baseOp: 0.75 },
+      { parent: 'opex', label: 'Điện, app, POS', val: opex, color: dsColor('--c-data-opex', 'currentColor'), baseOp: 0.42 }
     ];
+
+    const cInk = dsColor('--ink', 'currentColor');
+    const cInkSoft = dsColor('--ink-soft', 'currentColor');
+    const cInkMuted = dsColor('--ink-muted', 'currentColor');
+    const cBg = dsColor('--bg', 'transparent');
+    const cOnAccent = dsColor('--ink-on-accent', 'currentColor');
 
     let curDeg = 0;
     let html = '';
@@ -238,16 +266,17 @@
       const end = curDeg + sweep;
       parentRanges[s.id] = { start, end };
       const isFocused = focus === s.id || focus === 'all';
-      const stroke = focus === s.id ? '#000000' : '#f9f9f9';
+      const stroke = focus === s.id ? cInk : cBg;
       const sw = focus === s.id ? 2.4 : 1.5;
       const opacity = isFocused ? 1 : 0.32;
+      const labelColor = s.id === 'ebit' ? cOnAccent : cInk;
 
       html += `<path class="sunburst-arc" data-slice="${s.id}" d="${arcPath(cx, cy, rIn1, rOut1, start, end)}" fill="${s.color}" fill-opacity="${opacity}" stroke="${stroke}" stroke-width="${sw}"></path>`;
 
       if (sweep > 22) {
         const mid = start + sweep / 2;
         const lp = polarToCartesian(cx, cy, (rIn1 + rOut1) / 2, mid);
-        html += `<text x="${lp.x.toFixed(1)}" y="${lp.y.toFixed(1)}" text-anchor="middle" dominant-baseline="central" font-family="Be Vietnam Pro, sans-serif" font-size="11.5" font-weight="600" fill="#111" opacity="${isFocused ? 1 : 0.45}">${formatPct(s.val)}</text>`;
+        html += `<text class="svg-lbl--strong" x="${lp.x.toFixed(1)}" y="${lp.y.toFixed(1)}" text-anchor="middle" dominant-baseline="central" fill="${labelColor}" opacity="${isFocused ? 1 : 0.45}">${formatPct(s.val)}</text>`;
       }
       curDeg = end;
     });
@@ -262,13 +291,13 @@
       children.forEach(ch => {
         const cSweep = ((ch.val / totalChild) * (range.end - range.start));
         const cEnd = cStart + cSweep;
-        const op = focus === pid ? 1 : (showOuter ? 0.55 : 0.18);
-        html += `<path d="${arcPath(cx, cy, rIn2, rOut2, cStart, cEnd)}" fill="${ch.color}" fill-opacity="${op}" stroke="#f9f9f9" stroke-width="1.2"></path>`;
+        const op = focus === pid ? ch.baseOp : (showOuter ? ch.baseOp * 0.6 : 0.16);
+        html += `<path d="${arcPath(cx, cy, rIn2, rOut2, cStart, cEnd)}" fill="${ch.color}" fill-opacity="${op.toFixed(2)}" stroke="${cBg}" stroke-width="1.2"></path>`;
         if (focus === pid && cSweep > 18) {
           const mid = cStart + cSweep / 2;
           const lp = polarToCartesian(cx, cy, rOut2 + 16, mid);
           const anchor = lp.x > cx + 12 ? 'start' : (lp.x < cx - 12 ? 'end' : 'middle');
-          html += `<text x="${lp.x.toFixed(1)}" y="${lp.y.toFixed(1)}" text-anchor="${anchor}" dominant-baseline="central" font-family="Be Vietnam Pro, sans-serif" font-size="11" font-weight="500" fill="#222">${ch.label} (${formatPct(ch.val)})</text>`;
+          html += `<text class="svg-lbl" x="${lp.x.toFixed(1)}" y="${lp.y.toFixed(1)}" text-anchor="${anchor}" dominant-baseline="central" fill="${cInkSoft}">${ch.label} (${formatPct(ch.val)})</text>`;
         }
         cStart = cEnd;
       });
@@ -294,9 +323,9 @@
     }
 
     html += `
-      <text x="${cx}" y="${cy - 24}" text-anchor="middle" font-family="Be Vietnam Pro, sans-serif" font-size="12" font-weight="600" fill="#333">${centerLabel}</text>
-      <text x="${cx}" y="${cy + 10}" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="34" font-weight="500" fill="#000">${centerPct}</text>
-      <text x="${cx}" y="${cy + 36}" text-anchor="middle" font-family="Be Vietnam Pro, sans-serif" font-size="11.5" fill="#666">${centerSub}</text>
+      <text class="svg-lbl--strong" x="${cx}" y="${cy - 24}" text-anchor="middle" fill="${cInkSoft}">${centerLabel}</text>
+      <text class="svg-center-val" x="${cx}" y="${cy + 10}" text-anchor="middle" fill="${cInk}">${centerPct}</text>
+      <text class="svg-lbl" x="${cx}" y="${cy + 36}" text-anchor="middle" fill="${cInkMuted}">${centerSub}</text>
     `;
 
     sunburstSvg.innerHTML = html;
@@ -316,7 +345,6 @@
   function updateMadlibs() {
     const vKey = mlVariant.value;
     const cDelta = parseFloat(mlCogs.value) || 0;
-    mlVariant.classList.remove('is-pulsing');
     renderSunburst({ variantKey: vKey, cogsDelta: cDelta, focus: 'ebit' });
   }
 
@@ -345,8 +373,7 @@
     document.getElementById('tip-name').textContent = `Every Half · ${store.name} (${store.city})`;
     const tag = document.getElementById('tip-variant');
     tag.textContent = vInfo.label;
-    tag.style.background = vInfo.color;
-    tag.style.color = '#111';
+    tag.className = 'store-tip__tag store-tip__tag--' + store.variant;
     document.getElementById('tip-meta').textContent = `${store.addr} · Giờ mở cửa: ${store.hours}`;
     document.getElementById('tip-rev').textContent = `${store.rev} triệu/th`;
     document.getElementById('tip-ebit').textContent = `${store.ebit.toFixed(1).replace('.', ',')}%`;
@@ -392,8 +419,13 @@
     let html = '';
     let finalH = 160;
 
+    const cInk = dsColor('--ink', 'currentColor');
+    const cBg = dsColor('--bg', 'transparent');
+    const cOffice = dsColor('--c-data-cogs', 'currentColor');
+    const cLate = dsColor('--c-data-opex', 'currentColor');
+
     function drawGroupBlock(g, startX, startY, availW, sqSize, gap) {
-      let out = `<text x="${startX}" y="${startY}" font-family="Be Vietnam Pro, sans-serif" font-size="12.5" font-weight="600" fill="#222">${g.title}</text>`;
+      let out = `<text class="svg-lbl--strong" x="${startX}" y="${startY}" fill="${cInk}">${g.title}</text>`;
       const topY = startY + 11;
       const cols = Math.max(1, Math.floor((availW + gap) / (sqSize + gap)));
       g.items.forEach((store, idx) => {
@@ -402,10 +434,10 @@
         const x = startX + col * (sqSize + gap);
         const y = topY + row * (sqSize + gap);
         const fill = groupMode === 'hours'
-          ? (store.closeEarly ? '#f5ba84' : '#5bb6d2')
-          : VARIANT_LABELS[store.variant].color;
+          ? (store.closeEarly ? cOffice : cLate)
+          : dsColor(VARIANT_LABELS[store.variant].token, 'currentColor');
         const isSel = store.name === selectedStoreName;
-        out += `<rect class="store-rect ${isSel ? 'is-selected' : ''}" data-store="${store.name}" x="${x}" y="${y}" width="${sqSize}" height="${sqSize}" rx="4" fill="${fill}" stroke="${isSel ? '#000' : '#f9f9f9'}" stroke-width="${isSel ? 2.2 : 1.2}"><title>${store.name} (${store.city}) — ${store.rev}tr/th</title></rect>`;
+        out += `<rect class="store-rect ${isSel ? 'is-selected' : ''}" data-store="${store.name}" x="${x}" y="${y}" width="${sqSize}" height="${sqSize}" rx="4" fill="${fill}" stroke="${isSel ? cInk : cBg}" stroke-width="${isSel ? 2.2 : 1.2}"><title>${store.name} (${store.city}) — ${store.rev}tr/th</title></rect>`;
       });
       const rowsUsed = Math.ceil(g.items.length / cols);
       const blockH = 11 + rowsUsed * (sqSize + gap);
@@ -525,6 +557,7 @@
     const sign = companyEbit >= 0 ? '+' : '';
     ebitEl.textContent = `${sign}${companyEbit.toFixed(2).replace('.', ',')} tỷ/th`;
     ebitEl.className = `scale-metric__num ${companyEbit >= 0 ? 'is-pos' : 'is-neg'}`;
+    if (window.DSUI && window.DSUI.syncSliders) window.DSUI.syncSliders();
   }
 
   scaleRange.addEventListener('input', updateScaleSimulator);
@@ -570,7 +603,6 @@
       } else if (stepIdx === 6) {
         mlVariant.value = 'office';
         mlCogs.value = '0';
-        mlVariant.classList.add('is-pulsing');
         renderSunburst({ variantKey: 'office', cogsDelta: 0, focus: 'ebit' });
       }
     }
@@ -640,6 +672,11 @@
       const mapSlice = { 13: 's2', 14: 's3', 15: 's5', 16: 's67' };
       activateBpSlice(mapSlice[stepIdx]);
     }
+
+    if (window.DSUI) {
+      if (window.DSUI.syncSelects) window.DSUI.syncSelects();
+      if (window.DSUI.syncSliders) window.DSUI.syncSliders();
+    }
   }
 
   /* ------------------------------------------------------------------------
@@ -651,8 +688,8 @@
       label: 'Milano',
       name: 'Milano Coffee',
       tier: 'Tầng 1 · Công nghiệp Nhượng quyền',
-      tierClass: 'pill--opex',
-      x: 590, y: 238, r: 22, color: '#94a3b8',
+      tierClass: 'data-pill--opex',
+      x: 590, y: 238, r: 22, token: '--c-data-da',
       scale: '2.000–2.500 điểm',
       price: '15k–30k ₫/ly',
       bean: 'Robusta công nghiệp',
@@ -663,8 +700,8 @@
       label: 'Highlands',
       name: 'Highlands Coffee',
       tier: 'Tầng 1 · Công nghiệp Mass',
-      tierClass: 'pill--opex',
-      x: 520, y: 196, r: 25, color: '#658dc6',
+      tierClass: 'data-pill--opex',
+      x: 520, y: 196, r: 25, token: '--c-data-opex',
       scale: '800–900+ quán',
       price: '29k–65k ₫/ly',
       bean: 'Blend công nghiệp lớn',
@@ -675,8 +712,8 @@
       label: 'Every Half',
       name: 'Every Half Coffee Roasters',
       tier: 'Tầng 2 · Scale-up Affordable Specialty',
-      tierClass: 'pill--ebit',
-      x: 365, y: 158, r: 24, color: '#6e58a0',
+      tierClass: 'data-pill--ebit',
+      x: 365, y: 158, r: 24, token: '--c-data-hq',
       scale: '47 cửa hàng',
       price: '50k–85k ₫/ly',
       bean: 'Nội địa 18→50 ha + nhập',
@@ -687,8 +724,8 @@
       label: 'Là Việt',
       name: 'Là Việt Coffee',
       tier: 'Tầng 3 · Boutique Nông sản',
-      tierClass: 'pill--labor',
-      x: 235, y: 175, r: 16, color: '#8dc665',
+      tierClass: 'data-pill--labor',
+      x: 235, y: 175, r: 16, token: '--c-data-labor',
       scale: '~10 cửa hàng',
       price: '45k–75k ₫/ly',
       bean: 'Arabica Cầu Đất',
@@ -699,8 +736,8 @@
       label: 'Bosgaurus / Okkio',
       name: 'Bosgaurus & Okkio Caffe',
       tier: 'Tầng 3 · Boutique Craft',
-      tierClass: 'pill--cogs',
-      x: 155, y: 122, r: 15, color: '#f5ba84',
+      tierClass: 'data-pill--cogs',
+      x: 155, y: 122, r: 15, token: '--c-data-cogs',
       scale: '3–5 cửa hàng',
       price: '65k–150k ₫/ly',
       bean: 'Nội địa + Nhập chọn lọc',
@@ -711,8 +748,8 @@
       label: 'XLIII (43 Factory)',
       name: 'XLIII Coffee (43 Factory)',
       tier: 'Tầng 3 · Ultra-Specialty Nhập khẩu',
-      tierClass: 'pill--cogs',
-      x: 140, y: 62, r: 17, color: '#f37043',
+      tierClass: 'data-pill--cogs',
+      x: 140, y: 62, r: 17, token: '--c-data-rent',
       scale: '3–4 flagship',
       price: '90k–300k+ ₫/ly',
       bean: '100% micro-lot nhập khẩu',
@@ -747,30 +784,39 @@
       return node;
     };
 
+    const cBorderSubtle = dsColor('--border-subtle', 'currentColor');
+    const cBorderStrong = dsColor('--border-strong', 'currentColor');
+    const cHq = dsColor('--c-data-hq', 'currentColor');
+    const cAccent = dsColor('--c-brand-accent', 'currentColor');
+    const cInk = dsColor('--ink', 'currentColor');
+    const cInkSoft = dsColor('--ink-soft', 'currentColor');
+    const cInkMuted = dsColor('--ink-muted', 'currentColor');
+    const cSurface = dsColor('--surface', 'transparent');
+
     // Grid & Axes
     [70, 145, 220].forEach(gy => {
-      svg.appendChild(el('line', { x1: 68, y1: gy, x2: 635, y2: gy, stroke: '#ececec', 'stroke-width': 1 }));
+      svg.appendChild(el('line', { x1: 68, y1: gy, x2: 635, y2: gy, stroke: cBorderSubtle, 'stroke-width': 1 }));
     });
-    svg.appendChild(el('line', { x1: 68, y1: 26, x2: 68, y2: 264, stroke: '#bdbdbd', 'stroke-width': 1.2 }));
-    svg.appendChild(el('line', { x1: 68, y1: 264, x2: 635, y2: 264, stroke: '#bdbdbd', 'stroke-width': 1.2 }));
+    svg.appendChild(el('line', { x1: 68, y1: 26, x2: 68, y2: 264, stroke: cBorderStrong, 'stroke-width': 1.2 }));
+    svg.appendChild(el('line', { x1: 68, y1: 264, x2: 635, y2: 264, stroke: cBorderStrong, 'stroke-width': 1.2 }));
 
     // Break-even Scale Zone (>= 20 stores for industrial/Loring roastery)
     if (showBreakEven) {
       svg.appendChild(el('rect', {
         x: 300, y: 26, width: 335, height: 238,
-        fill: 'rgba(110, 88, 160, 0.07)', stroke: '#6e58a0', 'stroke-dasharray': '4 3', 'stroke-width': 1
+        fill: cHq, 'fill-opacity': '0.07', stroke: cHq, 'stroke-dasharray': '4 3', 'stroke-width': 1
       }));
       svg.appendChild(el('text', {
-        x: 310, y: 42, fill: '#4f3d78', 'font-size': 11, 'font-weight': 600, 'font-family': 'Be Vietnam Pro, sans-serif'
+        x: 310, y: 42, fill: cAccent, class: 'svg-lbl--strong'
       }, 'Vùng vượt ngưỡng hòa vốn xưởng rang lớn (>= 20 quán)'));
     } else {
       // Highlight Every Half White Space oval
       svg.appendChild(el('ellipse', {
         cx: 365, cy: 158, rx: 72, ry: 42,
-        fill: 'rgba(110, 88, 160, 0.08)', stroke: '#6e58a0', 'stroke-dasharray': '4 3', 'stroke-width': 1.2
+        fill: cHq, 'fill-opacity': '0.08', stroke: cHq, 'stroke-dasharray': '4 3', 'stroke-width': 1.2
       }));
       svg.appendChild(el('text', {
-        x: 365, y: 108, 'text-anchor': 'middle', fill: '#4f3d78', 'font-size': 10.5, 'font-weight': 600, 'font-family': 'Be Vietnam Pro, sans-serif'
+        x: 365, y: 108, 'text-anchor': 'middle', fill: cAccent, class: 'svg-lbl--strong'
       }, 'Khoảng trống Affordable Specialty'));
     }
 
@@ -781,7 +827,7 @@
       { y: 224, txt: '30k' }
     ].forEach(t => {
       svg.appendChild(el('text', {
-        x: 60, y: t.y, 'text-anchor': 'end', fill: '#666', 'font-size': 10.5, 'font-family': 'JetBrains Mono, monospace'
+        x: 60, y: t.y, 'text-anchor': 'end', fill: cInkMuted, class: 'svg-lbl'
       }, t.txt));
     });
 
@@ -794,11 +840,11 @@
       { x: 605, txt: '2.000+' }
     ].forEach(t => {
       svg.appendChild(el('text', {
-        x: t.x, y: 282, 'text-anchor': 'middle', fill: '#666', 'font-size': 10.5, 'font-family': 'JetBrains Mono, monospace'
+        x: t.x, y: 282, 'text-anchor': 'middle', fill: cInkMuted, class: 'svg-lbl'
       }, t.txt));
     });
     svg.appendChild(el('text', {
-      x: 635, y: 296, 'text-anchor': 'end', fill: '#888', 'font-size': 9.5, 'font-style': 'italic', 'font-family': 'Be Vietnam Pro, sans-serif'
+      x: 635, y: 296, 'text-anchor': 'end', fill: cInkMuted, class: 'svg-note'
     }, 'Quy mô chuỗi (thang phi tuyến theo tầng)'));
 
     // Bubbles
@@ -807,18 +853,16 @@
       const g = el('g', { class: 'roast-bubble', tabindex: 0, role: 'button', 'aria-label': r.name });
       g.appendChild(el('circle', {
         cx: r.x, cy: r.y, r: r.r,
-        fill: r.color,
+        fill: dsColor(r.token, 'currentColor'),
         'fill-opacity': isSelected ? '0.92' : '0.68',
-        stroke: isSelected ? '#1a1a1a' : '#ffffff',
+        stroke: isSelected ? cInk : cSurface,
         'stroke-width': isSelected ? '2.5' : '1.5'
       }));
       const labelY = r.y > 210 ? r.y - r.r - 7 : r.y + r.r + 14;
       g.appendChild(el('text', {
         x: r.x, y: labelY, 'text-anchor': 'middle',
-        fill: isSelected ? '#000' : '#333',
-        'font-size': isSelected ? '11.5' : '10.5',
-        'font-weight': isSelected ? '700' : '500',
-        'font-family': 'Be Vietnam Pro, sans-serif'
+        fill: isSelected ? cInk : cInkSoft,
+        class: isSelected ? 'svg-lbl--strong' : 'svg-lbl'
       }, r.label));
       const selectHandler = () => {
         renderRoasteryMap(r.id, showBreakEven);
@@ -845,7 +889,7 @@
     s67: 'Lát cắt S6–S7 · Loyalty kép kéo tần suất tuần, Drip Bag mở rộng doanh thu ngoài quán'
   };
 
-  const bpTabs = document.querySelectorAll('.bp-tab');
+  const bpTabs = document.querySelectorAll('#act-cx .receipt-tab');
   const bpSlices = document.querySelectorAll('.bp-slice');
 
   function activateBpSlice(key) {
@@ -881,6 +925,27 @@
   );
 
   steps.forEach(s => observer.observe(s));
+
+  // Scroll-spy for nav.chapter-nav links
+  const navLinks = Array.from(document.querySelectorAll('.chapter-nav__link[href^="#"]'));
+  const navTargets = navLinks
+    .map((a) => ({ link: a, el: document.querySelector(a.getAttribute('href')) }))
+    .filter((item) => item.el);
+  const updateActiveNav = () => {
+    const marker = window.scrollY + 140;
+    let current = navTargets[0];
+    navTargets.forEach((item) => {
+      if (item.el.getBoundingClientRect().top + window.scrollY <= marker) current = item;
+    });
+    if (window.innerHeight + window.scrollY >= document.documentElement.scrollHeight - 40 && navTargets.length) {
+      current = navTargets[navTargets.length - 1];
+    }
+    if (current) {
+      navLinks.forEach((l) => l.classList.toggle('is-active', l === current.link));
+    }
+  };
+  window.addEventListener('scroll', updateActiveNav, { passive: true });
+  updateActiveNav();
 
   // Initial render
   showReceipt('sala');

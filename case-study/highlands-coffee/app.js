@@ -19,6 +19,49 @@
   window.addEventListener('scroll', updateProgress, { passive: true });
   updateProgress();
 
+  function dsColor(name, fallback) {
+    const v = getComputedStyle(document.documentElement).getPropertyValue(name).trim();
+    return v || fallback;
+  }
+  const tocMenu = document.getElementById('toc-menu');
+  const desktopMQ = window.matchMedia('(min-width: 64em)');
+  const syncToc = function () {
+    if (!tocMenu) return;
+    if (desktopMQ.matches) tocMenu.setAttribute('open', '');
+    else tocMenu.removeAttribute('open');
+  };
+  syncToc();
+  desktopMQ.addEventListener('change', syncToc);
+  document.querySelectorAll('.chapter-nav__link').forEach(function (a) {
+    a.addEventListener('click', function () {
+      document.querySelectorAll('.chapter-nav__link').forEach(function (l) { l.classList.remove('is-active'); });
+      a.classList.add('is-active');
+      if (!desktopMQ.matches && tocMenu) tocMenu.removeAttribute('open');
+    });
+  });
+
+  // Scroll-spy for nav.chapter-nav links
+  const navLinks = Array.from(document.querySelectorAll('.chapter-nav__link[href^="#"]'));
+  const navTargets = navLinks
+    .map(function (a) { return { link: a, el: document.querySelector(a.getAttribute('href')) }; })
+    .filter(function (item) { return item.el; });
+  function updateActiveNav() {
+    const marker = window.scrollY + 140;
+    let current = navTargets[0];
+    navTargets.forEach(function (item) {
+      if (item.el.getBoundingClientRect().top + window.scrollY <= marker) current = item;
+    });
+    if (window.innerHeight + window.scrollY >= document.documentElement.scrollHeight - 40 && navTargets.length) {
+      current = navTargets[navTargets.length - 1];
+    }
+    if (current) {
+      navLinks.forEach(function (l) { l.classList.toggle('is-active', l === current.link); });
+    }
+  }
+  window.addEventListener('scroll', updateActiveNav, { passive: true });
+  updateActiveNav();
+
+
   /* ------------------------------------------------------------------------
      2. ACT 1: SAMPLE RECEIPT / PRICING TABS & (+) ANNOTATIONS
      ------------------------------------------------------------------------ */
@@ -162,13 +205,13 @@
         { val: '54,6 tỷ', lbl: 'Lãi ròng/tháng (10,8%)' }
       ],
       slices: [
-        { id: 'cogs', label: 'Giá vốn và phân phối (COGS)', pct: 28.4, color: '#e39a5c' },
-        { id: 'labor', label: 'Nhân sự cửa hàng (Loaded Labor)', pct: 15.1, color: '#5f8d4e' },
-        { id: 'rent', label: 'Tiền thuê mặt bằng và CAM', pct: 17.2, color: '#b22830' },
-        { id: 'opex', label: 'OpEx cửa hàng và CPG khác', pct: 11.5, color: '#5b7db1' },
-        { id: 'da', label: 'Khấu hao cửa hàng và nhà máy', pct: 8.1, color: '#9aa7b8' },
-        { id: 'hq', label: 'Quản lý chung trụ sở (HQ G&A)', pct: 5.4, color: '#7f6b8f' },
-        { id: 'ebit', label: 'Lợi nhuận hoạt động (EBIT)', pct: 14.2, color: '#2f8fa8' }
+        { id: 'cogs', label: 'Giá vốn và phân phối (COGS)', pct: 28.4, token: '--c-data-cogs' },
+        { id: 'labor', label: 'Nhân sự cửa hàng (Loaded Labor)', pct: 15.1, token: '--c-data-labor' },
+        { id: 'rent', label: 'Tiền thuê mặt bằng và CAM', pct: 17.2, token: '--c-data-rent' },
+        { id: 'opex', label: 'OpEx cửa hàng và CPG khác', pct: 11.5, token: '--c-data-opex' },
+        { id: 'da', label: 'Khấu hao cửa hàng và nhà máy', pct: 8.1, token: '--c-data-da' },
+        { id: 'hq', label: 'Quản lý chung trụ sở (HQ G&A)', pct: 5.4, token: '--c-data-hq' },
+        { id: 'ebit', label: 'Lợi nhuận hoạt động (EBIT)', pct: 14.2, token: '--c-data-ebit' }
       ]
     },
     v1: {
@@ -182,12 +225,12 @@
         { val: '29,2 th', lbl: 'Hoàn vốn (3,80 tỷ)' }
       ],
       slices: [
-        { id: 'cogs', label: 'Giá vốn bán lẻ (COGS)', pct: 27.0, color: '#e39a5c' },
-        { id: 'labor', label: 'Nhân sự đầy đủ (1,30x FT)', pct: 16.5, color: '#5f8d4e' },
-        { id: 'rent', label: 'Tiền thuê ngã tư (95 tr)', pct: 19.1, color: '#b22830' },
-        { id: 'opex', label: 'OpEx kiểm soát được tại quán', pct: 11.2, color: '#5b7db1' },
-        { id: 'da', label: 'Khấu hao cửa hàng (38 tr)', pct: 7.7, color: '#9aa7b8' },
-        { id: 'ebit', label: 'Store EBIT giữ lại tại quán', pct: 18.5, color: '#2f8fa8' }
+        { id: 'cogs', label: 'Giá vốn bán lẻ (COGS)', pct: 27.0, token: '--c-data-cogs' },
+        { id: 'labor', label: 'Nhân sự đầy đủ (1,30x FT)', pct: 16.5, token: '--c-data-labor' },
+        { id: 'rent', label: 'Tiền thuê ngã tư (95 tr)', pct: 19.1, token: '--c-data-rent' },
+        { id: 'opex', label: 'OpEx kiểm soát được tại quán', pct: 11.2, token: '--c-data-opex' },
+        { id: 'da', label: 'Khấu hao cửa hàng (38 tr)', pct: 7.7, token: '--c-data-da' },
+        { id: 'ebit', label: 'Store EBIT giữ lại tại quán', pct: 18.5, token: '--c-data-ebit' }
       ]
     },
     v2: {
@@ -201,12 +244,12 @@
         { val: '24,3 th', lbl: 'Hoàn vốn (3,40 tỷ)' }
       ],
       slices: [
-        { id: 'cogs', label: 'Giá vốn bán lẻ (nhiều Trà và Freeze)', pct: 26.2, color: '#e39a5c' },
-        { id: 'labor', label: 'Nhân sự đầy đủ (giờ TTTM)', pct: 15.8, color: '#5f8d4e' },
-        { id: 'rent', label: 'Thuê TTTM và chia sẻ DT (110 tr)', pct: 20.8, color: '#b22830' },
-        { id: 'opex', label: 'OpEx kiểm soát được tại quán', pct: 10.8, color: '#5b7db1' },
-        { id: 'da', label: 'Khấu hao cửa hàng (40 tr)', pct: 7.6, color: '#9aa7b8' },
-        { id: 'ebit', label: 'Store EBIT giữ lại tại quán', pct: 18.8, color: '#2f8fa8' }
+        { id: 'cogs', label: 'Giá vốn bán lẻ (nhiều Trà và Freeze)', pct: 26.2, token: '--c-data-cogs' },
+        { id: 'labor', label: 'Nhân sự đầy đủ (giờ TTTM)', pct: 15.8, token: '--c-data-labor' },
+        { id: 'rent', label: 'Thuê TTTM và chia sẻ DT (110 tr)', pct: 20.8, token: '--c-data-rent' },
+        { id: 'opex', label: 'OpEx kiểm soát được tại quán', pct: 10.8, token: '--c-data-opex' },
+        { id: 'da', label: 'Khấu hao cửa hàng (40 tr)', pct: 7.6, token: '--c-data-da' },
+        { id: 'ebit', label: 'Store EBIT giữ lại tại quán', pct: 18.8, token: '--c-data-ebit' }
       ]
     },
     v3: {
@@ -220,12 +263,12 @@
         { val: '22,9 th', lbl: 'Hoàn vốn (2,50 tỷ)' }
       ],
       slices: [
-        { id: 'cogs', label: 'Giá vốn bán lẻ (nhiều Phin và bánh)', pct: 27.8, color: '#e39a5c' },
-        { id: 'labor', label: 'Nhân sự đầy đủ (ca sáng dày)', pct: 17.2, color: '#5f8d4e' },
-        { id: 'rent', label: 'Thuê chân đế mềm hơn (64 tr)', pct: 16.3, color: '#b22830' },
-        { id: 'opex', label: 'OpEx kiểm soát được tại quán', pct: 11.0, color: '#5b7db1' },
-        { id: 'da', label: 'Khấu hao cửa hàng (30 tr)', pct: 7.6, color: '#9aa7b8' },
-        { id: 'ebit', label: 'Store EBIT giữ lại tại quán', pct: 20.1, color: '#2f8fa8' }
+        { id: 'cogs', label: 'Giá vốn bán lẻ (nhiều Phin và bánh)', pct: 27.8, token: '--c-data-cogs' },
+        { id: 'labor', label: 'Nhân sự đầy đủ (ca sáng dày)', pct: 17.2, token: '--c-data-labor' },
+        { id: 'rent', label: 'Thuê chân đế mềm hơn (64 tr)', pct: 16.3, token: '--c-data-rent' },
+        { id: 'opex', label: 'OpEx kiểm soát được tại quán', pct: 11.0, token: '--c-data-opex' },
+        { id: 'da', label: 'Khấu hao cửa hàng (30 tr)', pct: 7.6, token: '--c-data-da' },
+        { id: 'ebit', label: 'Store EBIT giữ lại tại quán', pct: 20.1, token: '--c-data-ebit' }
       ]
     },
     v4: {
@@ -239,12 +282,12 @@
         { val: '21,7 th', lbl: 'Hoàn vốn (2,65 tỷ)' }
       ],
       slices: [
-        { id: 'cogs', label: 'Giá vốn bán lẻ (COGS)', pct: 27.3, color: '#e39a5c' },
-        { id: 'labor', label: 'Nhân sự tinh gọn (ki-ốt 1–2 người)', pct: 17.2, color: '#5f8d4e' },
-        { id: 'rent', label: 'Thuê bình quân Flagship và ki-ốt', pct: 15.6, color: '#b22830' },
-        { id: 'opex', label: 'OpEx kiểm soát được tại quán', pct: 10.6, color: '#5b7db1' },
-        { id: 'da', label: 'Khấu hao cửa hàng (31,7 tr)', pct: 7.6, color: '#9aa7b8' },
-        { id: 'ebit', label: 'Store EBIT giữ lại tại quán', pct: 21.7, color: '#2f8fa8' }
+        { id: 'cogs', label: 'Giá vốn bán lẻ (COGS)', pct: 27.3, token: '--c-data-cogs' },
+        { id: 'labor', label: 'Nhân sự tinh gọn (ki-ốt 1–2 người)', pct: 17.2, token: '--c-data-labor' },
+        { id: 'rent', label: 'Thuê bình quân Flagship và ki-ốt', pct: 15.6, token: '--c-data-rent' },
+        { id: 'opex', label: 'OpEx kiểm soát được tại quán', pct: 10.6, token: '--c-data-opex' },
+        { id: 'da', label: 'Khấu hao cửa hàng (31,7 tr)', pct: 7.6, token: '--c-data-da' },
+        { id: 'ebit', label: 'Store EBIT giữ lại tại quán', pct: 21.7, token: '--c-data-ebit' }
       ]
     }
   };
@@ -301,19 +344,19 @@
         '<path d="' +
           d +
           '" fill="' +
-          sl.color +
+          dsColor(sl.token, 'currentColor') +
           '" opacity="' +
           (isDimmed ? '0.2' : '0.96') +
-          '" style="transition: opacity 200ms ease;"></path>'
+          '"></path>'
       );
     });
 
     svgEl.innerHTML =
       paths.join('') +
-      '<text x="120" y="116" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="22" font-weight="700" fill="#1a1a1a">' +
+      '<text class="donut-center-val" x="120" y="116" text-anchor="middle" fill="' + dsColor('--ink', 'currentColor') + '">' +
       profile.centerTop +
       '</text>' +
-      '<text x="120" y="135" text-anchor="middle" font-family="Be Vietnam Pro, sans-serif" font-size="10.5" fill="#666666">' +
+      '<text class="donut-center-sub" x="120" y="135" text-anchor="middle" fill="' + dsColor('--ink-muted', 'currentColor') + '">' +
       profile.centerSub +
       '</text>';
 
@@ -325,9 +368,7 @@
           '<div class="legend-item' +
           (isFocused ? ' is-focused' : '') +
           (isDimmed ? ' is-dimmed' : '') +
-          '"><span class="legend-item__left"><span class="legend-swatch" style="background:' +
-          sl.color +
-          '"></span><span>' +
+          '"><span class="legend-item__left"><span class="legend-swatch legend-swatch--' + sl.id + '"></span><span>' +
           sl.label +
           '</span></span><span class="legend-val">' +
           sl.pct.toFixed(1).replace('.', ',') +
@@ -481,6 +522,7 @@
     if (simEbitdaEl) simEbitdaEl.textContent = newEbitda.toFixed(1).replace('.', ',') + ' tỷ';
     if (simEbitMarginEl) simEbitMarginEl.textContent = newEbitPct.toFixed(1).replace('.', ',') + '%';
     if (simFcfEl) simFcfEl.textContent = (newFcf >= 0 ? '+' : '') + newFcf.toFixed(1).replace('.', ',') + ' tỷ';
+    if (window.DSUI && window.DSUI.syncSliders) window.DSUI.syncSliders();
   }
 
   if (scaleRangeEl) {
@@ -551,6 +593,11 @@
       updateSimulator(0);
       if (unitFilterEl) unitFilterEl.value = 'all';
       filterUnitGrid('all');
+    }
+
+    if (window.DSUI) {
+      if (window.DSUI.syncSelects) window.DSUI.syncSelects();
+      if (window.DSUI.syncSliders) window.DSUI.syncSliders();
     }
   }
 

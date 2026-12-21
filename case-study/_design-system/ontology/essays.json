@@ -4,9 +4,9 @@
   "ruling_id": "R-001",
   "policy": "Applies to the 3 existing visual essays below AND every future case-study/<slug>/index.html generated via /fnb-case-study-orchestrator (auto-discovered by verify_design_system.py --all).",
   "essays": [
-    { "slug": "every-half", "status": "baseline_pending_migration", "localCss": "case-study/every-half/local.css", "ruling_id": "R-007" },
-    { "slug": "highlands-coffee", "status": "baseline_pending_migration", "localCss": "case-study/highlands-coffee/local.css", "ruling_id": "R-007" },
-    { "slug": "every-half-mplaza", "status": "baseline_pending_migration", "localCss": "case-study/every-half-mplaza/local.css", "ruling_id": "R-007" }
+    { "slug": "every-half", "status": "migrated_14_of_14", "localCss": "case-study/every-half/local.css", "ruling_id": "R-007" },
+    { "slug": "highlands-coffee", "status": "migrated_14_of_14", "localCss": "case-study/highlands-coffee/local.css", "ruling_id": "R-007" },
+    { "slug": "every-half-mplaza", "status": "migrated_14_of_14", "localCss": "case-study/every-half-mplaza/local.css", "ruling_id": "R-007" }
   ],
   "out_of_scope": [
     "case-study/every-half/service-blueprint/every-half-cx-blueprint.html",

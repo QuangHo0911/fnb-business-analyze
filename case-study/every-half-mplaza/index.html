@@ -9,27 +9,40 @@
   <meta property="og:description" content="Mô hình cơ sở bottom-up đầy đủ 5 bảng tính CapEx, mặt bằng, lương, OpEx và giá vốn cho chi nhánh Every Half mPlaza (70 m2, 343,8 triệu hòa vốn mỗi tháng).">
   <meta property="og:image" content="assets/hero-every-half-mplaza.jpg">
   <meta property="og:type" content="article">
-  <!-- Vietnamese-Complete Web Fonts: Lora (Editorial Serif) + Be Vietnam Pro (UI Sans) + JetBrains Mono -->
+  <!-- Shared Visual Essay Design System (R-002, R-011: Inter only) -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&family=JetBrains+Mono:wght@400;500;600;700&family=Lora:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../_design-system/tokens.css">
+  <link rel="stylesheet" href="../_design-system/essay.css">
+  <link rel="stylesheet" href="../_design-system/components.css">
+  <link rel="stylesheet" href="local.css">
 </head>
 <body>
-  <div class="progress-bar" id="progressBar" aria-hidden="true"></div>
+  <div class="progress-bar" id="progress-bar" aria-hidden="true"></div>
 
   <header class="masthead">
-    <a class="masthead__brand" href="../every-half/">
-      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-        <path d="M17 8h1a4 4 0 1 1 0 8h-1"></path>
-        <path d="M3 8h14v9a4 4 0 0 1-4 4H7a4 4 0 0 1-4-4Z"></path>
-        <line x1="6" y1="2" x2="6" y2="4"></line>
-        <line x1="10" y1="2" x2="10" y2="4"></line>
-        <line x1="14" y1="2" x2="14" y2="4"></line>
-      </svg>
-      <span>F&amp;B Business Analyze</span>
-    </a>
-    <span class="masthead__meta">Visual Essay · Base Case · 12/2026</span>
+    <div class="masthead__inner">
+      <a class="masthead__brand" href="../every-half/">
+        <svg class="ui-icon ui-icon--md" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 17V7" /> <path d="M16 8h-6a2 2 0 0 0 0 4h4a2 2 0 0 1 0 4H8" /> <path d="M4 3a1 1 0 0 1 1-1 1.3 1.3 0 0 1 .7.2l.933.6a1.3 1.3 0 0 0 1.4 0l.934-.6a1.3 1.3 0 0 1 1.4 0l.933.6a1.3 1.3 0 0 0 1.4 0l.933-.6a1.3 1.3 0 0 1 1.4 0l.934.6a1.3 1.3 0 0 0 1.4 0l.933-.6A1.3 1.3 0 0 1 19 2a1 1 0 0 1 1 1v18a1 1 0 0 1-1 1 1.3 1.3 0 0 1-.7-.2l-.933-.6a1.3 1.3 0 0 0-1.4 0l-.934.6a1.3 1.3 0 0 1-1.4 0l-.933-.6a1.3 1.3 0 0 0-1.4 0l-.933.6a1.3 1.3 0 0 1-1.4 0l-.934-.6a1.3 1.3 0 0 0-1.4 0l-.933.6a1.3 1.3 0 0 1-.7.2 1 1 0 0 1-1-1z" /></svg>
+        <span>Every Half mPlaza</span>
+      </a>
+      <span class="masthead__meta">Visual Essay · Base Case · 12/2026</span>
+      <details class="toc-menu" id="toc-menu">
+        <summary class="toc-menu__trigger">
+          <span>Mục lục</span>
+          <svg class="ui-icon toc-menu__chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m6 9 6 6 6-6" /></svg>
+        </summary>
+        <nav class="chapter-nav" aria-label="Điều hướng chương">
+          <a class="chapter-nav__link is-active" href="#tldr">Tóm tắt</a>
+          <a class="chapter-nav__link" href="#act2Scrolly">Quan sát</a>
+          <a class="chapter-nav__link" href="#act3Scrolly">Chi phí</a>
+          <a class="chapter-nav__link" href="#act4Scrolly">Hòa vốn</a>
+          <a class="chapter-nav__link" href="#tables">5 Bảng</a>
+          <a class="chapter-nav__link" href="#method">Nguồn</a>
+        </nav>
+      </details>
+    </div>
   </header>
 
   <main>
@@ -40,9 +53,7 @@
       <p class="hero__deck">Từ sự tò mò mỗi lần ghé quán, bài viết đi qua ba bước tính ngược để ước lượng chi nhánh Every Half mPlaza tốn 226,2 triệu định phí mỗi tháng và cần 119 hóa đơn mỗi ngày để hòa vốn.</p>
       <div class="hero__meta">
         <span>Đơn vị: VNĐ (chưa VAT ở chi phí P&amp;L)</span>
-        <span>·</span>
         <span>Phạm vi: Kịch bản Cơ sở (70 m²)</span>
-        <span>·</span>
         <span>Dữ liệu công khai, không phải sổ nội bộ</span>
       </div>
       <figure class="editorial-figure">
@@ -51,26 +62,40 @@
       </figure>
     </section>
 
-    <section class="kpi-strip" aria-label="Bốn chỉ số cơ sở chính của Every Half mPlaza">
+    <section class="tldr-card" id="tldr" aria-label="Tóm tắt nhanh">
+      <div class="tldr-card__head"><svg class="ui-icon ui-icon--sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 5v16" /> <path d="M20.001 19A2 2 0 0 0 22 17V5a2 2 0 0 0-1.999-2L16 3.002A5 5 0 0 0 12 5a5 5 0 0 0-4-2H4a2 2 0 0 0-2 2v12a2 2 0 0 0 1.999 2H8a5 5 0 0 1 4 2 5 5 0 0 1 4-2z" /></svg> <span>TÓM TẮT NHANH (TL;DR)</span></div>
+      <ul class="tldr-card__list">
+        <li>CapEx ước tính cho mặt bằng 70 m² là <strong>1,43 tỷ đồng</strong> (43 hạng mục và 5% dự phòng; đặt cọc riêng 330,7 triệu).</li>
+        <li>Định phí cả khấu hao khoảng <strong>226,2 triệu đồng/tháng</strong>: thuê và CAM 110,2 tr, lương đầy đủ 66,9 tr, OpEx cố định 19,3 tr, D&amp;A 29,8 tr.</li>
+        <li>Ở kịch bản mở 30 ngày với Net AOV 96.000đ, chi nhánh cần <strong>119 bill/ngày</strong> để hòa vốn EBIT và <strong>155 bill/ngày</strong> để chạm biên 15%.</li>
+      </ul>
+    </section>
+
+    <aside class="disclaimer-box" id="disclaimer" aria-label="Lưu ý giới hạn nghiên cứu">
+      <div class="disclaimer-box__head"><svg class="ui-icon ui-icon--sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m21.73 18-8-14a2 2 0 0 0-3.48 0l-8 14A2 2 0 0 0 4 21h16a2 2 0 0 0 1.73-3" /> <path d="M12 9v4" /> <path d="M12 17h.01" /></svg> <span>LƯU Ý PHẠM VI &amp; GIỚI HẠN DỮ LIỆU</span></div>
+      <p>Bài viết trình bày kịch bản cơ sở ước tính ngược từ dữ liệu công khai, menu niêm yết và 7 ảnh thực tế chi nhánh Every Half mPlaza. Đây <strong>không phải</strong> báo cáo kiểm toán hay sổ sách nội bộ của doanh nghiệp; các giả định vận hành [T3] cần kiểm chứng thực địa trước khi dùng cho quyết định đầu tư.</p>
+    </aside>
+
+    <section class="kpi-strip kpi-strip--4" aria-label="Bốn chỉ số cơ sở chính của Every Half mPlaza">
       <article class="kpi-card">
         <div class="kpi-card__label">CapEx đầu tư ban đầu</div>
-        <div class="kpi-card__val">1,43 tỷ</div>
-        <div class="kpi-card__sub">43 hạng mục và 5% dự phòng; thêm cọc 330,7 triệu</div>
+        <div class="kpi-card__value">1,43 tỷ</div>
+        <div class="kpi-card__note">43 hạng mục và 5% dự phòng; thêm cọc 330,7 triệu</div>
       </article>
       <article class="kpi-card">
         <div class="kpi-card__label">Định phí cả khấu hao</div>
-        <div class="kpi-card__val">226,2 tr</div>
-        <div class="kpi-card__sub">Thuê 110,2 tr, lương 66,9 tr, OpEx 19,3 tr, D&amp;A 29,8 tr</div>
+        <div class="kpi-card__value">226,2 tr</div>
+        <div class="kpi-card__note">Thuê 110,2 tr, lương 66,9 tr, OpEx 19,3 tr, D&amp;A 29,8 tr</div>
       </article>
       <article class="kpi-card">
         <div class="kpi-card__label">Hòa vốn EBIT mỗi ngày</div>
-        <div class="kpi-card__val kpi-card__val--plum">119 bill</div>
-        <div class="kpi-card__sub">343,8 tr doanh thu thuần tháng (Net AOV 96.000đ)</div>
+        <div class="kpi-card__value kpi-card__value--accent">119 bill</div>
+        <div class="kpi-card__note">343,8 tr doanh thu thuần tháng (Net AOV 96.000đ)</div>
       </article>
       <article class="kpi-card">
         <div class="kpi-card__label">Đạt biên 15% chuẩn chuỗi</div>
-        <div class="kpi-card__val">155 bill</div>
-        <div class="kpi-card__sub">445,4 tr doanh thu thuần tháng; hoàn vốn 14,7 tháng</div>
+        <div class="kpi-card__value">155 bill</div>
+        <div class="kpi-card__note">445,4 tr doanh thu thuần tháng; hoàn vốn 14,7 tháng</div>
       </article>
     </section>
 
@@ -103,7 +128,7 @@
       <h2 class="act-header__title">Quan sát bảy ảnh thực tế để dựng lại mặt bằng 70 m² và nhịp ca của Unit 10C</h2>
     </div>
 
-    <div class="tile-wrapper" id="act2Scrolly">
+    <section class="tile-wrapper" id="act2Scrolly">
       <div class="viz-tile">
         <div class="viz-stage">
           <div class="viz-stage__head">
@@ -150,7 +175,7 @@
           <p>Google Maps ghi giờ mở từ 7 giờ sáng đến 6 giờ chiều cả tuần, còn website chính thức ghi tới 9 giờ 30 tối nên chi nhánh cần một cuộc gọi xác minh giờ thật.</p>
         </article>
       </div>
-    </div>
+    </section>
 
     <!-- ACT 3: STEP 2 COST STACK -->
     <div class="act-header">
@@ -158,7 +183,7 @@
       <h2 class="act-header__title">Ghép đơn giá thị trường thành 226,2 triệu định phí mỗi tháng và 34,2% biến phí</h2>
     </div>
 
-    <div class="tile-wrapper" id="act3Scrolly">
+    <section class="tile-wrapper" id="act3Scrolly">
       <div class="viz-tile">
         <div class="viz-stage">
           <div class="viz-stage__head">
@@ -198,7 +223,7 @@
           <p>Chính sách miễn phí đổi sữa yến mạch Oatside tiết kiệm khoảng 3.500 đồng mỗi ly so với sữa tươi Meiji. Tuy vậy, ở mức hòa vốn 343,8 triệu, riêng hoa hồng ứng dụng giao hàng 24 phần trăm đã lấy đi 16,5 triệu đồng.</p>
         </article>
       </div>
-    </div>
+    </section>
 
     <figure class="editorial-figure">
       <img src="assets/mid-reverse-costing.jpg" alt="Minh họa màu nước tĩnh vật gồm ly latte, bánh croissant, sổ tay vẽ mặt bằng tối giản, thước gỗ, bút máy và hộp cà phê màu cam đất" width="1280" height="720" loading="lazy">
@@ -211,7 +236,7 @@
       <h2 class="act-header__title">Thử kéo số hóa đơn mỗi ngày để xem mPlaza khi nào lỗ, hòa vốn và đạt biên 15%</h2>
     </div>
 
-    <div class="tile-wrapper" id="act4Scrolly">
+    <section class="tile-wrapper" id="act4Scrolly">
       <div class="viz-tile">
         <div class="viz-stage">
           <div class="viz-stage__head">
@@ -223,18 +248,18 @@
           <div class="sim-controls">
             <label class="sim-control-group" for="billSlider">
               <span>Bill/ngày: <strong id="billSliderVal">119</strong></span>
-              <input id="billSlider" class="scale-range" type="range" min="80" max="200" step="1" value="119">
+              <input id="billSlider" class="ui-slider scale-range" type="range" min="80" max="200" step="1" value="119">
             </label>
             <label class="sim-control-group" for="daysSelect">
               <span>Số ngày:</span>
-              <select id="daysSelect" class="madlib-select">
+              <select id="daysSelect" class="madlib-select" data-ui-select aria-label="Số ngày mở cửa mỗi tháng">
                 <option value="30" selected>30 ngày/tháng</option>
                 <option value="26">26 ngày (nghỉ CN)</option>
               </select>
             </label>
             <label class="sim-control-group" for="aovSelect">
               <span>Net AOV:</span>
-              <select id="aovSelect" class="control-select">
+              <select id="aovSelect" class="control-select" data-ui-select aria-label="Giá trị hóa đơn trung bình thuần">
                 <option value="96000" selected>96.000đ (cơ sở)</option>
                 <option value="108000">108.000đ (có bánh)</option>
                 <option value="115000">115.000đ (đơn nhóm)</option>
@@ -261,7 +286,7 @@
           <p>Để đạt biên 15 phần trăm như mức công bố cho cửa hàng trưởng thành của Every Half, chi nhánh cần bán khoảng 445,4 triệu đồng mỗi tháng, tức 155 hóa đơn mỗi ngày, khi đó thời gian hoàn vốn CapEx rút còn 14,7 tháng.</p>
         </article>
       </div>
-    </div>
+    </section>
 
     <!-- FULL 5 DETAILED TABLES (BASE CASE ONLY) -->
     <section class="tables-section" id="tables">
@@ -270,13 +295,13 @@
         <h2 class="act-header__title">Năm bảng tính chi tiết tách từng dòng một hạng mục để bạn tự kiểm tra</h2>
         <p>Toàn bộ năm bảng dưới đây hiển thị trọn vẹn kịch bản cơ sở cho Every Half mPlaza ở quy mô 70 m² mà không gộp chung các khoản nhỏ. Trên điện thoại, vuốt ngang bên trong từng bảng để xem đủ cột số liệu.</p>
       </div>
-      <div class="tbl-nav" role="navigation" aria-label="Nhảy nhanh tới từng bảng tính">
+      <nav class="tbl-nav" aria-label="Nhảy nhanh tới từng bảng tính">
         <button type="button" class="tbl-nav-btn is-active" data-target="tbl-capex">1. CapEx &amp; D&amp;A (43 dòng)</button>
         <button type="button" class="tbl-nav-btn" data-target="tbl-rent">2. Mặt bằng (Rent + CAM)</button>
         <button type="button" class="tbl-nav-btn" data-target="tbl-labor">3. Bảng lương (7 vị trí)</button>
         <button type="button" class="tbl-nav-btn" data-target="tbl-opex">4. OpEx (8 điện + 19 định + 3 biến)</button>
         <button type="button" class="tbl-nav-btn" data-target="tbl-cogs">5. % COGS Menu (30 món)</button>
-      </div>
+      </nav>
 
       <div id="allTablesMount"></div>
     </section>
@@ -287,22 +312,24 @@
     </figure>
 
     <!-- METHOD & AI DISCLOSURE -->
-    <section class="method-box" id="method">
+    <section class="method-section" id="method">
       <h2>Về dữ liệu, phương pháp và minh bạch hình minh họa</h2>
       <p>Case study này trình bày kịch bản cơ sở ước tính ngược từ dữ liệu công khai và bảy ảnh chụp thực tế của chi nhánh Every Half mPlaza, không phải báo cáo tài chính nội bộ của doanh nghiệp. Các con số tài chính gắn nhãn ba tầng gồm T1 là dữ liệu thực tế kiểm chứng trực tiếp, T2 là tham chiếu thị trường Việt Nam giai đoạn 2025 đến 2026 và T3 là giả định vận hành.</p>
       <ul>
         <li><strong>Dữ liệu đã xác minh trực tiếp:</strong> Hồ sơ chi nhánh và danh mục 27 sản phẩm CPG trên everyhalf.vn, hồ sơ Google Maps gồm 73 đánh giá và giờ mở cửa hiển thị, đối chiếu bảng giá menu niêm yết đồng giá tại bốn chi nhánh Thành phố Hồ Chí Minh, cùng bảy ảnh chụp thực tế không gian và thiết bị.</li>
         <li><strong>Ba việc kiểm chứng nhanh khi ghé quán:</strong> Gọi số 0838 999 057 chốt giờ đóng cửa thật giữa 18 giờ và 21 giờ 30, mua một ly cuối ngày đọc bốn số cuối mã đơn trên bill nhiệt iPOS, và đếm gạch sàn để khóa diện tích thật của phòng 10C.</li>
-        <li><strong>Minh bạch hình minh họa AI:</strong> Ba tranh minh họa màu nước trong bài được tạo bằng công cụ AI tạo hình theo phong cách mực bút và màu nước ấm hòa vào nền giấy #F9F9F9. Ảnh hoàn toàn không chứa chữ hay logo và chỉ minh họa bối cảnh câu chuyện, không phải ảnh chụp thực địa hay bản vẽ kỹ thuật.</li>
+        <li><strong>Minh bạch hình minh họa AI:</strong> Ba tranh minh họa màu nước trong bài được tạo bằng công cụ AI tạo hình (chưa ghi tên phiên bản mô hình cụ thể trong Stage 4 manifest) theo house style <code>japanese-ink-warm-watercolor</code> hòa vào nền giấy #F9F9F9. Ảnh hoàn toàn không chứa chữ hay logo và chỉ minh họa bối cảnh câu chuyện, không phải ảnh chụp thực địa hay bản vẽ kỹ thuật.</li>
       </ul>
       <p>Dữ liệu CSV gốc đi kèm dự án: <a href="data/mplaza-capex.csv">CapEx</a>, <a href="data/mplaza-rent-cam.csv">Mặt bằng</a>, <a href="data/mplaza-labor.csv">Bảng lương</a>, <a href="data/mplaza-opex.csv">OpEx</a>, <a href="data/mplaza-cogs-menu.csv">COGS Menu</a> và <a href="01-monthly-financial-statements.md">Báo cáo đầy đủ</a>.</p>
     </section>
   </main>
 
   <footer class="site-footer">
-    F&amp;B Business Analyze · Nghiên cứu độc lập Every Half mPlaza (Unit 10C) · Dữ liệu lưu tại repository GitHub
+    <span>F&amp;B Business Analyze · Nghiên cứu độc lập Every Half mPlaza (Unit 10C)</span>
+    <span>Dữ liệu lưu tại repository GitHub · Shared DS v1.0</span>
   </footer>
 
+  <script src="../_design-system/components.js"></script>
   <script src="app.js"></script>
 </body>
 </html>

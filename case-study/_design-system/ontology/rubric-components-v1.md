@@ -103,11 +103,11 @@
 | # | Component (`new-york-v4`) | Thư viện gốc phụ thuộc | Cách xử lý trung thực trong repo zero-build | Icon Lucide | Trạng thái |
 | :-: | :--- | :--- | :--- | :--- | :---: |
 | 55 | **`calendar`** | `react-day-picker` | Chuẩn hóa vỏ CSS lưới 7 cột + `--cell-size` (`36px`/`44px` mobile); logic ngày nếu cần dùng JS riêng | `chevron-left`, `chevron-right`, `chevron-down` | `SHELL` |
-| 56 | **`carousel`** | `embla-carousel-react` | CSS `display: flex; overflow-x: auto; scroll-snap-type: x mandatory` + nút tròn `size-8` (`mobile: 44px`) | `arrow-left`, `arrow-right` | `SHELL` |
+| 56 | **`carousel`** | `embla-carousel-react` | CSS `display: flex; overflow-x: auto; scroll-snap-type: x mandatory` + nút tròn `size-8` (`mobile: 44px`) | `chevron-left`, `chevron-right` | `SHELL` |
 | 57 | **`chart`** | `recharts` | Chuẩn hóa CSS container/legend/tooltip (`rounded-lg border px-2.5 py-1.5 text-xs shadow-xl`, dot `10×10px`); biểu đồ thật vẽ bằng `app.js` theo `R-008` | — | `SHELL` |
 | 58 | **`direction`** | Radix React Context (`DirectionProvider`) | Dùng thẳng thuộc tính HTML native `dir="ltr"` / `dir="rtl"` — không cần CSS/JS component | — | `NATIVE` |
 | 59 | **`form`** | `react-hook-form` | Thay bằng component `field` (`T2`) + HTML5 native validation (`required`, `min`, `max`, `:user-invalid`) | — | `NATIVE` |
-| 60 | **`message-scroller`** | `@shadcn/react/message-scroller` | CSS `overflow-y: auto; overscroll-behavior: contain` + nút `arrow-down` cuộn đáy bằng JS mỏng | `arrow-down` (`16px`) | `SHELL` |
+| 60 | **`message-scroller`** | `@shadcn/react/message-scroller` | CSS `overflow-y: auto; overscroll-behavior: contain` + nút `chevron-down` cuộn đáy bằng JS mỏng | `chevron-down` (`16px`) | `SHELL` |
 | 61 | **`resizable`** | `react-resizable-panels` | CSS `resize: horizontal` đơn giản hoặc thanh kéo `w-3 h-4 rounded-xs border` + pointer drag nếu có nhu cầu | `grip-vertical` (`10px`) | `SHELL` |
 
 > **Kiểm đếm:** `9 (T1) + 29 (T2) + 16 (T3) + 7 (T4) = 61 / 61` component chính thức `shadcn/ui new-york-v4` (`0` thiếu, `0` trùng).

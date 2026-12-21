@@ -83,34 +83,32 @@
     "lucide CDN runtime <script> breaking offline/zero-build simplicity",
     "decorative <svg> missing aria-hidden='true'",
     "icon-only buttons missing aria-label",
-    "scaling icon stroke non-uniformly with preserveAspectRatio='none'"
+    "scaling icon stroke non-uniformly with preserveAspectRatio='none'",
+    "shafted arrow icons (arrow-down/left/right) and OS triangles (▼/▾) — use Lucide chevron-* icons only"
   ],
   "canonicalCatalog": [
     {
       "name": "arrow-down",
       "shadcnAlias": "ArrowDownIcon",
-      "group": "shadcn-v4",
-      "usedBy": [
-        "message-scroller"
-      ],
+      "group": "deprecated",
+      "replacedBy": "chevron-down",
+      "usedBy": [],
       "svgInner": "<path d=\"M12 5v14\" /> <path d=\"m19 12-7 7-7-7\" />"
     },
     {
       "name": "arrow-left",
       "shadcnAlias": "ArrowLeft",
-      "group": "shadcn-v4",
-      "usedBy": [
-        "carousel"
-      ],
+      "group": "deprecated",
+      "replacedBy": "chevron-left",
+      "usedBy": [],
       "svgInner": "<path d=\"m12 19-7-7 7-7\" /> <path d=\"M19 12H5\" />"
     },
     {
       "name": "arrow-right",
       "shadcnAlias": "ArrowRight",
-      "group": "shadcn-v4",
-      "usedBy": [
-        "carousel"
-      ],
+      "group": "deprecated",
+      "replacedBy": "chevron-right",
+      "usedBy": [],
       "svgInner": "<path d=\"M5 12h14\" /> <path d=\"m12 5 7 7-7 7\" />"
     },
     {
@@ -135,6 +133,7 @@
         "accordion",
         "calendar",
         "combobox",
+        "message-scroller",
         "native-select",
         "navigation-menu",
         "select"
@@ -147,6 +146,7 @@
       "group": "shadcn-v4",
       "usedBy": [
         "calendar",
+        "carousel",
         "pagination"
       ],
       "svgInner": "<path d=\"m15 18-6-6 6-6\" />"
@@ -158,6 +158,7 @@
       "usedBy": [
         "breadcrumb",
         "calendar",
+        "carousel",
         "context-menu",
         "dropdown-menu",
         "menubar",

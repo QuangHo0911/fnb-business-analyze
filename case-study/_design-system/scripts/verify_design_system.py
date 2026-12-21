@@ -247,6 +247,29 @@ def evaluate_slug(slug: str) -> dict:
     loads_inter = bool(re.search(r"fonts\.googleapis\.com[^\s\"']*family=Inter", html))
     ds_r14_pass = len(font_hits) == 0 and loads_inter
 
+    # DS-R15: Defined CSS vars across shared DS + local.css, and no duplicate core classes (R-015)
+    comp_css_path = DS_DIR / "components.css"
+    comp_css_text = strip_css_comments(comp_css_path.read_text(encoding="utf-8")) if comp_css_path.exists() else ""
+    tokens_text = strip_css_comments(shared_tokens_css.read_text(encoding="utf-8")) if shared_tokens_css.exists() else ""
+    all_css_for_vars = "\n".join([tokens_text, shared_essay_text, comp_css_text, css])
+    declared_vars = set(re.findall(r"(--[\w-]+)\s*:", all_css_for_vars))
+    undefined_vars = []
+    for label, text_src in [("essay.css", shared_essay_text), ("components.css", comp_css_text), ("local", css)]:
+        for m in re.finditer(r"var\(\s*(--[\w-]+)\s*(,)?", text_src):
+            vname, has_fallback = m.group(1), bool(m.group(2))
+            if not has_fallback and vname not in declared_vars:
+                undefined_vars.append(f"{label}:{vname}")
+    undefined_vars = sorted(set(undefined_vars))
+    dup_class_patterns = [
+        r'\bclass=["\'][^"\']*(?:\b(?:intro-wrapper|intro-title|intro-kicker|intro-deck|intro-byline|tldr-kpis|tldr-kpi|tldr-list|method-box|bp-tab)\b|(?<![\w-])pill--[a-z]+)[^"\']*["\']',
+        r'<aside[^>]*class=["\'][^"\']*\bmethod\b(?!-section)[^"\']*["\']',
+    ]
+    dup_hits = []
+    for pat in dup_class_patterns:
+        for m in re.finditer(pat, html):
+            dup_hits.append(m.group(0)[:48])
+    ds_r15_pass = len(undefined_vars) == 0 and len(dup_hits) == 0
+
     results = {
         "DS-R01": {"pass": ds_r01_pass, "value": f"tokens={has_tokens_link}, essay={has_essay_link}"},
         "DS-R02": {"pass": ds_r02_pass, "value": len(brand_overrides), "detail": brand_overrides[:8]},
@@ -262,6 +285,7 @@ def evaluate_slug(slug: str) -> dict:
         "DS-R12": {"pass": ds_r12_pass, "value": min_ratio, "detail": ratios},
         "DS-R13": {"pass": ds_r13_pass, "value": len(stripe_hits), "detail": stripe_hits[:6]},
         "DS-R14": {"pass": ds_r14_pass, "value": f"inter={loads_inter}, forbidden={len(font_hits)}", "detail": font_hits},
+        "DS-R15": {"pass": ds_r15_pass, "value": f"undef_vars={len(undefined_vars)}, dup_core={len(dup_hits)}", "detail": (undefined_vars + dup_hits)[:8]},
     }
 
     passed = sum(1 for r in results.values() if r["pass"])
@@ -341,7 +365,7 @@ def main():
     if args.json:
         print(json.dumps(payload, indent=2, ensure_ascii=False))
     else:
-        print("=== DESIGN SYSTEM SCORECARD (DS-R01..DS-R14) ===")
+        print("=== DESIGN SYSTEM SCORECARD (DS-R01..DS-R15) ===")
         for rep in reports:
             prev = compare_data["essays"].get(rep["slug"]) if compare_data else None
             delta = f" (was {prev['passed']}/{prev['total']})" if prev else ""

@@ -81,6 +81,7 @@ h1 {
   font-size: var(--fs-h2);
   line-height: var(--lh-h2);
   font-weight: var(--fw-semibold);
+  text-wrap: pretty;
 }
 
 h2 {
@@ -462,6 +463,16 @@ p {
   color: var(--c-brand-accent);
 }
 
+.tldr-card__title,
+.disclaimer-box__title {
+  margin: 0;
+  font-size: var(--fs-base);
+  font-weight: var(--fw-semibold);
+  line-height: var(--lh-h3);
+  letter-spacing: var(--ls-body);
+  color: var(--ink);
+}
+
 .tldr-card__list {
   margin: 0;
   padding-left: var(--sp-5);
@@ -495,10 +506,20 @@ p {
   margin: var(--sp-6) auto;
 }
 
+.tldr-card .kpi-strip {
+  width: 100%;
+  margin: 0 0 var(--sp-4);
+}
+
 @media (min-width: 40em) {
   .kpi-strip {
     grid-template-columns: repeat(2, minmax(0, 1fr));
     gap: var(--sp-4);
+  }
+
+  .tldr-card .kpi-strip--3 {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: var(--sp-3);
   }
 }
 
@@ -581,7 +602,7 @@ p {
 .data-pill--da::before { background-color: var(--c-data-da); }
 .data-pill--hq { background-color: var(--c-data-hq-pill); }
 .data-pill--hq::before { background-color: var(--c-data-hq); }
-.data-pill--ebit { background-color: var(--c-data-ebit-pill); }
+.data-pill--ebit { background-color: var(--c-data-ebit-pill); color: var(--c-brand-accent); }
 .data-pill--ebit::before { background-color: var(--c-data-ebit); }
 .data-pill--warn { background-color: var(--c-data-warn-pill); }
 .data-pill--warn::before { background-color: var(--c-data-warn); }
@@ -658,11 +679,6 @@ p {
   font-family: var(--font-sans);
   font-size: var(--fs-ui); /* >= 16px prevents iOS Safari zoom */
   line-height: var(--lh-ui);
-}
-
-.madlib-select {
-  border-color: var(--c-data-pulse);
-  box-shadow: 0 0 0 2px var(--c-data-pulse-pill);
 }
 
 .scale-range {

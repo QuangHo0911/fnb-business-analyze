@@ -13,43 +13,58 @@
   <meta property="og:image" content="assets/hero-every-half.jpg" />
   <meta name="twitter:card" content="summary_large_image" />
 
-  <!-- Vietnamese-Complete Web Fonts: Lora (Editorial Serif) + Be Vietnam Pro (UI Sans) + JetBrains Mono -->
+  <!-- Shared Visual Essay Design System (R-002, R-011: Inter only) -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&family=JetBrains+Mono:wght@400;500;600;700&family=Lora:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
 
-  <link rel="stylesheet" href="styles.css" />
+  <link rel="stylesheet" href="../_design-system/tokens.css" />
+  <link rel="stylesheet" href="../_design-system/essay.css" />
+  <link rel="stylesheet" href="../_design-system/components.css" />
+  <link rel="stylesheet" href="local.css" />
 </head>
 <body>
   <div class="progress-bar" id="progress-bar" aria-hidden="true"></div>
 
   <header class="masthead">
-    <a class="masthead__brand" href="#top">
-      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-        <path d="M17 8h1a4 4 0 1 1 0 8h-1"/>
-        <path d="M3 8h14v9a4 4 0 0 1-4 4H7a4 4 0 0 1-4-4Z"/>
-        <line x1="6" x2="6" y1="2" y2="4"/>
-        <line x1="10" x2="10" y1="2" y2="4"/>
-        <line x1="14" x2="14" y1="2" y2="4"/>
-      </svg>
-      Business Analyze<span class="masthead__desktop-only"> · Visual Essay</span>
-    </a>
-    <span class="masthead__meta"><span class="masthead__desktop-only">Tháng </span>12/2026 · 15 phút đọc</span>
+    <div class="masthead__inner">
+      <a class="masthead__brand" href="#top">
+        <svg class="ui-icon ui-icon--md" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M3 3v16a2 2 0 0 0 2 2h16" /> <path d="M18 17V9" /> <path d="M13 17V5" /> <path d="M8 17v-3" /></svg>
+        <span>Every Half</span>
+      </a>
+      <span class="masthead__meta">12/2026 · 15 phút đọc</span>
+      <details class="toc-menu" id="toc-menu">
+        <summary class="toc-menu__trigger">
+          <span>Mục lục</span>
+          <svg class="ui-icon toc-menu__chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m6 9 6 6 6-6" /></svg>
+        </summary>
+        <nav class="chapter-nav" aria-label="Điều hướng chương">
+          <a class="chapter-nav__link is-active" href="#tldr">Tóm tắt</a>
+          <a class="chapter-nav__link" href="#act-receipts">Hóa đơn</a>
+          <a class="chapter-nav__link" href="#act-sunburst">Lãi 15%</a>
+          <a class="chapter-nav__link" href="#act-stores">47 quán</a>
+          <a class="chapter-nav__link" href="#act-roastery">Tự rang</a>
+          <a class="chapter-nav__link" href="#act-cx">CX</a>
+          <a class="chapter-nav__link" href="#act-outro">Starbucks</a>
+          <a class="chapter-nav__link" href="#method">Nguồn</a>
+        </nav>
+      </details>
+    </div>
   </header>
 
   <main id="top">
     <!-- ================================================================
-         ACT 0: HERO & INTRO (max-width: 600px serif prose)
+         ACT 0: HERO, WATERCOLOR COVER, TL;DR & DISCLAIMER
          ================================================================ -->
-    <section class="intro-wrapper">
-      <p class="intro-kicker">Nghiên cứu mô hình kinh doanh · Ngành F&amp;B Việt Nam</p>
-      <h1 class="intro-title">Vì sao Every Half bán cà phê đặc sản giá 50.000–85.000 ₫ mà vẫn giữ lãi cửa hàng quanh 15%?</h1>
-      <p class="intro-deck">
+    <section class="hero">
+      <p class="hero__kicker">Nghiên cứu mô hình kinh doanh · Ngành F&amp;B Việt Nam</p>
+      <h1 class="hero__title">Vì sao Every Half bán cà phê đặc sản giá 50.000–85.000 ₫ mà vẫn giữ lãi cửa hàng quanh 15%?</h1>
+      <p class="hero__deck">
         Trong hơn hai năm, chuỗi cà phê này mở rộng từ 8 lên 47 cửa hàng và gọi công khai 11 triệu USD từ hai quỹ ngoại. Năm trụ cột về tự rang hạt Việt, sữa yến mạch, danh mục mặt bằng, đòn bẩy quy mô và trải nghiệm giữ chân không phá giá giải thích cách họ đứng vững giữa hai thái cực của thị trường.
       </p>
-      <p class="intro-byline">
-        Phân tích dữ liệu thực địa &amp; tài chính · <strong>Every Half Coffee Roasters</strong> (CTCP Every Half Bean)
-      </p>
+      <div class="hero__meta">
+        <span>Phân tích dữ liệu thực địa &amp; tài chính · <strong>Every Half Coffee Roasters</strong> (CTCP Every Half Bean)</span>
+      </div>
 
       <figure class="editorial-figure">
         <img src="assets/hero-every-half.jpg" alt="Minh họa màu nước quầy mở Modbar của Every Half: barista mặc tạp dề đen trao ly cà phê kem chấm tím mận cho khách văn phòng bên bảng QR và tủ bánh croissant" width="1280" height="720" />
@@ -60,35 +75,28 @@
       <section class="tldr-card" id="tldr" aria-labelledby="tldr-heading">
         <div class="tldr-card__head">
           <span class="tldr-badge">
-            <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-              <line x1="8" y1="6" x2="21" y2="6" />
-              <line x1="8" y1="12" x2="21" y2="12" />
-              <line x1="8" y1="18" x2="21" y2="18" />
-              <line x1="3" y1="6" x2="3.01" y2="6" />
-              <line x1="3" y1="12" x2="3.01" y2="12" />
-              <line x1="3" y1="18" x2="3.01" y2="18" />
-            </svg>
-            TL;DR;
+            <svg class="ui-icon ui-icon--sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 5v16" /> <path d="M20.001 19A2 2 0 0 0 22 17V5a2 2 0 0 0-1.999-2L16 3.002A5 5 0 0 0 12 5a5 5 0 0 0-4-2H4a2 2 0 0 0-2 2v12a2 2 0 0 0 1.999 2H8a5 5 0 0 1 4 2 5 5 0 0 1 4-2z" /></svg>
+            TL;DR
           </span>
           <h2 class="tldr-card__title" id="tldr-heading">Tóm tắt nhanh trong 45 giây</h2>
         </div>
 
-        <div class="tldr-kpis" aria-label="Các chỉ số cốt lõi ước tính">
-          <div class="tldr-kpi">
-            <span class="tldr-kpi__val">47 quán</span>
-            <span class="tldr-kpi__label">Từ 8 quán (2024) · Gọi 11 triệu USD</span>
+        <div class="kpi-strip kpi-strip--3" aria-label="Các chỉ số cốt lõi ước tính">
+          <div class="kpi-card">
+            <div class="kpi-card__value">47 quán</div>
+            <div class="kpi-card__label">Từ 8 quán (2024) · Gọi 11 triệu USD</div>
           </div>
-          <div class="tldr-kpi">
-            <span class="tldr-kpi__val">~15,25%</span>
-            <span class="tldr-kpi__label">Store EBIT ước tính · Khớp dải 14%–16%</span>
+          <div class="kpi-card">
+            <div class="kpi-card__value">~15,25%</div>
+            <div class="kpi-card__label">Store EBIT ước tính · Khớp dải 14%–16%</div>
           </div>
-          <div class="tldr-kpi">
-            <span class="tldr-kpi__val">+1,15 tỷ/th</span>
-            <span class="tldr-kpi__label">Lãi tập đoàn ước tính / 22 tỷ doanh thu</span>
+          <div class="kpi-card">
+            <div class="kpi-card__value">+1,15 tỷ/th</div>
+            <div class="kpi-card__label">Lãi tập đoàn ước tính / 22 tỷ doanh thu</div>
           </div>
         </div>
 
-        <ul class="tldr-list">
+        <ul class="tldr-card__list">
           <li>
             <strong>Chứng cứ sản lượng từ mã thuế:</strong> Mã cơ quan thuế trên hóa đơn điện tử công khai cho thấy nhịp ra đơn toàn chuỗi tăng <strong>3,44 lần</strong> sau một năm (1.054 lên 3.622 đơn/ngày), khớp công bố doanh thu tăng hơn ba lần.
           </li>
@@ -110,11 +118,7 @@
       <!-- Layered Scope & Non-Reliance Disclaimer -->
       <aside class="disclaimer-box" id="disclaimer" aria-labelledby="disclaimer-heading">
         <div class="disclaimer-box__head">
-          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-            <circle cx="12" cy="12" r="10" />
-            <line x1="12" y1="16" x2="12" y2="12" />
-            <line x1="12" y1="8" x2="12.01" y2="8" />
-          </svg>
+          <svg class="ui-icon ui-icon--sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m21.73 18-8-14a2 2 0 0 0-3.48 0l-8 14A2 2 0 0 0 4 21h16a2 2 0 0 0 1.73-3" /> <path d="M12 9v4" /> <path d="M12 17h.01" /></svg>
           <h2 class="disclaimer-box__title" id="disclaimer-heading">Disclaimer · Phạm vi nghiên cứu &amp; miễn trừ trách nhiệm</h2>
         </div>
 
@@ -126,7 +130,7 @@
         </p>
 
         <details class="disclaimer-details">
-          <summary class="disclaimer-details__summary">Xem chi tiết phân tầng dữ liệu &amp; ghi chú minh họa</summary>
+          <summary class="disclaimer-details__summary"><span>Xem chi tiết phân tầng dữ liệu &amp; ghi chú minh họa</span><svg class="ui-icon ui-icon--sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m6 9 6 6 6-6" /></svg></summary>
           <div class="disclaimer-details__body">
             <ul>
               <li><strong>Dữ liệu sơ cấp đã đối chiếu (Tầng 1):</strong> Thông tin gọi vốn 11 triệu USD, biên lãi cửa hàng 14%–16% (DSG), danh sách 47 cửa hàng, 5 hóa đơn POS/GTGT công khai, chính sách thành viên và hạ tầng xưởng rang.</li>
@@ -151,16 +155,6 @@
           Every Half chọn đúng khoảng trống ở giữa: cà phê đặc sản dễ tiếp cận cho thói quen uống hằng ngày. Khi công bố vòng gọi vốn Series A trị giá 8 triệu USD vào tháng 7/2026, quỹ đầu tư DSG Consumer Partners cho biết các cửa hàng ổn định của chuỗi vẫn giữ biên lợi nhuận quanh 14% đến 16%. Để hiểu con số đó đến từ đâu, hãy bắt đầu từ chính những tờ hóa đơn công khai tại quầy.
         </p>
       </div>
-
-      <nav class="chapter-nav" aria-label="Mục lục nhanh">
-        <a href="#act-receipts">1. Hóa đơn thật</a>
-        <a href="#act-sunburst">2. Cấu trúc lãi 15%</a>
-        <a href="#act-stores">3. Bức tranh 47 quán</a>
-        <a href="#act-roastery">4. Tự rang &amp; Nhân xanh</a>
-        <a href="#act-cx">5. Hành trình CX</a>
-        <a href="#act-outro">6. So sánh Starbucks</a>
-        <a href="#method">Nguồn dữ liệu</a>
-      </nav>
     </section>
 
     <!-- ================================================================
@@ -223,7 +217,7 @@
           </article>
 
           <!-- Document Card B: M-Invoice Cash-Register VAT Invoice -->
-          <article class="sample-doc" id="doc-minvoice" style="display: none;">
+          <article class="sample-doc" id="doc-minvoice" hidden>
             <div class="sample-doc__header">
               <div>
                 <div class="sample-doc__brand">Công ty Cổ phần Every Half Bean</div>
@@ -241,7 +235,7 @@
                 <span class="doc-field__label">Ký hiệu &amp; Số HĐ chi nhánh</span>
                 <span class="doc-field__val">1C26MAR · Số 2.399</span>
               </div>
-              <div style="grid-column: 1 / -1;">
+              <div class="doc-field--full">
                 <span class="doc-field__label">Mã của cơ quan thuế (23 ký tự chuẩn Thông tư 78)</span>
                 <span class="doc-field__val is-hl">M1-26-LY0RV-00000108665</span>
               </div>
@@ -282,7 +276,7 @@
             <span class="step-eyebrow">Hồi 1 · Chứng cứ từ quầy thu ngân</span>
             <h2 class="step-heading">Một tờ hóa đơn lẻ tại Sala tiết lộ nhịp bán vượt 240 đơn mỗi ngày</h2>
             <p>
-              Every Half là doanh nghiệp tư nhân nên không công bố doanh thu. Tuy vậy, tờ phiếu thanh toán từ phần mềm bán hàng iPOS đánh số theo quy tắc ngày kèm số thứ tự đơn trong ngày, nên dãy <span class="pill pill--yellow">120244</span> tại Sala cho thấy quán đạt 244 đơn ngay trước giờ tối.
+              Every Half là doanh nghiệp tư nhân nên không công bố doanh thu. Tuy vậy, tờ phiếu thanh toán từ phần mềm bán hàng iPOS đánh số theo quy tắc ngày kèm số thứ tự đơn trong ngày, nên dãy <span class="data-pill data-pill--warn">120244</span> tại Sala cho thấy quán đạt 244 đơn ngay trước giờ tối.
             </p>
             <p>
               Tại chi nhánh Ngô Văn Năm ở Quận 1, một hóa đơn khác chụp lúc 20:14 cũng ghi nhận số thứ tự 245 trong ngày.
@@ -296,7 +290,7 @@
             <h2 class="step-heading">Mã thuế 23 ký tự cho thấy lượng đơn toàn chuỗi tăng 3,44 lần sau một năm</h2>
             <p>
               Trên hóa đơn điện tử khởi tạo từ máy tính tiền của Every Half, hệ thống xuất hóa đơn từng đơn một khớp với máy POS. Nhờ đó, 11 chữ số tự tăng trong
-              <button type="button" class="annot-btn pill--yellow" data-annot="annot-mccqt" aria-expanded="false">
+              <button type="button" class="annot-btn data-pill--warn" data-annot="annot-mccqt" aria-expanded="false">
                 mã cơ quan thuế <span class="annot-plus">+</span>
               </button>
               phản ánh tổng lượng hóa đơn lũy kế của toàn công ty từ đầu năm.
@@ -325,7 +319,7 @@
             <!-- Mad-Libs Interactive Bar (Visible on Step 6) -->
             <div class="madlibs-bar" id="madlibs-bar">
               Một cửa hàng dạng
-              <select id="ml-variant" class="madlib-select is-pulsing" aria-label="Chọn mô hình mặt bằng">
+              <select id="ml-variant" class="madlib-select" data-ui-select aria-label="Chọn mô hình mặt bằng">
                 <option value="avg">Bình quân 47 quán</option>
                 <option value="office">Office Lobby (đóng 18:00)</option>
                 <option value="shophouseA">Shophouse 2 tầng (Sala/Vinhomes)</option>
@@ -334,13 +328,13 @@
                 <option value="kiosk">Kiosk / Khách sạn (M Village)</option>
               </select>
               với giá vốn nguyên liệu
-              <select id="ml-cogs" class="madlib-select" aria-label="Chọn mức giá vốn">
+              <select id="ml-cogs" class="madlib-select" data-ui-select aria-label="Chọn mức giá vốn">
                 <option value="0">chuẩn tự rang (mặc định)</option>
                 <option value="-2">tối ưu thêm Oat Milk (-2%)</option>
                 <option value="4">mua hạt ngoài (+4%)</option>
               </select>
               giữ lại biên lãi tại quán
-              <strong id="ml-result" class="pill pill--ebit">15,25%</strong>
+              <strong id="ml-result" class="data-pill data-pill--ebit">15,25%</strong>
             </div>
           </div>
 
@@ -350,11 +344,11 @@
           </div>
 
           <div class="sunburst-legend" id="sunburst-legend">
-            <span class="legend-item"><span class="legend-swatch" style="background: var(--c-cogs);"></span>Giá vốn (COGS)</span>
-            <span class="legend-item"><span class="legend-swatch" style="background: var(--c-labor);"></span>Nhân sự quán</span>
-            <span class="legend-item"><span class="legend-swatch" style="background: var(--c-store-opex);"></span>Mặt bằng &amp; OpEx</span>
-            <span class="legend-item"><span class="legend-swatch" style="background: var(--c-da);"></span>Khấu hao</span>
-            <span class="legend-item"><span class="legend-swatch" style="background: var(--c-ebit);"></span>Lãi tại quán (Store EBIT)</span>
+            <span class="legend-item"><span class="legend-swatch legend-swatch--cogs"></span>Giá vốn (COGS)</span>
+            <span class="legend-item"><span class="legend-swatch legend-swatch--labor"></span>Nhân sự quán</span>
+            <span class="legend-item"><span class="legend-swatch legend-swatch--opex"></span>Mặt bằng &amp; OpEx</span>
+            <span class="legend-item"><span class="legend-swatch legend-swatch--da"></span>Khấu hao</span>
+            <span class="legend-item"><span class="legend-swatch legend-swatch--ebit"></span>Lãi tại quán (Store EBIT)</span>
           </div>
 
           <!-- Step 4 Spotlight: Oat Milk vs Meiji Bar Comparison -->
@@ -365,20 +359,20 @@
             <div class="oat-bar-group">
               <div class="oat-bar-head">
                 <span>Sữa tươi thanh trùng Meiji (khoảng 54 ₫/ml)</span>
-                <strong style="font-family: var(--font-mono);">9.700 ₫</strong>
+                <strong>9.700 ₫</strong>
               </div>
               <div class="oat-track">
-                <div class="oat-fill" style="width: 100%; background: #d6d3d1;">100% chi phí sữa chuẩn</div>
+                <div class="oat-fill oat-fill--meiji">100% chi phí sữa chuẩn</div>
               </div>
             </div>
 
             <div class="oat-bar-group">
               <div class="oat-bar-head">
                 <span><strong>Sữa yến mạch Oatside Barista</strong> (khoảng 34 ₫/ml)</span>
-                <strong style="font-family: var(--font-mono); color: #1b6b45;">6.200 ₫ (-36%)</strong>
+                <strong class="is-pos">6.200 ₫ (-36%)</strong>
               </div>
               <div class="oat-track">
-                <div class="oat-fill" style="width: 64%; background: var(--c-cogs);">Tiết kiệm 3.500 ₫/ly</div>
+                <div class="oat-fill oat-fill--oat">Tiết kiệm 3.500 ₫/ly</div>
               </div>
             </div>
 
@@ -395,11 +389,11 @@
             <span class="step-eyebrow">Hồi 2 · Giải mã biên lãi 14%–16%</span>
             <h2 class="step-heading">Cứ 100 đồng doanh thu tại quán, Every Half giữ lại khoảng 15 đồng lãi sau khấu hao</h2>
             <p>
-              Khi tách toàn bộ chi phí của 47 cửa hàng từ dưới lên theo giá thị trường TP.HCM, mỗi cửa hàng dành khoảng <span class="pill pill--cogs">30,5% cho giá vốn</span>, <span class="pill pill--labor">18,5% cho nhân sự</span>, <span class="pill pill--opex">30,0% cho mặt bằng và vận hành</span>, cùng 5,75% khấu hao đầu tư ban đầu.
+              Khi tách toàn bộ chi phí của 47 cửa hàng từ dưới lên theo giá thị trường TP.HCM, mỗi cửa hàng dành khoảng <span class="data-pill data-pill--cogs">30,5% cho giá vốn</span>, <span class="data-pill data-pill--labor">18,5% cho nhân sự</span>, <span class="data-pill data-pill--opex">30,0% cho mặt bằng và vận hành</span>, cùng 5,75% khấu hao đầu tư ban đầu.
             </p>
             <p>
               Phần còn lại là
-              <button type="button" class="annot-btn pill--ebit" data-annot="annot-ebit" aria-expanded="false">
+              <button type="button" class="annot-btn data-pill--ebit" data-annot="annot-ebit" aria-expanded="false">
                 Store EBIT đạt 15,25% <span class="annot-plus">+</span>
               </button>,
               nằm chính giữa dải 14% đến 16% mà quỹ DSG Consumer Partners công bố.
@@ -419,7 +413,7 @@
             </p>
             <p>
               Nhờ đặt cược vào hạt <strong>Fine Robusta</strong> nội địa đạt chuẩn quốc tế,
-              <button type="button" class="annot-btn pill--cogs" data-annot="annot-cogs" aria-expanded="false">
+              <button type="button" class="annot-btn data-pill--cogs" data-annot="annot-cogs" aria-expanded="false">
                 giá vốn hạt tới quầy <span class="annot-plus">+</span>
               </button>
               chỉ còn khoảng 3.300 đến 4.300 ₫ mỗi shot. Khoản chênh lệch này mở dư địa để giữ giá cà phê sữa ở mức neo 50.000 ₫.
@@ -448,10 +442,10 @@
             <span class="step-eyebrow">Đòn bẩy 3 · Né ngã tư và cắt ca tối</span>
             <h2 class="step-heading">Đóng cửa lúc 18 giờ tại sảnh văn phòng kéo tỷ lệ nhân sự xuống còn 16,6%</h2>
             <p>
-              Thay vì trả 20% đến 25% doanh thu cho mặt bằng hai mặt tiền ngã tư, Every Half len vào sảnh cao ốc văn phòng hạng A và shophouse khu dân cư để khóa <span class="pill pill--opex">tiền thuê quanh 15% đến 16%</span> doanh thu.
+              Thay vì trả 20% đến 25% doanh thu cho mặt bằng hai mặt tiền ngã tư, Every Half len vào sảnh cao ốc văn phòng hạng A và shophouse khu dân cư để khóa <span class="data-pill data-pill--opex">tiền thuê quanh 15% đến 16%</span> doanh thu.
             </p>
             <p>
-              Tại các điểm văn phòng như mPlaza hay The Hallmark, quán đóng cửa ngay lúc 18:00, riêng The Hallmark nghỉ ngày Chủ Nhật. Cắt trọn ca tối vắng khách giúp <span class="pill pill--labor">chi phí nhân sự đầy đủ</span> giảm xuống còn 16,6% doanh thu, dù đã tính đủ 21,5% bảo hiểm xã hội và lương tháng 13.
+              Tại các điểm văn phòng như mPlaza hay The Hallmark, quán đóng cửa ngay lúc 18:00, riêng The Hallmark nghỉ ngày Chủ Nhật. Cắt trọn ca tối vắng khách giúp <span class="data-pill data-pill--labor">chi phí nhân sự đầy đủ</span> giảm xuống còn 16,6% doanh thu, dù đã tính đủ 21,5% bảo hiểm xã hội và lương tháng 13.
             </p>
           </div>
         </div>
@@ -522,7 +516,7 @@
     <section class="tile-wrapper" id="act-stores">
       <div class="viz-tile">
         <div class="unit-stage">
-          <div class="viz-title-bar" style="min-height: 44px; margin-bottom: 0.4rem;">
+          <div class="viz-title-bar">
             <h2 class="viz-static-title" id="unit-title">Toàn bộ 47 cửa hàng của Every Half cuối năm 2026</h2>
             <p class="viz-static-sub" id="unit-sub">Mỗi ô vuông đại diện cho một cửa hàng. Chạm hoặc bấm vào từng ô để xem hồ sơ chi tiết.</p>
           </div>
@@ -530,7 +524,7 @@
           <div class="unit-controls" id="unit-controls">
             <label class="control-group">
               Nhóm theo
-              <select id="unit-group" class="control-select">
+              <select id="unit-group" class="control-select" data-ui-select aria-label="Nhóm cửa hàng theo tiêu chí">
                 <option value="all">Toàn hệ thống (47)</option>
                 <option value="variant">5 biến thể mặt bằng</option>
                 <option value="hours">Giờ đóng cửa</option>
@@ -539,7 +533,7 @@
             </label>
             <label class="control-group">
               Lọc khu vực
-              <select id="unit-city" class="control-select">
+              <select id="unit-city" class="control-select" data-ui-select aria-label="Lọc cửa hàng theo khu vực">
                 <option value="all">Tất cả (47)</option>
                 <option value="TP.HCM">TP.HCM (34)</option>
                 <option value="Hà Nội">Hà Nội (8)</option>
@@ -572,9 +566,9 @@
           <div class="scale-panel" id="scale-panel">
             <div class="scale-slider-row">
               <span><strong>Mô phỏng đòn bẩy quy mô:</strong> Kéo số lượng cửa hàng</span>
-              <strong id="scale-count-label" style="font-family: var(--font-mono);">47 cửa hàng</strong>
+              <strong id="scale-count-label">47 cửa hàng</strong>
             </div>
-            <input type="range" id="scale-range" class="scale-range" min="10" max="80" step="1" value="47" aria-label="Số lượng cửa hàng mô phỏng" />
+            <input type="range" id="scale-range" class="ui-slider scale-range" min="10" max="80" step="1" value="47" aria-label="Số lượng cửa hàng mô phỏng" />
             <div class="scale-metrics">
               <div class="scale-metric">
                 <span>Tổng DT hợp nhất</span>
@@ -598,9 +592,9 @@
           <div class="store-tip" id="store-tip" aria-live="polite">
             <div class="store-tip__head">
               <span class="store-tip__name" id="tip-name">Every Half · SALA Sarica/Sarina (TP.HCM)</span>
-              <span class="store-tip__tag pill--ebit" id="tip-variant">Shophouse Hạng A</span>
+              <span class="store-tip__tag store-tip__tag--shophouseA" id="tip-variant">Shophouse Hạng A</span>
             </div>
-            <div id="tip-meta" style="color: #444;">C1 Sarina, 62 Hoàng Thế Thiện, TP. Thủ Đức · Giờ mở cửa: 07:00–21:30 (7 ngày)</div>
+            <div id="tip-meta" class="store-tip__meta">C1 Sarina, 62 Hoàng Thế Thiện, TP. Thủ Đức · Giờ mở cửa: 07:00–21:30 (7 ngày)</div>
             <div class="store-tip__grid">
               <div class="store-tip__cell">
                 <span>DT thuần ước tính</span>
@@ -652,7 +646,7 @@
             <h2 class="step-heading">Vượt mốc 35 cửa hàng, lãi từ các quán bắt đầu đủ nuôi trọn bộ máy văn phòng tổng</h2>
             <p>
               Một chuỗi cà phê có lãi tại quán vẫn có thể lỗ ở tầng công ty mẹ nếu bộ máy văn phòng tổng, gọi là
-              <button type="button" class="annot-btn pill--opex" data-annot="annot-ga" aria-expanded="false">
+              <button type="button" class="annot-btn data-pill--opex" data-annot="annot-ga" aria-expanded="false">
                 chi phí G&amp;A <span class="annot-plus">+</span>
               </button>,
               quá nặng so với doanh thu. Ở quy mô 14 quán giữa năm 2025, tổng lãi cửa hàng chưa đủ gánh chi phí HQ và xưởng rang.
@@ -687,7 +681,7 @@
     <section class="tile-wrapper" id="act-roastery">
       <div class="viz-tile">
         <div class="roastery-stage">
-          <div class="viz-title-bar" style="min-height: 44px; margin-bottom: 0.45rem;">
+          <div class="viz-title-bar">
             <h2 class="viz-static-title" id="roast-title">Bốn tầng mô hình tự rang hạt tại thị trường cà phê Việt Nam</h2>
             <p class="viz-static-sub" id="roast-sub">Trục ngang: quy mô chuỗi (thang phi tuyến theo tầng) · Trục dọc: giá bán lẻ trung bình/ly · Bấm vào từng chấm để soi chi tiết</p>
           </div>
@@ -719,9 +713,9 @@
           <div class="store-tip" id="roast-tip" aria-live="polite">
             <div class="store-tip__head">
               <span class="store-tip__name" id="rt-name">Every Half Coffee Roasters</span>
-              <span class="store-tip__tag pill--ebit" id="rt-tier">Tầng 2 · Scale-up Specialty</span>
+              <span class="store-tip__tag data-pill--ebit" id="rt-tier">Tầng 2 · Scale-up Specialty</span>
             </div>
-            <div id="rt-desc" style="color: #444;">2 xưởng rang (Thảo Điền rộng hơn 600 m², điện mặt trời) dùng máy Loring S15 không khói và Giesen W6A. Lấy vùng trồng nội địa làm lõi sản lượng.</div>
+            <div id="rt-desc" class="store-tip__meta">2 xưởng rang (Thảo Điền rộng hơn 600 m², điện mặt trời) dùng máy Loring S15 không khói và Giesen W6A. Lấy vùng trồng nội địa làm lõi sản lượng.</div>
             <div class="store-tip__grid">
               <div class="store-tip__cell">
                 <span>Quy mô chuỗi</span>
@@ -746,11 +740,11 @@
             <span class="step-eyebrow">Hồi 4 · Bốn tầng tự rang tại Việt Nam</span>
             <h2 class="step-heading">Cùng mở xưởng rang riêng, nhưng Every Half đứng tách biệt hẳn Highlands lẫn nhóm nhập hạt ngoại</h2>
             <p>
-              Trên bản đồ bên cạnh, các chuỗi đại trà như <span class="pill pill--opex">Highlands (nhà máy 500 tỷ PROBAT)</span> hay Milano chạy sản lượng hàng nghìn tấn ở khu công nghiệp để bán giá bình dân. Ở cực ngược lại, <span class="pill pill--cogs">XLIII (tiền thân 43 Factory)</span> nhập trực tiếp 100% hạt micro-lot quốc tế nên giá bán lên 90.000 đến hơn 300.000 ₫ mỗi ly và khó vượt quá vài flagship.
+              Trên bản đồ bên cạnh, các chuỗi đại trà như <span class="data-pill data-pill--opex">Highlands (nhà máy 500 tỷ PROBAT)</span> hay Milano chạy sản lượng hàng nghìn tấn ở khu công nghiệp để bán giá bình dân. Ở cực ngược lại, <span class="data-pill data-pill--cogs">XLIII (tiền thân 43 Factory)</span> nhập trực tiếp 100% hạt micro-lot quốc tế nên giá bán lên 90.000 đến hơn 300.000 ₫ mỗi ly và khó vượt quá vài flagship.
             </p>
             <p>
               Every Half lấp đúng khoảng trống giữa hai cực bằng
-              <button type="button" class="annot-btn pill--ebit" data-annot="annot-roastery" aria-expanded="false">
+              <button type="button" class="annot-btn data-pill--ebit" data-annot="annot-roastery" aria-expanded="false">
                 xưởng rang kép đặt ngay Thảo Điền <span class="annot-plus">+</span>
               </button>,
               nơi khách vừa nhìn thấy máy rang vận hành vừa mua được ly cà phê đặc sản ở khung 50.000 đến 85.000 ₫.
@@ -766,8 +760,8 @@
             <span class="step-eyebrow">Ngưỡng hòa vốn &amp; Chiến lược nhân xanh</span>
             <h2 class="step-heading">Tự mở xưởng rang chỉ thắng khi vượt ngưỡng sản lượng và kiểm soát được vốn mùa vụ</h2>
             <p>
-              Tự mua nhân xanh và tự rang (đã cộng 14% đến 18% hao hụt bay hơi) kéo giá vốn hạt xuống còn <span class="pill pill--cogs">150.000 đến 260.000 ₫/kg</span> thay vì 450.000 đến 650.000 ₫/kg mua rang sẵn. Nhưng cái giá phải trả là chi phí máy móc, đốt khói, kho mát và
-              <button type="button" class="annot-btn pill--labor" data-annot="annot-be" aria-expanded="false">
+              Tự mua nhân xanh và tự rang (đã cộng 14% đến 18% hao hụt bay hơi) kéo giá vốn hạt xuống còn <span class="data-pill data-pill--cogs">150.000 đến 260.000 ₫/kg</span> thay vì 450.000 đến 650.000 ₫/kg mua rang sẵn. Nhưng cái giá phải trả là chi phí máy móc, đốt khói, kho mát và
+              <button type="button" class="annot-btn data-pill--labor" data-annot="annot-be" aria-expanded="false">
                 ngưỡng hòa vốn sản lượng <span class="annot-plus">+</span>
               </button>.
             </p>
@@ -794,16 +788,16 @@
     <section class="tile-wrapper" id="act-cx">
       <div class="viz-tile">
         <div class="bp-stage">
-          <div class="viz-title-bar" style="min-height: 44px; margin-bottom: 0.45rem;">
+          <div class="viz-title-bar">
             <h2 class="viz-static-title" id="bp-title">Lát cắt Service Blueprint: Quầy mở Modbar nâng tỷ lệ chuyển đổi và giá trị đơn</h2>
             <p class="viz-static-sub" id="bp-sub">Cuộn từng bước bên cạnh hoặc bấm chọn chặng để soi lớp Mặt tiền, Hậu trường và Điểm gãy</p>
           </div>
 
           <div class="bp-tabs" role="tablist" aria-label="Chọn lát cắt Service Blueprint">
-            <button type="button" class="bp-tab is-active" data-bp="s2" role="tab" aria-selected="true">S2 · Modbar</button>
-            <button type="button" class="bp-tab" data-bp="s3" role="tab" aria-selected="false">S3 · QR &amp; Zalo</button>
-            <button type="button" class="bp-tab" data-bp="s5" role="tab" aria-selected="false">S5 · Không gian</button>
-            <button type="button" class="bp-tab" data-bp="s67" role="tab" aria-selected="false">S6–S7 · Loyalty &amp; CPG</button>
+            <button type="button" class="receipt-tab is-active" data-bp="s2" role="tab" aria-selected="true">S2 · Modbar</button>
+            <button type="button" class="receipt-tab" data-bp="s3" role="tab" aria-selected="false">S3 · QR &amp; Zalo</button>
+            <button type="button" class="receipt-tab" data-bp="s5" role="tab" aria-selected="false">S5 · Không gian</button>
+            <button type="button" class="receipt-tab" data-bp="s67" role="tab" aria-selected="false">S6–S7 · Loyalty &amp; CPG</button>
           </div>
 
           <div class="bp-card-live">
@@ -932,10 +926,10 @@
             <span class="step-eyebrow">Hồi 5 · Hành trình CX tối ưu doanh thu</span>
             <h2 class="step-heading">Quầy mở Modbar và chính sách miễn phí sữa yến mạch biến lần ghé đầu thành đơn hàng có biên lãi cao</h2>
             <p>
-              Sản lượng toàn chuỗi tăng <span class="pill pill--ebit">3,44 lần trong một năm</span> nhưng Every Half hiếm khi chạy khuyến mãi giảm sâu. Điểm bùng nổ đầu tiên trên Service Blueprint nằm ngay tại chặng đặt món (S2).
+              Sản lượng toàn chuỗi tăng <span class="data-pill data-pill--ebit">3,44 lần trong một năm</span> nhưng Every Half hiếm khi chạy khuyến mãi giảm sâu. Điểm bùng nổ đầu tiên trên Service Blueprint nằm ngay tại chặng đặt món (S2).
             </p>
             <p>
-              Dùng hệ thống <span class="pill pill--cogs">Modbar âm bàn</span> bỏ đi bức tường máy pha cồng kềnh giúp barista trò chuyện thẳng với khách, kéo chuyển đổi từ món cơ bản 50.000 ₫ sang dòng specialty, bánh nướng và sữa yến mạch miễn phụ thu.
+              Dùng hệ thống <span class="data-pill data-pill--cogs">Modbar âm bàn</span> bỏ đi bức tường máy pha cồng kềnh giúp barista trò chuyện thẳng với khách, kéo chuyển đổi từ món cơ bản 50.000 ₫ sang dòng specialty, bánh nướng và sữa yến mạch miễn phụ thu.
             </p>
           </div>
         </div>
@@ -945,11 +939,11 @@
             <span class="step-eyebrow">Điểm ma sát thanh toán &amp; Dữ liệu CRM</span>
             <h2 class="step-heading">Chuyển từ thẻ giấy sang Zalo Mini App để giữ dữ liệu, nhưng phải trả giá bằng bài toán tốc độ</h2>
             <p>
-              Ở chặng thanh toán (S3), bill nhiệt iPOS in sẵn mã QR xuất <span class="pill pill--opex">hóa đơn VAT 8% trong 2 giờ</span> giúp giữ mượt các đơn nhóm văn phòng trị giá 360.000 đến 495.000 ₫.
+              Ở chặng thanh toán (S3), bill nhiệt iPOS in sẵn mã QR xuất <span class="data-pill data-pill--opex">hóa đơn VAT 8% trong 2 giờ</span> giúp giữ mượt các đơn nhóm văn phòng trị giá 360.000 đến 495.000 ₫.
             </p>
             <p>
               Tuy nhiên, khi Every Half ngừng hẳn thẻ tích điểm giấy giữa năm 2026,
-              <button type="button" class="annot-btn pill--cogs" data-annot="annot-card" aria-expanded="false">
+              <button type="button" class="annot-btn data-pill--cogs" data-annot="annot-card" aria-expanded="false">
                 ma sát thao tác tại quầy <span class="annot-plus">+</span>
               </button>
               đã lập tức xuất hiện trong phản hồi của khách mua nhanh.
@@ -965,7 +959,7 @@
             <span class="step-eyebrow">Không gian thứ ba &amp; Giáo dục vị giác</span>
             <h2 class="step-heading">Thiết kế tách hai nhịp giữ dòng tiền cả tuần, còn Cupping nâng mức sẵn lòng trả</h2>
             <p>
-              Tại chặng thưởng thức (S5), các điểm Shophouse và M Village có mảng xanh, bàn dài ổ cắm và góc <span class="pill pill--labor">thân thiện thú cưng</span> để giữ doanh thu đều cả thứ Bảy và Chủ Nhật, bù cho nhóm Office Lobby đóng cửa lúc 18 giờ.
+              Tại chặng thưởng thức (S5), các điểm Shophouse và M Village có mảng xanh, bàn dài ổ cắm và góc <span class="data-pill data-pill--labor">thân thiện thú cưng</span> để giữ doanh thu đều cả thứ Bảy và Chủ Nhật, bù cho nhóm Office Lobby đóng cửa lúc 18 giờ.
             </p>
             <p>
               Song song đó, các buổi <strong>Cupping và Workshop</strong> giúp khách hiểu hương vị hạt Việt, giảm độ nhạy cảm với giá. Rủi ro cần quản trị ở chặng này là tình trạng quá tải và ồn vào cuối tuần tại các chi nhánh đông khách.
@@ -979,7 +973,7 @@
             <h2 class="step-heading">Loyalty hai động cơ kéo tần suất uống trong tuần, còn Drip Bag mở rộng doanh thu về nhà</h2>
             <p>
               Thay vì tung voucher giảm 50%, Every Half dùng
-              <button type="button" class="annot-btn pill--ebit" data-annot="annot-loyalty" aria-expanded="false">
+              <button type="button" class="annot-btn data-pill--ebit" data-annot="annot-loyalty" aria-expanded="false">
                 cơ chế Loyalty kép <span class="annot-plus">+</span>
               </button>
               kết hợp thực đơn mùa vụ (Seasonal, New Crop) để khách uống 4 đến 5 lần mỗi tuần luôn có lý do quay lại.
@@ -988,7 +982,7 @@
               <strong>Hai động cơ trên everyhalf.vn:</strong> (1) Tích tem mua 10 tặng 1 có thời hạn theo chu kỳ (chỉ tính đồ uống, tạo áp lực quay lại ngắn hạn); (2) Tích điểm 1.000 ₫ đổi 1 điểm trong 12 tháng (tính cả bánh và CPG) chia 4 hạng NEW, FRIEND, CHAMPION và SOULMATE.
             </div>
             <p>
-              Ở bước rời quán (S7), kệ hộp <span class="pill pill--labor">Drip Bag và túi hạt 250 g</span> ngay quầy (xay miễn phí theo dụng cụ nhà) biến khách uống tại chỗ thành khách mua lẻ đa kênh trên web, Shopee, Lazada và siêu thị.
+              Ở bước rời quán (S7), kệ hộp <span class="data-pill data-pill--labor">Drip Bag và túi hạt 250 g</span> ngay quầy (xay miễn phí theo dụng cụ nhà) biến khách uống tại chỗ thành khách mua lẻ đa kênh trên web, Shopee, Lazada và siêu thị.
             </p>
           </div>
         </div>
@@ -999,7 +993,7 @@
          ACT 6: OUTRO, STARBUCKS BENCHMARK & METHODOLOGY (max-width: 600px)
          ================================================================ -->
     <section class="outro-wrapper" id="act-outro">
-      <figure class="editorial-figure" style="margin-top: 1rem;">
+      <figure class="editorial-figure editorial-figure--flush-top">
         <img src="assets/outro-farm-to-cpg.jpg" alt="Minh họa màu nước hành trình hạt cà phê từ đồi cà phê Tây Nguyên đến xưởng rang và túi cà phê đóng gói" width="1280" height="720" loading="lazy" />
         <figcaption>Từ vùng trồng hợp tác tại Tây Nguyên và Tây Bắc đến xưởng rang và các dòng cà phê đóng gói hướng ra thị trường quốc tế.</figcaption>
       </figure>
@@ -1070,7 +1064,7 @@
         </p>
 
         <details class="disclaimer-details sensitivity-details">
-          <summary class="disclaimer-details__summary">Kiểm tra độ nhạy (Stress-Test): Nếu doanh thu giảm 15% hoặc giá hạt tăng mạnh?</summary>
+          <summary class="disclaimer-details__summary"><span>Kiểm tra độ nhạy (Stress-Test): Nếu doanh thu giảm 15% hoặc giá hạt tăng mạnh?</span><svg class="ui-icon ui-icon--sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m6 9 6 6 6-6" /></svg></summary>
           <div class="disclaimer-details__body">
             <p class="sensitivity-lead">
               Lợi nhuận hoạt động hợp nhất (Company EBIT · tỷ ₫/tháng) của 47 cửa hàng theo hai biến rủi ro lớn nhất (trích từ <a href="01-monthly-financial-statements.md">File 01 · Phần 5</a>):
@@ -1135,7 +1129,7 @@
       </div>
 
       <!-- Methodology & 3-Tier Sources (Pudding .method style) -->
-      <aside class="method" id="method">
+      <aside class="method-section" id="method">
         <h2>Về dữ liệu &amp; phương pháp</h2>
         <p>
           Vì Công ty Cổ phần Every Half Bean (MST 0316718291) là doanh nghiệp tư nhân chưa niêm yết, báo cáo tài chính nội bộ không được công bố công khai. Toàn bộ mô hình trong bài viết này được dựng theo phương pháp ước tính từ dưới lên (bottom-up) và phân tách minh bạch thành ba tầng dữ liệu:
@@ -1149,16 +1143,17 @@
           <strong>Ghi chú hình minh họa:</strong> Bốn bức tranh minh họa màu nước trong bài được tạo bằng công cụ tạo ảnh AI (<code>image-generator</code> trên Antigravity) theo phong cách <em>Japanese Ink &amp; Warm Watercolor</em> nhằm minh họa không gian quán, trải nghiệm khách hàng và chuỗi giá trị cà phê; chúng không phải ảnh chụp thực tế tại cửa hàng Every Half. Toàn bộ số liệu biểu đồ, lát cắt Service Blueprint và thẻ hóa đơn được dựng trực tiếp bằng mã HTML và SVG từ nguồn dẫn chứng nêu trên.
         </p>
       </aside>
-
-      <footer class="site-footer">
-        <span>Case Study: Every Half Coffee Roasters · Business Analyze</span>
-        <span>
-          <a href="README.md">Hồ sơ Markdown</a> · <a href="01-monthly-financial-statements.md">BCTC chi tiết</a> · <a href="04-roastery-sourcing-and-cx-revenue-model.md">Tự rang &amp; CX</a>
-        </span>
-      </footer>
     </section>
   </main>
 
+  <footer class="site-footer">
+    <span>Case Study: Every Half Coffee Roasters · Business Analyze</span>
+    <span>
+      <a href="README.md">Hồ sơ Markdown</a> · <a href="01-monthly-financial-statements.md">BCTC chi tiết</a> · <a href="04-roastery-sourcing-and-cx-revenue-model.md">Tự rang &amp; CX</a> · Shared DS v1.0
+    </span>
+  </footer>
+
+  <script src="../_design-system/components.js"></script>
   <script src="app.js"></script>
 </body>
 </html>

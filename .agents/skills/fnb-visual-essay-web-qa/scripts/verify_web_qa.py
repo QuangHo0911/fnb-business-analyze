@@ -71,12 +71,13 @@ def main():
             errors.append(f"[{code}/Stage6] {msg}")
 
     index_path = pdir / "index.html"
-    styles_path = pdir / "styles.css"
+    local_css_path = pdir / "local.css"
+    styles_path = local_css_path if local_css_path.exists() else (pdir / "styles.css")
     app_path = pdir / "app.js"
     contract_path = pdir / "contracts/stage6-web-qa.json"
 
     check(index_path.exists(), "HG-07", f"Missing {index_path}")
-    check(styles_path.exists(), "HG-07", f"Missing {styles_path}")
+    check(styles_path.exists(), "HG-07", f"Missing local.css or styles.css in {pdir}")
     check(app_path.exists(), "HG-07", f"Missing {app_path}")
 
     # Contract check
@@ -90,7 +91,7 @@ def main():
             check(isinstance(c.get("screenshotsInspected"), list) and len(c["screenshotsInspected"]) >= 2, "HG-11", "Contract screenshotsInspected must list >= 2 screenshots (Desktop + Mobile).")
 
     # HG-07: Zero raw Unicode emojis
-    for fp in (index_path, styles_path, app_path):
+    for fp in (index_path, pdir / "local.css", pdir / "styles.css", app_path):
         if fp.exists():
             text = fp.read_text(encoding="utf-8")
             matches = EMOJI_RE.findall(text)
@@ -133,8 +134,10 @@ def main():
             sync_playwright = None
 
         if sync_playwright is not None:
-            server, port = start_local_server(pdir)
-            base_url = f"http://127.0.0.1:{port}/index.html"
+            uses_shared_ds = "../_design-system/" in index_path.read_text(encoding="utf-8")
+            serve_root = pdir.parent if uses_shared_ds else pdir
+            server, port = start_local_server(serve_root)
+            base_url = f"http://127.0.0.1:{port}/{pdir.name}/index.html" if uses_shared_ds else f"http://127.0.0.1:{port}/index.html"
             shot_dir = pathlib.Path(args.capture_screenshots).resolve() if args.capture_screenshots else None
             if shot_dir:
                 shot_dir.mkdir(parents=True, exist_ok=True)
@@ -203,6 +206,21 @@ def main():
                                 btn.click(timeout=3000)
                                 tested_keys.add(key)
                                 interactions_tested += 1
+                        for idx, trig in enumerate(page.locator(".ui-select-menu__trigger").all()[:4]):
+                            key = f"ui-select-menu-{idx}"
+                            if key not in tested_keys and trig.is_visible():
+                                trig.click(timeout=3000)
+                                page.wait_for_timeout(80)
+                                open_list = page.locator(".ui-select-menu__content:not([hidden])").first
+                                if open_list.is_visible():
+                                    items = open_list.locator(".ui-select-menu__item:not([disabled])").all()
+                                    if len(items) > 1:
+                                        items[1].click(timeout=3000)
+                                        page.wait_for_timeout(80)
+                                    else:
+                                        page.keyboard.press("Escape")
+                                tested_keys.add(key)
+                                interactions_tested += 1
                         for idx, sel in enumerate(page.locator(".madlib-select").all()[:2]):
                             key = f"madlib-select-{idx}"
                             if key not in tested_keys and sel.is_visible():
@@ -223,7 +241,7 @@ def main():
                                         sel.select_option(val, timeout=3000)
                                         tested_keys.add(key)
                                         interactions_tested += 1
-                        for idx, rng in enumerate(page.locator(".scale-range").all()[:2]):
+                        for idx, rng in enumerate(page.locator(".ui-slider, .scale-range").all()[:2]):
                             key = f"scale-range-{idx}"
                             if key not in tested_keys and rng.is_visible():
                                 rng.evaluate("(el) => { el.value = el.max; el.dispatchEvent(new Event('input', {bubbles:true})); }")
@@ -243,7 +261,7 @@ def main():
                     page.wait_for_timeout(200)
                     check(len(page_errors) == 0, "HG-09", f"Desktop/interactive pageerror(s): {page_errors}")
                     check(len(console_errors) == 0, "HG-09", f"Desktop/interactive console.error(s): {console_errors}")
-                    check(interactions_tested >= 1, "HG-11", "No interactive controls (.receipt-tab, .annot-btn, .madlib-select, .control-select, .scale-range) found to smoke-test.")
+                    check(interactions_tested >= 1, "HG-11", "No interactive controls (.receipt-tab, .annot-btn, .ui-select-menu__trigger, .madlib-select, .control-select, .ui-slider, .scale-range) found to smoke-test.")
                     page.close()
 
                     # --- Laptop 1280x720 Vertical Clipping Gate (HG-09) ---
@@ -266,13 +284,16 @@ def main():
                                 stage: stage.className,
                                 topClip: Math.round(tr.top - sr.top),
                                 botClip: Math.round(sr.bottom - tr.bottom),
+                                innerClip: Math.round(stage.scrollHeight - stage.clientHeight),
+                                scrollH: Math.round(stage.scrollHeight),
+                                clientH: Math.round(stage.clientHeight),
                                 stageH: Math.round(sr.height),
                                 tileH: Math.round(tr.height)
                             };
                         }""", step_id)
-                        if clip and (clip["topClip"] > 2 or clip["botClip"] > 2):
+                        if clip and (clip["topClip"] > 2 or clip["botClip"] > 2 or clip["innerClip"] > 2):
                             clipped_steps.append(
-                                f"step {step_id} ({clip['stage']}: {clip['stageH']}px > {clip['tileH']}px, topClip={clip['topClip']}px, botClip={clip['botClip']}px)"
+                                f"step {step_id} ({clip['stage']}: {clip['stageH']}px/{clip['tileH']}px, inner={clip['scrollH']}/{clip['clientH']}, topClip={clip['topClip']}px, botClip={clip['botClip']}px, innerClip={clip['innerClip']}px)"
                             )
                     check(
                         len(clipped_steps) == 0,
@@ -280,6 +301,47 @@ def main():
                         f"Sticky .viz-tile vertical clipping at Laptop 1280x720: {'; '.join(clipped_steps)}",
                     )
                     lpage.close()
+
+                    # --- Header-Occlusion Anchor Jump Gate at Desktop 1440x900 & Mobile 390x844 (HG-09/10) ---
+                    for jw, jh, jlabel in [(1440, 900, "1440x900"), (390, 844, "390x844")]:
+                        jpage = browser.new_page(viewport={"width": jw, "height": jh})
+                        jpage.goto(base_url, wait_until="networkidle")
+                        jpage.wait_for_timeout(200)
+                        j_occluded = []
+                        nav_count = jpage.locator("header.masthead nav.chapter-nav a[href^='#']").count()
+                        for idx in range(nav_count):
+                            if jw < 1024:
+                                toc = jpage.locator("header.masthead details.toc-menu")
+                                if toc.count() > 0:
+                                    toc.evaluate("d => d.setAttribute('open', '')")
+                            link = jpage.locator("header.masthead nav.chapter-nav a[href^='#']").nth(idx)
+                            href = link.get_attribute("href")
+                            if not href or href == "#":
+                                continue
+                            jpage.evaluate("""(sel) => {
+                                const el = document.querySelector(sel);
+                                if (!el) return;
+                                el.scrollIntoView({ behavior: 'instant', block: 'start' });
+                            }""", href)
+                            jpage.wait_for_timeout(80)
+                            occ = jpage.evaluate("""(sel) => {
+                                const hdr = document.querySelector('header.masthead');
+                                const el = document.querySelector(sel);
+                                if (!hdr || !el) return null;
+                                const hdrB = Math.round(hdr.getBoundingClientRect().bottom);
+                                const er = el.getBoundingClientRect();
+                                const hEl = el.querySelector('h1, h2, h3');
+                                const hTop = hEl ? Math.round(hEl.getBoundingClientRect().top) : Math.round(er.top);
+                                return { elTop: Math.round(er.top), hTop, hdrB, smt: parseFloat(getComputedStyle(el).scrollMarginTop) || 0 };
+                            }""", href)
+                            if occ and (occ["elTop"] < occ["hdrB"] - 2 or occ["hTop"] < occ["hdrB"] - 2):
+                                j_occluded.append(f"{href} (elTop={occ['elTop']}, hTop={occ['hTop']}, hdrB={occ['hdrB']}, smt={occ['smt']})")
+                        check(
+                            len(j_occluded) == 0,
+                            "HG-09" if jw >= 1024 else "HG-10",
+                            f"Header occludes chapter anchor target at {jlabel}: {'; '.join(j_occluded)}",
+                        )
+                        jpage.close()
 
                     # --- Mobile 390x844 & 360x740 (HG-10) ---
                     for vw, vh, label in [(390, 844, "390x844"), (360, 740, "360x740")]:

@@ -13,43 +13,56 @@
   <meta property="og:image" content="assets/hero-highlands.jpg" />
   <meta name="twitter:card" content="summary_large_image" />
 
-  <!-- Vietnamese-Complete Web Fonts: Lora (Editorial Serif) + Be Vietnam Pro (UI Sans) + JetBrains Mono -->
+  <!-- Shared Visual Essay Design System (R-002, R-011: Inter only) -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:ital,wght@0,400;0,500;0,600;0,700;1,400&family=JetBrains+Mono:wght@400;500;600;700&family=Lora:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
 
-  <link rel="stylesheet" href="styles.css" />
+  <link rel="stylesheet" href="../_design-system/tokens.css" />
+  <link rel="stylesheet" href="../_design-system/essay.css" />
+  <link rel="stylesheet" href="../_design-system/components.css" />
+  <link rel="stylesheet" href="local.css" />
 </head>
 <body>
   <div class="progress-bar" id="progress-bar" aria-hidden="true"></div>
 
   <header class="masthead">
-    <a class="masthead__brand" href="#top">
-      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-        <path d="M17 8h1a4 4 0 1 1 0 8h-1" />
-        <path d="M3 8h14v9a4 4 0 0 1-4 4H7a4 4 0 0 1-4-4Z" />
-        <line x1="6" x2="6" y1="2" y2="4" />
-        <line x1="10" x2="10" y1="2" y2="4" />
-        <line x1="14" x2="14" y1="2" y2="4" />
-      </svg>
-      Business Analyze<span class="masthead__desktop-only"> · Visual Essay</span>
-    </a>
-    <span class="masthead__meta"><span class="masthead__desktop-only">Tháng </span>12/2026 · 12 phút đọc</span>
+    <div class="masthead__inner">
+      <a class="masthead__brand" href="#top">
+        <svg class="ui-icon ui-icon--md" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M3 3v16a2 2 0 0 0 2 2h16" /> <path d="M18 17V9" /> <path d="M13 17V5" /> <path d="M8 17v-3" /></svg>
+        <span>Highlands Coffee</span>
+      </a>
+      <span class="masthead__meta">12/2026 · 12 phút đọc</span>
+      <details class="toc-menu" id="toc-menu">
+        <summary class="toc-menu__trigger">
+          <span>Mục lục</span>
+          <svg class="ui-icon toc-menu__chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m6 9 6 6 6-6" /></svg>
+        </summary>
+        <nav class="chapter-nav" aria-label="Điều hướng chương">
+          <a class="chapter-nav__link is-active" href="#tldr">Tóm tắt</a>
+          <a class="chapter-nav__link" href="#act-receipts">Phễu 29k</a>
+          <a class="chapter-nav__link" href="#act-sunburst">4 đòn bẩy</a>
+          <a class="chapter-nav__link" href="#act-stores">1.117 quán</a>
+          <a class="chapter-nav__link" href="#act-outro">Đối chuẩn</a>
+          <a class="chapter-nav__link" href="#method">Nguồn</a>
+        </nav>
+      </details>
+    </div>
   </header>
 
   <main id="top">
     <!-- ================================================================
          ACT 0: HERO, WATERCOLOR COVER, TL;DR, DISCLAIMER & INTRO PROSE
          ================================================================ -->
-    <section class="intro-wrapper">
-      <p class="intro-kicker">Nghiên cứu mô hình kinh doanh · Ngành F&amp;B Việt Nam</p>
-      <h1 class="intro-title">Highlands Coffee giữ ly cà phê 29 nghìn suốt nhiều năm nhưng vẫn lãi hơn một nghìn tỷ EBITDA mỗi năm nhờ bốn bánh răng kinh tế</h1>
-      <p class="intro-deck">
-        Chuỗi cà phê này đạt 1.117 cửa hàng cuối quý 3 năm 2026 và tạo khoảng 112,6 tỷ đồng EBITDA mỗi tháng. Trong khi nhiều đối thủ phải thu hẹp mặt bằng, Highlands Coffee vẫn dùng tiền mặt bán lẻ để tự mở khoảng 14 quán mới mỗi tháng.
+    <section class="hero">
+      <p class="hero__kicker">Nghiên cứu mô hình kinh doanh · Ngành F&amp;B Việt Nam</p>
+      <h1 class="hero__title">Highlands Coffee giữ ly cà phê 29 nghìn suốt nhiều năm nhưng vẫn lãi hơn một nghìn tỷ EBITDA mỗi năm nhờ bốn bánh răng kinh tế</h1>
+      <p class="hero__deck">
+        Chuỗi cà phê này đạt 1.117 cửa hàng cuối quý 3 năm 2026 và tạo khoảng 112,6 tỷ đồng EBITDA mỗi tháng. Trong khi nhiều đối thủ phải thu hẹp mặt bằng, Highlands Coffee vẫn dùng tiền mặt bán lẻ để tự mở khoảng 14 quán mới mỗi&nbsp;tháng.
       </p>
-      <p class="intro-byline">
-        Phân tích dữ liệu tài chính và vận hành · <strong>Highlands Coffee</strong> (CTCP Dịch vụ Cà phê Cao Nguyên)
-      </p>
+      <div class="hero__meta">
+        <span>Phân tích dữ liệu tài chính và vận hành · <strong>Highlands Coffee</strong> (CTCP Dịch vụ Cà phê Cao Nguyên)</span>
+      </div>
 
       <figure class="editorial-figure">
         <img src="assets/hero-highlands.jpg" alt="Minh họa màu nước quầy bar buổi sáng tại Highlands Coffee với nhân viên mặc áo polo đỏ và tạp dề đen, ba món Phin Sữa Đá, Trà Sen Vàng, Freeze Trà Xanh và chiếc thẻ rung màu đen" width="1280" height="720" />
@@ -60,35 +73,28 @@
       <section class="tldr-card" id="tldr" aria-labelledby="tldr-heading">
         <div class="tldr-card__head">
           <span class="tldr-badge">
-            <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-              <line x1="8" y1="6" x2="21" y2="6" />
-              <line x1="8" y1="12" x2="21" y2="12" />
-              <line x1="8" y1="18" x2="21" y2="18" />
-              <line x1="3" y1="6" x2="3.01" y2="6" />
-              <line x1="3" y1="12" x2="3.01" y2="12" />
-              <line x1="3" y1="18" x2="3.01" y2="18" />
-            </svg>
+            <svg class="ui-icon ui-icon--sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 5v16" /> <path d="M20.001 19A2 2 0 0 0 22 17V5a2 2 0 0 0-1.999-2L16 3.002A5 5 0 0 0 12 5a5 5 0 0 0-4-2H4a2 2 0 0 0-2 2v12a2 2 0 0 0 1.999 2H8a5 5 0 0 1 4 2 5 5 0 0 1 4-2z" /></svg>
             TL;DR
           </span>
           <h2 class="tldr-card__title" id="tldr-heading">Bốn phát hiện cốt lõi lý giải thành công của Highlands Coffee</h2>
         </div>
 
-        <div class="tldr-kpis" aria-label="Các chỉ số cốt lõi ước tính">
-          <div class="tldr-kpi">
-            <span class="tldr-kpi__val">1.117 quán</span>
-            <span class="tldr-kpi__label">983 tự vận hành và 134 nhượng quyền (Q3/2026)</span>
+        <div class="kpi-strip kpi-strip--3" aria-label="Các chỉ số cốt lõi ước tính">
+          <div class="kpi-card">
+            <div class="kpi-card__value">1.117 quán</div>
+            <div class="kpi-card__label">983 tự vận hành và 134 nhượng quyền (Q3/2026)</div>
           </div>
-          <div class="tldr-kpi">
-            <span class="tldr-kpi__val">112,6 tỷ/th</span>
-            <span class="tldr-kpi__label">EBITDA hợp nhất 22,3%, khớp báo cáo Jollibee</span>
+          <div class="kpi-card">
+            <div class="kpi-card__value">112,6 tỷ/th</div>
+            <div class="kpi-card__label">EBITDA hợp nhất 22,3%, khớp báo cáo Jollibee</div>
           </div>
-          <div class="tldr-kpi">
-            <span class="tldr-kpi__val">+35,0 tỷ/th</span>
-            <span class="tldr-kpi__label">Dòng tiền tự do sau khi tự mở 14 quán mỗi tháng</span>
+          <div class="kpi-card">
+            <div class="kpi-card__value">+35,0 tỷ/th</div>
+            <div class="kpi-card__label">Dòng tiền tự do sau khi tự mở 14 quán mỗi tháng</div>
           </div>
         </div>
 
-        <ul class="tldr-list">
+        <ul class="tldr-card__list">
           <li>
             <strong>Phễu 29 nghìn kéo khách, Trà Sen Vàng in tiền:</strong> Phin Sữa Đá cỡ nhỏ giữ mốc 29.000 đồng để khóa khách uống mỗi ngày, còn Trà Sen Vàng biên gộp 80,5 phần trăm và Nhà máy Cái Mép 500 tỷ kéo biên gộp bán lẻ lên 73,0 phần trăm.
           </li>
@@ -107,11 +113,7 @@
       <!-- Disclaimer -->
       <aside class="disclaimer-box" id="disclaimer" aria-labelledby="disclaimer-heading">
         <div class="disclaimer-box__head">
-          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-            <circle cx="12" cy="12" r="10" />
-            <line x1="12" y1="16" x2="12" y2="12" />
-            <line x1="12" y1="8" x2="12.01" y2="8" />
-          </svg>
+          <svg class="ui-icon ui-icon--sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m21.73 18-8-14a2 2 0 0 0-3.48 0l-8 14A2 2 0 0 0 4 21h16a2 2 0 0 0 1.73-3" /> <path d="M12 9v4" /> <path d="M12 17h.01" /></svg>
           <h2 class="disclaimer-box__title" id="disclaimer-heading">Phạm vi nghiên cứu và lưu ý miễn trừ trách nhiệm</h2>
         </div>
         <p class="disclaimer-box__lead">
@@ -138,13 +140,7 @@
         </p>
       </div>
 
-      <nav class="chapter-nav" aria-label="Mục lục nhanh">
-        <a href="#act-receipts">1. Phễu giá 29 nghìn</a>
-        <a href="#act-sunburst">2. Bốn đòn bẩy lợi nhuận</a>
-        <a href="#act-stores">3. Bản đồ 1.117 quán</a>
-        <a href="#act-outro">4. Đối chuẩn Starbucks</a>
-        <a href="#method">5. Về dữ liệu</a>
-      </nav>
+
     </section>
 
     <!-- ================================================================
@@ -249,7 +245,7 @@
               <div class="madlib-bar">
                 <div class="madlib-sentence">
                   <span>Xem cấu trúc 100 đồng tại</span>
-                  <select id="madlib-variant" class="madlib-select" aria-label="Chọn phạm vi phân tích">
+                  <select id="madlib-variant" class="madlib-select" data-ui-select aria-label="Chọn phạm vi phân tích">
                     <option value="consolidated">Toàn hệ thống hợp nhất (506,0 tỷ/th)</option>
                     <option value="v1">V1 Mặt phố và ngã tư (410 quán)</option>
                     <option value="v2">V2 Trung tâm thương mại (245 quán)</option>
@@ -274,7 +270,7 @@
                 Cộng thêm ước tính 41,6 tỷ đồng mỗi tháng từ 134 cửa hàng nhượng quyền và mảng cà phê đóng gói, tổng doanh thu thuần đạt 506,0 tỷ đồng mỗi tháng. Con số này tăng 22,8 phần trăm so với mức 4.946 tỷ đồng của SuperFoods năm 2025.
               </p>
               <p>
-                Chuỗi chi <span class="pill pill--cogs">28,4đ giá vốn</span>, <span class="pill pill--labor">15,1đ nhân sự</span>, <span class="pill pill--rent">17,2đ mặt bằng</span>, <span class="pill pill--opex">11,5đ vận hành</span>, <span class="pill pill--da">8,1đ khấu hao</span> và chỉ <span class="pill pill--hq">5,4đ trụ sở</span> để giữ lại <span class="pill pill--ebit">14,2đ EBIT</span> và 10,8 đồng lãi ròng.
+                Chuỗi chi <span class="data-pill data-pill--cogs">28,4đ giá vốn</span>, <span class="data-pill data-pill--labor">15,1đ nhân sự</span>, <span class="data-pill data-pill--rent">17,2đ mặt bằng</span>, <span class="data-pill data-pill--opex">11,5đ vận hành</span>, <span class="data-pill data-pill--da">8,1đ khấu hao</span> và chỉ <span class="data-pill data-pill--hq">5,4đ trụ sở</span> để giữ lại <span class="data-pill data-pill--ebit">14,2đ EBIT</span> và 10,8 đồng lãi ròng.
               </p>
             </div>
           </article>
@@ -287,7 +283,7 @@
                 Một ly Trà Sen Vàng cỡ vừa 55.000 đồng mang về khoảng 47.870 đồng doanh thu thuần, trong khi chi phí cốt trà ô long, hạt sen, củ năng, kem và ly nắp chỉ tốn khoảng 9.350 đồng. Món trà này mở rộng tệp khách nữ và kéo biên lợi nhuận bán lẻ lên rất cao.
               </p>
               <p>
-                Song song đó, Nhà máy rang xay Cái Mép vốn giai đoạn đầu 500 tỷ đồng vận hành dây chuyền PROBAT công suất gần 10.000 tấn mỗi năm trên nền hạt Robusta Tây Nguyên. Nhờ tự chủ rang xay, <span class="pill pill--cogs">giá vốn bán lẻ</span> chỉ dừng ở 27,0 phần trăm doanh thu quán.
+                Song song đó, Nhà máy rang xay Cái Mép vốn giai đoạn đầu 500 tỷ đồng vận hành dây chuyền PROBAT công suất gần 10.000 tấn mỗi năm trên nền hạt Robusta Tây Nguyên. Nhờ tự chủ rang xay, <span class="data-pill data-pill--cogs">giá vốn bán lẻ</span> chỉ dừng ở 27,0 phần trăm doanh thu quán.
               </p>
             </div>
           </article>
@@ -297,10 +293,10 @@
               <span class="step__label">Step 4 · Đòn bẩy thứ hai</span>
               <h3 class="step__heading">Chiếc thẻ rung tự phục vụ trả tiền thuê cho những góc ngã tư đắt nhất Việt Nam</h3>
               <p>
-                Highlands Coffee chi <span class="pill pill--rent">18,7% doanh thu quán cho mặt bằng</span>, bình quân 88,5 triệu đồng mỗi quán mỗi tháng và lên tới 110 triệu đồng tại trung tâm thương mại. Đây là mức chi phí dễ đánh gục các chuỗi phục vụ tận bàn.
+                Highlands Coffee chi <span class="data-pill data-pill--rent">18,7% doanh thu quán cho mặt bằng</span>, bình quân 88,5 triệu đồng mỗi quán mỗi tháng và lên tới 110 triệu đồng tại trung tâm thương mại. Đây là mức chi phí dễ đánh gục các chuỗi phục vụ tận bàn.
               </p>
               <p>
-                Nhờ bỏ phục vụ bàn bằng thẻ rung và xoay 65 đến 70 phần trăm ca bán thời gian sinh viên, <span class="pill pill--labor">nhân sự đầy đủ</span> đã tính hệ số 1,30 lần bảo hiểm và tháng 13 chỉ còn 16,5 phần trăm. Tổng giá vốn cộng nhân sự đạt 43,5 phần trăm, tạo khoảng dư để gánh mặt bằng vàng.
+                Nhờ bỏ phục vụ bàn bằng thẻ rung và xoay 65 đến 70 phần trăm ca bán thời gian sinh viên, <span class="data-pill data-pill--labor">nhân sự đầy đủ</span> đã tính hệ số 1,30 lần bảo hiểm và tháng 13 chỉ còn 16,5 phần trăm. Tổng giá vốn cộng nhân sự đạt 43,5 phần trăm, tạo khoảng dư để gánh mặt bằng vàng.
               </p>
             </div>
           </article>
@@ -313,7 +309,7 @@
                 Trái với các tin quảng cáo gói nhượng quyền cá nhân 3,5 đến 5 tỷ đồng trên mạng xã hội, báo cáo quý 3 năm 2026 của Jollibee xác nhận 983 trong số 1.117 cửa hàng do công ty trực tiếp sở hữu và vận hành.
               </p>
               <p>
-                Chỉ 134 cửa hàng thuộc diện nhượng quyền chọn lọc và thị trường Philippines. Cách kiểm soát trực tiếp này giúp Highlands Coffee giữ trọn <span class="pill pill--ebit">19,2% Store EBIT</span> và bảo đảm hương vị đồng nhất trên toàn quốc.
+                Chỉ 134 cửa hàng thuộc diện nhượng quyền chọn lọc và thị trường Philippines. Cách kiểm soát trực tiếp này giúp Highlands Coffee giữ trọn <span class="data-pill data-pill--ebit">19,2% Store EBIT</span> và bảo đảm hương vị đồng nhất trên toàn quốc.
               </p>
             </div>
           </article>
@@ -358,7 +354,7 @@
                 </div>
                 <label class="control-group" for="unit-filter">
                   <span>Lọc nhóm:</span>
-                  <select id="unit-filter" class="control-select">
+                  <select id="unit-filter" class="control-select" data-ui-select aria-label="Lọc nhóm cửa hàng">
                     <option value="all">Tất cả 1.117 quán</option>
                     <option value="owned">Tự vận hành (983)</option>
                     <option value="franchise">Nhượng quyền (134)</option>
@@ -373,11 +369,11 @@
               <div class="unit-grid" id="unit-grid"></div>
 
               <div class="unit-legend">
-                <span class="unit-legend__item"><span class="legend-swatch" style="background:#b22830"></span>V1 Mặt phố (410)</span>
-                <span class="unit-legend__item"><span class="legend-swatch" style="background:#d9a441"></span>V2 TTTM (245)</span>
-                <span class="unit-legend__item"><span class="legend-swatch" style="background:#5f8d4e"></span>V3 Văn phòng (230)</span>
-                <span class="unit-legend__item"><span class="legend-swatch" style="background:#2f8fa8"></span>V4 Flagship/DT (98)</span>
-                <span class="unit-legend__item"><span class="legend-swatch" style="background:transparent;border:1.5px solid #53382c"></span>V5 Nhượng quyền (134)</span>
+                <span class="unit-legend__item"><span class="legend-swatch legend-swatch--v1"></span>V1 Mặt phố (410)</span>
+                <span class="unit-legend__item"><span class="legend-swatch legend-swatch--v2"></span>V2 TTTM (245)</span>
+                <span class="unit-legend__item"><span class="legend-swatch legend-swatch--v3"></span>V3 Văn phòng (230)</span>
+                <span class="unit-legend__item"><span class="legend-swatch legend-swatch--v4"></span>V4 Flagship/DT (98)</span>
+                <span class="unit-legend__item"><span class="legend-swatch legend-swatch--v5"></span>V5 Nhượng quyền (134)</span>
               </div>
 
               <div class="unit-inspector" id="unit-inspector">
@@ -389,7 +385,7 @@
                   <label for="scale-range">Kiểm thử sức chịu đựng biến động doanh thu mỗi quán</label>
                   <span class="sim-panel__val" id="scale-range-val">0% DT/quán (472 tr/th)</span>
                 </div>
-                <input type="range" id="scale-range" class="scale-range" min="-20" max="15" step="5" value="0" aria-label="Điều chỉnh tỷ lệ biến động doanh thu mỗi quán" />
+                <input type="range" id="scale-range" class="ui-slider scale-range" min="-20" max="15" step="1" value="0" aria-label="Điều chỉnh tỷ lệ biến động doanh thu mỗi quán" />
                 <div class="sim-metrics">
                   <div class="stat-chip">
                     <span class="stat-chip__val" id="sim-ebitda">112,6 tỷ</span>
@@ -432,7 +428,7 @@
                 Một chuỗi 40 đến 50 cửa hàng thường mất từ 10 đến 12 phần trăm doanh thu để nuôi trụ sở chính. Khi quy mô vượt 1.100 điểm bán, Highlands Coffee chia nhỏ khoảng 27,5 tỷ đồng chi phí quản lý chung mỗi tháng lên nền doanh thu 506 tỷ đồng.
               </p>
               <p>
-                Tỷ trọng <span class="pill pill--hq">chi phí trụ sở HQ</span> hạ xuống còn 5,4 phần trăm, thấp hơn cả Starbucks toàn cầu ở mức 7,0 phần trăm. Riêng lợi thế quy mô này cộng thêm gần 5 điểm phần trăm vào biên lợi nhuận hoạt động.
+                Tỷ trọng <span class="data-pill data-pill--hq">chi phí trụ sở HQ</span> hạ xuống còn 5,4 phần trăm, thấp hơn cả Starbucks toàn cầu ở mức 7,0 phần trăm. Riêng lợi thế quy mô này cộng thêm gần 5 điểm phần trăm vào biên lợi nhuận hoạt động.
               </p>
             </div>
           </article>
@@ -535,37 +531,37 @@
       <!-- Visual Benchmark vs Starbucks FY24 -->
       <div class="benchmark-card">
         <h3 class="benchmark-card__title">Highlands Coffee vượt Starbucks về biên gộp và EBITDA, đồng thời bám sát về biên lãi ròng</h3>
-        <p class="benchmark-card__sub">Tỷ trọng phần trăm trên tổng doanh thu thuần hợp nhất · Đỏ: Highlands Coffee (Q3/2026 ước tính) · Xanh: Starbucks (FY2024 10-K)</p>
+        <p class="benchmark-card__sub">Tỷ trọng phần trăm trên tổng doanh thu thuần hợp nhất · Navy: Highlands Coffee (Q3/2026 ước tính) · Xanh lá: Starbucks (FY2024 10-K)</p>
 
         <div class="bench-row">
           <div class="bench-row__label"><span>Biên lợi nhuận gộp (Gross Margin)</span></div>
           <div class="bench-bars">
-            <div class="bench-bar-line"><span>Highlands</span><div class="bench-bar-track"><div class="bench-bar-fill bench-bar-fill--hl" style="width:71.6%"></div></div><span class="bench-bar-num">71,6%</span></div>
-            <div class="bench-bar-line"><span>Starbucks</span><div class="bench-bar-track"><div class="bench-bar-fill bench-bar-fill--sbux" style="width:69.1%"></div></div><span class="bench-bar-num">69,1%</span></div>
+            <div class="bench-bar-line"><span>Highlands</span><div class="bench-bar-track"><div class="bench-bar-fill bench-bar-fill--hl bench-w-716"></div></div><span class="bench-bar-num">71,6%</span></div>
+            <div class="bench-bar-line"><span>Starbucks</span><div class="bench-bar-track"><div class="bench-bar-fill bench-bar-fill--sbux bench-w-691"></div></div><span class="bench-bar-num">69,1%</span></div>
           </div>
         </div>
 
         <div class="bench-row">
           <div class="bench-row__label"><span>Biên EBITDA hợp nhất (Company EBITDA)</span></div>
           <div class="bench-bars">
-            <div class="bench-bar-line"><span>Highlands</span><div class="bench-bar-track"><div class="bench-bar-fill bench-bar-fill--hl" style="width:22.3%"></div></div><span class="bench-bar-num">22,3%</span></div>
-            <div class="bench-bar-line"><span>Starbucks</span><div class="bench-bar-track"><div class="bench-bar-fill bench-bar-fill--sbux" style="width:19.2%"></div></div><span class="bench-bar-num">19,2%</span></div>
+            <div class="bench-bar-line"><span>Highlands</span><div class="bench-bar-track"><div class="bench-bar-fill bench-bar-fill--hl bench-w-223"></div></div><span class="bench-bar-num">22,3%</span></div>
+            <div class="bench-bar-line"><span>Starbucks</span><div class="bench-bar-track"><div class="bench-bar-fill bench-bar-fill--sbux bench-w-192"></div></div><span class="bench-bar-num">19,2%</span></div>
           </div>
         </div>
 
         <div class="bench-row">
           <div class="bench-row__label"><span>Biên lợi nhuận hoạt động (EBIT)</span></div>
           <div class="bench-bars">
-            <div class="bench-bar-line"><span>Highlands</span><div class="bench-bar-track"><div class="bench-bar-fill bench-bar-fill--hl" style="width:14.2%"></div></div><span class="bench-bar-num">14,2%</span></div>
-            <div class="bench-bar-line"><span>Starbucks</span><div class="bench-bar-track"><div class="bench-bar-fill bench-bar-fill--sbux" style="width:15.0%"></div></div><span class="bench-bar-num">15,0%</span></div>
+            <div class="bench-bar-line"><span>Highlands</span><div class="bench-bar-track"><div class="bench-bar-fill bench-bar-fill--hl bench-w-142"></div></div><span class="bench-bar-num">14,2%</span></div>
+            <div class="bench-bar-line"><span>Starbucks</span><div class="bench-bar-track"><div class="bench-bar-fill bench-bar-fill--sbux bench-w-150"></div></div><span class="bench-bar-num">15,0%</span></div>
           </div>
         </div>
 
         <div class="bench-row">
           <div class="bench-row__label"><span>Biên lợi nhuận ròng (Net Margin)</span></div>
           <div class="bench-bars">
-            <div class="bench-bar-line"><span>Highlands</span><div class="bench-bar-track"><div class="bench-bar-fill bench-bar-fill--hl" style="width:10.8%"></div></div><span class="bench-bar-num">10,8%</span></div>
-            <div class="bench-bar-line"><span>Starbucks</span><div class="bench-bar-track"><div class="bench-bar-fill bench-bar-fill--sbux" style="width:10.4%"></div></div><span class="bench-bar-num">10,4%</span></div>
+            <div class="bench-bar-line"><span>Highlands</span><div class="bench-bar-track"><div class="bench-bar-fill bench-bar-fill--hl bench-w-108"></div></div><span class="bench-bar-num">10,8%</span></div>
+            <div class="bench-bar-line"><span>Starbucks</span><div class="bench-bar-track"><div class="bench-bar-fill bench-bar-fill--sbux bench-w-104"></div></div><span class="bench-bar-num">10,4%</span></div>
           </div>
         </div>
         <p class="chart-source">Nguồn: Starbucks FY2024 Form 10-K và mô hình Bottom-Up Highlands Coffee đối chiếu BCTC Jollibee Q3/2026.</p>
@@ -626,9 +622,11 @@
   </main>
 
   <footer class="site-footer">
-    Business Analyze · Nghiên cứu độc lập mô hình kinh doanh Highlands Coffee · Tháng 12/2026
+    <span>Business Analyze · Nghiên cứu độc lập Highlands Coffee</span>
+    <span>Tháng 12/2026 · Shared DS v1.0</span>
   </footer>
 
+  <script src="../_design-system/components.js"></script>
   <script src="app.js"></script>
 </body>
 </html>

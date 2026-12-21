@@ -172,8 +172,11 @@
       </div>
       <div class="ui-card" data-slot="card">
         <div class="ui-card__content pv-controls-row">
-          <select class="ui-select" data-slot="select-trigger" aria-label="Chọn mô hình cửa hàng">
+          <select class="ui-select" data-slot="select-trigger" aria-label="Chọn mô hình cửa hàng (native)">
             <option>Flagship trung tâm</option><option>Kiosk văn phòng</option><option>Cửa hàng khu dân cư</option>
+          </select>
+          <select class="madlib-select" data-ui-select aria-label="Chọn mô hình cửa hàng (shadcn popover)">
+            <option value="all">Toàn hệ thống (shadcn popover)</option><option value="v1">V1 Mặt phố và ngã tư</option><option value="v2">V2 Trung tâm thương mại</option><option value="v3">V3 Văn phòng và KĐT</option>
           </select>
           <select class="ui-select" data-slot="select-trigger" aria-label="Chọn thành phố" disabled><option>Disabled select</option></select>
         </div>
@@ -554,15 +557,15 @@
             <div class="ui-carousel__item ui-card"><div class="ui-card__content">Slide 3 (CSS scroll-snap)</div></div>
           </div>
           <div class="ui-carousel__controls">
-            <button class="ui-btn ui-btn--icon ui-btn--outline" type="button" data-carousel-dir="-1" aria-label="Slide trước"><svg class="ui-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m12 19-7-7 7-7" /> <path d="M19 12H5" /></svg></button>
-            <button class="ui-btn ui-btn--icon ui-btn--outline" type="button" data-carousel-dir="1" aria-label="Slide sau"><svg class="ui-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14" /> <path d="m12 5 7 7-7 7" /></svg></button>
+            <button class="ui-btn ui-btn--icon ui-btn--outline" type="button" data-carousel-dir="-1" aria-label="Slide trước"><svg class="ui-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m15 18-6-6 6-6" /></svg></button>
+            <button class="ui-btn ui-btn--icon ui-btn--outline" type="button" data-carousel-dir="1" aria-label="Slide sau"><svg class="ui-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m9 18 6-6-6-6" /></svg></button>
           </div>
         </div>
         <div class="ui-message-scroller" data-slot="message-scroller">
           <div class="ui-message-scroller__viewport" data-slot="message-scroller-viewport">
             <div class="ui-bubble">MessageScroller line 1</div><div class="ui-bubble">MessageScroller line 2</div><div class="ui-bubble">MessageScroller line 3</div><div class="ui-bubble">MessageScroller line 4</div>
           </div>
-          <button class="ui-btn ui-btn--icon ui-btn--outline ui-message-scroller__btn" type="button" data-scroll-bottom aria-label="Cuộn xuống cuối"><svg class="ui-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 5v14" /> <path d="m19 12-7 7-7-7" /></svg></button>
+          <button class="ui-btn ui-btn--icon ui-btn--outline ui-message-scroller__btn" type="button" data-scroll-bottom aria-label="Cuộn xuống cuối"><svg class="ui-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m6 9 6 6 6-6" /></svg></button>
         </div>
         <div class="ui-resizable" data-slot="resizable">
           <div class="ui-resizable__panel">Panel A (shell)</div>

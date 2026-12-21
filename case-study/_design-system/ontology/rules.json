@@ -175,6 +175,19 @@
       "ruling_id": "R-011",
       "enforced_by": "gate",
       "pass_criteria": "forbidden_fonts_found == 0 && loads_inter == true"
+    },
+    {
+      "id": "DS-R15",
+      "scope": "system",
+      "name": "Biến CSS hợp lệ & tái dùng trực tiếp component lõi essay.css",
+      "description": "Mọi var(--*) không có giá trị fallback trong essay.css, components.css và local.css phải được khai báo trong tokens.css/CSS chung; index.html không được dùng class song song trùng chức năng thay thế component lõi (.intro-*, .tldr-kpis, .tldr-kpi, .tldr-list, .pill--*, .method-box, aside.method).",
+      "severity": "error",
+      "status": "active",
+      "since": "2026-12-21",
+      "owner": "repo-owner",
+      "ruling_id": "R-015",
+      "enforced_by": "gate",
+      "pass_criteria": "undefined_css_vars == 0 && duplicate_core_classes == 0"
     }
   ]
 }

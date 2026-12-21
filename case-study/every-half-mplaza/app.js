@@ -1383,58 +1383,87 @@ const ZONES = {
   }
 };
 
+
+function dsColor(name, fallback) {
+  const v = getComputedStyle(document.documentElement).getPropertyValue(name).trim();
+  return v || fallback;
+}
+function getChartPalette() {
+  return {
+    bg: dsColor('--bg', 'transparent'),
+    surface: dsColor('--surface', 'currentColor'),
+    tint: dsColor('--surface-tint', 'transparent'),
+    border: dsColor('--border-subtle', 'currentColor'),
+    borderStrong: dsColor('--border-strong', 'currentColor'),
+    ink: dsColor('--ink', 'currentColor'),
+    inkSoft: dsColor('--ink-soft', 'currentColor'),
+    inkMuted: dsColor('--ink-muted', 'currentColor'),
+    accent: dsColor('--c-brand-accent', 'currentColor'),
+    accentTint: dsColor('--c-brand-tint', 'transparent'),
+    accentPill: dsColor('--c-brand-pill', 'transparent'),
+    accentBorder: dsColor('--c-brand-border', 'currentColor'),
+    paper: dsColor('--paper-card', 'transparent'),
+    paperBorder: dsColor('--paper-border', 'currentColor'),
+    cogs: dsColor('--c-data-cogs', 'currentColor'),
+    labor: dsColor('--c-data-labor', 'currentColor'),
+    rent: dsColor('--c-data-rent', 'currentColor'),
+    opex: dsColor('--c-data-opex', 'currentColor'),
+    da: dsColor('--c-data-da', 'currentColor'),
+    hq: dsColor('--c-data-hq', 'currentColor'),
+    ebit: dsColor('--c-data-ebit', 'currentColor'),
+    warn: dsColor('--c-data-warn', 'currentColor'),
+    pulse: dsColor('--c-data-pulse', 'currentColor'),
+  };
+}
+
 function renderFloorPlan(activeZone = 'espresso') {
   const wrap = document.getElementById('floorPlanWrap');
   const box = document.getElementById('zoneDetailBox');
   if (!wrap || !box) return;
+  const C = getChartPalette();
   const hi = (z) => z === activeZone;
   wrap.innerHTML = `
-    <svg viewBox="0 0 600 274" role="img" aria-label="Sơ đồ mặt bằng ước lượng Every Half mPlaza Unit 10C">
-      <rect x="20" y="20" width="560" height="220" rx="10" fill="#faf9f6" stroke="#b9b4a8" stroke-width="1.5"/>
-      <!-- Corridor Exit -->
-      <rect x="20" y="138" width="12" height="68" fill="#e9f3ee" stroke="#2d7a69" stroke-width="1.2"/>
-      <text x="14" y="176" font-size="9" fill="#2d7a69" font-family="JetBrains Mono" transform="rotate(-90 14 176)" text-anchor="middle">EXIT SẢNH</text>
+    <svg class="svg-chart" viewBox="0 0 600 274" role="img" aria-label="Sơ đồ mặt bằng ước lượng Every Half mPlaza Unit 10C">
+      <rect x="20" y="20" width="560" height="220" rx="10" fill="${C.bg}" stroke="${C.borderStrong}" stroke-width="1.5"/>
+      <rect x="20" y="138" width="12" height="68" fill="${C.accentTint}" stroke="${C.accent}" stroke-width="1.2"/>
+      <text class="svg-lbl" x="12" y="176" fill="${C.accent}" transform="rotate(-90 12 176)" text-anchor="middle">EXIT</text>
 
-      <!-- Bar counter (left/top half) -->
       <rect x="52" y="38" width="248" height="84" rx="6"
-        fill="${hi('espresso') ? '#e8e0f3' : '#f1efe9'}"
-        stroke="${hi('espresso') ? '#6e58a0' : '#c6c1b7'}"
+        fill="${hi('espresso') ? C.accentPill : C.tint}"
+        stroke="${hi('espresso') ? C.accent : C.borderStrong}"
         stroke-width="${hi('espresso') ? '2.5' : '1.2'}"/>
-      <text x="176" y="72" text-anchor="middle" font-size="12" font-weight="600" fill="${hi('espresso') ? '#523e7d' : '#444'}">Quầy Bar Mở (Inox)</text>
-      <text x="176" y="90" text-anchor="middle" font-size="9.5" fill="#666">La Marzocco · 2 Anfim · Tủ bánh</text>
+      <text class="svg-lbl--strong" x="176" y="72" text-anchor="middle" fill="${hi('espresso') ? C.accent : C.inkSoft}">Quầy Bar Mở (Inox)</text>
+      <text class="svg-lbl" x="176" y="92" text-anchor="middle" fill="${C.inkMuted}">La Marzocco · 2 Anfim · Tủ bánh</text>
 
-      <!-- 4 Nitro Taps + STAFF ONLY -->
       <rect x="308" y="38" width="150" height="84" rx="6"
-        fill="${hi('taps') ? '#e8e0f3' : '#f1efe9'}"
-        stroke="${hi('taps') ? '#6e58a0' : '#c6c1b7'}"
+        fill="${hi('taps') ? C.accentPill : C.tint}"
+        stroke="${hi('taps') ? C.accent : C.borderStrong}"
         stroke-width="${hi('taps') ? '2.5' : '1.2'}"/>
-      <text x="383" y="72" text-anchor="middle" font-size="11.5" font-weight="600" fill="${hi('taps') ? '#523e7d' : '#444'}">4 Vòi Nitro Tap</text>
-      <text x="383" y="90" text-anchor="middle" font-size="9.5" fill="#666">Pour-over · Kegerator</text>
+      <text class="svg-lbl--strong" x="383" y="72" text-anchor="middle" fill="${hi('taps') ? C.accent : C.inkSoft}">4 Vòi Nitro Tap</text>
+      <text class="svg-lbl" x="383" y="92" text-anchor="middle" fill="${C.inkMuted}">Pour-over · Kegerator</text>
 
       <rect x="466" y="38" width="96" height="84" rx="6"
-        fill="${hi('taps') ? '#e4efe9' : '#edeae3'}"
-        stroke="${hi('taps') ? '#2d7a69' : '#c6c1b7'}"
+        fill="${hi('taps') ? C.accentTint : C.tint}"
+        stroke="${hi('taps') ? C.accent : C.borderStrong}"
         stroke-width="${hi('taps') ? '2.2' : '1.2'}" stroke-dasharray="4 3"/>
-      <text x="514" y="74" text-anchor="middle" font-size="10" font-weight="600" fill="${hi('taps') ? '#2d7a69' : '#555'}">STAFF ONLY</text>
-      <text x="514" y="90" text-anchor="middle" font-size="9" fill="#666">Máy đá · Tủ đồ</text>
+      <text class="svg-lbl--strong" x="514" y="74" text-anchor="middle" fill="${hi('taps') ? C.accent : C.inkSoft}">STAFF</text>
+      <text class="svg-lbl" x="514" y="92" text-anchor="middle" fill="${C.inkMuted}">Máy đá · Kho</text>
 
-      <!-- Staff movement strip -->
       <rect x="52" y="128" width="406" height="24" rx="4"
-        fill="${hi('staff') ? '#f3f0f8' : 'transparent'}"
-        stroke="${hi('staff') ? '#6e58a0' : 'transparent'}"
+        fill="${hi('staff') ? C.accentTint : 'transparent'}"
+        stroke="${hi('staff') ? C.accent : 'transparent'}"
         stroke-width="1.5" stroke-dasharray="4 3"/>
-      ${[110, 175, 240, 320, 395].map((x, idx) => `<circle cx="${x}" cy="140" r="${hi('staff') ? '7' : '5'}" fill="${hi('staff') ? (idx < 3 ? '#6e58a0' : '#e06d44') : '#c8c4ba'}" opacity="${hi('staff') ? '0.92' : '0.45'}"/>`).join('')}
-      <text x="255" y="164" text-anchor="middle" font-size="9" font-family="JetBrains Mono" fill="${hi('staff') ? '#523e7d' : '#888'}">${hi('staff') ? 'Tím: 3 nhân sự ca thường · Cam: +2..3 người giờ đông/giao ca' : 'Lối phục vụ & khách xếp hàng'}</text>
+      ${[110, 175, 240, 320, 395].map((x, idx) => `<circle cx="${x}" cy="140" r="${hi('staff') ? '7' : '5'}" fill="${hi('staff') ? (idx < 3 ? C.accent : C.cogs) : C.borderStrong}" opacity="${hi('staff') ? '0.92' : '0.55'}"/>`).join('')}
+      <text class="svg-lbl" x="255" y="166" text-anchor="middle" fill="${hi('staff') ? C.accent : C.inkMuted}">${hi('staff') ? 'Xanh đậm: 3 nhân sự ca thường · Cam: +2..3 giờ đông' : 'Lối phục vụ & khách xếp hàng'}</text>
 
-      <!-- Seating row -->
       <rect x="52" y="172" width="510" height="54" rx="6"
-        fill="${hi('seating') ? '#e8e0f3' : '#f4f1ec'}"
-        stroke="${hi('seating') ? '#6e58a0' : '#c6c1b7'}"
+        fill="${hi('seating') ? C.accentPill : C.tint}"
+        stroke="${hi('seating') ? C.accent : C.borderStrong}"
         stroke-width="${hi('seating') ? '2.5' : '1.2'}"/>
-      ${[95, 165, 235, 305, 375].map(x => `<circle cx="${x}" cy="199" r="11" fill="#d8b998" stroke="#8c5e3c" stroke-width="1"/>`).join('')}
-      <rect x="420" y="182" width="130" height="34" rx="5" fill="#d5d2cb" stroke="#8c8880" stroke-width="1"/>
-      <text x="485" y="203" text-anchor="middle" font-size="9.5" fill="#333" font-weight="600">Ghế băng cuối</text>
-      <text x="300" y="261" text-anchor="middle" font-size="9.5" font-family="JetBrains Mono" fill="#666">~11 đến 14 m chiều sâu · ~5,0 đến 5,8 m chiều ngang · Cơ sở ~70 m² (~24 chỗ ngồi)</text>
+      ${[95, 165, 235, 305, 375].map(x => `<circle cx="${x}" cy="199" r="11" fill="${C.paper}" stroke="${C.paperBorder}" stroke-width="1"/>`).join('')}
+      <rect x="420" y="182" width="130" height="34" rx="5" fill="${C.surface}" stroke="${C.borderStrong}" stroke-width="1"/>
+      <text class="svg-lbl--strong" x="485" y="203" text-anchor="middle" fill="${C.ink}">Ghế băng cuối</text>
+      <text class="svg-lbl" x="300" y="262" text-anchor="middle" fill="${C.inkMuted}">~11–14 m sâu · ~5,0–5,8 m ngang · Cơ sở ~70 m² (~24 chỗ ngồi)</text>
     </svg>`;
   const z = ZONES[activeZone];
   box.innerHTML = `<strong>${z.title}:</strong> ${z.body}`;
@@ -1460,6 +1489,7 @@ function renderCostStack(activeLever = 'oat') {
   const maxVal = 460;
   const barW = 420;
   const startX = 148;
+  const C = getChartPalette();
   const segs = (ns) => {
     const cogs = ns * MODEL.cogsPct;
     const varOp = ns * MODEL.varOpexPct;
@@ -1469,13 +1499,13 @@ function renderCostStack(activeLever = 'oat') {
     const da = 29.8;
     const ebit = Math.max(0, ns - cogs - varOp - fixedOp - labor - rent - da);
     return [
-      { k: 'COGS', v: cogs, c: '#f39e63', dim: activeLever === 'oat' ? 1 : 0.78 },
-      { k: 'Biến OpEx', v: varOp, c: '#c25961', dim: activeLever === 'app' ? 1 : 0.72 },
-      { k: 'Định OpEx', v: fixedOp, c: '#5b89b8', dim: activeLever === 'evn' ? 1 : 0.72 },
-      { k: 'Lương', v: labor, c: '#7b9f65', dim: 0.8 },
-      { k: 'Thuê+CAM', v: rent, c: '#6e58a0', dim: 0.92 },
-      { k: 'D&A', v: da, c: '#a4b0be', dim: 0.82 },
-      { k: 'EBIT', v: ebit, c: '#2d7a69', dim: 1 }
+      { k: 'COGS', v: cogs, c: C.cogs, dim: activeLever === 'oat' ? 1 : 0.78 },
+      { k: 'Biến OpEx', v: varOp, c: C.pulse, dim: activeLever === 'app' ? 1 : 0.72 },
+      { k: 'Định OpEx', v: fixedOp, c: C.opex, dim: activeLever === 'evn' ? 1 : 0.72 },
+      { k: 'Lương', v: labor, c: C.labor, dim: 0.85 },
+      { k: 'Thuê+CAM', v: rent, c: C.rent, dim: 0.92 },
+      { k: 'D&A', v: da, c: C.da, dim: 0.85 },
+      { k: 'EBIT', v: ebit, c: C.ebit, dim: 1 }
     ];
   };
 
@@ -1492,25 +1522,25 @@ function renderCostStack(activeLever = 'oat') {
     const rawPct = (ebitVal / sc.ns) * 100;
     const ebitPct = Math.abs(rawPct) < 0.05 ? 0 : rawPct;
     return `
-      <text x="12" y="${y + 13}" font-size="11" font-weight="600" fill="#1a1a1a">${sc.label}</text>
-      <text x="12" y="${y + 27}" font-size="9.5" font-family="JetBrains Mono" fill="#666">${fmtVnd(sc.ns)} tr · EBIT ${fmtVnd(ebitPct)}%</text>
+      <text class="svg-lbl--strong" x="8" y="${y + 12}" fill="${C.ink}">${sc.label}</text>
+      <text class="svg-lbl" x="8" y="${y + 28}" fill="${C.inkMuted}">${fmtVnd(sc.ns)} tr · ${fmtVnd(ebitPct)}%</text>
       ${rects}
     `;
   }).join('');
 
   const legend = [
-    ['COGS', '#f39e63', 14],
-    ['Phí biến', '#c25961', 84],
-    ['OpEx cố định', '#5b89b8', 168],
-    ['Lương', '#7b9f65', 284],
-    ['Thuê+CAM', '#6e58a0', 356],
-    ['D&A', '#a4b0be', 458],
-    ['EBIT', '#2d7a69', 520]
+    ['COGS', C.cogs, 8],
+    ['Biến', C.pulse, 74],
+    ['OpEx', C.opex, 134],
+    ['Lương', C.labor, 200],
+    ['Thuê+CAM', C.rent, 272],
+    ['D&A', C.da, 374],
+    ['EBIT', C.ebit, 434]
   ].map(([lbl, c, lx]) => {
-    return `<rect x="${lx}" y="226" width="10" height="10" rx="2" fill="${c}"/><text x="${lx + 14}" y="235" font-size="9.5" fill="#444">${lbl}</text>`;
+    return `<rect x="${lx}" y="225" width="10" height="10" rx="2" fill="${c}"/><text class="svg-lbl" x="${lx + 14}" y="235" fill="${C.inkSoft}">${lbl}</text>`;
   }).join('');
 
-  wrap.innerHTML = `<svg viewBox="0 0 600 250" role="img" aria-label="Cơ cấu chi phí và lợi nhuận tại ba mốc doanh thu">${barsSvg}${legend}</svg>`;
+  wrap.innerHTML = `<svg class="svg-chart" viewBox="0 0 600 250" role="img" aria-label="Cơ cấu chi phí và lợi nhuận tại ba mốc doanh thu">${barsSvg}${legend}</svg>`;
   box.innerHTML = LEVERS[activeLever];
 }
 
@@ -1528,6 +1558,7 @@ function updateSimulator() {
   const days = Number(daysSel.value);
   const aov = Number(aovSel.value);
   if (valOut) valOut.textContent = bills;
+  if (window.DSUI && window.DSUI.syncSliders) window.DSUI.syncSliders();
 
   const netSales = (bills * days * aov) / 1e6;
   const ebitda = netSales * MODEL.cmPct - MODEL.fixedCash;
@@ -1560,30 +1591,27 @@ function updateSimulator() {
   const beX = beBills >= 80 && beBills <= 200 ? xOf(beBills) : null;
   const t15X = target15Bills >= 80 && target15Bills <= 200 ? xOf(target15Bills) : null;
 
+  const C = getChartPalette();
   wrap.innerHTML = `
-    <svg viewBox="0 0 ${W} ${H}" role="img" aria-label="Biểu đồ đường lợi nhuận Store EBIT theo số hóa đơn mỗi ngày">
-      <!-- Zero line -->
-      <line x1="${pL}" y1="${y0.toFixed(1)}" x2="${W - pR}" y2="${y0.toFixed(1)}" stroke="#b4afa4" stroke-dasharray="4 3" stroke-width="1"/>
-      <text x="${pL - 6}" y="${(y0 + 3).toFixed(1)}" text-anchor="end" font-size="9" font-family="JetBrains Mono" fill="#666">0 tr</text>
-      <text x="${pL - 6}" y="${(yOf(100) + 3).toFixed(1)}" text-anchor="end" font-size="9" font-family="JetBrains Mono" fill="#888">+100</text>
-      <text x="${pL - 6}" y="${(yOf(-50) + 3).toFixed(1)}" text-anchor="end" font-size="9" font-family="JetBrains Mono" fill="#888">-50</text>
+    <svg class="svg-chart" viewBox="0 0 ${W} ${H}" role="img" aria-label="Biểu đồ đường lợi nhuận Store EBIT theo số hóa đơn mỗi ngày">
+      <line x1="${pL}" y1="${y0.toFixed(1)}" x2="${W - pR}" y2="${y0.toFixed(1)}" stroke="${C.borderStrong}" stroke-dasharray="4 3" stroke-width="1"/>
+      <text class="svg-lbl" x="${pL - 6}" y="${(y0 + 4).toFixed(1)}" text-anchor="end" fill="${C.inkMuted}">0 tr</text>
+      <text class="svg-lbl" x="${pL - 6}" y="${(yOf(100) + 4).toFixed(1)}" text-anchor="end" fill="${C.inkMuted}">+100</text>
+      <text class="svg-lbl" x="${pL - 6}" y="${(yOf(-50) + 4).toFixed(1)}" text-anchor="end" fill="${C.inkMuted}">-50</text>
 
-      <!-- Main EBIT line -->
-      <line x1="${xOf(80).toFixed(1)}" y1="${p1y.toFixed(1)}" x2="${xOf(200).toFixed(1)}" y2="${p2y.toFixed(1)}" stroke="#6e58a0" stroke-width="2.5"/>
+      <line x1="${xOf(80).toFixed(1)}" y1="${p1y.toFixed(1)}" x2="${xOf(200).toFixed(1)}" y2="${p2y.toFixed(1)}" stroke="${C.accent}" stroke-width="2.5"/>
 
-      ${beX !== null ? `<line x1="${beX.toFixed(1)}" y1="${pT}" x2="${beX.toFixed(1)}" y2="${H - pB}" stroke="#c25961" stroke-dasharray="3 3" stroke-width="1.2"/>
-      <text x="${beX.toFixed(1)}" y="${pT + 9}" text-anchor="middle" font-size="9.5" font-weight="600" font-family="JetBrains Mono" fill="#c25961" paint-order="stroke" stroke="#ffffff" stroke-width="3">EBIT=0: ${beBills}b</text>` : ''}
+      ${beX !== null ? `<line x1="${beX.toFixed(1)}" y1="${pT}" x2="${beX.toFixed(1)}" y2="${H - pB}" stroke="${C.rent}" stroke-dasharray="3 3" stroke-width="1.2"/>
+      <text class="svg-lbl--strong" x="${beX.toFixed(1)}" y="${pT + 10}" text-anchor="middle" fill="${C.rent}" paint-order="stroke" stroke="${C.surface}" stroke-width="3">EBIT=0: ${beBills}b</text>` : ''}
 
-      ${t15X !== null ? `<line x1="${t15X.toFixed(1)}" y1="${pT}" x2="${t15X.toFixed(1)}" y2="${H - pB}" stroke="#2d7a69" stroke-dasharray="3 3" stroke-width="1.2"/>
-      <text x="${t15X.toFixed(1)}" y="${pT + 9}" text-anchor="middle" font-size="9.5" font-weight="600" font-family="JetBrains Mono" fill="#2d7a69" paint-order="stroke" stroke="#ffffff" stroke-width="3">15%: ${target15Bills}b</text>` : ''}
+      ${t15X !== null ? `<line x1="${t15X.toFixed(1)}" y1="${pT}" x2="${t15X.toFixed(1)}" y2="${H - pB}" stroke="${C.labor}" stroke-dasharray="3 3" stroke-width="1.2"/>
+      <text class="svg-lbl--strong" x="${t15X.toFixed(1)}" y="${pT + 10}" text-anchor="middle" fill="${C.labor}" paint-order="stroke" stroke="${C.surface}" stroke-width="3">15%: ${target15Bills}b</text>` : ''}
 
-      <!-- Current dot -->
-      <circle cx="${curX.toFixed(1)}" cy="${curY.toFixed(1)}" r="6" fill="${ebit >= 0 ? '#2d7a69' : '#c25961'}" stroke="#fff" stroke-width="2"/>
+      <circle cx="${curX.toFixed(1)}" cy="${curY.toFixed(1)}" r="6" fill="${ebit >= 0 ? C.accent : C.rent}" stroke="${C.surface}" stroke-width="2"/>
 
-      <!-- X axis -->
-      <line x1="${pL}" y1="${H - pB}" x2="${W - pR}" y2="${H - pB}" stroke="#c8c4ba" stroke-width="1"/>
-      ${[80, 100, 120, 140, 160, 180, 200].map(b => `<text x="${xOf(b).toFixed(1)}" y="${H - pB + 14}" text-anchor="middle" font-size="9" font-family="JetBrains Mono" fill="#666">${b}</text>`).join('')}
-      <text x="${(W + pL - pR) / 2}" y="${H - 5}" text-anchor="middle" font-size="9.5" fill="#555">Số hóa đơn / ngày (${days} ngày/tháng · Net AOV ${fmtInt(aov)}đ)</text>
+      <line x1="${pL}" y1="${H - pB}" x2="${W - pR}" y2="${H - pB}" stroke="${C.borderStrong}" stroke-width="1"/>
+      ${[80, 100, 120, 140, 160, 180, 200].map(b => `<text class="svg-lbl" x="${xOf(b).toFixed(1)}" y="${H - pB + 16}" text-anchor="middle" fill="${C.inkMuted}">${b}</text>`).join('')}
+      <text class="svg-lbl" x="${(W + pL - pR) / 2}" y="${H - 3}" text-anchor="middle" fill="${C.inkSoft}">Số hóa đơn / ngày (${days} ngày/tháng · Net AOV ${fmtInt(aov)}đ)</text>
     </svg>`;
 }
 
@@ -1736,6 +1764,25 @@ function renderAllTables() {
 
 /* ---------------- Wire Events & Scroll Observers ---------------- */
 document.addEventListener('DOMContentLoaded', () => {
+  const tocMenu = document.getElementById('toc-menu');
+  const desktopMQ = window.matchMedia('(min-width: 64em)');
+  const syncToc = () => { if (tocMenu) desktopMQ.matches ? tocMenu.setAttribute('open', '') : tocMenu.removeAttribute('open'); };
+  syncToc();
+  desktopMQ.addEventListener('change', syncToc);
+  document.querySelectorAll('.chapter-nav__link').forEach((a) => {
+    a.addEventListener('click', () => {
+      document.querySelectorAll('.chapter-nav__link').forEach((l) => l.classList.remove('is-active'));
+      a.classList.add('is-active');
+      if (!desktopMQ.matches && tocMenu) tocMenu.removeAttribute('open');
+    });
+  });
+  const progressBar = document.getElementById('progress-bar');
+  window.addEventListener('scroll', () => {
+    const doc = document.documentElement;
+    const max = doc.scrollHeight - window.innerHeight;
+    if (progressBar) progressBar.style.width = (max > 0 ? Math.min(100, (window.scrollY / max) * 100) : 0).toFixed(1) + '%';
+  }, { passive: true });
+
   renderFloorPlan('espresso');
   renderCostStack('oat');
   updateSimulator();
@@ -1773,6 +1820,28 @@ document.addEventListener('DOMContentLoaded', () => {
       if (target) target.scrollIntoView({ behavior: 'smooth', block: 'start' });
     });
   });
+
+  // Scroll-spy for nav.chapter-nav links
+  const navLinks = Array.from(document.querySelectorAll('.chapter-nav__link[href^="#"]'));
+  const navTargets = navLinks
+    .map((a) => ({ link: a, el: document.querySelector(a.getAttribute('href')) }))
+    .filter((item) => item.el);
+  const updateActiveNav = () => {
+    const marker = window.scrollY + 140;
+    let current = navTargets[0];
+    for (const item of navTargets) {
+      const top = item.el.getBoundingClientRect().top + window.scrollY;
+      if (top <= marker) current = item;
+    }
+    if (window.innerHeight + window.scrollY >= document.documentElement.scrollHeight - 40 && navTargets.length) {
+      current = navTargets[navTargets.length - 1];
+    }
+    if (current) {
+      navLinks.forEach((l) => l.classList.toggle('is-active', l === current.link));
+    }
+  };
+  window.addEventListener('scroll', updateActiveNav, { passive: true });
+  updateActiveNav();
 
   // Scrollytelling active step highlights
   if ('IntersectionObserver' in window) {

@@ -148,7 +148,7 @@
     {
       "id": "R-012",
       "title": "Chuẩn hóa thư viện Icon duy nhất: Lucide (inline SVG zero-build)",
-      "decision": "Toàn bộ Design System và Visual Essay sử dụng duy nhất bộ icon Lucide (ISC, https://lucide.dev/icons) dưới dạng inline SVG (không cài npm, không nạp CDN JS runtime, không dùng emoji Unicode thô theo HG-07). Chuẩn cố định: viewBox='0 0 24 24', fill='none', stroke='currentColor', stroke-width='2', linecap/linejoin='round', thang kích thước 12/14/16/20/24px (mặc định 16px). Icon đi kèm chữ bắt buộc aria-hidden='true'; nút chỉ có icon bắt buộc aria-label tiếng Việt và đạt vùng chạm mobile >= 44px.",
+      "decision": "Toàn bộ Design System và Visual Essay sử dụng duy nhất bộ icon Lucide (ISC, https://lucide.dev/icons) dưới dạng inline SVG (không cài npm, không nạp CDN JS runtime, không dùng emoji Unicode thô theo HG-07). Chuẩn cố định: viewBox='0 0 24 24', fill='none', stroke='currentColor', stroke-width='2', linecap/linejoin='round', thang kích thước 12/14/16/20/24px (mặc định 16px). Tất cả icon mũi tên bắt buộc dùng họ chevron-* (chevron-left/right/up/down); arrow-down/left/right chuyển sang deprecated. Icon đi kèm chữ bắt buộc aria-hidden='true'; nút chỉ có icon bắt buộc aria-label tiếng Việt và đạt vùng chạm mobile >= 44px.",
       "scope": [
         "all-visual-essays",
         "design-system"
@@ -174,6 +174,19 @@
       "id": "R-014",
       "title": "Ontology ngữ nghĩa cho hệ khoảng cách (spacing.json)",
       "decision": "Bổ sung ontology/spacing.json ánh xạ rõ 10 bậc token lưới 4px (--sp-1..--sp-16, 4..64px) sang vai trò bố cục cụ thể (tight 4-8px, related 12-16px, card 24px, section 48-64px) để agent chọn khoảng cách thống nhất thay vì tự gõ px lẻ.",
+      "scope": [
+        "all-visual-essays",
+        "design-system"
+      ],
+      "status": "active",
+      "date": "2026-12-21",
+      "owner": "repo-owner",
+      "supersedes": null
+    },
+    {
+      "id": "R-015",
+      "title": "Dropdown shadcn (.ui-select-menu), thống nhất Hero căn trái & kiểm soát biến/class lõi",
+      "decision": "Theo duyệt của owner sau đánh giá Wave 2 và after-evaluation-v1.md: (1) Nâng cấp mọi <select> tương tác lên popover chuẩn shadcn/ui new-york-v4 (.ui-select-menu trong components.css/components.js) và gỡ viền/glow hồng của .madlib-select trong essay.css; (2) Thống nhất toàn bộ 3 bài Visual Essay dùng chung đúng 1 bộ component lõi essay.css (.hero* căn trái với text-wrap: pretty cho H1, .kpi-strip/.kpi-card, .tldr-card__list, .data-pill, .method-section, .receipt-tab) — cấm viết class song song trùng chức năng; (3) Sửa biến sai tên var(--fw-normal) thành var(--fw-regular) và kiểm tự động toàn bộ var(--*) chưa khai báo qua DS-R15.",
       "scope": [
         "all-visual-essays",
         "design-system"

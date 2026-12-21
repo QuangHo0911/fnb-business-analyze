@@ -355,6 +355,18 @@ def main():
             page.locator("#sim-slider").evaluate("(el) => { el.value = 80; el.dispatchEvent(new Event('input', {bubbles:true})); }")
             check(page.locator("#sim-val").inner_text().strip() == "80", "CP3", "Slider input did not update value.")
 
+            # Custom Select Menu (shadcn popover) open & Escape
+            sel_trig = page.locator(".ui-select-menu__trigger").first
+            if sel_trig.count() > 0:
+                sel_trig.click()
+                page.wait_for_timeout(80)
+                sel_panel = page.locator(".ui-select-menu__content:not([hidden])").first
+                check(sel_panel.is_visible(), "CP3/T3", "Custom Select Menu did not open.")
+                sm_r = sel_panel.evaluate("el => parseFloat(getComputedStyle(el).borderTopLeftRadius)")
+                expect("SelectMenu", "radius", sm_r, 6)
+                page.keyboard.press("Escape")
+                check(page.locator(".ui-select-menu__content:not([hidden])").count() == 0, "CP3/T3", "Custom Select Menu did not close on Escape.")
+
             # DropdownMenu open & geometry
             page.locator("[data-slot='dropdown-menu'] [data-dropdown-trigger]").click()
             page.wait_for_timeout(80)

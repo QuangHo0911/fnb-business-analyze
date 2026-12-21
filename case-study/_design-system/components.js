@@ -18,10 +18,11 @@
   }
 
   function closeAllMenus(except) {
-    document.querySelectorAll('.ui-dropdown__content:not([hidden]), .ui-popover__content:not([hidden]), .ui-context-menu:not([hidden]), .ui-menubar__content:not([hidden])').forEach((el) => {
+    document.querySelectorAll('.ui-dropdown__content:not([hidden]), .ui-popover__content:not([hidden]), .ui-context-menu:not([hidden]), .ui-menubar__content:not([hidden]), .ui-select-menu__content:not([hidden])').forEach((el) => {
       if (el !== except) {
         el.hidden = true;
-        const trig = el.closest('[data-slot="dropdown-menu"], [data-slot="popover"], [data-slot="menubar-menu"]')?.querySelector('[aria-expanded]');
+        const root = el.closest('[data-slot="dropdown-menu"], [data-slot="popover"], [data-slot="menubar-menu"], [data-slot="select"]');
+        const trig = root?.querySelector('[aria-expanded]') || el._uiTrigger;
         if (trig) trig.setAttribute('aria-expanded', 'false');
       }
     });
@@ -159,8 +160,8 @@
       return;
     }
 
-    // Outside click closes dropdown/popover/context menus
-    if (!e.target.closest('.ui-dropdown__content, .ui-popover__content, .ui-context-menu, .ui-menubar__content, [data-dropdown-trigger]')) {
+    // Outside click closes dropdown/popover/context/select menus
+    if (!e.target.closest('.ui-dropdown__content, .ui-popover__content, .ui-context-menu, .ui-menubar__content, .ui-select-menu__content, .ui-select-menu__trigger, [data-dropdown-trigger]')) {
       closeAllMenus(null);
     }
   });
@@ -273,9 +274,218 @@
     const pct = max > min ? ((val - min) / (max - min)) * 100 : 0;
     el.style.setProperty('--slider-pct', pct + '%');
   }
+  function syncAllSliders() {
+    document.querySelectorAll('.ui-slider').forEach((el) => syncSlider(el));
+  }
   document.querySelectorAll('.ui-slider').forEach((el) => {
     syncSlider(el);
     el.addEventListener('input', () => syncSlider(el));
+    el.addEventListener('change', () => syncSlider(el));
+  });
+
+  // Custom Select Menu (shadcn/ui new-york-v4 progressive enhancement for select[data-ui-select])
+  const CHEVRON_DOWN_SVG = '<svg class="ui-icon ui-select-menu__chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m6 9 6 6 6-6" /></svg>';
+  const CHECK_SVG = '<svg class="ui-icon ui-icon--sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M20 6 9 17l-5-5" /></svg>';
+  const enhancedSelects = [];
+
+  function positionSelectPanel(trig, panel) {
+    const pad = 8;
+    const rect = trig.getBoundingClientRect();
+    panel.style.minWidth = Math.max(Math.round(rect.width), 192) + 'px';
+    panel.style.left = pad + 'px';
+    panel.style.top = pad + 'px';
+    const pr = panel.getBoundingClientRect();
+    let left = rect.left;
+    let top = rect.bottom + 4;
+    if (left + pr.width > window.innerWidth - pad) {
+      left = Math.max(pad, window.innerWidth - pr.width - pad);
+    }
+    if (left < pad) left = pad;
+    if (top + pr.height > window.innerHeight - pad && rect.top - pr.height - 4 >= pad) {
+      top = rect.top - pr.height - 4;
+    } else if (top + pr.height > window.innerHeight - pad) {
+      top = Math.max(pad, window.innerHeight - pr.height - pad);
+    }
+    panel.style.left = Math.round(left) + 'px';
+    panel.style.top = Math.round(top) + 'px';
+  }
+
+  function syncSelect(entry) {
+    const { select, valueSpan, items } = entry;
+    const opt = select.options[select.selectedIndex] || select.options[0];
+    valueSpan.textContent = opt ? opt.textContent.trim() : '';
+    entry.trigger.disabled = select.disabled;
+    items.forEach((btn) => {
+      const selected = btn.dataset.value === select.value;
+      btn.setAttribute('aria-selected', String(selected));
+    });
+  }
+
+  function syncAllSelects() {
+    enhancedSelects.forEach(syncSelect);
+  }
+
+  function enhanceSelect(select) {
+    if (select.dataset.uiEnhanced === 'true') return;
+    select.dataset.uiEnhanced = 'true';
+
+    const wrap = document.createElement('div');
+    wrap.className = 'ui-select-menu';
+    wrap.setAttribute('data-slot', 'select');
+
+    const trigger = document.createElement('button');
+    trigger.type = 'button';
+    trigger.className = 'ui-select-menu__trigger';
+    trigger.setAttribute('data-slot', 'select-trigger');
+    trigger.setAttribute('aria-haspopup', 'listbox');
+    trigger.setAttribute('aria-expanded', 'false');
+    if (select.getAttribute('aria-label')) {
+      trigger.setAttribute('aria-label', select.getAttribute('aria-label'));
+    }
+
+    const valueSpan = document.createElement('span');
+    valueSpan.className = 'ui-select-menu__value';
+    trigger.appendChild(valueSpan);
+    trigger.insertAdjacentHTML('beforeend', CHEVRON_DOWN_SVG);
+
+    const panel = document.createElement('div');
+    panel.className = 'ui-select-menu__content';
+    panel.setAttribute('data-slot', 'select-content');
+    panel.setAttribute('role', 'listbox');
+    panel.hidden = true;
+    panel._uiTrigger = trigger;
+
+    const items = Array.from(select.options).map((opt) => {
+      const btn = document.createElement('button');
+      btn.type = 'button';
+      btn.className = 'ui-select-menu__item';
+      btn.setAttribute('data-slot', 'select-item');
+      btn.setAttribute('role', 'option');
+      btn.dataset.value = opt.value;
+      btn.disabled = opt.disabled;
+      const lbl = document.createElement('span');
+      lbl.textContent = opt.textContent.trim();
+      const chk = document.createElement('span');
+      chk.className = 'ui-select-menu__check';
+      chk.setAttribute('aria-hidden', 'true');
+      chk.innerHTML = CHECK_SVG;
+      btn.appendChild(lbl);
+      btn.appendChild(chk);
+      panel.appendChild(btn);
+      return btn;
+    });
+
+    const entry = { select, wrap, trigger, valueSpan, panel, items };
+    enhancedSelects.push(entry);
+
+    select.parentNode.insertBefore(wrap, select);
+    select.classList.add('ui-select-menu__native');
+    select.setAttribute('tabindex', '-1');
+    select.setAttribute('aria-hidden', 'true');
+    wrap.appendChild(select);
+    wrap.appendChild(trigger);
+    // Append floating listbox to body so sticky/overflow containers (.viz-stage) never clip it
+    document.body.appendChild(panel);
+
+    if (select.id) {
+      const lbl = document.querySelector(`label[for="${select.id}"]`);
+      if (lbl) {
+        lbl.addEventListener('click', (e) => {
+          if (e.target.closest('.ui-select-menu__trigger')) return;
+          e.preventDefault();
+          trigger.focus();
+        });
+      }
+    }
+
+    function openPanel(focusSelected) {
+      closeAllMenus(panel);
+      panel.hidden = false;
+      trigger.setAttribute('aria-expanded', 'true');
+      positionSelectPanel(trigger, panel);
+      if (focusSelected) {
+        const active = items.find((b) => b.getAttribute('aria-selected') === 'true' && !b.disabled) || items.find((b) => !b.disabled);
+        if (active) active.focus({ preventScroll: true });
+      }
+    }
+
+    function closePanel(restoreFocus) {
+      panel.hidden = true;
+      trigger.setAttribute('aria-expanded', 'false');
+      if (restoreFocus) trigger.focus({ preventScroll: true });
+    }
+
+    trigger.addEventListener('click', (e) => {
+      e.stopPropagation();
+      e.preventDefault();
+      if (panel.hidden) openPanel(false);
+      else closePanel(false);
+    });
+
+    trigger.addEventListener('keydown', (e) => {
+      if (['ArrowDown', 'ArrowUp', 'Enter', ' '].includes(e.key)) {
+        e.preventDefault();
+        openPanel(true);
+      }
+    });
+
+    items.forEach((btn, idx) => {
+      btn.addEventListener('click', (e) => {
+        e.stopPropagation();
+        if (btn.disabled) return;
+        select.value = btn.dataset.value;
+        syncSelect(entry);
+        closePanel(true);
+        select.dispatchEvent(new Event('change', { bubbles: true }));
+      });
+      btn.addEventListener('keydown', (e) => {
+        const enabled = items.filter((b) => !b.disabled);
+        const cur = enabled.indexOf(btn);
+        if (e.key === 'ArrowDown') {
+          e.preventDefault();
+          enabled[(cur + 1) % enabled.length]?.focus();
+        } else if (e.key === 'ArrowUp') {
+          e.preventDefault();
+          enabled[(cur - 1 + enabled.length) % enabled.length]?.focus();
+        } else if (e.key === 'Home') {
+          e.preventDefault();
+          enabled[0]?.focus();
+        } else if (e.key === 'End') {
+          e.preventDefault();
+          enabled[enabled.length - 1]?.focus();
+        } else if (e.key === 'Escape') {
+          e.preventDefault();
+          closePanel(true);
+        } else if (e.key === 'Tab') {
+          closePanel(false);
+        }
+      });
+    });
+
+    select.addEventListener('change', () => syncSelect(entry));
+    syncSelect(entry);
+  }
+
+  document.querySelectorAll('select[data-ui-select]').forEach(enhanceSelect);
+
+  window.addEventListener('scroll', (e) => {
+    if (e.target && e.target.closest && e.target.closest('.ui-select-menu__content')) return;
+    enhancedSelects.forEach((entry) => {
+      if (entry.panel.hidden) return;
+      const r = entry.trigger.getBoundingClientRect();
+      if (r.bottom < 0 || r.top > window.innerHeight) {
+        entry.panel.hidden = true;
+        entry.trigger.setAttribute('aria-expanded', 'false');
+      } else {
+        positionSelectPanel(entry.trigger, entry.panel);
+      }
+    });
+  }, { passive: true, capture: true });
+
+  window.addEventListener('resize', () => {
+    enhancedSelects.forEach((entry) => {
+      if (!entry.panel.hidden) positionSelectPanel(entry.trigger, entry.panel);
+    });
   });
 
   // Sonner-style Toast stack
@@ -311,5 +521,5 @@
     }, opts.duration || 3600);
   }
 
-  window.DSUI = { toast: showToast, closeAllMenus: closeAllMenus };
+  window.DSUI = { toast: showToast, closeAllMenus: closeAllMenus, syncSelects: syncAllSelects, syncSliders: syncAllSliders };
 })();
