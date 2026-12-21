@@ -83,6 +83,10 @@ link_types:
     target_id: "std-wcag-22"
   - link_type: "depends-on"
     target_id: "mobile-first-responsive-foundations"
+  - link_type: "cites"
+    target_id: "claim-body-text-16px-minimum"
+  - link_type: "cites"
+    target_id: "claim-left-align-ltr-text"
 ---
 
 ## Purpose
@@ -130,7 +134,10 @@ Theo nghiên cứu của Steven Hoober, 49% người dùng cầm điện thoại
 Khoảng 75% thao tác trên điện thoại do ngón cái thực hiện (Clark), nên CTA chính và điều hướng thường dùng nên nằm trong vùng dễ với của ngón cái.
 <!-- ease:claim id=claim-thumb-driven-75 -->
 
-### 3. Cỡ chữ
+### 3. Cỡ chữ và căn lề
+
+Chữ nội dung chính (body copy) nên có cỡ hiệu dụng tối thiểu 16px để đọc thoải mái.
+<!-- ease:claim id=claim-body-text-16px-minimum -->
 
 Safari iOS tự zoom vào ô nhập khi `font-size` của input nhỏ hơn 16px; đặt input ≥ 16px thay vì khóa zoom.
 <!-- ease:claim id=claim-ios-input-zoom-under-16px -->
@@ -141,14 +148,19 @@ Chữ nhỏ hơn 12px khó đọc trên mobile; Lighthouse từng đánh trượ
 Lưu ý: audit này đã bị gỡ khỏi Lighthouse 13, nên đừng coi "Lighthouse không báo" là bằng chứng chữ đủ lớn; hãy tự kiểm.
 <!-- ease:claim id=claim-lighthouse-font-audit-removed -->
 
+Với ngôn ngữ đọc từ trái sang phải (LTR), nên căn lề trái để mắt có điểm bắt đầu cố định ở mỗi dòng.
+<!-- ease:claim id=claim-left-align-ltr-text -->
+
 Layout phải chịu được phóng chữ 200% và giãn cách chữ theo WCAG (line-height 1.5), xem `accessibility-wcag-22-essentials`.
 <!-- ease:claim id=claim-wcag-resize-text-200 -->
 <!-- ease:claim id=claim-wcag-text-spacing -->
 
 ### 4. Độ dài dòng
 
-Độ dài dòng tối ưu cho body text là 50–75 ký tự; WCAG 1.4.8 (AAA) đặt trần 80 ký tự. Trên desktop, giới hạn khối chữ bằng `max-width` khoảng `65ch`.
+Độ dài dòng tối ưu cho body text là 50–75 ký tự (USWDS gợi ý mục tiêu ~66 ký tự cho văn bản dài; WCAG 1.4.8 AAA đặt trần 80 ký tự).
 <!-- ease:claim id=claim-line-length-50-75 -->
+
+Derived: trên desktop, có thể đặt `max-width: 65ch` cho khối văn bản để giữ độ dài dòng nằm gọn trong ngưỡng 50–75 ký tự (66 ký tự mục tiêu).
 
 ### 5. Hover và loại con trỏ
 

@@ -121,6 +121,12 @@ link_types:
     target_id: "usability-heuristics-and-mobile-patterns"
   - link_type: "depends-on"
     target_id: "long-form-data-visual-essay-on-mobile"
+  - link_type: "cites"
+    target_id: "claim-dvh-resizes-during-scroll"
+  - link_type: "cites"
+    target_id: "claim-wcag-page-language"
+  - link_type: "cites"
+    target_id: "claim-body-text-16px-minimum"
 ---
 
 ## Purpose
@@ -158,8 +164,9 @@ Một phần ba (33.1%) ô nhập trên trang chủ không có label đúng các
 <!-- ease:claim id=claim-no-horizontal-scroll -->
 - [ ] Ô nhập có `font-size` ≥ 16px (iOS không tự zoom).
 <!-- ease:claim id=claim-ios-input-zoom-under-16px -->
-- [ ] Không dùng `100vh` cho khối full màn hình hoặc bước scrollytelling; dùng `svh`/`dvh` hoặc `innerHeight`.
+- [ ] Không dùng `100vh` cho khối full màn hình hoặc bước scrollytelling; lưu ý `dvh` cũng có thể làm nội dung đổi kích thước khi cuộn (ưu tiên `svh` hoặc tính từ `innerHeight`).
 <!-- ease:claim id=claim-avoid-vh-in-scrollytelling -->
+<!-- ease:claim id=claim-dvh-resizes-during-scroll -->
 
 #### B. Accessibility (6 nhóm lỗi WebAIM + focus)
 
@@ -169,8 +176,13 @@ Một phần ba (33.1%) ô nhập trên trang chủ không có label đúng các
 <!-- ease:claim id=claim-alt-text-not-redundant -->
 - [ ] Mọi input có `<label>`; không dùng placeholder thay label.
 <!-- ease:claim id=claim-placeholder-not-label -->
-- [ ] Không link/nút rỗng (icon-only có `aria-label`); `<html lang="vi">` có mặt.
+- [ ] Trang có khai báo thuộc tính `lang` trên `<html>` (WCAG 3.1.1).
+<!-- ease:claim id=claim-wcag-page-language -->
+- [ ] Không để link rỗng hoặc nút rỗng (thuộc 6 nhóm lỗi chiếm 96% tổng lỗi WebAIM).
 <!-- ease:claim id=claim-webaim-six-categories-96 -->
+
+Derived: với trang tiếng Việt dùng `<html lang="vi">`, và nút/link chỉ có icon cần tên truy cập rõ ràng (ví dụ `aria-label`).
+
 - [ ] Focus nhìn thấy được và không bị sticky header/footer, cookie banner che.
 <!-- ease:claim id=claim-sticky-layers-obscure-focus -->
 - [ ] Animation tắt được qua `prefers-reduced-motion`; không có scale/pan lớn ép buộc.
@@ -178,7 +190,8 @@ Một phần ba (33.1%) ô nhập trên trang chủ không có label đúng các
 
 #### C. Chạm & chữ
 
-- [ ] Body text 50–75 ký tự mỗi dòng trên desktop; không dòng quá ngắn trên mobile.
+- [ ] Body text ≥ 16px, dài 50–75 ký tự mỗi dòng trên desktop; không dòng quá ngắn trên mobile.
+<!-- ease:claim id=claim-body-text-16px-minimum -->
 <!-- ease:claim id=claim-line-too-long-or-short -->
 - [ ] Chữ nhỏ nhất ≥ 12px (Lighthouse 13 không còn kiểm, phải tự kiểm).
 <!-- ease:claim id=claim-legible-font-size-12px -->

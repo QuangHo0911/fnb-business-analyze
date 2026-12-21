@@ -1,10 +1,10 @@
 {
   "run_id": "webuiux-261219",
-  "round": 0,
+  "round": 6,
   "status": "RUNNING",
-  "budget_used": 49,
+  "budget_used": 73,
   "budget_total": 400,
-  "remaining_budget_calls": 351,
+  "remaining_budget_calls": 327,
   "gaps": [],
   "resolved": [],
   "required_claim_ids": [
@@ -15,11 +15,12 @@
     "claim-viewport-meta-width-device-width"
   ],
   "minimum_independent_sources": 2,
-  "last_weighted_delta": 0.37362637362637363,
+  "last_weighted_delta": 0.0058823529411764705,
   "researcher_runtime": "antigravity-claude-opus",
-  "consecutive_low_delta_rounds": 0,
+  "consecutive_low_delta_rounds": 3,
   "version_applicability": "not_applicable",
   "version_reason": "Design-standards knowledge pack (WCAG 2.2, Apple HIG, Material, Core Web Vitals, NN/g heuristics); no software library or framework version is the subject. The WCAG version is pinned to 2.2 inside the claims.",
   "execution_applicability": "not_applicable",
-  "execution_reason": "Conceptual UI/UX standards pack; thresholds are quoted from frozen standard documents, not produced by executable code."
+  "execution_reason": "Conceptual UI/UX standards pack; thresholds are quoted from frozen standard documents, not produced by executable code.",
+  "has_viable_probe_remaining": false
 }

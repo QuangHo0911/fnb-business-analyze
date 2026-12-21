@@ -1,0 +1,245 @@
+{
+  "reviewer_runtime": "gemini-flash",
+  "verdict": "pass",
+  "note": "Independent gemini-flash review: verified schema, claims, contradiction resolution, and honest N/A version/execution declarations.",
+  "reviewed_at": "2026-12-18T02:21:25+00:00",
+  "ledger_sha256": "08376981501b37c667d6c9cde7c79b081c240f91fd031f3464b16e04c5f9eae5",
+  "captures_sha256": "88550589dc9f65395112c14932bea3b13786c3c7cc97d1e1056d29ded549c05f",
+  "claims_sha256": "75d0acb8e8f4ede52de79f943b7c79799235bc816bd8a3702039dcd88b615ccb",
+  "confirm_version_na": true,
+  "confirm_execution_na": true,
+  "sources": [
+    {
+      "url": "https://www.nngroup.com/articles/how-little-do-users-read/",
+      "path": "_evidence/tldr-fnb-261218/sources/nng-how-little-read.txt",
+      "status": "ok",
+      "quotes_found": 2,
+      "quotes_total": 2,
+      "missing_atoms": []
+    },
+    {
+      "url": "https://www.nngroup.com/articles/f-shaped-pattern-reading-web-content/",
+      "path": "_evidence/tldr-fnb-261218/sources/nng-f-pattern.txt",
+      "status": "ok",
+      "quotes_found": 2,
+      "quotes_total": 2,
+      "missing_atoms": []
+    },
+    {
+      "url": "https://www.nngroup.com/articles/inverted-pyramid/",
+      "path": "_evidence/tldr-fnb-261218/sources/nng-inverted-pyramid.txt",
+      "status": "ok",
+      "quotes_found": 1,
+      "quotes_total": 1,
+      "missing_atoms": []
+    },
+    {
+      "url": "https://behavioralscientist.org/when-writing-for-busy-readers-less-is-more/",
+      "path": "_evidence/tldr-fnb-261218/sources/behavioral-scientist-busy-readers.txt",
+      "status": "ok",
+      "quotes_found": 3,
+      "quotes_total": 3,
+      "missing_atoms": []
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2864034/",
+      "path": "_evidence/tldr-fnb-261218/sources/pmc-cowan-working-memory.txt",
+      "status": "ok",
+      "quotes_found": 2,
+      "quotes_total": 2,
+      "missing_atoms": []
+    },
+    {
+      "url": "https://www.ed.ac.uk/reflection/reflectors-toolkit/reflecting-on-experience/what-so-what-now-what",
+      "path": "_evidence/tldr-fnb-261218/sources/edinburgh-what-so-what.txt",
+      "status": "ok",
+      "quotes_found": 2,
+      "quotes_total": 2,
+      "missing_atoms": []
+    },
+    {
+      "url": "https://www.aboutamazon.com/news/company-news/2017-letter-to-shareholders",
+      "path": "_evidence/tldr-fnb-261218/sources/aboutamazon-2017-letter.txt",
+      "status": "ok",
+      "quotes_found": 2,
+      "quotes_total": 2,
+      "missing_atoms": []
+    },
+    {
+      "url": "https://www.nngroup.com/articles/how-users-read-on-the-web/",
+      "path": "_evidence/tldr-fnb-261218/sources/nng-how-users-read.txt",
+      "status": "ok",
+      "quotes_found": 2,
+      "quotes_total": 2,
+      "missing_atoms": []
+    },
+    {
+      "url": "https://www.nngroup.com/articles/information-scent/",
+      "path": "_evidence/tldr-fnb-261218/sources/nng-information-scent.txt",
+      "status": "ok",
+      "quotes_found": 1,
+      "quotes_total": 1,
+      "missing_atoms": []
+    },
+    {
+      "url": "https://www.axioshq.com/smart-brevity",
+      "path": "_evidence/tldr-fnb-261218/sources/axioshq-smart-brevity.txt",
+      "status": "ok",
+      "quotes_found": 1,
+      "quotes_total": 1,
+      "missing_atoms": []
+    },
+    {
+      "url": "https://www.barbaraminto.com/",
+      "path": "_evidence/tldr-fnb-261218/sources/barbaraminto-home.txt",
+      "status": "ok",
+      "quotes_found": 1,
+      "quotes_total": 1,
+      "missing_atoms": []
+    },
+    {
+      "url": "https://untools.co/minto-pyramid/",
+      "path": "_evidence/tldr-fnb-261218/sources/untools-minto.txt",
+      "status": "ok",
+      "quotes_found": 2,
+      "quotes_total": 2,
+      "missing_atoms": []
+    },
+    {
+      "url": "https://libguides.usc.edu/writingguide/executivesummary",
+      "path": "_evidence/tldr-fnb-261218/sources/usc-exec-summary.txt",
+      "status": "ok",
+      "quotes_found": 2,
+      "quotes_total": 2,
+      "missing_atoms": []
+    },
+    {
+      "url": "https://www.theguardian.com/technology/2023/jan/01/is-modern-life-ruining-our-powers-of-concentration",
+      "path": "_evidence/tldr-fnb-261218/sources/guardian-gloria-mark.txt",
+      "status": "ok",
+      "quotes_found": 2,
+      "quotes_total": 2,
+      "missing_atoms": []
+    },
+    {
+      "url": "https://ecampusontario.pressbooks.pub/communicationatwork/chapter/8-3-negative-messages/",
+      "path": "_evidence/tldr-fnb-261218/sources/ecampus-bad-news.txt",
+      "status": "ok",
+      "quotes_found": 2,
+      "quotes_total": 2,
+      "missing_atoms": []
+    },
+    {
+      "url": "https://digital.gov/guides/plain-language/",
+      "path": "_evidence/tldr-fnb-261218/sources/digital-gov-plain.txt",
+      "status": "ok",
+      "quotes_found": 1,
+      "quotes_total": 1,
+      "missing_atoms": []
+    },
+    {
+      "url": "https://www.plainlanguage.gov/guidelines/organize/put-the-most-important-information-first/",
+      "path": "_evidence/tldr-fnb-261218/sources/plainlanguage-main-point.txt",
+      "status": "ok",
+      "quotes_found": 1,
+      "quotes_total": 1,
+      "missing_atoms": []
+    },
+    {
+      "url": "https://www.animalz.co/blog/bottom-line-up-front/",
+      "path": "_evidence/tldr-fnb-261218/sources/animalz-bluf.txt",
+      "status": "ok",
+      "quotes_found": 3,
+      "quotes_total": 3,
+      "missing_atoms": []
+    },
+    {
+      "url": "https://www.instructionaldesign.org/theories/subsumption-theory/",
+      "path": "_evidence/tldr-fnb-261218/sources/id-ausubel.txt",
+      "status": "ok",
+      "quotes_found": 1,
+      "quotes_total": 1,
+      "missing_atoms": []
+    },
+    {
+      "url": "https://www.instructionaldesign.org/theories/cognitive-load/",
+      "path": "_evidence/tldr-fnb-261218/sources/id-sweller-clt.txt",
+      "status": "ok",
+      "quotes_found": 2,
+      "quotes_total": 2,
+      "missing_atoms": []
+    },
+    {
+      "url": "https://education.nsw.gov.au/about-us/education-data-and-research/cese/publications/literature-reviews/cognitive-load-theory",
+      "path": "_evidence/tldr-fnb-261218/sources/nsw-clt.txt",
+      "status": "ok",
+      "quotes_found": 2,
+      "quotes_total": 2,
+      "missing_atoms": []
+    },
+    {
+      "url": "https://www.nngroup.com/articles/progressive-disclosure/",
+      "path": "_evidence/tldr-fnb-261218/sources/nng-progressive-disclosure.txt",
+      "status": "ok",
+      "quotes_found": 1,
+      "quotes_total": 1,
+      "missing_atoms": []
+    },
+    {
+      "url": "https://thedecisionlab.com/biases/serial-position-effect",
+      "path": "_evidence/tldr-fnb-261218/sources/decisionlab-primacy.txt",
+      "status": "ok",
+      "quotes_found": 2,
+      "quotes_total": 2,
+      "missing_atoms": []
+    },
+    {
+      "url": "https://thedecisionlab.com/reference-guide/psychology/cognitive-load-theory",
+      "path": "_evidence/tldr-fnb-261218/sources/decisionlab-clt.txt",
+      "status": "ok",
+      "quotes_found": 1,
+      "quotes_total": 1,
+      "missing_atoms": []
+    },
+    {
+      "url": "https://ecampusontario.pressbooks.pub/communicationatwork/chapter/4-1-choosing-an-organizational-pattern/",
+      "path": "_evidence/tldr-fnb-261218/sources/ecampus-org-patterns.txt",
+      "status": "ok",
+      "quotes_found": 1,
+      "quotes_total": 1,
+      "missing_atoms": []
+    },
+    {
+      "url": "https://www.dictionary.com/browse/tl-dr",
+      "path": "_evidence/tldr-fnb-261218/sources/dictionary-browse-tldr.txt",
+      "status": "ok",
+      "quotes_found": 2,
+      "quotes_total": 2,
+      "missing_atoms": []
+    },
+    {
+      "url": "https://www.oxfordlearnersdictionaries.com/definition/english/tl-dr",
+      "path": "_evidence/tldr-fnb-261218/sources/oxford-learners-tldr.txt",
+      "status": "ok",
+      "quotes_found": 1,
+      "quotes_total": 1,
+      "missing_atoms": []
+    },
+    {
+      "url": "https://opentextbc.ca/introductiontopsychology/chapter/8-1-memories-as-types-and-stages/",
+      "path": "_evidence/tldr-fnb-261218/sources/opentextbc-memory.txt",
+      "status": "ok",
+      "quotes_found": 1,
+      "quotes_total": 1,
+      "missing_atoms": []
+    },
+    {
+      "url": "https://opentextbc.ca/introductiontopsychology/chapter/8-2-how-we-remember-cues-to-improving-memory/",
+      "path": "_evidence/tldr-fnb-261218/sources/opentextbc-recall.txt",
+      "status": "ok",
+      "quotes_found": 1,
+      "quotes_total": 1,
+      "missing_atoms": []
+    }
+  ]
+}

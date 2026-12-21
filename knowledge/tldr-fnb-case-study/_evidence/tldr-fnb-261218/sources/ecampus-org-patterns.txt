@@ -1,0 +1,401 @@
+Source-URL: https://ecampusontario.pressbooks.pub/communicationatwork/chapter/4-1-choosing-an-organizational-pattern/
+Fetched: 2026-12-18T02:12:14+00:00
+
+Skip to content
+Menu
+Primary Navigation
+Home
+Read
+Sign in
+Search in book:
+Search
+Want to create or adapt books like this? Learn more about how Pressbooks supports open publishing practices.
+Book Contents Navigation
+Contents
+Introduction
+Chapter 1: Professional Communications
+1.1: Why Communications?
+1.1.1: Communications vs. English Courses
+1.1.2: Communication Skills Desired by Employers
+1.1.3: A Diverse Skillset Featuring Communications Is Key to Survival
+1.1.4: Communication Represents You and Your Employer
+1.2: Communicating in the Digital Age
+1.3: The Communication Process
+1.4: Troubleshooting Miscommunication
+1.4.1: Sender-related Miscommunication
+1.4.2: Channel-related Miscommunication
+1.4.3: Receiver-related Miscommunication
+1.5: Listening Effectively
+1.5.1: The receiver Error of passive listening
+1.5.2: Be an Active Listener
+Chapter 2: The Writing Process 1: Preparing
+2.1: Knowing Your Purpose for Writing
+2.2: Analyzing Your Audience
+2.2.1: Writing for Audiences of Various Sizes
+2.2.2: Considering Secondary and Other Audiences
+2.2.3: Considering Your Relationship to the Audience and Their Position
+2.2.4: Considering Your Audience’s Level of Knowledge
+2.2.5: Considering Your Audience’s Demographic
+2.3: Selecting Appropriate Communication Channels
+Chapter 3: The Writing Process 2: Researching
+3.1: Choosing a Research Methodology
+3.2: Locating Credible Sources
+3.2.1: Currency
+3.2.2: Relevance
+3.2.3: Authority
+3.2.4: Accuracy
+3.2.5: Purpose
+3.3: Collecting Sources by Reading with a Purpose
+3.4: Using Source Text: Quoting, Paraphrasing, and Summarizing
+3.4.1: Quoting Sources
+3.4.2: Paraphrasing Sources
+3.4.3: Summarizing Sources
+3.5: Documenting Sources in APA, MLA, or IEEE Styles
+3.5.1: Academic Integrity vs. Plagiarism
+3.5.2: Citing and Referencing Sources in APA Style
+3.5.3: Citing and Referencing Sources in MLA Style
+3.5.4: Citing and Referencing Sources in IEEE Style
+3.5.5: Citing Images and Other Media
+Chapter 4: The Writing Process 3: Drafting
+4.1: Choosing an Organizational Pattern
+4.1.1: Direct Messages
+4.1.2: Indirect Messages
+4.1.3: Organizing Principles
+4.2: Outlining Your Message
+4.3: Forming Effective Sentences
+4.3.1: Sentence Structure and the Five Moods
+4.3.2: Four Sentence Varieties
+4.3.3: Sentence Length
+4.3.4: Active- vs. Passive-voice Sentences
+4.4: Forming Effective Paragraphs
+4.4.1: Paragraph Size and Structure
+4.4.2: Paragraph Coherence
+4.5: Writing in the Standard Business Style
+4.5.1: The Formality Spectrum
+4.5.2: The 6 Cs of Style
+4.6: Effective Document Design
+4.6.1: Titles
+4.6.2: Headings and Subheadings
+4.6.3: Font
+4.6.4: Line Spacing
+4.6.5: Lists
+4.6.6: Visual Aids
+4.6.7: Interactive Elements
+4.6.8: Balancing Text and Whitespace
+4.6.9: Making Accessible, AODA-compliant Documents
+Chapter 5: The Writing Process 4: Editing
+5.1: Substantial Revisions
+5.1.1: Evaluating Your Draft
+5.1.2: Reorganizing Your Draft
+5.1.3: Adding to Your Draft
+5.1.4: Trimming Your Draft
+5.2: Proofreading for Grammar
+5.2.1: Sentence Errors
+5.2.2: Grammar Errors
+5.3: Proofreading for Punctuation
+5.3.1: Commas
+5.3.2: Apostrophes
+5.3.3: Colons
+5.3.4: Semicolons
+5.3.5: Parentheses
+5.3.6: Brackets
+5.3.7: Quotation Marks
+5.3.8: Hyphens
+5.3.9: Long Dashes
+5.3.10: Question Marks
+5.3.11: Exclamation Marks
+5.3.12: Periods
+5.4: Proofreading for Spelling
+5.4.1: Spelling Names
+5.4.2: Spelling Homophones
+5.5: Proofreading for Mechanics
+5.5.1: Capitalizing
+5.5.2: Italicizing, Underlining, and Bolding
+5.5.3: Numbering
+Chapter 6: Electronic Written Communication
+6.1: Emailing
+6.1.1: Email Address
+6.1.2: Timestamp & Punctuality
+6.1.3: Subject Line Title
+6.1.4: Opening Salutation & Recipient Selection
+6.1.5: Message Opening
+6.1.6: Message Body
+6.1.7: Message Closing
+6.1.8: Closing Salutation
+6.1.9: E-signature
+6.1.10: Attachments
+6.1.11: Before Sending Your Email
+6.2: Netiquette and Social Media
+6.2.1: Shea’s Netiquette
+6.2.2: Legal Responsibilities
+6.2.3: Using Social Media Professionally
+6.3: Texting and Instant Messaging
+Chapter 7: Traditional Written Communication
+7.1: Letters
+7.1.1: Return Address or Company Letterhead
+7.1.2: Date Line
+7.1.3: Recipient Address
+7.1.4: Subject Reference
+7.1.5: Opening Salutation
+7.1.6: Message Opening
+7.1.7: Message Body
+7.1.8: Message Closing
+7.1.9: Closing Salutation
+7.1.10: Signature
+7.1.11: Signature Block
+7.1.12: Enclosure Notice
+7.1.13: Before Sending Your Letter
+7.2: Memos
+7.2.1: Memo Purpose
+7.2.2: Memo Format
+7.3: Reports
+7.3.1: Types of Reports: Informational and Analytical
+7.3.2: Report Organization
+7.4: Proposals
+7.4.1: Purpose
+7.4.2: Order of Parts
+7.4.3: Ethos, Pathos, and Logos
+7.4.4: Professionalism
+7.4.5: Two Types of Proposals: Solicited and Unsolicited
+Chapter 8: Routine Messages
+8.1: Information Shares, Action Requests, and Replies
+8.1.1: Information Shares
+8.1.2: Information or Action Requests
+8.1.3: Replies to Information or Action Requests
+8.2: Complaints and Claims
+8.2.1: Complaint or Claim Message Organization
+8.2.2: Replying to Complaints or Claims
+8.3: Negative Messages
+8.3.1: The Seven Goals of Bad-news Messages
+8.3.2: Indirect Bad-news Message Organization
+8.3.3: Avoiding Disaster in Bad-news Messages
+8.3.4: Crisis Communications
+8.3.5: Direct-approach Bad-news Messages
+8.4: Persuasive Messages
+8.4.1: The Rhetorical Triangle
+8.4.2: Principles of Persuasion
+8.4.3: Indirect AIDA Pattern of Persuasion
+8.5: Goodwill Messages and Recommendations
+8.5.1: The 5 S’s of Goodwill Messages
+8.5.2: Thank-you Notes
+8.5.3: Congratulatory Messages
+8.5.4: Expressions of Sympathy
+8.5.5: Replying to Goodwill Messages
+8.5.6: Recommendation Messages and Reference Letters
+Chapter 9: Job Applications
+9.1: The Job Search
+9.1.1: Assess Your Skills and Qualifications
+9.1.2: Find Job Postings
+9.1.3: Traditional Job Search Techniques
+9.2: Résumés and Online Applications
+9.2.1: Generic Résumés
+9.2.2: Targeted Résumé Parts
+9.2.3: Résumé Formatting and Submission
+9.3: Cover Letters
+9.3.1: Cover Letter Format
+9.3.2: Cover Letter Message Parts
+9.3.3: Cover Letter Editing and Submission
+Chapter 10: Interpersonal Workplace Communication
+10.1: Verbal Communication and Conversation
+10.1.1: Your Voice as Your Most Essential Communication Tool
+10.1.2: The Five Parts of Conversations
+10.1.3: Improving Your Conversation Skills in the Smartphone Era
+10.1.4: Telephone and Voicemail
+10.2: Professionalism, Etiquette, and Ethical Behaviour
+10.2.1: Professional Behaviour in the Workplace
+10.2.2: Business Etiquette
+10.2.3: Respectful Workplaces in the #MeToo Era
+10.2.4: Speaking Ethically and Avoiding Fallacies
+10.3: Job Interviews and Follow-up Messages
+10.3.1: Pre-interview Preparation
+10.3.2: Job Interview Performance
+10.3.3: Post-interview Follow-up Messages
+10.4: Intercultural Communication
+10.4.1: Common Cultural Characteristics
+10.4.2: Understanding and Respecting Cultural Differences
+Chapter 11: Group Communication
+11.1: Teamwork
+11.1.1: Positive and Negative Team Member Roles
+11.1.2: Team Problem-solving
+11.1.3: Leading Teams
+11.1.4: Constructive Criticism
+11.1.5: Communicating Bad News in Person
+11.2: Conflict Resolution Strategies
+11.2.1: Using the GRIT Method
+11.2.2: Managing Your Emotions
+11.2.3: Empathizing
+11.2.4: Being Supportive vs. Defensive
+11.2.5: Face-Saving vs. Face-detracting
+11.2.6: Backpacking
+11.2.7: Avoiding
+11.2.8: Escalating
+11.3: Group Meetings and Web Conferencing
+11.3.1: Meeting Preparation: The Agenda
+11.3.2: Conducting the Meeting
+11.3.3: Meeting Follow-up: The Minutes
+11.3.4: Meeting-enhancing Technology
+Acknowledgements: eCampusOntario
+Communication at Work
+4.1: Choosing an Organizational Pattern
+ENL1004 Course Learning Outcome
+Apply appropriate planning strategies to communicate purpose and message effectively (1.1).
+The shape of your message depends on the purpose you set out to achieve, which is why §2.1 said that a clearly formulated purpose must be kept in mind throughout the writing process. Whether your purpose is to inform, instruct, persuade, or entertain, structuring your message according to set patterns associated with each purpose helps achieve those goals. Without such familiar structures guiding your reader toward the intended effect, your reader can get lost and confused, perhaps reflecting the confusion in your own mind if your thoughts aren’t clearly focused and organized enough themselves. Or perhaps your message is crystal clear in your own mind, but you articulate it in an unstructured way that mistakenly assumes your reader sees what you think is an obvious main point. Either way, miscommunication results because your point gets lost in the noise (see §1.4.1 on sender-related miscommunication). Lucky for us, we have standard patterns of organization to structure our thoughts and messages to make them understandable to our audiences.
+Figure 4.1: Our focus in this section is sub-stage 3.1 of the four-stage writing process: Choosing an Organizational Pattern.
+From paragraphs to essays to long reports, most messages follow a three-part structure that accommodates the three-part division of our attention spans and memory:
+Attention-grabbing opening
+The job of the opening is to hook the reader to keep reading, capturing their attention with a major personal takeaway (answering the reader’s question “What’s in it for me?”) or the main point (thesis) of the message. In longer messages, the opening includes an introduction that establishes the frame in which the reader can understand everything that follows.
+This accommodates the primacy effect in psychology, which is that first impressions tend to stick in our long-term memory more than what follows (Murdoch, 1962; Bellucci, 2023), whether those impressions are of the people we meet or the things we read. You probably remember what a recently made friend at college looked like and said the first time you met them, for instance, despite that happening weeks or even months ago. Likewise, you will recall the first few items you read in a list of words (like those in Table 2.2.3) better than those in the middle. This effect makes the first sentence you write in a paragraph (or the first paragraph you write in a longer message) crucial because it will be what your reader remembers most and the anchor for their understanding of the rest. Because of the way our minds work, your first sentence and paragraph must represent the overall message clearly.
+Detail-packed body
+The message body supports the opening with further detail supporting the main point. Depending on the type of message and organizational structure that suits it best, the body may involve information crucial to the audience’s understanding of and commitment to the message, such as:
+Evidence supporting a thesis
+Background for better understanding
+Detailed explanations and instructions
+Convincing rationale in a persuasive message
+Plot and character development in an entertaining story
+Our memory typically blurs these details, however, so having them written down for future reference is important. You don’t recall the specifics of every interaction with your closest friend in the days, months, and years between the strong first impression they made on you and your most recent memory of them, but those interactions were all important for keeping that relationship going, and certainly some memorable highlights from throughout that intervening time come to mind. Likewise, the message body is a collection of important subpoints in support of the main point, as well as transitional elements that keep the message coherent and plot a course towards its completion.
+Wrap-up and transitional closing
+The closing completes the coverage of the topic. It may also act as a transition pointing to what’s next, either by bridging to the next message unit, such as when the concluding sentence of a paragraph establishes a connection to the topic of the next paragraph, or by offering cues to what action should follow the message. For instance, it may suggest what the reader is supposed to do in response to a letter, such as reply by a certain date.
+Depending on the size, type, and organizational structure of the message, the closing may also offer a concluding summary of the major subpoints made in the body to ensure that the purpose of the message has been achieved. In a persuasive message, for instance, this summary helps prove the opening thesis by confirming that the body of evidence and argument supported it convincingly.
+The closing appeals to what psychologists call the recency effect, which is that, after first impressions, last impressions stick out because, after the message concludes, we carry them in our short-term memory more clearly than what came before (Murdoch, 1962; Azizian & Polich, 2007). Just as you probably remember your most recent interaction with your best friend—what they were wearing, saying, feeling, etc.—so you remember well how a message ends.
+The effective writer therefore loads the message with important points both at the opening and closing because the reader will focus on and remember what they read there best, as well as organizes the body in a manner that is engaging and easy to follow. The section below explores some of the possibilities for different message patterns while bearing in mind that they all follow this general three-part structure. Learning these patterns is valuable beyond merely being able to write better. Though a confused and scattered mind produces confusing and disorganized messages, anyone can become a more clear and coherent thinker by learning to organize messages consistently according to well-established patterns.
+4.1.1: Direct Messages
+4.1.2: Indirect Messages
+4.1.3: Organizing Principles
+4.1.1: Direct Messages
+Because life is short and we’re all busy, most messages do their reader a solid favour by taking the direct approach or frontloading the main point, which means getting right to the point and not wasting precious time. In college and in professional situations, no one wants to read or write more than they have to when figuring out a message’s meaning, so everybody wins when you open with the main point or thesis and follow with details in the message body. If it takes you a while before you find your own point in the process of writing, leaving it at the end where you finally discovered what your point was, or burying it somewhere in the middle, will frustrate your reader by forcing them to go looking for it. If you don’t move that main point by copying, cutting, and pasting it at the very beginning, you risk annoying your busy reader because it’s uncomfortable for them to start off in the weeds and linger in a state of confusion until they finally find that main point later. Leaving out the main point because it’s obvious to you—though it isn’t at all obvious to the reader coming to the topic for the first time—is another common writing error. The writer who frontloads their message, on the other hand, finds themselves in their readers’ good graces right away for making their meaning clear upfront, freeing up readers to move quickly through the rest for a better understanding and on to other important tasks in their busy lives.
+Whether or not you take the direct approach depends on the effect your message will have on the reader. If you anticipate your reader being interested in the message or their attitude to it being anywhere from neutral to positive, the direct approach is best. Except in rare cases where your message delivers bad news, covers a sensitive topic, or when your goal is to be persuasive (see §4.1.2 below), all messages should take the direct approach. Since most business messages have a positive or neutral effect, all writers should frontload their messages as a matter of habit unless they have good reason to do otherwise. The three-part message organization outlined in the introduction above helps explain the psychological reasons why frontloading is necessary: it accommodates the reader’s highly tuned capacity for remembering what they see first, as well as respects their time in achieving the goal of communication, which is understanding the writer’s point.
+Let’s say, for instance, that you email a client with e-transfer payment instructions so you can be paid for work you did for them. Because you send this same message so often, the objective and context of this procedure is so well understood by you that you may fall into the trap of thinking that it goes without saying, so your version of “getting to the point” is just to open with the payment instructions. Perhaps you may have even said in a previous email that you’d be sending payment instructions in a later email, so you think that the reader knows what it’s about, or you may get around to saying that this is about paying for the job you did at the end of the email, effectively burying it under a pile of details. Either way, to the reader who opens the email to see a list of instructions for a procedure they’ve never done before with no explanation as to why they need to do this and what it’s all for exactly, confusion sets in. At best the client will email you back asking for clarification; at worst they will just ignore it, thinking that it was sent in error and was supposed to go to someone who would know what to do with it. You’ll have to follow up either way, but you have better things to do. If you properly anticipated your audience’s reaction and level of knowledge as discussed in Step 1.2 of the writing process (see §2.2.4), however, you would know that opening with a main point like the following would put your client in the proper frame of mind for following the instructions and paying you on time:
+Please follow the instructions below for how to send an e-transfer payment for the installation work completed at your residence on July 22.
+In the above case, the opening’s main point or central idea is a polite request to follow instructions, but in other messages it may be a thesis statement, which is a summary of the whole argument; in others it may be a question or request for action. The main point of any message, no matter what type or how long, should be an idea that you can state clearly and concisely in one complete sentence if someone came up to you and asked you what it’s all about in a nutshell. Some people don’t know what their point is exactly when they start writing, in which case writing is an exploratory exercise through the material assembled in the research stage. As they move toward such a statement in their conclusion, however, it’s crucial that they copy, cut, and paste that main point so that it is among the first—if not the first—sentence the reader sees at the top of the document, despite being among the last written.
+The following illustrates when you choose to take either the direct or indirect approach in the writing process:
+Figure 4.1.1.: Choosing an organizational approach in the writing process.
+1.1: Figure out your purpose for writing
+1.2: Profile your audience
+Direct Approach Pattern: Anticipated audience reaction to your message is enthusiastic, interested, or neutral
+Main Point
+Details
+Indirect Approach Pattern: Anticipated audience reaction to your message is disappointed, resistant, or upset
+Details
+Main Point
+4.1.2: Indirect Messages
+While the direct approach leads with the main point, the indirect approach strategically buries it deeper in the message when you expect that your reader will be resistant to it, displeased with it, upset or shocked by it, or even hostile towards it. In such cases, the direct approach would come off as overly blunt, tactless, and even cruel by hitting the reader over the head with it in the opening. The goal of indirect messages is not to deceive the reader nor make a game of finding the main point but instead to use the opening and some of the message body to ease the reader towards an unwanted or upsetting message by framing it in such a way that the reader becomes interested enough to read the whole message and is in the proper mindset for following through on it. This organizational pattern is ideal for two main types of messages: those delivering bad news or addressing a sensitive subject, and those requiring persuasion such as marketing messages pitching a product, service, or idea. Both types are the focus of the two final sections of Chapter 8 respectively (see §8.3 and §8.4).
+For now, however, all you need to know is that the organization of a persuasive message follows the so-called AIDA approach, which divides the message body in the traditional three-part organization into two parts, making for a four-part structure:
+Attention-grabbing opener
+Interest-generating follow-up
+Desire-building details
+Action cue
+Nearly every commercial you’ve ever seen follows this general structure, which is designed to keep you interested while enticing you towards a certain action such as buying a product or service. If a commercial took the direct approach, it would say upfront “Give us $19.99 and we’ll give you this turkey,” but you never see that. Instead, you see all manner of techniques used to grab your attention in the opening, keep you tuned in through the follow-up, pique your desire in the third part, and get you to act on it with purchasing information at the end. Marketing relies on this structure because it effectively accommodates our attention spans’ need to be hooked in with a strong first impression and told what to do at the end so that we remember those details best, while working on our desires—even subconsciously—in the two-part middle body.
+Likewise, a bad-news message divides the message body into two parts with the main point buried in the second half (the third part overall), with the opening used as a hook that delays delivery of the main point and the closing giving action instructions as in persuasive AIDA messages. The typical organization of a bad-news message is:
+Buffer offering some good news, positives, or any other reason to keep reading
+Reasons for the bad news about to come
+Bad news buried and quickly deflected towards further positives or alternatives
+Action cue
+Delaying the bad news till the third part of the message manages to soften the blow by surrounding it with positive or agreeable information that keeps the audience reading so that they miss neither the bad news nor the rest of the information they need to understand it. If a doctor opened by saying “You’ve got cancer and probably have six months to live,” the patient would probably be reeling so much in hopelessness from the death-sentence blow that they wouldn’t be in the proper frame of mind to hear important follow-up information about life-extending treatment options. If an explanation of those options preceded the bad news, however, the patient would probably walk away with a more hopeful feeling of being able to beat the cancer and survive. Framing is everything when delivering bad news.
+Consider these two concise statements of the same information taking both the direct and indirect approach:
+Table 4.1.2: Comparison of Direct and Indirect Messages
+Direct Message
+Indirect Message
+Global Media is cutting costs in its print division by shutting down several local newspapers.
+Global Media is seeking to improve its profitability across its various divisions. To this end, it is streamlining its local newspaper holdings by strengthening those in robust markets while redirecting resources away from those that have suffered in the economic downturn and trend towards fully online content.
+Here we can see at first glance that the indirect message is longer because it takes more care to frame and justify the bad news, starting with an opening that attempts to win over the reader’s agreement by appealing to their sense of reason; after all, profitability is the bottom-line for any business. In the direct approach, the bad news is delivered concisely in blunt words such as “cutting” and “shutting,” which get the point across economically but suggest cruel aggression with violent verbs. The indirect approach, however, makes the bad news sound quite good—at least to shareholders—with positive words like “improve,” “streamlining,” and “strengthening.” The good news that frames the bad news makes the action sound more like an angelic act of mercy than an aggressive attack. The combination of careful word choices and the order in which the message unfolds determines how well it is received, understood, and remembered when considering further examples of persuasive and bad-news messages later in §8.3 and §8.4.
+4.1.3: Organizing Principles
+Several message patterns are available to suit your purposes for writing in both direct and indirect-approach message bodies, so choosing one before writing is essential for staying on track. Their formulaic structures make the job of writing as easy and routine as filling out a form—just so long as you know which form to grab and have familiarized yourself with what they look like when they’re filled out. Examples you can follow are your best friends through this process. By using such organizing principles as chronology (a linear narrative from past to present to future), comparison-contrast, or problem-solution, you arrange your content in a logical order that makes it easy for the reader to follow your message and buy what you’re selling.
+If you undertake a large marketing project like a website for a small business, it’s likely that you’ll need to write pieces based on many of the available organizing principles identified, explained, and exemplified in Table 4.1.3 below. For instance, you might:
+Introduce the product or service with a problem-solution argument on the homepage
+Include a history of the company told using the chronological form as well as the journalistic 5W+H (who, what, where, when, why, and how) breakdown on the About page; you may also include short biographies of key staff
+Use technical descriptions and a comparison-contrast structure for product or service explanations that distinguish what you offer from your competitors
+Provide short research articles or posts on newsworthy topics related to your business in the general-to-specific pattern on the Blog page
+Provide point-pattern questions and answers on the FAQ page, such as the pros and cons of getting a snow-removal service in answer to the question of whether to pay someone to do it for you
+Provide instructions for setting up service on the Contact page
+Checking out a variety of websites to see how they use these principles effectively will provide a helpful guide for how to write them yourself. So long as you don’t plagiarize their actual wording (see §3.5.1 for why you mustn’t do this and §3.4.2 for how to avoid it), copying their basic structure so you don’t have to reinvent the wheel means that you can provide readers with a recognizable form that will enable them to find the information they need. Likewise, if you use AI to build a website for you, you must prompt it in the right direction to set up all the necessary parts so that you can insert content appropriate for and specific to your purposes.
+Table 4.1.3: Ten Common Organizing Principles
+Organizing Principle
+Structure & Use
+Example
+1. Chronology & 5W+H
+Linear narrative from beginning to end, including past, present, and possibly future, as well as the who, what, where, when, and how of the story
+For historical accounts, incident reports, and biographies
+Wolfe Landscaping & Snowblowing began when founder Robert Wolfe realized in 1993 that there was a huge demand for reliable summer lawncare and winter snow removal when it seemed that the few other available services were letting their customers down. Wolfe began operations with three snow-blowing vehicles in the Bridlewood community of Kanata and expanded to include the rest of Kanata and Stittsville throughout the 1990s.
+WLS continued its eastward expansion throughout the 2000s and now covers the entire capital region as far east as Orleans, plus Barrhaven in the south, with 64 snow-blowing vehicles out on the road at any one time. WLS recently added real-time GPS tracking to its app service and plans to continue expanding its service area to the rural west, south, and east of Ottawa throughout the 2020s.
+2. Comparison & Contrast
+Point-by-point account of the similarities between two or more things, followed by a similarly structured account of their differences
+For descriptive analysis of two or more somehow related things
+Wolfe Snowblowing goes above and beyond what its competitors offer. While all snowblowing services will send a loader-mount snow blower (LMSB) to your house to clear your driveway after a big snowfall, Wolfe’s LMSBs closely follow the city plow to clear your driveway and the snow bank made by the city plow in front of it, as well as the curbside area in front of your house so you still have street parking.
+If you go with the “Don’t Lift a Finger This Winter” deluxe package, Wolfe will additionally clear and salt your walkway, stairs, and doorstep. With base service pricing 10% cheaper than other companies, going with Wolfe for your snow-removal needs is a no-brainer.
+3. Pros & Cons
+Account of advantages followed by disadvantages
+For an analysis of something’s value as a basis for a recommendation to either adopt it or not
+Why would you want a snow-removal service?
+Advantages include:
+Worry-free driveway clearing following the city plow
+Round-the-clock service clearing your driveway before you leave for work and before you return
+Time saved from shoveling your driveway yourself
+Avoiding the injuries incurred from shoveling yourself
+The disadvantages of other snow-removal services include:
+10% more expensive than our base price
+Potential damage to your driveway or adjoining lawn (WLS will fix any damage free of charge)
+As you can see, the advantages of WLS outweigh the disadvantages for any busy household.
+4. Problem & Solution
+Description of a problem scenario followed by a solution that directly solves that problem
+For marketing products or services and scientific reporting of breakthroughs
+Are you fed up with getting all geared up in -40 degree weather at 6am to shovel your driveway before leaving for work? Fed up with finishing shoveling the driveway in a hurry, late for work in the morning, and then the city plow comes by and snow-banks you in just as you’re about to leave? Fed up with coming home after a long, hard day at work only to find that the city plow snow-banked you out?
+Well worry no more! Wolfe Landscaping & Snowblowing has got you covered with its 24-hour snow removal service that follows the city plow to ensure that you always have driveway access throughout the winter months.
+5. Cause & Effect
+Detailed description of the connection between two or more events, actions, or things to show how they work
+For an analysis of the causal connection between things
+As soon as snow appears in the weather forecast, Wolfe Landscaping & Snowblowing reserves its crew of dedicated snow blowers for 24-hour snow removal. When accumulation reaches 5cm in your area, our fleet deploys to remove snow from the driveways of all registered customers before the city plows get there. Once the city plow clears your street, a WLS snow blower returns shortly after to clear the snow bank formed by the city plow at the end of your driveway.
+6. Process & Procedure
+Numbered list describing steps in a chronological sequence of actions towards a goal
+For an analysis of how something works, or instructions for performing a certain task
+Ordering our snow removal service is as easy as 1 2 3:
+Call 1-800-555-SNOW or email us at info@wolfelandscaping&snow.com
+Let us know your address and driveway size (can it fit only one parked car, two end-to-end or side-by-side, four, etc.?)
+Pay by credit card over the phone or via our secure website, and we’ll come by to plant driveway markers within the week. That way, our snow blowers will be able to respect your driveway boundaries throughout the winter clearing season.
+7. General to Specific
+Starts with the bigger picture as context before narrowing the focus to something more specific
+For an in-depth analysis or explanation of a topic
+Wolfe Landscaping & Snowblowing provides a reliable snow-removal service throughout the winter. We got you covered for any snowfall of 5cm or more between November 1st and April 15th. Once accumulation reaches 5cm at any time day or night, weekday or weekend, holiday or not, we send out our fleet of snow blowers to cover neighbourhood routes, going house-by-house to service registered customers. At each house, a loader-mount snow blower scrapes your driveway and redistributes the snow evenly across your front yard in less than five minutes.
+8. Definition & Example
+Starts with a definition and provides specific examples for illustration
+For explaining concepts to people coming to the topic for the first time
+A loader-mount snow blower (LMSB) is a heavy-equipment vehicle that removes snow from a surface by pulling it into a front-mounted impeller with an auger and propelling it out of a top-mounted discharge chute. Our fleet consists of green John Deere SB21 Series and red M-B HD-SNB LMSBs.
+9. Point Pattern
+A bullet-point listing of various connected but unprioritized points supporting a main point preceding them
+For breaking down an explanation in a reader-friendly point-by-point presentation such as an FAQ page
+Wolfe Landscaping & Snowblowing’s “Don’t Lift a Finger This Winter” deluxe package ensures that you will always find your walkway and driveway clear when you exit your home after a snowfall this winter! It includes:
+Clearing and salting your driveway with every 3cm or more of snow accumulation
+Clearing the snowbank at the end of your driveway within minutes of it being formed by the city plow
+Shoveling and salting your walkway all the way to your front door after a 3cm+ snowfall or freezing rain
+Shoveling by request any other walkways on your property
+10. Testimonial
+First-person account of an experience
+For offering a perspective that the reader can relate to as if they were to experience it themselves
+According to Linda Sinclair in the Katimavik neighbourhood, “Wolfe did a great job clearing our snow this past winter. We didn’t see them much because they were always there and gone in a flash, but the laneway was always scraped clear by the time we left for work in the morning if it snowed in the night. We never had a problem when we got home either, unlike when we used Sherman Snowblowing the year before and we always had to stop, park on the street, and shovel the snow bank made by the city plow whenever it snowed while we were at work. Wolfe was the better service by far.”
+Though shorter documents may contain only one such organizing principle, longer ones typically involve a mix of different organizational patterns used as necessary to support the document’s overall purpose.
+Key Takeaway
+Before beginning to draft a document, let your purpose for writing and anticipated audience reaction determine whether to take a direct or indirect approach, and choose an appropriate organizing principle to help structure your message.
+Exercises
+1. Consider some good news you’ve received recently (or would like to receive if you haven’t). Assuming the role of the one who delivered it (or who you would like to deliver it), write a three-part direct-approach message explaining it to yourself in as much detail as necessary.
+2. Consider some bad news you’ve received recently (or fear receiving if you haven’t). Write a four-part indirect-approach message explaining it to yourself as if you were the one delivering it.
+3. Draft a three-paragraph email to your boss (actual or imagined) where you recommend purchasing a new piece of equipment or tool. Use the following organizational structure:
+i. Frontload your message by stating your purpose for writing directly in the first sentence or two.
+ii. Describe the problem that the tool is meant to address in the follow-up paragraph.
+iii. Provide a detailed solution describing the equipment/tool and its action in the third paragraph.
+4. Picture yourself a few years from now as a professional in your chosen field. You’ve been employed and are getting to know how things work in this industry when an opportunity to branch out on your own presents itself. To minimize start-up costs, you do as much of the work as you can manage yourself, including the marketing and promotion. To this end, you use AI to generate a website and input much of the content yourself. For this exercise, write a piece for each of the ten organizing principles explained and exemplified in Table 4.1.3 above and about the same length as each, but tailored to suit the products and/or services you will be offering in your chosen profession.
+References
+Azizian, A., & Polich, J. (2007). Evidence for attentional gradient in the serial position memory curve from event-related potentials. Journal of Cognitive Neuroscience, 19(12), 2071–2081. https://doi.org/10.1162/jocn.2007.19.12.2071
+Bellucci, G., & Park, S. Q. (2023, November 3). Neurocomputational mechanisms of biased impression formation in lonely individuals. Communications Biology, 6, 1118. https://doi.org/10.1038/s42003-023-05429-2
+Murdoch, B. B., Jr. (1962). The serial position effect of free recall. Journal of Experimental Psychology, 64(5), 482–488.
+Previous/next navigation
+Previous: Chapter 4: The Writing Process 3: Drafting
+Next: 4.2: Outlining Your Message
+Back to top
+License
+Communication at Work Copyright © 2019-2026 by Jordan Smith, PhD is licensed under a Creative Commons Attribution 4.0 International License, except where otherwise noted.
+Share This Book
+Pressbooks
+Powered by Pressbooks
+Pressbooks User Guide
+|Pressbooks Directory
+Pressbooks on YouTube
+Pressbooks on LinkedIn

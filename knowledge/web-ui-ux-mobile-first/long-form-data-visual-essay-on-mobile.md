@@ -65,6 +65,16 @@ link_types:
     target_id: "std-wcag-22"
   - link_type: "depends-on"
     target_id: "mobile-first-responsive-foundations"
+  - link_type: "cites"
+    target_id: "claim-mobile-table-scroll-or-cards"
+  - link_type: "cites"
+    target_id: "claim-table-numeric-right-align-and-scope"
+  - link_type: "cites"
+    target_id: "claim-mobile-chart-direct-to-legend"
+  - link_type: "cites"
+    target_id: "claim-mobile-chart-annotations-below"
+  - link_type: "cites"
+    target_id: "claim-dvh-resizes-during-scroll"
 ---
 
 ## Purpose
@@ -101,6 +111,12 @@ CSS có đơn vị viewport nhỏ (`svh`), lớn (`lvh`) và động (`dvh`) đ�
 Với bảng chữ dài, màn mobile hẹp có thể chỉ hiển thị dễ đọc 2 cột; bảng số có thể nhiều cột hơn nếu cột hẹp.
 <!-- ease:claim id=claim-mobile-table-two-columns -->
 
+Trên màn hình nhỏ, cần chủ động chọn cách hiển thị bảng: cho cuộn ngang hoặc chuyển sang dạng thẻ/xếp chồng (cards/stacked) và lọc bớt cột phụ.
+<!-- ease:claim id=claim-mobile-table-scroll-or-cards -->
+
+Khi trình bày cột số liệu để so sánh, căn phải các con số trong ô bảng và gắn thuộc tính `scope` cho ô tiêu đề để công nghệ hỗ trợ phân biệt hàng và cột.
+<!-- ease:claim id=claim-table-numeric-right-align-and-scope -->
+
 Bảng dài hơn một màn hình cần header dính (`position: sticky`) để không mất ngữ cảnh.
 <!-- ease:claim id=claim-sticky-table-headers -->
 
@@ -110,7 +126,13 @@ Bảng lớn được phép cuộn ngang trong vùng chứa của nó (ngoại l
 Khi cho cuộn ngang, phải cho thấy rõ còn dữ liệu bên ngoài mép bằng mũi tên hoặc cột bị cắt dở.
 <!-- ease:claim id=claim-horizontal-scroll-needs-signifier -->
 
-### 5. Tương tác biểu đồ
+### 5. Biểu đồ và tương tác trên màn nhỏ
+
+Khi xem trên mobile, biểu đồ đường nên chuyển từ ghi nhãn trực tiếp sang chú giải (legend) và xếp các nút chia sẻ theo chiều dọc để tiết kiệm bề ngang.
+<!-- ease:claim id=claim-mobile-chart-direct-to-legend -->
+
+Chú thích (annotation) trên biểu đồ ở màn hình nhỏ nên đánh số và chuyển xuống dưới biểu đồ để tránh chồng lấn hoặc bị cắt.
+<!-- ease:claim id=claim-mobile-chart-annotations-below -->
 
 Không giấu số liệu chính trong tooltip hover vì nhiều thiết bị cảm ứng không hover được; ghi nhãn trực tiếp hoặc cho chạm để xem.
 <!-- ease:claim id=claim-hover-unreliable-on-touch -->
@@ -125,9 +147,11 @@ Giữ chỗ cho biểu đồ/ảnh bằng `width`/`height` hoặc `aspect-ratio`
 
 1. **Dùng `vh` cho bước scrollytelling**: thanh địa chỉ mobile co giãn làm đổi chiều cao viewport, khiến scroll trigger giật và khối 100vh tràn khỏi màn hình lúc tải.
 <!-- ease:claim id=claim-avoid-vh-in-scrollytelling -->
-2. **Stepper (bấm "Tiếp" để xem bước sau)**: đi ngược mục tiêu của scrollytelling là không bắt người dùng click để mở nội dung.
+2. **Lạm dụng `dvh` cho khối đang cuộn**: đơn vị viewport động không cố định kích thước nên có thể làm nội dung tự thay đổi kích thước ngay khi người dùng đang cuộn.
+<!-- ease:claim id=claim-dvh-resizes-during-scroll -->
+3. **Stepper (bấm "Tiếp" để xem bước sau)**: đi ngược mục tiêu của scrollytelling là không bắt người dùng click để mở nội dung.
 <!-- ease:claim id=claim-avoid-steppers -->
-3. **Swipe/tap thay scroll hoặc scrolljacking**: ghi đè hành vi cuộn mặc định.
+4. **Swipe/tap thay scroll hoặc scrolljacking**: ghi đè hành vi cuộn mặc định.
 <!-- ease:claim id=claim-scroll-hijack-swipe -->
-4. **Bắt xoay ngang để xem bảng**: gây khó chịu, và khóa hướng màn hình vi phạm WCAG 1.3.4.
+5. **Bắt xoay ngang để xem bảng**: gây khó chịu, và khóa hướng màn hình vi phạm WCAG 1.3.4.
 <!-- ease:claim id=claim-forced-rotation-annoys -->

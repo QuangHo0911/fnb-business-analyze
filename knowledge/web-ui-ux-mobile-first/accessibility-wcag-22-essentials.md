@@ -97,6 +97,8 @@ link_types:
     target_id: "std-apple-hig"
   - link_type: "depends-on"
     target_id: "mobile-first-responsive-foundations"
+  - link_type: "cites"
+    target_id: "claim-wcag-page-language"
 ---
 
 ## Purpose
@@ -191,6 +193,9 @@ Mục đích của link phải xác định được từ chữ của link hoặ
 
 Mọi form control (text field, checkbox, radio, dropdown) phải có label, thường bằng phần tử `<label for>`.
 <!-- ease:claim id=claim-form-controls-need-labels -->
+
+Ngôn ngữ mặc định của mỗi trang web phải xác định được bằng chương trình thông qua thuộc tính `lang` trên phần tử `<html>` (3.1.1, A).
+<!-- ease:claim id=claim-wcag-page-language -->
 
 ## Failure Modes (Mandatory)
 

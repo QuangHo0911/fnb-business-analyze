@@ -1,0 +1,298 @@
+Source-URL: https://thedecisionlab.com/biases/serial-position-effect
+Fetched: 2026-12-18T02:11:50+00:00
+
+Media Center
+Careers
+Subscribe
+brain bank
+EN
+FRANÇAIS
+Toggle Menu
+Case Studies
+Our Way
+AI
+Main Menu
+AI
+AI Adoption
+Synthetic Data
+Artificial Populations
+Consulting
+Main Menu
+Consulting
+Data & Analytics
+Innovation & Design
+Strategy & Corporate Finance
+Operations
+People & Organization
+Marketing & Consumer Insights
+Risk & Compliance
+Industries
+Main Menu
+Industries
+Health & Wellbeing
+Education
+Consumer Behavior
+Technology & AI
+Climate & Sustainability
+Development & Social Protection
+Financial Inclusion
+Public Policy
+Impact Strategy & Governance
+Resources
+Main Menu
+Resources
+Perspectives
+Podcasts
+Biases
+Thinkers
+Reference Guide
+About / Our mission
+Careers
+Contact
+EN
+Our Way
+AI
+AI
+ServiceAI AdoptionTurn AI potential into everyday practice
+ServiceSynthetic DataDeploy high-validity synthetic data systems
+ServiceAgentic WorkflowDesign AI that fits into complex human systems
+InsightSynthetic DataSimulate future scenarios to drive decision-making
+PerspectiveAI in PracticeHow to use AI to help overcome historical biases
+Big ProblemsAI ChallengesEmpowering teachers to support students in the age of AI
+Reference GuideHuman-AI CollaborationHuman-AI collaboration brings individuals and AI systems together to help individuals, groups, or organizations achieve their goals.
+ToolsArtificial PopulationsRun Realistic AI Focus Groups, Get Insights In Minutes
+ToolsAI Adoption ToolkitRun Anonymous Surveys, Uncover AI Adoption Barriers
+Consulting
+Consulting
+Data & AnalyticsUsing machine learning and AI to deliver hyper-personalizationInnovation & DesignDesigning people-centered next generation products and servicesStrategy & Corporate FinanceUsing evidence-based approachs to solve thorny strategic problems
+OperationsLeveraging behavioral science to achieve operational excellencePeople & OrganizationCultivating talent and fostering wellbeing through behavioral designMarketing & Consumer InsightsUnderstanding consumer decision making and how to design for it
+Risk & ComplianceLeaning on science to generate positive & scalable behaviorsBehavioral Product DesignBuilding world-class digital products with behavioral science
+Industries
+Industries
+Health & WellbeingFostering holistic wellness through science and designTechnology & AIUnlocking product's potential through behavioral designPublic PolicyGenerating low cost, high impact interventions in public policy
+EducationUnlocking every classroom's potential using behavioral scienceClimate & SustainabilityBringing about a sustainable future through nudgingFinancial InclusionEmpowering people to take control of their finances
+Consumer BehaviorDesigning positive choice environments for consumers and brandsDevelopment & Social ProtectionTranslating good intentions into scalable progressImpact Strategy & GovernanceHelping investors avoid bias and grow their impact
+Resources
+Resources
+Resources
+PerspectivesThought pieces on how behavioral science creates positive impact
+PodcastsConversations with some of the world's most influential voices
+BiasesA practical guide on how our minds understand the world around us
+ThinkersHow some of the world's most influential thinkers got there
+Reference GuideFoundational concepts to help you understand decision science
+Big ProblemsA series that confronts big problems with bold solutions.
+Trending
+Consumer InsightsFrom Theory to Frameworks: Putting Behavioral Science to Work
+PodcastManagement in the WFH World with Jean-Nicolas Reyt
+About Us
+About Us
+Case StudiesA look at some of our most impactful workOur MissionWe're on a mission of empowerment through evidence based choice
+TeamDiverse perspectives, brought together by a passion for impactFellow ProgramBring your PhD research to life with real-world clients. Apply now for the January 2027 cohort!
+CareersJoin us on our mission to help the world make better decisionsColumnistsThought leadership from the front lines of behavioral science
+Get started
+Get started
+Bias Why do we better remember items at the beginning or end of a list?
+cite
+share
+linkedin
+twitter
+email
+copy link
+Link copied!
+Bias
+Dan Pilat
+Managing Director
+Dr. Sekoul Krastev
+Managing Director & Co-Founder
+Save to Brain BankShare
+linkedin
+twitter
+email
+copy link
+Link copied!
+Where this bias occurs
+Individual effects
+Systemic effects
+How it affects product
+The serial position effect and AI
+Why it happens
+Why it is important
+How to avoid it
+How it all started
+Example 1
+Example 2
+Summary
+Related TDL articles
+Why do we better remember items at the beginning or end of a list?
+The serial position effect describes how our memory is affected by the position of information in a sequence. It suggests that we best remember the first and last items in a series and find it hard to remember the middle items.
+PublishedSeptember 9, 2020
+Last updatedNovember 27, 2026
+ByDan Pilat, Dr. Sekoul Krastev
+CategoryMemory
+Reading time12 min read
+Where this bias occurs
+Debias Your Organization
+Most of us work & live in environments that aren’t optimized for solid decision-making. We work with organizations of all kinds to identify sources of cognitive bias & develop tailored solutions.
+Learn about our work
+The serial position effect impacts memory recall most obviously for lists. Imagine that your partner calls you to ask you to pick up some food at the grocery store on your way home. They ask you to get bananas, apples, bread, chicken, white rice, broccoli, and crackers.
+When you get to the grocery store, you can’t remember everything that your partner listed. You only recall that they wanted you to get bananas, apples, broccoli, and crackers.
+In this scenario, the serial position effect has impacted your memory. You can only think of the first and last couple of items on your partner’s list, but not the items in the middle.
+Debias Your Organization
+Most of us work & live in environments that aren’t optimized for solid decision-making. We work with organizations of all kinds to identify sources of cognitive bias & develop tailored solutions.
+Learn about our work
+Related Biases
+Spacing Effect
+Primacy Effect
+Individual effects
+Not being able to remember all of the items on our grocery list isn’t the end of the world. After all, we can easily write down what food we need to buy so that we can reference it again, instead of relying solely on our memory.
+However, what happens when we need to remember information that we only briefly encounter and can’t go back to? For example, imagine you are in a lecture, and your professor is providing some important definitions. You try to jot down his explanations, but he is speaking quite quickly. As you go to write the last phrase he spoke, you realize you only remember the first few words and the last few words, but not the whole sentence.
+The serial position effect means that your memory is hindered by the information presented in the middle of a series. We need to be aware of how our memory prioritizes so we can organize information in a manner most optimal for recall. For instance, if the items most essential in a list happen to be in the middle, we can move them to the front to guarantee we will remember them. Unfortunately, tactics like repeating a list in the same order, again and again, are usually not enough to commit all of the items to memory.
+Systemic effects
+Although we can use tactics to counter how the serial position effect causes us to forget items in the middle of a series, we are often not able to control how information is originally presented to us. It is usually up to people in leadership positions to decide how to present important information. This lack of control we experience begins all the way in childhood, such as when teachers plan their classes.
+Teachers often have to try and squeeze large amounts of information into just a few classes and hope that their students can absorb it all. This makes awareness of the serial position effect vital for effective teaching. Teachers should plan lessons in a way that takes advantage of the arrangement of information because cognitive biases are hard to overcome even when students are aware of them. By presenting the key takeaways at the beginning or end of class, students have the best chance of remembering those most important aspects.
+How it affects product
+The Interaction Design Foundation (IDF) has suggested different ways we can consider the serial effect position in user interface design to help consumers access and retain information. The first suggestion is only to include task-relevant application information to avoid overwhelming users. Incorporating tools that guide users helps them encode small bits of information at a time. Of course, presenting important information first or last on an interface guarantees users will store these items in their memory.7
+Another suggestion put forward by the IDF is to limit the amount of information that users may need to recall – since the recency effect demonstrates we can only store small amounts of information in our short-term memory. We often browse interfaces too quickly to commit information to our long-term memory. For example, when designing a clothing website, designers can allow users to activate filters so they only view a small number of clothing items instead of the entire stock. This organization ensures users can remember the items they like and help them decide what to purchase more seamlessly.7
+behavior change 101
+Start your behavior change journey at the right place
+What is behavior change? ⮕
+Learn the tools of the trade ⮕
+Frameworks for lasting change ⮕
+Behavior change in action ⮕
+Making a career of beh change ⮕
+See real world examples ⮕
+Advanced concepts & trends ⮕
+The serial position effect and AI
+Just as with products, the order in which machine learning generates outputs affects what pieces of information we encode and store in our memory. This is especially true since language model AI often formats responses as bullet point lists to help enhance comprehensibility for users. However, this design feature may perpetuate the serial position effect even further.
+For example, imagine you’re brainstorming research paper topics using ChatGPT, which provides you with a list of seven options. You are much more likely to remember and select one of the first or last ideas, even if the most engaging prompt was somewhere in the middle of the list. The AI itself can be swayed by order too. One 2026 study by Yin, Vardi and Choudhary found that when language models chose between resumes, they favoured the first option when all the options were high quality, but later options when quality was lower. Order may matter less when models take more time to reason. In a 2026 preprint, Li and colleagues found that the extended-reasoning models they tested showed almost no position bias.
+Why it happens
+The serial position effect is caused by two other memory recall biases called the primacy effect and the recency effect.
+The primacy effect describes our tendency to better remember information at the beginning of a series. We store these items in our long-term memory more easily because it takes less processing power for our brains to remember individual items. As a series continues, our brains have to process groups of items, making the subsequent information harder to remember.1
+The recency effect describes our tendency to better remember the information we most recently learned, which are typically the items at the end of a series. Unlike the primacy effect, researchers believe the recency effect occurs because we store these items in our short-term memory, which can only hold a small amount of information. This means we can quickly access only the last few items during recall.2
+When combined, the primacy effect and the recency effect mean that our memory recall is better for both the items at the beginning and end of a series. Things in the middle of a series are harder to remember because they are no longer in our short-term memory, but we haven’t processed them long enough to store them in our long-term memory. Which end of the list wins out can depend on timing. When people must hold a sequence in mind for longer before recalling it, the advantage shifts from the first items to the last, and a 2024 neural network model by Zhou and colleagues reproduced this shift by mimicking short-lived changes in the connections between brain cells.
+The serial position effect, therefore, provides evidence for the multi-store model of memory which suggests that information passes from a sensory register into our short-term memory, before ending in our long-term memory.3 Separate memory stores are not the only way to explain the curve. In a 2024 paper, Lohnas showed that a model built on retrieved context theory, called sCMR, can account for serial position curves both when people must recall a list in order and when they can recall it in any order.
+Why it is important
+Every day we must remember the information presented to us, often formatted in series. This can include remembering a grocery list, memorizing a phone number, or following instructions. Since we want to remember important information, we need to be aware of how our memory works to improve recall.
+Moreover, the serial position effect impacts more than day-to-day memory recall. It also influences how we reflect on the past. We may only remember the beginning and end of the event but be unsure about the details in the middle. This becomes an issue in situations like witness testimonies. If we don’t have a complete picture of the sequence of events, we might be left speculating how we got from the beginning to the end of the incident.
+Since the serial position effect has both small and large implications on our lives, we must understand how it affects our memories to devise strategies to help counter the fact that it’s harder to remember information in the middle of a series.
+How to avoid it
+The serial position effect negatively impacts our ability to remember information in the middle of a series. While writing down lists or series of information means that we don’t have to rely on memory for information recall, that is not always practical.
+Awareness of the serial position effect can help us decide how to organize information. This can be information that we are presenting to others to help them encode it, or it can be information that we are studying ourselves to make us more likely to recall it when needed. One way to use the serial position effect is to put the most important information at the beginning and end of a series. Another technique could be mixing up the serial position of items. Changing the format of the information can help too. One 2023 study by Santoro and colleagues found that when the same objects were described as the layout of a room, rather than as a word list or a story, people recognized them equally well wherever they appeared, and the serial position effect disappeared.
+For example, imagine that you are trying to remember five facts about a particular phenomenon for an exam. Instead of repeatedly studying the five facts in the same order, you might want to write them down in a different order the second time you go through them. That means that different items will be at the beginning, middle, and end of the series. This rearrangement gives you a better chance of remembering more items since more of them will have held a place at the beginning and end.
+How it all started
+The serial position effect was first coined by German psychologist Hermann Ebbinghaus in 1885 after conducting a series of memory experiments using himself as his test subject.4 Ebbinghaus was a renowned pioneer in memory, also responsible for discovering the spacing effect.5
+In his book Memory: A Contribution to Experimental Psychology, Ebbinghaus outlines a series of free-recall experiments that he conducted on himself to examine whether the position of an item in a list affects how well it is remembered.5 He listened to recordings that he had previously taped of himself saying lists of random syllables like “DAX” and then tried to remember as many as possible. Ebbinghaus found that he could more easily remember the words that were at the beginning and end of the list compared to the words in the middle of the list.
+Quickly Ebbinghaus realized that the position of an item in a list did impact how well he could remember it, naming this cognitive bias the serial position effect. He was also the first to suggest that the serial position effect occurs because of a combination of the primacy and recency effects.5
+Example 1 – Bilingualism
+Most of the studies providing evidence of the serial position effect have been conducted on monolingual speakers. Jeewon Yoo and Margarita Kaushanskaya, two PhD students with an interest in language and memory, wanted to examine whether bilingual individuals experienced the serial position effect in each language to the same degree.6 They were particularly interested in bilingual individuals because they wanted to see if extensive linguistic knowledge countered the serial position effect.
+Yoo and Kaushanskaya tested the serial position effect on 20 participants who were fluent in both Korean and English, with Korean being their native or primary language. Participants were presented with lists of 10, 15, and 20 items in both Korean and English and then were asked to recall as many words as possible, in no particular order.
+Yoo and Kaushanskaya found that bilingual individuals were similarly impacted by the serial position effect in both their primary (Korean) and secondary (English) languages. However, participants were better able to remember words at the beginning and middle of the list in their native language than in their secondary language. This suggests that the primacy effect was stronger when participants had greater linguistic knowledge. However, the recency effect was not stronger for either of the two languages.6
+From these findings, Yoo and Kaushanskaya concluded that linguistic knowledge is not enough to overcome the serial position effect. However, greater mastery over a language can help individuals remember more items at the beginning and middle of a list by tapping into the primacy effect. This slightly reduces the serial position effect since we can remember more items at the beginning of a list.
+Example 2 – Restaurant menus
+Many companies take advantage of the serial position effect to influence which items customers purchase, especially in the food industry. For example, a restaurant may list all of its most expensive options or its signature dish at the top of the menu. These will leave a lasting first impression on your mind, increasing your chances that you will order them later on. Meanwhile, restaurants may showcase their special desserts and coffees at the end of the menu. Since these are the last items we encode, we might be more likely to recall them when our server asks us if we want anything sweet to eat at the end of our meal.
+Summary
+What it is
+The serial position effect describes our tendency to remember information that is at the beginning or end of a series, but find it harder to recall information in the middle of the series.
+Why it happens
+The serial position effect occurs because of a combination of the primacy effect and the recency effect. The primary effect makes it easier to remember items at the beginning of a list because it gets stored in our long-term memory. The recency effect makes it easier to remember items at the end of a list because they get stored in our short-term memory.
+Example 1 – Linguistic knowledge and the serial position effect
+Bilingual speakers show the serial position effect in both their primary and their secondary language, suggesting that better linguistic knowledge does not help completely overcome the serial position effect. However, bilingual speakers experience the primacy effect more when recalling in their native language, remembering more items at the beginning and middle of a list than in their secondary language. Linguistic knowledge helps expand the primacy effect, which in turn reduces the serial position effect.
+Example 2 – Restaurant Menus
+Restaurants strategically place food items that they want customers to purchase at the beginning and ends of menus to increase the likelihood we will remember them when we order.
+How to avoid it
+We should try to be aware of the serial position effect to optimize how we ingest information. That can include positioning important information at the beginning and end of a list or switching up the order of items so that each has a better chance of being remembered.
+Related TDL articles
+Does the Quantified-Self Lead to Behavior Change?
+In this article, Zoe Adams examines how health and well-being technology is only useful if we learn how to best navigate and refine the large amounts of data. The quantified-self refers to self-knowledge, and Adams explores how we can make that self-knowledge positively impact behavior. Adams reminds readers of the serial position effect in designing applications for health and well-being, as such memory biases need to be taken into account for the most positive outcomes.
+Why do we only remember the first things on our grocery list?
+The serial position effect is partially caused by the primacy effect, where we tend to remember the first piece of information we encounter better than the rest. This is because this information is much more likely to be stored in our long-term memory than items we encounter later on. Read this article to learn more about how the primacy effect might impact your memory outside of the serial position effect.
+Case studies
+From Insight to Impact: Our Success Stories
+See Case Studies
+Is there a problem we can help with?
+See how we work
+Sources
+Hide
+The Decision Lab. (2020, August 24). Primacy effect. https://thedecisionlab.com/biases/primacy-effect/
+Cherry, K. (2020, April 9). What is the Recency Effect? Verywell Mind. https://www.verywellmind.com/the-recency-effect-4685058
+McLeod, S. (2017). Multi store model of memory. Simply Psychology. https://www.simplypsychology.org/multi-store.html
+Ebbinghaus, H. (1885). Memory; a contribution to experimental psychology. https://archive.org/details/memorycontributi00ebbiuoft/page/vi/mode/2up
+Farnam Street. (2018, December 31). The spacing effect: How to improve learning and maximize retention. https://fs.blog/2018/12/spacing-effect/
+Yoo, J., & Kaushanskaya, M. (2016). Serial-position effects on a free-recall task in bilinguals. Memory, 24(3), 409-422. https://doi.org/10.1080/09658211.2015.1013557
+Wong, E. (2020, August 19). Serial position effect: How to create better user interfaces. The Interaction Design Foundation. Retrieved August 26, 2020, from https://www.interaction-design.org/literature/article/serial-position-effect-how-to-create-better-user-interfaces
+Santoro, I., et al. (2023). Spatial descriptions eliminate the serial position effect. The Open Psychology Journal, 16. https://doi.org/10.2174/18743501-v16-230223-2022-71
+Zhou, J., et al. (2024). The synaptic correlates of serial position effects in sequential working memory. Frontiers in Computational Neuroscience. https://doi.org/10.3389/fncom.2024.1430244
+Lohnas, L. J. (2024). A retrieved context model of serial recall and free recall. Computational Brain & Behavior. https://doi.org/10.1007/s42113-024-00221-9
+Yin, H., Vardi, S., & Choudhary, V. (2026). Fragile preferences: A deep dive into order effects in large language models. PNAS Nexus. https://doi.org/10.1093/pnasnexus/pgag246
+Li, Y., et al. (2026). On the position bias of large language models: A comprehensive study. arXiv. https://doi.org/10.48550/arxiv.2610.22807
+About the Authors
+Dan Pilat
+Managing Director
+Dan is a Co-Founder and Managing Director at The Decision Lab. He is a bestselling author of Intention - a book he wrote with Wiley on the mindful application of behavioral science in organizations. Dan has a background in organizational decision making, with a BComm in Decision & Information Systems from McGill University. He has worked on enterprise-level behavioral architecture at TD Securities and BMO Capital Markets, where he advised management on the implementation of systems processing billions of dollars per week. Driven by an appetite for the latest in technology, Dan created a course on business intelligence and lectured at McGill University, and has applied behavioral science to topics such as augmented and virtual reality.
+Dr. Sekoul Krastev
+Managing Director & Co-Founder
+Dr. Sekoul Krastev is a decision scientist and Co-Founder of The Decision Lab, one of the world's leading behavioral science consultancies. His team works with large organizations—Fortune 500 companies, governments, foundations and supernationals—to apply behavioral science and decision theory for social good. He holds a PhD in neuroscience from McGill University and is currently a visiting scholar at NYU. His work has been featured in academic journals as well as in The New York Times, Forbes, and Bloomberg. He is also the author of Intention (Wiley, 2024), a bestselling book on the science of human agency. Before founding The Decision Lab, he worked at the Boston Consulting Group and Google.
+About us
+We are the leading applied research & innovation consultancy
+Our insights are leveraged by the most ambitious organizations
+“
+I was blown away with their application and translation of behavioral science into practice. They took a very complex ecosystem and created a series of interventions using an innovative mix of the latest research and creative client co-creation. I was so impressed at the final product they created, which was hugely comprehensive despite the large scope of the client being of the world's most far-reaching and best known consumer brands. I'm excited to see what we can create together in the future.
+Heather McKee
+BEHAVIORAL SCIENTIST
+GLOBAL COFFEEHOUSE CHAIN PROJECT
+OUR CLIENT SUCCESS
+$0M
+Annual Revenue Increase
+By launching a behavioral science practice at the core of the organization, we helped one of the largest insurers in North America realize $30M increase in annual revenue.
+0%
+Increase in Monthly Users
+By redesigning North America's first national digital platform for mental health, we achieved a 52% lift in monthly users and an 83% improvement on clinical assessment.
+0%
+Reduction In Design Time
+By designing a new process and getting buy-in from the C-Suite team, we helped one of the largest smartphone manufacturers in the world reduce software design time by 75%.
+0%
+Reduction in Client Drop-Off
+By implementing targeted nudges based on proactive interventions, we reduced drop-off rates for 450,000 clients belonging to USA's oldest debt consolidation organizations by 46%
+Let's chat
+Read Next
+Primacy Effect
+Why do we only remember the first things on our grocery list?
+Why do we only remember the first things on our grocery list?
+Learn More
+Spacing Effect
+Why do we retain information better when we learn it over a long time period?
+Why do we retain information better when we learn it over a long time period?
+Learn More
+Bundling Bias
+Why do we value items purchased in a bundle less than those purchased individually?
+Why do we value items purchased in a bundle less than those purchased individually?
+Learn More
+See All
+Eager to learn about how behavioral science can help your organization?
+Contact us
+Get new behavioral science insights in your inbox every month.
+We’re hiring!
+Join our team to create meaningful impact by applying behavioral science
+Visit careers
+Collaborate With Us
+Insights
+Interventions
+Biases
+Guides
+Contact
+Behavioral Science Consulting
+Behavioral Design
+Behavioral Science Newsletters
+Collections
+Big Problems
+The Science
+Quizzes
+Facebook
+Twitter
+Linkedin
+Instagram
+© 2026 The Decision Lab. All Rights Reserved
+Terms and conditions
+Privacy Policy
+Cookie settings
+Return to Website

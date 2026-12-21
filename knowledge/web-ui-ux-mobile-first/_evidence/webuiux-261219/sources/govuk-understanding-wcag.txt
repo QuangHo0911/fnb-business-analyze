@@ -1,0 +1,218 @@
+Source-URL: https://www.gov.uk/service-manual/helping-people-to-use-your-service/understanding-wcag
+Fetched: 2026-12-18T17:44:04+00:00
+
+Cookies on GOV.UK
+We use some essential cookies to make this website work.
+We’d like to set additional cookies to understand how you use GOV.UK, remember your settings and improve government services.
+We also use cookies set by other sites to help us deliver content from their services.
+You have accepted additional cookies. You can change your cookie settings at any time.
+You have rejected additional cookies. You can change your cookie settings at any time.
+Accept additional cookies
+Reject additional cookies
+View cookies
+Hide cookie message
+Skip to main content
+Navigation menu
+Menu
+Menu
+Services and information
+Benefits
+Births, death, marriages and care
+Business and self-employed
+Childcare and parenting
+Citizenship and living in the UK
+Crime, justice and the law
+Disabled people
+Driving and transport
+Education and learning
+Employing people
+Environment and countryside
+Housing and local services
+Money and tax
+Passports, travel and living abroad
+Visas and immigration
+Working, jobs and pensions
+Government activity
+Departments
+Departments, agencies and public bodies
+News
+News stories, speeches, letters and notices
+Guidance and regulation
+Detailed guidance, regulations and rules
+Research and statistics
+Reports, analysis and official statistics
+Policy papers and consultations
+Consultations and strategy
+Transparency
+Data, Freedom of Information releases and corporate reports
+Search GOV.UK
+×
+Search GOV.UK
+Search
+Search GOV.UK
+Search
+Service manual
+Accessibility and assisted digital
+Accessibility and assisted digital
+Understanding WCAG 2.2
+From:
+Accessibility community
+Give feedback about this page
+Contents
+Meeting government accessibility requirements
+WCAG 2.2 design principles
+Applying WCAG 2.2 guidelines
+Further reading
+Related guides
+This is an overview of WCAG 2.2 level AA. It does not replace the WCAG 2.2 guidelines, which provide a full explanation of all principles and requirements.
+The Web Content Accessibility Guidelines (known as WCAG) are an internationally recognised set of recommendations for improving web accessibility.
+They explain how to make digital services, websites and apps accessible to everyone, including users with impairments to their:
+vision - like severely sight impaired (blind), sight impaired (partially sighted) or colour blind people
+hearing - like people who are deaf or hard of hearing
+mobility - like those who find it difficult to use a mouse or keyboard
+thinking and understanding - like people with dyslexia, autism or learning difficulties
+Meeting government accessibility requirements
+Services must achieve WCAG 2.2 level AA as part of meeting government accessibility requirements.
+WCAG 2.2 design principles
+WCAG 2.2 is based on 4 design principles:
+perceivable
+operable
+understandable
+robust
+By focusing on principles, not technology, they emphasise the need to think about the different ways that people interact with content. For example, users might:
+use a keyboard instead of a mouse
+change browser settings to make content easier to read
+use a screen reader to ‘read’ (speak) content out loud
+use a screen magnifier to enlarge part of a screen
+use voice commands to navigate a website
+The principles apply to all aspects of your service (including code, content and interactions), which means all members of your team need to understand and consider them.
+Applying WCAG 2.2 guidelines
+The WCAG 2.2 design principles are supported by 13 guidelines. Each of these is broken down into specific requirements (or ‘success criteria’) that your service needs to meet.
+From beta, you need to do regular accessibility testing to check your design, code and content meet WCAG level AA. To do this, you must meet all A and AA requirements.
+You should use a combination of automated tools and manual tests (including those listed in Testing for accessibility) to identify potential problems.
+You’ll also need to get an accessibility audit before your beta assessment to provide evidence that your service meets level AA.
+Principle 1: Perceivable
+To meet WCAG 2.2 Principle 1: Perceivable you need to make sure users can recognise and use your service with the senses that are available to them.
+This means you need to do things like:
+provide text alternatives (‘alt text’) for non-text content
+provide transcripts for audio and video
+provide captions for video
+make sure content is structured logically and can be navigated and read by a screen reader - this also helps if stylesheets are disabled
+use the proper markup for every feature (for example, forms and data tables), so the relationships between content are defined properly
+not use colour as the only way to explain or distinguish something
+use text colours that show up clearly against the background colour
+make sure every feature can be used when text size is increased by 200% and that content reflows to a single column when it’s increased by 400%
+not use images of text
+make sure your service is responsive - for example to the user’s device, page orientation and font size they like to use
+make sure your service works well with assistive technologies - for example, important messages are marked up in a way that the screen readers knows they’re important
+Principle 2: Operable
+To meet WCAG 2.2 Principle 2: Operable, you have to make sure users can find and use your content, regardless of how they choose to access it (for example, using a keyboard or voice commands).
+This means you need to do things like:
+make sure everything works for keyboard-only users
+let people play, pause and stop any moving content
+not use blinking or flashing content - or let the user disable animations
+provide a ‘skip to content’ link or equivalent
+use descriptive titles for pages and frames
+make sure users can move through content in a way that makes sense
+use descriptive links so users know where a link will take them, or what downloadable linked content is
+use meaningful headings and labels, making sure that any accessible labels match or closely resemble the label you’re using in the interface
+make it easy for keyboard users to see the item their keyboard or assistive technology is currently focused on - this is known as ‘active focus’
+only use things like mouse events or dynamic interactions (like swiping or dragging) when they’re strictly necessary - or let the user disable them and interact with the interface in a different way
+make it easy for users to disable and change shortcut keys
+make sure interactive elements such as buttons are big enough or spaced far enough apart to make it easy to select the right one
+Principle 3: Understandable
+To meet WCAG 2.2 Principle 3: Understandable, you have to make sure people can understand your content and how the service works.
+This means you need to do things like:
+make it clear what language the content is written in, and indicate if this changes
+make sure features look consistent and behave in predictable ways, including help mechanisms
+make sure all form fields have visible and meaningful labels - and that they’re marked up properly
+make it easy for people to identify and correct errors in forms - you can find best practice for form design in the GOV.UK Design System
+make it easy for people to re-enter information they’ve previously entered into a form
+make it easy for people to log in without having to remember information or solve a problem
+Principle 4: Robust
+To meet WCAG 2.2 Principle 4: Robust, you must make sure your content can be interpreted reliably by a wide variety of user agents (including assistive technologies).
+This means you need to do things like:
+make sure your code lets assistive technologies know what every user interface component is for, what state it’s currently in and if it changes
+make sure important status messages or modal dialogs are marked up in a way that informs users of their presence and purpose, and lets them interact with them using their assistive technology
+Further reading
+Read the following resources for more information about meeting the WCAG guidelines:
+W3C WCAG 2.2 Quickref
+Government Digital Service guide on how to test each WCAG criterion
+Home Office Accessibility Standard
+WebAIM’s WCAG 2 checklist
+The University of Washington’s IT accessibility checklist
+Related guides
+You might also find these guides useful:
+Making your service accessible: an introduction
+Testing for accessibility
+Sample accessibility statement (for a fictional public sector website)
+Designing for different browsers and devices
+Using progressive enhancement
+Updates to this page
+Published:
+10 October 2018
+Last updated:
+29 October 2024
+Show all updates
+29 October 2024
+Section about when GDS is monitoring the new success criteria in WCAG 2.2 has been removed.
+5 October 2023
+Added information about WCAG 2.2 and what GDS is doing as a result of the new success criteria in WCAG 2.2.
+24 May 2022
+Page reviewed and updated.
+10 October 2018
+Guidance first published
+Is this page useful?
+Maybe
+Yes this page is useful
+No this page is not useful
+Thank you for your feedback
+Report a problem with this page
+Help us improve GOV.UK
+Do not include personal or financial information like your National Insurance number or credit card details.
+This field is for robots only. Please leave blank
+What were you doing?
+What went wrong?
+Send
+Cancel
+Help us improve GOV.UK
+To help us improve GOV.UK, we’d like to know more about your visit today.
+Please fill in this survey (opens in a new tab).
+Cancel
+Services and information
+Benefits
+Births, death, marriages and care
+Business and self-employed
+Childcare and parenting
+Citizenship and living in the UK
+Crime, justice and the law
+Disabled people
+Driving and transport
+Education and learning
+Employing people
+Environment and countryside
+Housing and local services
+Money and tax
+Passports, travel and living abroad
+Visas and immigration
+Working, jobs and pensions
+Government activity
+Departments
+News
+Guidance and regulation
+Research and statistics
+Policy papers and consultations
+Transparency
+How government works
+Get involved
+Support links
+Help
+Privacy
+Cookies
+Accessibility statement
+Contact
+Terms and conditions
+Rhestr o Wasanaethau Cymraeg
+Government Digital Service
+All content is available under the Open Government Licence v3.0, except where otherwise stated
+© Crown copyright

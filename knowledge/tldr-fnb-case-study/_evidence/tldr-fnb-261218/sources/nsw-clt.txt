@@ -1,0 +1,295 @@
+Source-URL: https://education.nsw.gov.au/about-us/education-data-and-research/cese/publications/literature-reviews/cognitive-load-theory
+Fetched: 2026-12-18T02:11:20+00:00
+
+Skip to content
+Skip to search
+A NSW Government website - Education
+Log in
+Staff
+Staff portal (Inside the department)
+Students
+Student portal
+Key links for students
+Other users
+Extranet
+All users
+Forgot password
+Notifications
+You have no notifications
+{{notification.date}}
+{{item.title}}
+Remove this
+notification
+{{item.description}}
+Learn more
+about {{item.title}}
+External
+link
+My Essentials
+You
+have no essentials
+Edit my essentials
+Ask for help
+EDConnect
+Get help at EDConnect Online
+Contact EDConnect
+Directory A to Z
+Find a department
+How to guides
+How to A to Z
+{{ initials }}
+{{ firstName }}
+{{ lastName }}
+Links
+Staff portal (Inside the department)
+Profile centre
+Staff noticeboard
+Security
+Update my password
+Security settings
+Multi-factor authentication settings
+Sign out
+Website editors
+Edit this page
+Menu
+SearchGlobal Search
+Education
+Global Search
+Megamenu mobile nav
+Early childhood education
+The NSW Department of Education leads and supports the early learning sector in NSW, delivering policies, programs, and quality services that help children get the best start in life and learning.
+Public Preschools
+Parents and carers of early learners
+Service providers and educators
+About us
+Go to the NSW Early Learning Commission
+Early childhood careers
+Schooling
+Access info for students, parents and carers including: calendars, school operational status, key initiatives, visitor check-in procedures, and translated documents.
+Calendars
+Non-government schools
+Parents and carers
+School community
+School operational status
+Schooling initiatives
+Students
+Translated documents
+School Finder
+NSW public school alumni
+School visitor check-in
+Find a school open event near you
+Skills NSW
+Skills NSW provides the latest programs, news, insights and real world examples to help you explore vocational education and training (VET) options and plan your career with confidence.
+Search for training courses
+Students and job seekers
+Apprentices and trainees
+Aboriginal and Torres Strait Islander peoples
+NSW Training Awards
+Recognise your trade skills
+I am still at school, what is available?
+NSW Skills Board
+Skills Fee Estimation
+Teach NSW
+The NSW Department of Education is committed to employing the best and brightest teachers who can teach and make a difference in NSW public schools.
+Become a teacher
+Scholarships
+Opportunities for pre-service teachers
+Early Career Academy
+Jobs & employment
+Explore New South Wales
+Career-enhancing programs
+Supporting future teachers
+Resources, news and events
+Contact us
+Teaching and learning
+NSW Department of Education's information on curriculum taught in NSW schools, Aboriginal education and communities & personalised support.
+Aboriginal Education and Communities
+Animals in Schools
+Assessment
+Curriculum
+Education for a Changing World
+High potential and gifted education
+Multicultural education
+Professional learning for schools
+Regional, rural and remote
+Technology for Learning
+Unique settings
+About us
+Learn about the NSW education department, who we are and how we operate. Explore our people, accountabilities, jobs, opportunities and much more.
+EFSG Home
+Careers at Education
+Contact the NSW Department of Education
+Department campaigns and initiatives
+Education data and research
+History of NSW government schools
+How we communicate
+Our facilities
+Our people and structure
+Strategies, reports and plans
+Technology
+News
+Policy library
+Education
+Global Search
+Early childhood education
+Early childhood education
+The NSW Department of Education leads and supports the early learning sector in NSW, delivering policies, programs, and quality services that help children get the best start in life and learning.
+Public Preschools
+Parents and carers of early learners
+Service providers and educators
+About us
+Go to the NSW Early Learning Commission
+Early childhood careers
+Schooling
+Schooling
+Access info for students, parents and carers including: calendars, school operational status, key initiatives, visitor check-in procedures, and translated documents.
+Calendars
+Non-government schools
+Parents and carers
+School community
+School operational status
+Schooling initiatives
+Students
+Translated documents
+School Finder
+NSW public school alumni
+School visitor check-in
+Find a school open event near you
+Skills NSW
+Skills NSW
+Skills NSW provides the latest programs, news, insights and real world examples to help you explore vocational education and training (VET) options and plan your career with confidence.
+Search for training courses
+Students and job seekers
+Apprentices and trainees
+Aboriginal and Torres Strait Islander peoples
+NSW Training Awards
+Recognise your trade skills
+I am still at school, what is available?
+NSW Skills Board
+Skills Fee Estimation
+Teach NSW
+Teach NSW
+The NSW Department of Education is committed to employing the best and brightest teachers who can teach and make a difference in NSW public schools.
+Become a teacher
+Scholarships
+Opportunities for pre-service teachers
+Early Career Academy
+Jobs & employment
+Explore New South Wales
+Career-enhancing programs
+Supporting future teachers
+Resources, news and events
+Contact us
+Teaching and learning
+Teaching and learning
+NSW Department of Education's information on curriculum taught in NSW schools, Aboriginal education and communities & personalised support.
+Aboriginal Education and Communities
+Animals in Schools
+Assessment
+Curriculum
+Education for a Changing World
+High potential and gifted education
+Multicultural education
+Professional learning for schools
+Regional, rural and remote
+Technology for Learning
+Unique settings
+About us
+About us
+Learn about the NSW education department, who we are and how we operate. Explore our people, accountabilities, jobs, opportunities and much more.
+EFSG Home
+Careers at Education
+Contact the NSW Department of Education
+Department campaigns and initiatives
+Education data and research
+History of NSW government schools
+How we communicate
+Our facilities
+Our people and structure
+Strategies, reports and plans
+Technology
+News
+Policy library
+Centre for Education Statistics and Evaluation
+Literature reviews
+Cognitive load theory: Research that teachers really need to understand
+Home
+About us
+Education data and research
+Centre for Education Statistics and Evaluation
+Publications and resources
+Literature reviews
+Cognitive load theory: Research that teachers really need to understand
+Cognitive load theory: Research that teachers really need to understand
+This report was originally published 5 September 2017.
+Image: Cognitive load theory: Research that teachers really need to understand
+Download
+2017 cognitive load theory summary (PDF 77 KB)
+2017 cognitive load theory report (PDF 509 KB)
+Summary
+Background
+This literature review provides an overview of cognitive load theory, which is a theory of how human brains learn and store knowledge. Dylan Wiliam has described cognitive load theory as ‘the single most important thing for teachers to know’. Grounded in a robust evidence base, cognitive load theory provides support for explicit models of instruction.
+Main findings
+The human brain can only process a small amount of new information at once, but it can process very large amounts of stored information.
+Information is processed in the working memory, where small amounts of information are stored for a very short time. The average person can only hold about four ‘chunks’ of information in their working memory at one time.
+Long-term memory is where large amounts of information are stored semi-permanently. Information is stored in the long-term memory in ‘schemas’, which provide a system for organising and storing knowledge.
+If a student’s working memory is overloaded, there is a risk that they will not understand the content being taught and that their learning will be slow and/or ineffective.
+With extensive practice, information can be automatically recalled from long-term memory with minimal conscious effort. This ‘automation’ reduces the burden on working memory, because when information can be accessed automatically, the working memory is freed up to learn new information.
+Cognitive load theory provides support for explicit models of instruction.
+Cognitive load theory is supported by a significant number of randomised controlled trials (RCTs). This large body of evidence indicates that instruction is most effective when it is designed according to the limitations of working memory.
+Cognitive load theory indicates that when teaching students new content and skills, teachers are more effective when they provide explicit guidance accompanied by practice and feedback, not when they require students to discover for themselves many aspects of what they must learn.
+Research from cognitive load theory has produced a number of instructional techniques that are directly transferable to the classroom.
+These include the ‘worked example effect’, which is the widely replicated finding that novice learners who are given worked examples to study perform better on subsequent tests than learners who are required to solve the equivalent problems themselves.
+Another finding is the 'expertise reversal effect', which shows that as students become more proficient at solving a particular type of problem, they should gradually be given more opportunities for independent problem solving.
+Related resources
+Cognitive load theory in practice
+Cognitive load theory MyPL course
+Cognitive load theory in practice MyPL course
+Cognitive load theory audio paper
+Cognitive load theory poster
+Category:
+Literature review
+Business Unit:
+Centre for Education Statistics and Evaluation
+Page metadata
+Last updated: 30-Jul-2026
+Related content
+Back toLiterature reviews
+Cognitive load theory: Research that teachers really need to understand
+Revisiting gifted education
+Classroom management: Creating and maintaining positive learning environments
+Great Teaching, Inspired Learning: what does the evidence tell us about effective teaching?
+Rural and remote education: literature review
+Children with disability in inclusive early childhood education and care
+The elements of effective professional development
+Qualifications for early childhood educators working with 0-to-2 year-olds
+School improvement frameworks: the evidence base
+The effectiveness of tutoring interventions in mathematics for disadvantaged students
+School assets and student outcomes
+Student wellbeing
+Professional experience in teacher education
+Anti-bullying interventions in schools - what works?
+Effective reading instruction in the early years of school
+A review of the effects of early childhood education
+Impact of mobile digital devices in schools
+Language participation in NSW secondary schools
+Transition to school
+Say hello
+We recognise the Ongoing Custodians of the lands and waterways where we work and live. We pay respect to Elders past and present as ongoing teachers of knowledge, songlines and stories. We strive to ensure every Aboriginal and/or Torres Strait Islander learner in NSW achieves their potential through education.
+Digital Citizenship
+School Infrastructure
+Training Services NSW
+Accessibility
+Careers
+Copyright
+Department contacts
+Partnering with us
+Privacy
+Right to access
+Your feedback
+Our Ministers
+Social media
+Business engagement
+Rights and accountability
+Return to top of page
+Back to top

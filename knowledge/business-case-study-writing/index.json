@@ -1,0 +1,2053 @@
+[
+  {
+    "id": "argument-and-transition-cohesion",
+    "path": "argument-and-transition-cohesion.md",
+    "sha256": "481f9d6f64db3baa384bfb9336fd8568e0f08573d03b4ceab561a5f02b2f91d3",
+    "ontology_sha256": "9640c1d05b85012b8bc9672a5efd35cdd0f0f8ee1e23fd224a82b17ec23135f1",
+    "object_type": "guide",
+    "superseded_by": null,
+    "domain": "business-writing",
+    "trust_tier": "draft",
+    "when": [
+      "c\u00e1c \u0111o\u1ea1n c\u00f3 v\u1ebb \u0111\u00fang t\u1eebng \u0111o\u1ea1n ri\u00eang l\u1ebb nh\u01b0ng \u0111\u1ecdc n\u1ed1i ti\u1ebfp b\u1ecb g\u00e3y m\u1ea1ch ho\u1eb7c nh\u1ea3y \u00fd \u0111\u1ed9t ng\u1ed9t",
+      "s\u1ed1 li\u1ec7u nhi\u1ec1u nh\u01b0ng ng\u01b0\u1eddi \u0111\u1ecdc kh\u00f4ng hi\u1ec3u v\u00ec sao con s\u1ed1 \u0111\u00f3 ch\u1ee9ng minh \u0111\u01b0\u1ee3c k\u1ebft lu\u1eadn"
+    ],
+    "description": "K\u1ef9 thu\u1eadt n\u1ed1i ch\u1eb7t s\u1ed1 li\u1ec7u v\u1edbi lu\u1eadn \u0111i\u1ec3m b\u1eb1ng c\u1ea7u n\u1ed1i Warrant c\u1ee7a Toulmin, \u0111\u1ed3ng th\u1eddi n\u1ed1i m\u01b0\u1ee3t c\u00e2u-\u0111o\u1ea1n-ph\u1ea7n theo h\u1ee3p \u0111\u1ed3ng Given-New v\u00e0 chuy\u1ec3n \u0111o\u1ea1n hai chi\u1ec1u.",
+    "status": "experimental",
+    "links_out": [
+      {
+        "link_type": "cites",
+        "target_id": "toulmin-warrant-connects-data-claim"
+      },
+      {
+        "link_type": "cites",
+        "target_id": "given-new-cohesion-chain"
+      },
+      {
+        "link_type": "cites",
+        "target_id": "paragraph-transitions-summarize-suggest"
+      },
+      {
+        "link_type": "cites",
+        "target_id": "fm-cohesive-without-coherence"
+      },
+      {
+        "link_type": "about",
+        "target_id": "toulmin-argument"
+      },
+      {
+        "link_type": "about",
+        "target_id": "given-new-cohesion"
+      },
+      {
+        "link_type": "depends-on",
+        "target_id": "why-long-form-cases-fail"
+      }
+    ],
+    "links_in": [
+      {
+        "link_type": "depends-on",
+        "source_id": "long-form-case-study-selection-matrix"
+      }
+    ],
+    "source_count": 3,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  },
+  {
+    "id": "abt-beats-aaa-narrative",
+    "path": "claims/abt-beats-aaa-narrative.md",
+    "sha256": "7bf16ab650762bdbba3caff0ced47437ef63aad793b185ddce94091cf50d4131",
+    "ontology_sha256": "9640c1d05b85012b8bc9672a5efd35cdd0f0f8ee1e23fd224a82b17ec23135f1",
+    "object_type": "claim",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [
+      {
+        "link_type": "supported-by",
+        "target_id": "entomologychallenges-org-iis-abt"
+      },
+      {
+        "link_type": "supported-by",
+        "target_id": "businessofstory-com-powerful-business-storytelling-abt"
+      }
+    ],
+    "links_in": [
+      {
+        "link_type": "cites",
+        "source_id": "long-form-case-study-selection-matrix"
+      },
+      {
+        "link_type": "cites",
+        "source_id": "narrative-tension-and-data-story-arcs"
+      }
+    ],
+    "source_count": 2,
+    "evidence_age_days": 0,
+    "links_in_count": 2
+  },
+  {
+    "id": "action-titles-horizontal-storyline",
+    "path": "claims/action-titles-horizontal-storyline.md",
+    "sha256": "a1822d1fde8589dc08708c241672b01bc24ffa5b055c456511a207e43498405b",
+    "ontology_sha256": "9640c1d05b85012b8bc9672a5efd35cdd0f0f8ee1e23fd224a82b17ec23135f1",
+    "object_type": "claim",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [
+      {
+        "link_type": "supported-by",
+        "target_id": "strategyu-co-action-titles"
+      }
+    ],
+    "links_in": [
+      {
+        "link_type": "cites",
+        "source_id": "consulting-storyline-frameworks"
+      },
+      {
+        "link_type": "cites",
+        "source_id": "long-form-case-study-selection-matrix"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 2
+  },
+  {
+    "id": "amazon-six-page-memo-effort-benchmark",
+    "path": "claims/amazon-six-page-memo-effort-benchmark.md",
+    "sha256": "8001d1206b2604e7bb49bc381c5131143558f2877a2cec05d87ed01471ec1af0",
+    "ontology_sha256": "9640c1d05b85012b8bc9672a5efd35cdd0f0f8ee1e23fd224a82b17ec23135f1",
+    "object_type": "claim",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [
+      {
+        "link_type": "supported-by",
+        "target_id": "www-aboutamazon-com-news-company-news-2017-letter-to"
+      }
+    ],
+    "links_in": [
+      {
+        "link_type": "cites",
+        "source_id": "corporate-and-academic-case-models"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  },
+  {
+    "id": "amazon-six-page-prose-over-slides",
+    "path": "claims/amazon-six-page-prose-over-slides.md",
+    "sha256": "2c0e51b5bf006a602ce33204ee69890caeb07c9a57eef4d76506f002e019ad4a",
+    "ontology_sha256": "9640c1d05b85012b8bc9672a5efd35cdd0f0f8ee1e23fd224a82b17ec23135f1",
+    "object_type": "claim",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [
+      {
+        "link_type": "supported-by",
+        "target_id": "www-aboutamazon-com-news-company-news-2017-letter-to"
+      }
+    ],
+    "links_in": [
+      {
+        "link_type": "cites",
+        "source_id": "corporate-and-academic-case-models"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  },
+  {
+    "id": "contradiction-answer-first-vs-interrupted",
+    "path": "claims/contradiction-answer-first-vs-interrupted.md",
+    "sha256": "8d2f1ce03c0953c0c0ca23a73d97cb6ee4c6ab19ef0ceba7d8df6c37ca9335b6",
+    "ontology_sha256": "9640c1d05b85012b8bc9672a5efd35cdd0f0f8ee1e23fd224a82b17ec23135f1",
+    "object_type": "claim",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [
+      {
+        "link_type": "supported-by",
+        "target_id": "en-wikipedia-org-wiki-case-method"
+      },
+      {
+        "link_type": "contradicts",
+        "target_id": "minto-pyramid-governing-thought"
+      }
+    ],
+    "links_in": [
+      {
+        "link_type": "cites",
+        "source_id": "corporate-and-academic-case-models"
+      },
+      {
+        "link_type": "cites",
+        "source_id": "long-form-case-study-selection-matrix"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 2
+  },
+  {
+    "id": "dot-dash-storyline-before-slides",
+    "path": "claims/dot-dash-storyline-before-slides.md",
+    "sha256": "64df37bef1a9314b2f9c20121e8f4f6a6cde00bb157fdc681b5d3fe57561ec7c",
+    "ontology_sha256": "9640c1d05b85012b8bc9672a5efd35cdd0f0f8ee1e23fd224a82b17ec23135f1",
+    "object_type": "claim",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [
+      {
+        "link_type": "supported-by",
+        "target_id": "thinkinsights-net-consulting-storyboard"
+      }
+    ],
+    "links_in": [
+      {
+        "link_type": "cites",
+        "source_id": "consulting-storyline-frameworks"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  },
+  {
+    "id": "duarte-big-idea-three-rules",
+    "path": "claims/duarte-big-idea-three-rules.md",
+    "sha256": "8938287654372614cfd9437ad7bbdac3c85e693e164c73cb1fc6a079a1fb5868",
+    "ontology_sha256": "9640c1d05b85012b8bc9672a5efd35cdd0f0f8ee1e23fd224a82b17ec23135f1",
+    "object_type": "claim",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [
+      {
+        "link_type": "supported-by",
+        "target_id": "www-storytellingwithdata-com-blog-2014-02-whats-big-idea"
+      },
+      {
+        "link_type": "supported-by",
+        "target_id": "www-duarte-com-blog-how-to-develop-the-best-big-idea-for"
+      }
+    ],
+    "links_in": [
+      {
+        "link_type": "cites",
+        "source_id": "narrative-tension-and-data-story-arcs"
+      }
+    ],
+    "source_count": 2,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  },
+  {
+    "id": "duarte-sparkline-emotional-arc",
+    "path": "claims/duarte-sparkline-emotional-arc.md",
+    "sha256": "de56e4883be57625923213e5783d70d7e258d862132e6977506aca0fd453c386",
+    "ontology_sha256": "9640c1d05b85012b8bc9672a5efd35cdd0f0f8ee1e23fd224a82b17ec23135f1",
+    "object_type": "claim",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [
+      {
+        "link_type": "supported-by",
+        "target_id": "www-duarte-com-blog-creating-moments-of-impact-using"
+      }
+    ],
+    "links_in": [
+      {
+        "link_type": "cites",
+        "source_id": "narrative-tension-and-data-story-arcs"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  },
+  {
+    "id": "exec-summary-length-5-10-percent",
+    "path": "claims/exec-summary-length-5-10-percent.md",
+    "sha256": "e5cdce709f056d4eb6980706555a6ca1f0e889f0e274d52e2688af01ce5c7165",
+    "ontology_sha256": "9640c1d05b85012b8bc9672a5efd35cdd0f0f8ee1e23fd224a82b17ec23135f1",
+    "object_type": "claim",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [
+      {
+        "link_type": "supported-by",
+        "target_id": "libguides-usc-edu-writingguide-executivesummary"
+      },
+      {
+        "link_type": "supported-by",
+        "target_id": "en-wikipedia-org-wiki-executive-summary"
+      }
+    ],
+    "links_in": [
+      {
+        "link_type": "cites",
+        "source_id": "long-form-case-study-selection-matrix"
+      }
+    ],
+    "source_count": 2,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  },
+  {
+    "id": "exec-summary-written-last-from-full-body",
+    "path": "claims/exec-summary-written-last-from-full-body.md",
+    "sha256": "abf97848dce11bc0c947e6c84b4d3adfefec3f6bca9a24003f8057a4ba29d65a",
+    "ontology_sha256": "9640c1d05b85012b8bc9672a5efd35cdd0f0f8ee1e23fd224a82b17ec23135f1",
+    "object_type": "claim",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [
+      {
+        "link_type": "supported-by",
+        "target_id": "libguides-usc-edu-writingguide-executivesummary"
+      },
+      {
+        "link_type": "supported-by",
+        "target_id": "en-wikipedia-org-wiki-executive-summary"
+      }
+    ],
+    "links_in": [
+      {
+        "link_type": "cites",
+        "source_id": "long-form-case-study-selection-matrix"
+      }
+    ],
+    "source_count": 2,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  },
+  {
+    "id": "fm-cohesive-without-coherence",
+    "path": "claims/fm-cohesive-without-coherence.md",
+    "sha256": "eb5facd23bb5e4b0258b703d9182cfd57396bf896b9946315102baf621000bb2",
+    "ontology_sha256": "9640c1d05b85012b8bc9672a5efd35cdd0f0f8ee1e23fd224a82b17ec23135f1",
+    "object_type": "claim",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [
+      {
+        "link_type": "supported-by",
+        "target_id": "sites-duke-edu-scientificwriting-lesson-2-cohesion-coherence"
+      }
+    ],
+    "links_in": [
+      {
+        "link_type": "cites",
+        "source_id": "argument-and-transition-cohesion"
+      },
+      {
+        "link_type": "cites",
+        "source_id": "why-long-form-cases-fail"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 2
+  },
+  {
+    "id": "fm-exec-summary-oversimplifies-risks",
+    "path": "claims/fm-exec-summary-oversimplifies-risks.md",
+    "sha256": "b4f1fd4b7a7a515cd2873ce577e6affaea719dcc9172180c195c550b13205dc8",
+    "ontology_sha256": "9640c1d05b85012b8bc9672a5efd35cdd0f0f8ee1e23fd224a82b17ec23135f1",
+    "object_type": "claim",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [
+      {
+        "link_type": "supported-by",
+        "target_id": "en-wikipedia-org-wiki-executive-summary"
+      }
+    ],
+    "links_in": [
+      {
+        "link_type": "cites",
+        "source_id": "long-form-case-study-selection-matrix"
+      },
+      {
+        "link_type": "cites",
+        "source_id": "why-long-form-cases-fail"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 2
+  },
+  {
+    "id": "fm-non-narrative-attribute-dump",
+    "path": "claims/fm-non-narrative-attribute-dump.md",
+    "sha256": "7960c827ca70ea767a7bf9b44a807c8cfd693249e4bab457cb5106eae2e02cf8",
+    "ontology_sha256": "9640c1d05b85012b8bc9672a5efd35cdd0f0f8ee1e23fd224a82b17ec23135f1",
+    "object_type": "claim",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [
+      {
+        "link_type": "supported-by",
+        "target_id": "businessofstory-com-powerful-business-storytelling-abt"
+      }
+    ],
+    "links_in": [
+      {
+        "link_type": "cites",
+        "source_id": "narrative-tension-and-data-story-arcs"
+      },
+      {
+        "link_type": "cites",
+        "source_id": "why-long-form-cases-fail"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 2
+  },
+  {
+    "id": "fm-topic-title-or-double-claim",
+    "path": "claims/fm-topic-title-or-double-claim.md",
+    "sha256": "9b577b23d7e966e01f3490b6c35637ab9eb1ee97d5c21aa2c63ae980174056db",
+    "ontology_sha256": "9640c1d05b85012b8bc9672a5efd35cdd0f0f8ee1e23fd224a82b17ec23135f1",
+    "object_type": "claim",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [
+      {
+        "link_type": "supported-by",
+        "target_id": "www-hackingthecaseinterview-com-pages-pyramid-principle"
+      },
+      {
+        "link_type": "supported-by",
+        "target_id": "strategyu-co-action-titles"
+      }
+    ],
+    "links_in": [
+      {
+        "link_type": "cites",
+        "source_id": "consulting-storyline-frameworks"
+      },
+      {
+        "link_type": "cites",
+        "source_id": "why-long-form-cases-fail"
+      }
+    ],
+    "source_count": 2,
+    "evidence_age_days": 0,
+    "links_in_count": 2
+  },
+  {
+    "id": "given-new-cohesion-chain",
+    "path": "claims/given-new-cohesion-chain.md",
+    "sha256": "ff80f3d84da48c04e0bcd00ab32e45974536649d13a5f5bfb99ce2f5d68a41b1",
+    "ontology_sha256": "9640c1d05b85012b8bc9672a5efd35cdd0f0f8ee1e23fd224a82b17ec23135f1",
+    "object_type": "claim",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [
+      {
+        "link_type": "supported-by",
+        "target_id": "sites-duke-edu-scientificwriting-lesson-2-cohesion-coherence"
+      },
+      {
+        "link_type": "supported-by",
+        "target_id": "www-unr-edu-writing-speaking-center-writing-speaking"
+      }
+    ],
+    "links_in": [
+      {
+        "link_type": "cites",
+        "source_id": "argument-and-transition-cohesion"
+      },
+      {
+        "link_type": "cites",
+        "source_id": "long-form-case-study-selection-matrix"
+      }
+    ],
+    "source_count": 2,
+    "evidence_age_days": 0,
+    "links_in_count": 2
+  },
+  {
+    "id": "hbs-case-decision-point-dilemma",
+    "path": "claims/hbs-case-decision-point-dilemma.md",
+    "sha256": "b797f7eeee0cad0ee727c5727138f747ec301ce494d3df1096ff4550de62f33c",
+    "ontology_sha256": "9640c1d05b85012b8bc9672a5efd35cdd0f0f8ee1e23fd224a82b17ec23135f1",
+    "object_type": "claim",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [
+      {
+        "link_type": "supported-by",
+        "target_id": "www-hbs-edu-mba-academic-experience-the-case-method"
+      }
+    ],
+    "links_in": [
+      {
+        "link_type": "cites",
+        "source_id": "corporate-and-academic-case-models"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  },
+  {
+    "id": "minto-pyramid-governing-thought",
+    "path": "claims/minto-pyramid-governing-thought.md",
+    "sha256": "6a4a86ab969c1fa080752b9c749532ffd5b08ad9ee989d241c20c91bbb8965e1",
+    "ontology_sha256": "9640c1d05b85012b8bc9672a5efd35cdd0f0f8ee1e23fd224a82b17ec23135f1",
+    "object_type": "claim",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [
+      {
+        "link_type": "supported-by",
+        "target_id": "www-barbaraminto-com"
+      },
+      {
+        "link_type": "supported-by",
+        "target_id": "en-wikipedia-org-wiki-barbara-minto"
+      }
+    ],
+    "links_in": [
+      {
+        "link_type": "cites",
+        "source_id": "consulting-storyline-frameworks"
+      },
+      {
+        "link_type": "cites",
+        "source_id": "corporate-and-academic-case-models"
+      },
+      {
+        "link_type": "cites",
+        "source_id": "why-long-form-cases-fail"
+      },
+      {
+        "link_type": "contradicts",
+        "source_id": "contradiction-answer-first-vs-interrupted"
+      }
+    ],
+    "source_count": 2,
+    "evidence_age_days": 0,
+    "links_in_count": 4
+  },
+  {
+    "id": "minto-scqa-sets-question",
+    "path": "claims/minto-scqa-sets-question.md",
+    "sha256": "520b6fbd36c8981949026ae9b7e7909f13cd08a053e2211e8fe4c40d633d9d3f",
+    "ontology_sha256": "9640c1d05b85012b8bc9672a5efd35cdd0f0f8ee1e23fd224a82b17ec23135f1",
+    "object_type": "claim",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [
+      {
+        "link_type": "supported-by",
+        "target_id": "www-hackingthecaseinterview-com-pages-pyramid-principle"
+      }
+    ],
+    "links_in": [
+      {
+        "link_type": "cites",
+        "source_id": "consulting-storyline-frameworks"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  },
+  {
+    "id": "nng-users-scan-79-percent",
+    "path": "claims/nng-users-scan-79-percent.md",
+    "sha256": "3687bb3070bc270068a07d185112815cc651354ec427bd7815f516ae6505a905",
+    "ontology_sha256": "9640c1d05b85012b8bc9672a5efd35cdd0f0f8ee1e23fd224a82b17ec23135f1",
+    "object_type": "claim",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [
+      {
+        "link_type": "supported-by",
+        "target_id": "www-nngroup-com-articles-how-users-read-on-the-web"
+      }
+    ],
+    "links_in": [
+      {
+        "link_type": "cites",
+        "source_id": "why-long-form-cases-fail"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  },
+  {
+    "id": "paragraph-transitions-summarize-suggest",
+    "path": "claims/paragraph-transitions-summarize-suggest.md",
+    "sha256": "092eeaefc9b477b462461602b93e0c8b8b96adadb99c1a754164353e5c583e69",
+    "ontology_sha256": "9640c1d05b85012b8bc9672a5efd35cdd0f0f8ee1e23fd224a82b17ec23135f1",
+    "object_type": "claim",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [
+      {
+        "link_type": "supported-by",
+        "target_id": "www-unr-edu-writing-speaking-center-writing-speaking-2"
+      }
+    ],
+    "links_in": [
+      {
+        "link_type": "cites",
+        "source_id": "argument-and-transition-cohesion"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  },
+  {
+    "id": "pyramid-2-to-4-supporting-arguments",
+    "path": "claims/pyramid-2-to-4-supporting-arguments.md",
+    "sha256": "f5e3725eb4043d979dd017dbe968b36253922ff9bd5f83a4b6a109e5bcf78f3c",
+    "ontology_sha256": "9640c1d05b85012b8bc9672a5efd35cdd0f0f8ee1e23fd224a82b17ec23135f1",
+    "object_type": "claim",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [
+      {
+        "link_type": "supported-by",
+        "target_id": "www-hackingthecaseinterview-com-pages-pyramid-principle"
+      }
+    ],
+    "links_in": [
+      {
+        "link_type": "cites",
+        "source_id": "consulting-storyline-frameworks"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  },
+  {
+    "id": "pyramid-mece-middle-layer-test",
+    "path": "claims/pyramid-mece-middle-layer-test.md",
+    "sha256": "e117640def7550e4b2363a87324037a0fa2b4498b1ae2928b3d0b1fac91b0d07",
+    "ontology_sha256": "9640c1d05b85012b8bc9672a5efd35cdd0f0f8ee1e23fd224a82b17ec23135f1",
+    "object_type": "claim",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [
+      {
+        "link_type": "supported-by",
+        "target_id": "www-hackingthecaseinterview-com-pages-pyramid-principle"
+      }
+    ],
+    "links_in": [
+      {
+        "link_type": "cites",
+        "source_id": "consulting-storyline-frameworks"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  },
+  {
+    "id": "pyramid-vertical-horizontal-logic",
+    "path": "claims/pyramid-vertical-horizontal-logic.md",
+    "sha256": "8813e47d82d6f5a3c3f9a37a6558d2c4563c83d5534c728c1a1117660caaf24b",
+    "ontology_sha256": "9640c1d05b85012b8bc9672a5efd35cdd0f0f8ee1e23fd224a82b17ec23135f1",
+    "object_type": "claim",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [
+      {
+        "link_type": "supported-by",
+        "target_id": "www-hackingthecaseinterview-com-pages-pyramid-principle"
+      }
+    ],
+    "links_in": [
+      {
+        "link_type": "cites",
+        "source_id": "consulting-storyline-frameworks"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  },
+  {
+    "id": "swd-storyboard-and-reverse-test",
+    "path": "claims/swd-storyboard-and-reverse-test.md",
+    "sha256": "88c598b7dded00357f3da31ad2eb74e878a7f8ccbaa5e30ae7e049a3d6cb905d",
+    "ontology_sha256": "9640c1d05b85012b8bc9672a5efd35cdd0f0f8ee1e23fd224a82b17ec23135f1",
+    "object_type": "claim",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [
+      {
+        "link_type": "supported-by",
+        "target_id": "www-storytellingwithdata-com-blog-2014-02-storyboarding"
+      },
+      {
+        "link_type": "supported-by",
+        "target_id": "www-storytellingwithdata-com-blog-2013-12-reverse"
+      }
+    ],
+    "links_in": [
+      {
+        "link_type": "cites",
+        "source_id": "long-form-case-study-selection-matrix"
+      },
+      {
+        "link_type": "cites",
+        "source_id": "narrative-tension-and-data-story-arcs"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 2
+  },
+  {
+    "id": "toulmin-warrant-connects-data-claim",
+    "path": "claims/toulmin-warrant-connects-data-claim.md",
+    "sha256": "66f3c482de05dc0a79ef1ab5fe439691fac1685a86f4026a3fb4066d907b1f62",
+    "ontology_sha256": "9640c1d05b85012b8bc9672a5efd35cdd0f0f8ee1e23fd224a82b17ec23135f1",
+    "object_type": "claim",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [
+      {
+        "link_type": "supported-by",
+        "target_id": "en-wikipedia-org-wiki-toulmin-method"
+      }
+    ],
+    "links_in": [
+      {
+        "link_type": "cites",
+        "source_id": "argument-and-transition-cohesion"
+      },
+      {
+        "link_type": "cites",
+        "source_id": "long-form-case-study-selection-matrix"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 2
+  },
+  {
+    "id": "working-backwards-prfaq-customer",
+    "path": "claims/working-backwards-prfaq-customer.md",
+    "sha256": "db989fcb943dff41c659acb5506adc0c8e2dfeb76b4ba6bca2db92aaf125b6ee",
+    "ontology_sha256": "9640c1d05b85012b8bc9672a5efd35cdd0f0f8ee1e23fd224a82b17ec23135f1",
+    "object_type": "claim",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [
+      {
+        "link_type": "supported-by",
+        "target_id": "workingbackwards-com-resources-working-backwards-pr-faq"
+      }
+    ],
+    "links_in": [
+      {
+        "link_type": "cites",
+        "source_id": "corporate-and-academic-case-models"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  },
+  {
+    "id": "consulting-storyline-frameworks",
+    "path": "consulting-storyline-frameworks.md",
+    "sha256": "c91e1b58869b35e72abaddffa493a908032d6f704bfea025b2656fd9930a1204",
+    "ontology_sha256": "9640c1d05b85012b8bc9672a5efd35cdd0f0f8ee1e23fd224a82b17ec23135f1",
+    "object_type": "guide",
+    "superseded_by": null,
+    "domain": "business-writing",
+    "trust_tier": "draft",
+    "when": [
+      "x\u00e2y d\u1ef1ng d\u00e0n \u00fd t\u1ed5ng th\u1ec3 v\u00e0 ki\u1ec3m th\u1eed xem ti\u00eau \u0111\u1ec1 c\u00e1c ph\u1ea7n c\u00f3 k\u1ec3 tr\u1ecdn c\u00e2u chuy\u1ec7n hay kh\u00f4ng",
+      "chuy\u1ec3n t\u1eeb kho s\u1ed1 li\u1ec7u th\u00f4 sang m\u1ed9t lu\u1eadn \u0111i\u1ec3m trung t\u00e2m (Governing Thought) nh\u1ea5t qu\u00e1n"
+    ],
+    "description": "H\u01b0\u1edbng d\u1eabn thi\u1ebft k\u1ebf x\u01b0\u01a1ng s\u1ed1ng lu\u1eadn \u0111i\u1ec3m t\u1eeb \u0111\u1ea7u \u0111\u1ebfn cu\u1ed1i theo Minto Pyramid Principle, logic d\u1ecdc-ngang MECE, ph\u00e1c th\u1ea3o Dot-Dash, Ghost Deck v\u00e0 ki\u1ec3m th\u1eed chu\u1ed7i Action Titles.",
+    "status": "experimental",
+    "links_out": [
+      {
+        "link_type": "cites",
+        "target_id": "minto-pyramid-governing-thought"
+      },
+      {
+        "link_type": "cites",
+        "target_id": "minto-scqa-sets-question"
+      },
+      {
+        "link_type": "cites",
+        "target_id": "pyramid-vertical-horizontal-logic"
+      },
+      {
+        "link_type": "cites",
+        "target_id": "pyramid-mece-middle-layer-test"
+      },
+      {
+        "link_type": "cites",
+        "target_id": "pyramid-2-to-4-supporting-arguments"
+      },
+      {
+        "link_type": "cites",
+        "target_id": "dot-dash-storyline-before-slides"
+      },
+      {
+        "link_type": "cites",
+        "target_id": "action-titles-horizontal-storyline"
+      },
+      {
+        "link_type": "cites",
+        "target_id": "fm-topic-title-or-double-claim"
+      },
+      {
+        "link_type": "about",
+        "target_id": "pyramid-action-titles"
+      },
+      {
+        "link_type": "depends-on",
+        "target_id": "why-long-form-cases-fail"
+      }
+    ],
+    "links_in": [
+      {
+        "link_type": "depends-on",
+        "source_id": "corporate-and-academic-case-models"
+      },
+      {
+        "link_type": "depends-on",
+        "source_id": "long-form-case-study-selection-matrix"
+      }
+    ],
+    "source_count": 5,
+    "evidence_age_days": 0,
+    "links_in_count": 2
+  },
+  {
+    "id": "corporate-and-academic-case-models",
+    "path": "corporate-and-academic-case-models.md",
+    "sha256": "99a65b635e9041ba9f8af580e0471f54b57cfa15c5975d637326f4d0a6c955ea",
+    "ontology_sha256": "9640c1d05b85012b8bc9672a5efd35cdd0f0f8ee1e23fd224a82b17ec23135f1",
+    "object_type": "comparison",
+    "superseded_by": null,
+    "domain": "business-writing",
+    "trust_tier": "draft",
+    "when": [
+      "ch\u1ecdn ch\u1ebf \u0111\u1ed9 truy\u1ec1n t\u1ea3i th\u00f4ng \u0111i\u1ec7p (answer-first hay interrupted narrative) theo m\u1ee5c ti\u00eau b\u00e0i vi\u1ebft",
+      "c\u00e2n nh\u1eafc gi\u1eefa vi\u1ebft v\u0103n xu\u00f4i li\u1ec1n m\u1ea1ch ki\u1ec3u memo v\u00e0 tr\u00ecnh b\u00e0y d\u1ea1ng th\u1ebb/slide ng\u1eafn"
+    ],
+    "description": "So s\u00e1nh c\u00e1c m\u00f4 h\u00ecnh vi\u1ebft case study d\u00e0i th\u00e0nh c\u00f4ng nh\u1ea5t th\u1ebf gi\u1edbi: v\u0103n xu\u00f4i t\u1ef1 s\u1ef1 Amazon, Working Backwards PR/FAQ, c\u1ea5u tr\u00fac tr\u00ec ho\u00e3n \u0111\u00e1p \u00e1n c\u1ee7a HBS v\u00e0 c\u1ea5u tr\u00fac answer-first c\u1ee7a t\u01b0 v\u1ea5n.",
+    "status": "experimental",
+    "links_out": [
+      {
+        "link_type": "cites",
+        "target_id": "amazon-six-page-prose-over-slides"
+      },
+      {
+        "link_type": "cites",
+        "target_id": "amazon-six-page-memo-effort-benchmark"
+      },
+      {
+        "link_type": "cites",
+        "target_id": "working-backwards-prfaq-customer"
+      },
+      {
+        "link_type": "cites",
+        "target_id": "hbs-case-decision-point-dilemma"
+      },
+      {
+        "link_type": "cites",
+        "target_id": "contradiction-answer-first-vs-interrupted"
+      },
+      {
+        "link_type": "cites",
+        "target_id": "minto-pyramid-governing-thought"
+      },
+      {
+        "link_type": "about",
+        "target_id": "amazon-six-page-memo"
+      },
+      {
+        "link_type": "about",
+        "target_id": "hbs-case-arc"
+      },
+      {
+        "link_type": "about",
+        "target_id": "pyramid-action-titles"
+      },
+      {
+        "link_type": "compares",
+        "target_id": "amazon-six-page-memo"
+      },
+      {
+        "link_type": "compares",
+        "target_id": "hbs-case-arc"
+      },
+      {
+        "link_type": "compares",
+        "target_id": "pyramid-action-titles"
+      },
+      {
+        "link_type": "depends-on",
+        "target_id": "consulting-storyline-frameworks"
+      }
+    ],
+    "links_in": [
+      {
+        "link_type": "depends-on",
+        "source_id": "long-form-case-study-selection-matrix"
+      }
+    ],
+    "source_count": 5,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  },
+  {
+    "id": "abt-narrative",
+    "path": "entities/abt-narrative.md",
+    "sha256": "0e4c744dae4f16fb4de7fde9d4fb5228a2570404b4cf1e3689844dd15e2c9ca1",
+    "ontology_sha256": "9640c1d05b85012b8bc9672a5efd35cdd0f0f8ee1e23fd224a82b17ec23135f1",
+    "object_type": "framework",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [],
+    "links_in": [
+      {
+        "link_type": "about",
+        "source_id": "long-form-case-study-selection-matrix"
+      },
+      {
+        "link_type": "about",
+        "source_id": "narrative-tension-and-data-story-arcs"
+      },
+      {
+        "link_type": "about",
+        "source_id": "why-long-form-cases-fail"
+      }
+    ],
+    "source_count": 0,
+    "evidence_age_days": null,
+    "links_in_count": 3
+  },
+  {
+    "id": "amazon-six-page-memo",
+    "path": "entities/amazon-six-page-memo.md",
+    "sha256": "95e52d7d7cd2bbea4bee61ad7396384679276c0473ab547069f2fd3a6811ca54",
+    "ontology_sha256": "9640c1d05b85012b8bc9672a5efd35cdd0f0f8ee1e23fd224a82b17ec23135f1",
+    "object_type": "framework",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [],
+    "links_in": [
+      {
+        "link_type": "about",
+        "source_id": "corporate-and-academic-case-models"
+      },
+      {
+        "link_type": "about",
+        "source_id": "long-form-case-study-selection-matrix"
+      },
+      {
+        "link_type": "compares",
+        "source_id": "corporate-and-academic-case-models"
+      }
+    ],
+    "source_count": 0,
+    "evidence_age_days": null,
+    "links_in_count": 3
+  },
+  {
+    "id": "duarte-big-idea-sparkline",
+    "path": "entities/duarte-big-idea-sparkline.md",
+    "sha256": "92aa20534bd4ddeb7ac27f3b6528cfb219ca60cee9c7aa16164988139776ec3a",
+    "ontology_sha256": "9640c1d05b85012b8bc9672a5efd35cdd0f0f8ee1e23fd224a82b17ec23135f1",
+    "object_type": "framework",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [],
+    "links_in": [
+      {
+        "link_type": "about",
+        "source_id": "long-form-case-study-selection-matrix"
+      },
+      {
+        "link_type": "about",
+        "source_id": "narrative-tension-and-data-story-arcs"
+      }
+    ],
+    "source_count": 0,
+    "evidence_age_days": null,
+    "links_in_count": 2
+  },
+  {
+    "id": "given-new-cohesion",
+    "path": "entities/given-new-cohesion.md",
+    "sha256": "4479f96c3f4863dc3e8217e8992b56b31fed1ddb0dec076dd68edf0fa47b33ba",
+    "ontology_sha256": "9640c1d05b85012b8bc9672a5efd35cdd0f0f8ee1e23fd224a82b17ec23135f1",
+    "object_type": "framework",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [],
+    "links_in": [
+      {
+        "link_type": "about",
+        "source_id": "argument-and-transition-cohesion"
+      },
+      {
+        "link_type": "about",
+        "source_id": "long-form-case-study-selection-matrix"
+      },
+      {
+        "link_type": "about",
+        "source_id": "why-long-form-cases-fail"
+      }
+    ],
+    "source_count": 0,
+    "evidence_age_days": null,
+    "links_in_count": 3
+  },
+  {
+    "id": "hbs-case-arc",
+    "path": "entities/hbs-case-arc.md",
+    "sha256": "da22d6feb135a853f616f2f2a5730ccdf1a64c2ff7f74933fac03943deed3c7d",
+    "ontology_sha256": "9640c1d05b85012b8bc9672a5efd35cdd0f0f8ee1e23fd224a82b17ec23135f1",
+    "object_type": "framework",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [],
+    "links_in": [
+      {
+        "link_type": "about",
+        "source_id": "corporate-and-academic-case-models"
+      },
+      {
+        "link_type": "about",
+        "source_id": "long-form-case-study-selection-matrix"
+      },
+      {
+        "link_type": "compares",
+        "source_id": "corporate-and-academic-case-models"
+      }
+    ],
+    "source_count": 0,
+    "evidence_age_days": null,
+    "links_in_count": 3
+  },
+  {
+    "id": "pyramid-action-titles",
+    "path": "entities/pyramid-action-titles.md",
+    "sha256": "5403bc429121aef10a1bee8e21e2aca4c0e1a6a66435b5cee8c6da1ecae91765",
+    "ontology_sha256": "9640c1d05b85012b8bc9672a5efd35cdd0f0f8ee1e23fd224a82b17ec23135f1",
+    "object_type": "framework",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [],
+    "links_in": [
+      {
+        "link_type": "about",
+        "source_id": "consulting-storyline-frameworks"
+      },
+      {
+        "link_type": "about",
+        "source_id": "corporate-and-academic-case-models"
+      },
+      {
+        "link_type": "about",
+        "source_id": "long-form-case-study-selection-matrix"
+      },
+      {
+        "link_type": "about",
+        "source_id": "why-long-form-cases-fail"
+      },
+      {
+        "link_type": "compares",
+        "source_id": "corporate-and-academic-case-models"
+      }
+    ],
+    "source_count": 0,
+    "evidence_age_days": null,
+    "links_in_count": 5
+  },
+  {
+    "id": "toulmin-argument",
+    "path": "entities/toulmin-argument.md",
+    "sha256": "eea1a4d8f26109035a3256c77ca100e58c0b0c9c9bd17a94de9a1a8dd9dd77e8",
+    "ontology_sha256": "9640c1d05b85012b8bc9672a5efd35cdd0f0f8ee1e23fd224a82b17ec23135f1",
+    "object_type": "framework",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [],
+    "links_in": [
+      {
+        "link_type": "about",
+        "source_id": "argument-and-transition-cohesion"
+      },
+      {
+        "link_type": "about",
+        "source_id": "long-form-case-study-selection-matrix"
+      }
+    ],
+    "source_count": 0,
+    "evidence_age_days": null,
+    "links_in_count": 2
+  },
+  {
+    "id": "long-form-case-study-selection-matrix",
+    "path": "long-form-case-study-selection-matrix.md",
+    "sha256": "99db1c93e472f3acf40c20897901f3972b018db2d3eca14afb7bb2cfd5905f29",
+    "ontology_sha256": "9640c1d05b85012b8bc9672a5efd35cdd0f0f8ee1e23fd224a82b17ec23135f1",
+    "object_type": "decision-record",
+    "superseded_by": null,
+    "domain": "business-writing",
+    "trust_tier": "draft",
+    "when": [
+      "l\u1eadp quy tr\u00ecnh vi\u1ebft b\u00e0i case study m\u1edbi t\u1eeb giai \u0111o\u1ea1n nghi\u00ean c\u1ee9u \u0111\u1ebfn khi ch\u1ed1t TL;DR v\u00e0 ki\u1ec3m \u0111\u1ecbnh xu\u1ea5t b\u1ea3n",
+      "\u0111\u00e1nh gi\u00e1 khi n\u00e0o n\u00ean \u00e1p d\u1ee5ng, k\u1ebft h\u1ee3p ho\u1eb7c b\u1ecf qua t\u1eebng framework"
+    ],
+    "description": "Quy\u1ebft \u0111\u1ecbnh ki\u1ebfn tr\u00fac k\u1ebft h\u1ee3p 4 t\u1ea7ng li\u00ean k\u1ebft cho b\u00e0i business case study d\u00e0i v\u00e0 quy t\u1eafc b\u1eaft bu\u1ed9c: ch\u1ec9 vi\u1ebft TL;DR/Executive Summary sau khi ho\u00e0n t\u1ea5t to\u00e0n b\u1ed9 th\u00e2n b\u00e0i.",
+    "status": "experimental",
+    "links_out": [
+      {
+        "link_type": "cites",
+        "target_id": "exec-summary-written-last-from-full-body"
+      },
+      {
+        "link_type": "cites",
+        "target_id": "exec-summary-length-5-10-percent"
+      },
+      {
+        "link_type": "cites",
+        "target_id": "swd-storyboard-and-reverse-test"
+      },
+      {
+        "link_type": "cites",
+        "target_id": "action-titles-horizontal-storyline"
+      },
+      {
+        "link_type": "cites",
+        "target_id": "abt-beats-aaa-narrative"
+      },
+      {
+        "link_type": "cites",
+        "target_id": "toulmin-warrant-connects-data-claim"
+      },
+      {
+        "link_type": "cites",
+        "target_id": "given-new-cohesion-chain"
+      },
+      {
+        "link_type": "cites",
+        "target_id": "fm-exec-summary-oversimplifies-risks"
+      },
+      {
+        "link_type": "cites",
+        "target_id": "contradiction-answer-first-vs-interrupted"
+      },
+      {
+        "link_type": "about",
+        "target_id": "pyramid-action-titles"
+      },
+      {
+        "link_type": "about",
+        "target_id": "abt-narrative"
+      },
+      {
+        "link_type": "about",
+        "target_id": "duarte-big-idea-sparkline"
+      },
+      {
+        "link_type": "about",
+        "target_id": "amazon-six-page-memo"
+      },
+      {
+        "link_type": "about",
+        "target_id": "hbs-case-arc"
+      },
+      {
+        "link_type": "about",
+        "target_id": "toulmin-argument"
+      },
+      {
+        "link_type": "about",
+        "target_id": "given-new-cohesion"
+      },
+      {
+        "link_type": "depends-on",
+        "target_id": "why-long-form-cases-fail"
+      },
+      {
+        "link_type": "depends-on",
+        "target_id": "consulting-storyline-frameworks"
+      },
+      {
+        "link_type": "depends-on",
+        "target_id": "narrative-tension-and-data-story-arcs"
+      },
+      {
+        "link_type": "depends-on",
+        "target_id": "corporate-and-academic-case-models"
+      },
+      {
+        "link_type": "depends-on",
+        "target_id": "argument-and-transition-cohesion"
+      }
+    ],
+    "links_in": [],
+    "source_count": 8,
+    "evidence_age_days": 0,
+    "links_in_count": 0
+  },
+  {
+    "id": "narrative-tension-and-data-story-arcs",
+    "path": "narrative-tension-and-data-story-arcs.md",
+    "sha256": "7b22179331b67ef3a858d44fa2552135f425c8402e9030bce656b3f5938da260",
+    "ontology_sha256": "9640c1d05b85012b8bc9672a5efd35cdd0f0f8ee1e23fd224a82b17ec23135f1",
+    "object_type": "guide",
+    "superseded_by": null,
+    "domain": "business-writing",
+    "trust_tier": "draft",
+    "when": [
+      "bi\u1ebfn b\u00e1o c\u00e1o t\u00e0i ch\u00ednh/d\u1eef li\u1ec7u nhi\u1ec1u b\u1ea3ng th\u00e0nh b\u00e0i \u0111\u1ecdc d\u00e0i cu\u1ed1n h\u00fat m\u00e0 kh\u00f4ng b\u1ecba k\u1ecbch t\u00ednh",
+      "ki\u1ec3m tra l\u1ea1i sau khi vi\u1ebft xem t\u1eebng trang ho\u1eb7c t\u1eebng h\u1ed3i c\u00f3 ph\u1ee5c v\u1ee5 \u0111\u00fang m\u1ed9t th\u00f4ng \u0111i\u1ec7p duy nh\u1ea5t kh\u00f4ng"
+    ],
+    "description": "C\u00e1ch chuy\u1ec3n danh s\u00e1ch d\u1eef ki\u1ec7n ph\u1eb3ng th\u00e0nh m\u1ed9t cung truy\u1ec7n c\u00f3 l\u1ef1c k\u00e9o b\u1eb1ng ABT, c\u00f4ng th\u1ee9c Big Idea 1 c\u00e2u, cung Sparkline v\u00e0 b\u00e0i ki\u1ec3m tra Reverse Storyboarding.",
+    "status": "experimental",
+    "links_out": [
+      {
+        "link_type": "cites",
+        "target_id": "abt-beats-aaa-narrative"
+      },
+      {
+        "link_type": "cites",
+        "target_id": "duarte-big-idea-three-rules"
+      },
+      {
+        "link_type": "cites",
+        "target_id": "duarte-sparkline-emotional-arc"
+      },
+      {
+        "link_type": "cites",
+        "target_id": "swd-storyboard-and-reverse-test"
+      },
+      {
+        "link_type": "cites",
+        "target_id": "fm-non-narrative-attribute-dump"
+      },
+      {
+        "link_type": "about",
+        "target_id": "abt-narrative"
+      },
+      {
+        "link_type": "about",
+        "target_id": "duarte-big-idea-sparkline"
+      },
+      {
+        "link_type": "depends-on",
+        "target_id": "why-long-form-cases-fail"
+      }
+    ],
+    "links_in": [
+      {
+        "link_type": "depends-on",
+        "source_id": "long-form-case-study-selection-matrix"
+      }
+    ],
+    "source_count": 4,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  },
+  {
+    "id": "businessofstory-com-powerful-business-storytelling-abt",
+    "path": "sources/businessofstory-com-powerful-business-storytelling-abt.md",
+    "sha256": "861edde3ab60ed106212836a9d80635a2e0a119c6007837a30c58bb6a28920d5",
+    "ontology_sha256": "9640c1d05b85012b8bc9672a5efd35cdd0f0f8ee1e23fd224a82b17ec23135f1",
+    "object_type": "source",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "experimental",
+    "links_out": [],
+    "links_in": [
+      {
+        "link_type": "supported-by",
+        "source_id": "abt-beats-aaa-narrative"
+      },
+      {
+        "link_type": "supported-by",
+        "source_id": "fm-non-narrative-attribute-dump"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 2
+  },
+  {
+    "id": "en-wikipedia-org-wiki-barbara-minto",
+    "path": "sources/en-wikipedia-org-wiki-barbara-minto.md",
+    "sha256": "cb2e50f6b6027d01e13a9e5f3613d3752a8f6e9feb75a282479e247a52359a84",
+    "ontology_sha256": "9640c1d05b85012b8bc9672a5efd35cdd0f0f8ee1e23fd224a82b17ec23135f1",
+    "object_type": "source",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "experimental",
+    "links_out": [],
+    "links_in": [
+      {
+        "link_type": "supported-by",
+        "source_id": "minto-pyramid-governing-thought"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  },
+  {
+    "id": "en-wikipedia-org-wiki-case-method",
+    "path": "sources/en-wikipedia-org-wiki-case-method.md",
+    "sha256": "418d385b1154b0e0ac4120706eeff4dec0e57e5d06dc7e61229245d7cf7a1985",
+    "ontology_sha256": "9640c1d05b85012b8bc9672a5efd35cdd0f0f8ee1e23fd224a82b17ec23135f1",
+    "object_type": "source",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "experimental",
+    "links_out": [],
+    "links_in": [
+      {
+        "link_type": "supported-by",
+        "source_id": "contradiction-answer-first-vs-interrupted"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  },
+  {
+    "id": "en-wikipedia-org-wiki-executive-summary",
+    "path": "sources/en-wikipedia-org-wiki-executive-summary.md",
+    "sha256": "3b9f854ba109c8e53b4cd9cd04d14edc632baa8c9df55a8328b58caeb090265f",
+    "ontology_sha256": "9640c1d05b85012b8bc9672a5efd35cdd0f0f8ee1e23fd224a82b17ec23135f1",
+    "object_type": "source",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "experimental",
+    "links_out": [],
+    "links_in": [
+      {
+        "link_type": "supported-by",
+        "source_id": "exec-summary-length-5-10-percent"
+      },
+      {
+        "link_type": "supported-by",
+        "source_id": "exec-summary-written-last-from-full-body"
+      },
+      {
+        "link_type": "supported-by",
+        "source_id": "fm-exec-summary-oversimplifies-risks"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 3
+  },
+  {
+    "id": "en-wikipedia-org-wiki-toulmin-method",
+    "path": "sources/en-wikipedia-org-wiki-toulmin-method.md",
+    "sha256": "29a81f4c86b6f3ed3960034a7619be69fc1600f227ab50a6719284b9b478223b",
+    "ontology_sha256": "9640c1d05b85012b8bc9672a5efd35cdd0f0f8ee1e23fd224a82b17ec23135f1",
+    "object_type": "source",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "experimental",
+    "links_out": [],
+    "links_in": [
+      {
+        "link_type": "supported-by",
+        "source_id": "toulmin-warrant-connects-data-claim"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  },
+  {
+    "id": "entomologychallenges-org-iis-abt",
+    "path": "sources/entomologychallenges-org-iis-abt.md",
+    "sha256": "425612d4b396da3815beee9a62e06e5c51fc9dbbc381fe3697f63392641a6afc",
+    "ontology_sha256": "9640c1d05b85012b8bc9672a5efd35cdd0f0f8ee1e23fd224a82b17ec23135f1",
+    "object_type": "source",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "experimental",
+    "links_out": [],
+    "links_in": [
+      {
+        "link_type": "supported-by",
+        "source_id": "abt-beats-aaa-narrative"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  },
+  {
+    "id": "libguides-usc-edu-writingguide-executivesummary",
+    "path": "sources/libguides-usc-edu-writingguide-executivesummary.md",
+    "sha256": "58c77c99213d0f6dada9e76fec02373fe796ab15d1cb236172787508a3d4187a",
+    "ontology_sha256": "9640c1d05b85012b8bc9672a5efd35cdd0f0f8ee1e23fd224a82b17ec23135f1",
+    "object_type": "source",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "experimental",
+    "links_out": [],
+    "links_in": [
+      {
+        "link_type": "supported-by",
+        "source_id": "exec-summary-length-5-10-percent"
+      },
+      {
+        "link_type": "supported-by",
+        "source_id": "exec-summary-written-last-from-full-body"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 2
+  },
+  {
+    "id": "sites-duke-edu-scientificwriting-lesson-2-cohesion-coherence",
+    "path": "sources/sites-duke-edu-scientificwriting-lesson-2-cohesion-coherence.md",
+    "sha256": "0545943eba08eba452ef2965f079fef607bf64e241732649cf627eac4ea216df",
+    "ontology_sha256": "9640c1d05b85012b8bc9672a5efd35cdd0f0f8ee1e23fd224a82b17ec23135f1",
+    "object_type": "source",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "experimental",
+    "links_out": [],
+    "links_in": [
+      {
+        "link_type": "supported-by",
+        "source_id": "fm-cohesive-without-coherence"
+      },
+      {
+        "link_type": "supported-by",
+        "source_id": "given-new-cohesion-chain"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 2
+  },
+  {
+    "id": "strategyu-co-action-titles",
+    "path": "sources/strategyu-co-action-titles.md",
+    "sha256": "89ee6ca927f622992020a573df75c79716b31ff38af5851fff1481c039e88cbe",
+    "ontology_sha256": "9640c1d05b85012b8bc9672a5efd35cdd0f0f8ee1e23fd224a82b17ec23135f1",
+    "object_type": "source",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "experimental",
+    "links_out": [],
+    "links_in": [
+      {
+        "link_type": "supported-by",
+        "source_id": "action-titles-horizontal-storyline"
+      },
+      {
+        "link_type": "supported-by",
+        "source_id": "fm-topic-title-or-double-claim"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 2
+  },
+  {
+    "id": "thinkinsights-net-consulting-storyboard",
+    "path": "sources/thinkinsights-net-consulting-storyboard.md",
+    "sha256": "8bcc8853e205674e64ff540692add29fbccc3be8b315d4917f006a58be4fbcad",
+    "ontology_sha256": "9640c1d05b85012b8bc9672a5efd35cdd0f0f8ee1e23fd224a82b17ec23135f1",
+    "object_type": "source",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "experimental",
+    "links_out": [],
+    "links_in": [
+      {
+        "link_type": "supported-by",
+        "source_id": "dot-dash-storyline-before-slides"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  },
+  {
+    "id": "workingbackwards-com-resources-working-backwards-pr-faq",
+    "path": "sources/workingbackwards-com-resources-working-backwards-pr-faq.md",
+    "sha256": "ec6446698401bb52bac0e5f532f426eb73c4dab028b97170456d64167270cad7",
+    "ontology_sha256": "9640c1d05b85012b8bc9672a5efd35cdd0f0f8ee1e23fd224a82b17ec23135f1",
+    "object_type": "source",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "experimental",
+    "links_out": [],
+    "links_in": [
+      {
+        "link_type": "supported-by",
+        "source_id": "working-backwards-prfaq-customer"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  },
+  {
+    "id": "www-aboutamazon-com-news-company-news-2017-letter-to",
+    "path": "sources/www-aboutamazon-com-news-company-news-2017-letter-to.md",
+    "sha256": "b507739e1da077048e2d476e030343d0bfbf309ced6ef4453d0b8bd98bb83d8a",
+    "ontology_sha256": "9640c1d05b85012b8bc9672a5efd35cdd0f0f8ee1e23fd224a82b17ec23135f1",
+    "object_type": "source",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "experimental",
+    "links_out": [],
+    "links_in": [
+      {
+        "link_type": "supported-by",
+        "source_id": "amazon-six-page-memo-effort-benchmark"
+      },
+      {
+        "link_type": "supported-by",
+        "source_id": "amazon-six-page-prose-over-slides"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 2
+  },
+  {
+    "id": "www-barbaraminto-com",
+    "path": "sources/www-barbaraminto-com.md",
+    "sha256": "7c52b3b3315b70cbaee14c636fb89c8b1b1340ba4746e3a9ca987abd7d02117f",
+    "ontology_sha256": "9640c1d05b85012b8bc9672a5efd35cdd0f0f8ee1e23fd224a82b17ec23135f1",
+    "object_type": "source",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "experimental",
+    "links_out": [],
+    "links_in": [
+      {
+        "link_type": "supported-by",
+        "source_id": "minto-pyramid-governing-thought"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  },
+  {
+    "id": "www-duarte-com-blog-creating-moments-of-impact-using",
+    "path": "sources/www-duarte-com-blog-creating-moments-of-impact-using.md",
+    "sha256": "92179a15d63e1ffaaa1d96742d3a26fc8e07fda2c1b78ff00b97ec234348eb7d",
+    "ontology_sha256": "9640c1d05b85012b8bc9672a5efd35cdd0f0f8ee1e23fd224a82b17ec23135f1",
+    "object_type": "source",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "experimental",
+    "links_out": [],
+    "links_in": [
+      {
+        "link_type": "supported-by",
+        "source_id": "duarte-sparkline-emotional-arc"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  },
+  {
+    "id": "www-duarte-com-blog-how-to-develop-the-best-big-idea-for",
+    "path": "sources/www-duarte-com-blog-how-to-develop-the-best-big-idea-for.md",
+    "sha256": "cf17ca891a8ee7eb36313a640585056baf861e2f0314c123c8b46d940d04edfe",
+    "ontology_sha256": "9640c1d05b85012b8bc9672a5efd35cdd0f0f8ee1e23fd224a82b17ec23135f1",
+    "object_type": "source",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "experimental",
+    "links_out": [],
+    "links_in": [
+      {
+        "link_type": "supported-by",
+        "source_id": "duarte-big-idea-three-rules"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  },
+  {
+    "id": "www-hackingthecaseinterview-com-pages-pyramid-principle",
+    "path": "sources/www-hackingthecaseinterview-com-pages-pyramid-principle.md",
+    "sha256": "cbb4e3dc844a5b282b5fd526c789b5f45487b2d6404f63a4df857d1345cd522d",
+    "ontology_sha256": "9640c1d05b85012b8bc9672a5efd35cdd0f0f8ee1e23fd224a82b17ec23135f1",
+    "object_type": "source",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "experimental",
+    "links_out": [],
+    "links_in": [
+      {
+        "link_type": "supported-by",
+        "source_id": "fm-topic-title-or-double-claim"
+      },
+      {
+        "link_type": "supported-by",
+        "source_id": "minto-scqa-sets-question"
+      },
+      {
+        "link_type": "supported-by",
+        "source_id": "pyramid-2-to-4-supporting-arguments"
+      },
+      {
+        "link_type": "supported-by",
+        "source_id": "pyramid-mece-middle-layer-test"
+      },
+      {
+        "link_type": "supported-by",
+        "source_id": "pyramid-vertical-horizontal-logic"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 5
+  },
+  {
+    "id": "www-hbs-edu-mba-academic-experience-the-case-method",
+    "path": "sources/www-hbs-edu-mba-academic-experience-the-case-method.md",
+    "sha256": "1ad1432881fe1501e911a0230533b24942605c8821f4b7d9b0ea6537a6ffb2d1",
+    "ontology_sha256": "9640c1d05b85012b8bc9672a5efd35cdd0f0f8ee1e23fd224a82b17ec23135f1",
+    "object_type": "source",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "experimental",
+    "links_out": [],
+    "links_in": [
+      {
+        "link_type": "supported-by",
+        "source_id": "hbs-case-decision-point-dilemma"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  },
+  {
+    "id": "www-nngroup-com-articles-how-users-read-on-the-web",
+    "path": "sources/www-nngroup-com-articles-how-users-read-on-the-web.md",
+    "sha256": "f64b58652b8269c238628f01517b933602231e283f3f1e6ef236d7d8c5528e9c",
+    "ontology_sha256": "9640c1d05b85012b8bc9672a5efd35cdd0f0f8ee1e23fd224a82b17ec23135f1",
+    "object_type": "source",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "experimental",
+    "links_out": [],
+    "links_in": [
+      {
+        "link_type": "supported-by",
+        "source_id": "nng-users-scan-79-percent"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  },
+  {
+    "id": "www-storytellingwithdata-com-blog-2013-12-reverse",
+    "path": "sources/www-storytellingwithdata-com-blog-2013-12-reverse.md",
+    "sha256": "a364ea47e0cabfd317d2d387ceb72a837ef6d500bba20a63d5963321419ef0f6",
+    "ontology_sha256": "9640c1d05b85012b8bc9672a5efd35cdd0f0f8ee1e23fd224a82b17ec23135f1",
+    "object_type": "source",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "experimental",
+    "links_out": [],
+    "links_in": [
+      {
+        "link_type": "supported-by",
+        "source_id": "swd-storyboard-and-reverse-test"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  },
+  {
+    "id": "www-storytellingwithdata-com-blog-2014-02-storyboarding",
+    "path": "sources/www-storytellingwithdata-com-blog-2014-02-storyboarding.md",
+    "sha256": "1b08e8435e3bf7d2c06f65013e2f340c754cb794e198018448d75c3f7188d180",
+    "ontology_sha256": "9640c1d05b85012b8bc9672a5efd35cdd0f0f8ee1e23fd224a82b17ec23135f1",
+    "object_type": "source",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "experimental",
+    "links_out": [],
+    "links_in": [
+      {
+        "link_type": "supported-by",
+        "source_id": "swd-storyboard-and-reverse-test"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  },
+  {
+    "id": "www-storytellingwithdata-com-blog-2014-02-whats-big-idea",
+    "path": "sources/www-storytellingwithdata-com-blog-2014-02-whats-big-idea.md",
+    "sha256": "8821de4d3a3e7214e68a7793f1ab58bb50e11335d1255b129a1a5e9700e0cbb6",
+    "ontology_sha256": "9640c1d05b85012b8bc9672a5efd35cdd0f0f8ee1e23fd224a82b17ec23135f1",
+    "object_type": "source",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "experimental",
+    "links_out": [],
+    "links_in": [
+      {
+        "link_type": "supported-by",
+        "source_id": "duarte-big-idea-three-rules"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  },
+  {
+    "id": "www-unr-edu-writing-speaking-center-writing-speaking-2",
+    "path": "sources/www-unr-edu-writing-speaking-center-writing-speaking-2.md",
+    "sha256": "73bc92e437dd493e74f671d157c83b4df6d90a8b16fd0c3a7977122e1709872e",
+    "ontology_sha256": "9640c1d05b85012b8bc9672a5efd35cdd0f0f8ee1e23fd224a82b17ec23135f1",
+    "object_type": "source",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "experimental",
+    "links_out": [],
+    "links_in": [
+      {
+        "link_type": "supported-by",
+        "source_id": "paragraph-transitions-summarize-suggest"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  },
+  {
+    "id": "www-unr-edu-writing-speaking-center-writing-speaking",
+    "path": "sources/www-unr-edu-writing-speaking-center-writing-speaking.md",
+    "sha256": "549427a8556122e47f0756c5d7411ac609c913170ad908483fa1b8c41578abff",
+    "ontology_sha256": "9640c1d05b85012b8bc9672a5efd35cdd0f0f8ee1e23fd224a82b17ec23135f1",
+    "object_type": "source",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "experimental",
+    "links_out": [],
+    "links_in": [
+      {
+        "link_type": "supported-by",
+        "source_id": "given-new-cohesion-chain"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  },
+  {
+    "id": "why-long-form-cases-fail",
+    "path": "why-long-form-cases-fail.md",
+    "sha256": "aebe2cf869ae9acf87ef36994b3d70d5fb0cdc20add63011e82e5c0d9e0d8ad0",
+    "ontology_sha256": "9640c1d05b85012b8bc9672a5efd35cdd0f0f8ee1e23fd224a82b17ec23135f1",
+    "object_type": "concept",
+    "superseded_by": null,
+    "domain": "business-writing",
+    "trust_tier": "draft",
+    "when": [
+      "ch\u1ea9n \u0111o\u00e1n v\u00ec sao b\u1ea3n nh\u00e1p case study d\u00e0i thi\u1ebfu m\u1ea1ch li\u00ean k\u1ebft ho\u1eb7c ng\u01b0\u1eddi \u0111\u1ecdc kh\u00f4ng n\u1eafm \u0111\u01b0\u1ee3c \u00fd ch\u00ednh",
+      "r\u00e0 so\u00e1t c\u1ea5u tr\u00fac tr\u01b0\u1edbc khi bi\u00ean t\u1eadp l\u1ea1i k\u1ecbch b\u1ea3n Visual Essay ho\u1eb7c b\u00e1o c\u00e1o ph\u00e2n t\u00edch kinh doanh"
+    ],
+    "description": "Ph\u00e2n t\u00edch nguy\u00ean nh\u00e2n g\u1ed1c khi\u1ebfn case study d\u00e0i \u0111\u1ecdc nh\u01b0 danh s\u00e1ch d\u1eef ki\u1ec7n r\u1eddi r\u1ea1c, kh\u00f4ng truy\u1ec1n t\u1ea3i \u0111\u01b0\u1ee3c delivery message v\u00e0 c\u00e1ch TL;DR t\u00e1ch r\u1eddi kh\u1ecfi th\u00e2n b\u00e0i l\u00e0m t\u0103ng sai l\u1ec7ch.",
+    "status": "experimental",
+    "links_out": [
+      {
+        "link_type": "cites",
+        "target_id": "nng-users-scan-79-percent"
+      },
+      {
+        "link_type": "cites",
+        "target_id": "minto-pyramid-governing-thought"
+      },
+      {
+        "link_type": "cites",
+        "target_id": "fm-topic-title-or-double-claim"
+      },
+      {
+        "link_type": "cites",
+        "target_id": "fm-non-narrative-attribute-dump"
+      },
+      {
+        "link_type": "cites",
+        "target_id": "fm-cohesive-without-coherence"
+      },
+      {
+        "link_type": "cites",
+        "target_id": "fm-exec-summary-oversimplifies-risks"
+      },
+      {
+        "link_type": "about",
+        "target_id": "pyramid-action-titles"
+      },
+      {
+        "link_type": "about",
+        "target_id": "abt-narrative"
+      },
+      {
+        "link_type": "about",
+        "target_id": "given-new-cohesion"
+      }
+    ],
+    "links_in": [
+      {
+        "link_type": "depends-on",
+        "source_id": "argument-and-transition-cohesion"
+      },
+      {
+        "link_type": "depends-on",
+        "source_id": "consulting-storyline-frameworks"
+      },
+      {
+        "link_type": "depends-on",
+        "source_id": "long-form-case-study-selection-matrix"
+      },
+      {
+        "link_type": "depends-on",
+        "source_id": "narrative-tension-and-data-story-arcs"
+      }
+    ],
+    "source_count": 7,
+    "evidence_age_days": 0,
+    "links_in_count": 4
+  }
+]

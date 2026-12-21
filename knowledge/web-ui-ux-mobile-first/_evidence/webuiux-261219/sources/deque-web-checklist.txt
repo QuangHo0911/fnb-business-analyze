@@ -1,0 +1,118 @@
+Source-URL: https://dequeuniversity.com/checklists/web
+Fetched: 2026-12-18T17:44:03+00:00
+
+Skip to content
+This website uses cookies
+By continuing to use our sites or services, regardless of your cookie preferences, you agree to our Terms of Use. Deque University uses first and third-party technologies to enable us and third parties to collect information about you and your interactions with our sites and services in accordance with our Legal Policy.
+Decline
+Accept
+en English
+Select a language
+de Deutsch
+en English
+es Español
+fr Français
+it Italiano
+ja 日本語
+nl Nederlands
+pt Português
+zh 中国的
+×
+Translation Feedback
+Please provide your feedback on the translation.
+Your feedback:
+Login
+Deque
+Menu
+Online Courses
+Login to My Courses
+View All Subscription Options
+Instructor-Led Training
+Accessibility Training
+Deque Product Training
+Public Webinars
+Resources
+Resources Overview
+Web Accessibility Checklist
+Screen Reader Reference Guides
+IAAP Certification Quick Guide
+ARIA JavaScript Pattern Library
+Disability Demographics
+Support/Help
+Support Docs/User Guide
+Support for Other Products
+Axe Rule Explanations
+Contact Us
+Web Accessibility Checklist
+Web Accessibility Checklist
+PDF version of Web Accessibility Checklist
+By Topic
+Alphabetical Order
+Structure and Semantics
+Page Title
+Language
+Headings
+Landmarks
+Lists
+Tables
+Other Semantic Elements
+Iframes
+Markup Validity
+Links and Navigation
+Links
+Site Navigation
+Within-Page Navigation
+Reading and Focus Order
+Images and Visual Design
+Images
+Color Contrast
+Text Styles, Resize, Reflow, and Zoom
+Visual Cues
+Adaptive and Responsive Output
+Multimedia, Animations, and Motion
+Audio and Video
+Animation, Motion, and Timed Content
+User Input, Forms, and Dynamic Content
+Form Inputs, Labels, and Instructions
+Device-Independent User Input
+Custom Widgets (JavaScript, ARIA)
+Dynamic Content (JavaScript, AJAX)
+Form Validation and Feedback
+CAPTCHA
+Adaptive and Responsive Output
+Animation, Motion, and Timed Content
+Audio and Video
+CAPTCHA
+Color Contrast
+Custom Widgets (JavaScript, ARIA)
+Device-Independent User Input
+Dynamic Content (JavaScript, AJAX)
+Form Inputs, Labels, and Instructions
+Form Validation and Feedback
+Headings
+Iframes
+Images
+Landmarks
+Language
+Links
+Lists
+Markup Validity
+Other Semantic Elements
+Page Title
+Reading and Focus Order
+Site Navigation
+Tables
+Text Styles, Resize, Reflow, and Zoom
+Visual Cues
+Within-Page Navigation
+Contact Us
+Request a quote or demo
+Accessibility statement
+VPAT
+Site map
+Download free Axe DevTools browser extension
+Main Deque Website
+13800 Coppermine Rd., Herndon VA 20171 1-703-225-0380
+© Copyright 2013-2026 Deque Systems. All rights reserved. Terms of Use | Legal | Release Notes
+Checklists
+Web Accessibility Checklist

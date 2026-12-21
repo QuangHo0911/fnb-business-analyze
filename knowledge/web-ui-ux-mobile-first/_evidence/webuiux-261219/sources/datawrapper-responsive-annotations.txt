@@ -1,0 +1,106 @@
+Source-URL: https://blog.datawrapper.de/better-more-responsive-annotations-in-datawrapper-data-visualizations/
+Fetched: 2026-12-18T17:42:06+00:00
+
+Skip to main content
+Blog
+Features
+Learn
+Pricing
+Contact
+Sign in
+Sign in
+This article is brought to you by Datawrapper, a data visualization
+tool for creating charts, maps, and tables. Learn more.
+All Blog Categories
+Datawrapper News
+6 min
+November 2nd, 2020
+Create better, more responsive text annotations (yes, also on maps)
+Lisa Charlotte Muth
+We’re excited to announce that you can now create text annotations in Datawrapper choropleth maps, symbol maps, (stacked) column charts, scatter plots, line charts, and area charts. Like so:
+After launching our new map options, spike maps, and heatmaps for tables, this is the fourth big change we’re rolling out this fall.
+More chart types
+So far, you could create annotations in our scatter plots, line and area charts, and – through markers – in our locator maps. Now we’re introducing them to more visualization types:
+Use our new annotations…
+in choropleth map and symbol map to point out certain regions or spatial patterns, or to give context information. And yes, even zooming works – try it out in the map above.
+in column charts and stacked column charts to highlight certain columns. Note that your data needs a date column to create annotations in these chart types.
+in line charts and area charts to annotate long developments and surprising spikes
+in scatter plots to lead the reader’s eye to outliers and general trends
+Easier editing with more options
+Besides extending the number of chart types for which you can create annotations, we vastly improved how you create them:
+Sorry, your browser doesn't support embedded videos.
+With our new annotations feature, you can…
+edit the annotation text directly in the chart or map (try Cmd+b on Mac/Ctrl+b on Windows or Linux to make it bold, too!)
+move the annotation around directly on the visualization
+edit the color, size, and formatting of multiple annotations at the same time
+draw lines and arrows from your most important data points to your annotations, or place circles around the area you want to annotate
+give your text a text outline so that it’s readable even if it sits on colorful data elements or busy grid lines
+create multi-line annotations without hitting Enter or using HTML line breaks – just change the width of the text box
+Readable on smaller devices
+Overlapping or cropped annotations are annoying for you and your readers. We will always encourage you to check your visualizations with the “mobile” and “tablet” preview buttons in Datawrapper. But even if you do, it can be time-consuming to (re-)design annotations for mobile. We wanted to solve that. Here’s what we came up with:
+On small screens, annotations get numbered and move below the chart. You can even change the order of the annotations in this new mobile view. Just drag them around in the annotation list.
+If you want certain annotations to always show up directly in your visualization, disable “Show as key on mobile” in the annotation settings. We did this here with the “2019” label.
+Annotations resize with the visualization. The width of the annotations resizes relative to your chart or map. Here’s an example: If you create an 800px-wide chart and embed it in a 600px-wide article, your annotations become 25% narrower. The text wraps automatically, introducing more line breaks where possible.
+The width of annotations is now measured in chart width, not in absolute pixels.
+If you prefer the fixed width, simply delete the width in the annotation settings.
+Improved range highlights
+We also tweaked our “highlight range” feature. You can now add horizontal and vertical ranges and lines to scatter plots, line charts, area charts, column charts and stacked column charts if you upload a date column.
+Here, too, we added more options: Edit the color and opacity of multiple range highlights at the same time, create dashed lines and change their width, or adjust the position of the highlights directly on the chart.
+Also, everything is smoother now
+When trying out our new text annotations and range highlights, you might notice that the Refine tab loads faster after switching to another chart type; that things, in general, run a bit smoother. That’s because we rewrote the complete step 3: Visualize in a framework called Svelte.
+We’ve been working on this transition for months now, to make Datawrapper ready for the years and changes to come. As part of this process, we’ve slightly updated the interface step by step: tidying it up, hiding options you don’t need, and adding more explanations. Today we’re bringing the new controls to the last chart type, our scatter plots:
+Bye bye, old interface. Hello, new one!
+With this change and the big annotation update, it all comes together – with a snappier Datawrapper experience.
+Datawrapper wants to enable you to easily communicate your data – in a beautiful, readable way. We hope that our new text annotations, range highlights, and the new, faster interface help you do exactly that.
+As always, we love to hear from you. If you have questions about the new options or feedback, get in touch with us at support@datawrapper.de.
+Lisa Charlotte Muth (she/her, @lisacmuth, @lisacmuth@vis.social) is Datawrapper’s head of communications. She writes about best practices in data visualization and thinks of new ways to excite you about charts and maps. Lisa lives in Berlin.
+Liked this article? Maybe your friends will too:
+LinkedIn Bluesky
+Newsletter
+Sign up to our newsletters to get notified about everything new on
+our blog.
+Related Posts
+New: Show multiple series in small multiple line charts
+December 14th, 2026 by Ivan Lokhov
+A new design and name for our documentation
+November 18th, 2026 by Alicia Madlangbayan
+New in locator maps: Pick from more icons or upload your own
+November 4th, 2026 by Lisa Charlotte Muth
+All Blog Categories
+Climate visColor in data visCovid visData Vis Book ClubData Vis DispatchData vis do’s & don’tsDatawrapper NewsFix my chartHow to deal with dataMap StoriesMapsOpinionsTeam news and hiringUncategorizedUnder the hoodUnwrappedUser storiesWeekly Charts
+View a chronological list of our articles Learn more about our newsletters
+Get Support
+Contact Us
+Product
+Charts
+Maps
+Tables
+Pricing
+Case Studies
+Features
+All Features
+Custom Themes
+Dark Mode
+Print Export
+Localization
+Teams
+Accessibility
+Privacy
+Security
+PowerPoint Integration
+Resources
+Blog
+Docs
+River
+Webinars
+Training Materials
+Developer Docs
+Company
+About Us
+Latest Improvements
+Careers
+Privacy Policy
+Cookie Preferences
+Terms of Service
+Imprint
+© 2026 Datawrapper is developed by Datawrapper GmbH

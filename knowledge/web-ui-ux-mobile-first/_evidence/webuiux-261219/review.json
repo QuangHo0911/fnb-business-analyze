@@ -1,0 +1,589 @@
+{
+  "reviewer_runtime": "antigravity-gemini-flash",
+  "verdict": "pass",
+  "note": "Verified 0 verify --claims failures across 183 objects / 150 anchors; prior nits fixed cleanly (65ch and lang=vi/aria-label moved to Derived, Hoober 49/36/15 and WCAG 1.4.12 spacing numbers verbatim in quotes); all 8 new claims, 9 newly corroborated key claims, and Rounds 4-6 saturation probes (d001..f006) verified verbatim against frozen captures; version/execution N/A declarations honest.",
+  "reviewed_at": "2026-12-19T00:40:59+00:00",
+  "ledger_sha256": "020d1bf3e5bed52955102d97b84c0adae3ddedaf0bce6d3b64471cd37ec0b603",
+  "captures_sha256": "fdde95ce549f981dcdcb11a837fa72d76d01dc509cef2d74ce47c3ff5d76c07b",
+  "claims_sha256": "41590cac48be649421ceefddbeb43c2dd4dfaf98d68a5d00822740a5197cb6a9",
+  "confirm_version_na": true,
+  "confirm_execution_na": true,
+  "sources": [
+    {
+      "url": "https://www.w3.org/WAI/WCAG22/Understanding/target-size-minimum.html",
+      "path": "_evidence/webuiux-261219/sources/w3c-understanding-target-size-minimum.txt",
+      "status": "ok",
+      "quotes_found": 1,
+      "quotes_total": 1,
+      "missing_atoms": []
+    },
+    {
+      "url": "https://www.w3.org/TR/WCAG22/",
+      "path": "_evidence/webuiux-261219/sources/w3c-wcag22-recommendation.txt",
+      "status": "ok",
+      "quotes_found": 18,
+      "quotes_total": 18,
+      "missing_atoms": []
+    },
+    {
+      "url": "https://www.w3.org/WAI/WCAG22/Understanding/reflow.html",
+      "path": "_evidence/webuiux-261219/sources/w3c-understanding-reflow.txt",
+      "status": "ok",
+      "quotes_found": 2,
+      "quotes_total": 2,
+      "missing_atoms": []
+    },
+    {
+      "url": "https://www.w3.org/WAI/WCAG22/Understanding/contrast-minimum.html",
+      "path": "_evidence/webuiux-261219/sources/w3c-understanding-contrast-minimum.txt",
+      "status": "ok",
+      "quotes_found": 2,
+      "quotes_total": 2,
+      "missing_atoms": []
+    },
+    {
+      "url": "https://www.w3.org/WAI/WCAG22/Understanding/focus-not-obscured-minimum.html",
+      "path": "_evidence/webuiux-261219/sources/w3c-understanding-focus-not-obscured.txt",
+      "status": "ok",
+      "quotes_found": 2,
+      "quotes_total": 2,
+      "missing_atoms": []
+    },
+    {
+      "url": "https://www.w3.org/WAI/WCAG22/Understanding/content-on-hover-or-focus.html",
+      "path": "_evidence/webuiux-261219/sources/w3c-understanding-content-on-hover-focus.txt",
+      "status": "ok",
+      "quotes_found": 1,
+      "quotes_total": 1,
+      "missing_atoms": []
+    },
+    {
+      "url": "https://www.w3.org/WAI/standards-guidelines/wcag/new-in-22/",
+      "path": "_evidence/webuiux-261219/sources/w3c-new-in-wcag22.txt",
+      "status": "ok",
+      "quotes_found": 2,
+      "quotes_total": 2,
+      "missing_atoms": []
+    },
+    {
+      "url": "https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/meta/name/viewport",
+      "path": "_evidence/webuiux-261219/sources/mdn-viewport-meta.txt",
+      "status": "ok",
+      "quotes_found": 2,
+      "quotes_total": 2,
+      "missing_atoms": []
+    },
+    {
+      "url": "https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/CSS_layout/Responsive_Design",
+      "path": "_evidence/webuiux-261219/sources/mdn-responsive-design.txt",
+      "status": "ok",
+      "quotes_found": 4,
+      "quotes_total": 4,
+      "missing_atoms": []
+    },
+    {
+      "url": "https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/At-rules/@media/hover",
+      "path": "_evidence/webuiux-261219/sources/mdn-media-hover.txt",
+      "status": "ok",
+      "quotes_found": 1,
+      "quotes_total": 1,
+      "missing_atoms": []
+    },
+    {
+      "url": "https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/At-rules/@media/prefers-reduced-motion",
+      "path": "_evidence/webuiux-261219/sources/mdn-prefers-reduced-motion.txt",
+      "status": "ok",
+      "quotes_found": 2,
+      "quotes_total": 2,
+      "missing_atoms": []
+    },
+    {
+      "url": "https://developer.mozilla.org/en-US/docs/Web/HTML/Guides/Responsive_images",
+      "path": "_evidence/webuiux-261219/sources/mdn-responsive-images.txt",
+      "status": "ok",
+      "quotes_found": 2,
+      "quotes_total": 2,
+      "missing_atoms": []
+    },
+    {
+      "url": "https://web.dev/articles/responsive-web-design-basics",
+      "path": "_evidence/webuiux-261219/sources/webdev-responsive-basics.txt",
+      "status": "ok",
+      "quotes_found": 4,
+      "quotes_total": 4,
+      "missing_atoms": []
+    },
+    {
+      "url": "https://web.dev/articles/vitals",
+      "path": "_evidence/webuiux-261219/sources/webdev-vitals.txt",
+      "status": "ok",
+      "quotes_found": 4,
+      "quotes_total": 4,
+      "missing_atoms": []
+    },
+    {
+      "url": "https://web.dev/articles/lcp",
+      "path": "_evidence/webuiux-261219/sources/webdev-lcp.txt",
+      "status": "ok",
+      "quotes_found": 1,
+      "quotes_total": 1,
+      "missing_atoms": []
+    },
+    {
+      "url": "https://web.dev/articles/inp",
+      "path": "_evidence/webuiux-261219/sources/webdev-inp.txt",
+      "status": "ok",
+      "quotes_found": 1,
+      "quotes_total": 1,
+      "missing_atoms": []
+    },
+    {
+      "url": "https://web.dev/articles/cls",
+      "path": "_evidence/webuiux-261219/sources/webdev-cls.txt",
+      "status": "ok",
+      "quotes_found": 2,
+      "quotes_total": 2,
+      "missing_atoms": []
+    },
+    {
+      "url": "https://web.dev/articles/optimize-cls",
+      "path": "_evidence/webuiux-261219/sources/webdev-optimize-cls.txt",
+      "status": "ok",
+      "quotes_found": 1,
+      "quotes_total": 1,
+      "missing_atoms": []
+    },
+    {
+      "url": "https://web.dev/articles/browser-level-image-lazy-loading",
+      "path": "_evidence/webuiux-261219/sources/webdev-lazy-loading-images.txt",
+      "status": "ok",
+      "quotes_found": 1,
+      "quotes_total": 1,
+      "missing_atoms": []
+    },
+    {
+      "url": "https://web.dev/articles/accessible-tap-targets",
+      "path": "_evidence/webuiux-261219/sources/webdev-accessible-tap-targets.txt",
+      "status": "ok",
+      "quotes_found": 4,
+      "quotes_total": 4,
+      "missing_atoms": []
+    },
+    {
+      "url": "https://web.dev/blog/viewport-units",
+      "path": "_evidence/webuiux-261219/sources/webdev-viewport-units.txt",
+      "status": "ok",
+      "quotes_found": 2,
+      "quotes_total": 2,
+      "missing_atoms": []
+    },
+    {
+      "url": "https://support.google.com/accessibility/android/answer/7101858",
+      "path": "_evidence/webuiux-261219/sources/google-android-touch-target.txt",
+      "status": "ok",
+      "quotes_found": 2,
+      "quotes_total": 2,
+      "missing_atoms": []
+    },
+    {
+      "url": "https://www.nngroup.com/articles/ten-usability-heuristics/",
+      "path": "_evidence/webuiux-261219/sources/nng-ten-heuristics.txt",
+      "status": "ok",
+      "quotes_found": 6,
+      "quotes_total": 6,
+      "missing_atoms": []
+    },
+    {
+      "url": "https://www.nngroup.com/articles/touch-target-size/",
+      "path": "_evidence/webuiux-261219/sources/nng-touch-target-size.txt",
+      "status": "ok",
+      "quotes_found": 3,
+      "quotes_total": 3,
+      "missing_atoms": []
+    },
+    {
+      "url": "https://www.nngroup.com/articles/f-shaped-pattern-reading-web-content/",
+      "path": "_evidence/webuiux-261219/sources/nng-f-shaped-pattern.txt",
+      "status": "ok",
+      "quotes_found": 1,
+      "quotes_total": 1,
+      "missing_atoms": []
+    },
+    {
+      "url": "https://www.nngroup.com/articles/find-navigation-mobile-even-hamburger/",
+      "path": "_evidence/webuiux-261219/sources/nng-hamburger-menus.txt",
+      "status": "ok",
+      "quotes_found": 2,
+      "quotes_total": 2,
+      "missing_atoms": []
+    },
+    {
+      "url": "https://www.nngroup.com/articles/mobile-tables/",
+      "path": "_evidence/webuiux-261219/sources/nng-mobile-tables.txt",
+      "status": "ok",
+      "quotes_found": 5,
+      "quotes_total": 5,
+      "missing_atoms": []
+    },
+    {
+      "url": "https://www.nngroup.com/articles/responsive-web-design-definition/",
+      "path": "_evidence/webuiux-261219/sources/nng-responsive-design-definition.txt",
+      "status": "ok",
+      "quotes_found": 5,
+      "quotes_total": 5,
+      "missing_atoms": []
+    },
+    {
+      "url": "https://baymard.com/blog/line-length-readability",
+      "path": "_evidence/webuiux-261219/sources/baymard-line-length.txt",
+      "status": "ok",
+      "quotes_found": 2,
+      "quotes_total": 2,
+      "missing_atoms": []
+    },
+    {
+      "url": "https://css-tricks.com/16px-or-larger-text-prevents-ios-form-zoom/",
+      "path": "_evidence/webuiux-261219/sources/csstricks-ios-input-zoom.txt",
+      "status": "ok",
+      "quotes_found": 2,
+      "quotes_total": 2,
+      "missing_atoms": []
+    },
+    {
+      "url": "https://developer.chrome.com/docs/lighthouse/seo/font-size",
+      "path": "_evidence/webuiux-261219/sources/lighthouse-font-size.txt",
+      "status": "ok",
+      "quotes_found": 2,
+      "quotes_total": 2,
+      "missing_atoms": []
+    },
+    {
+      "url": "https://www.gov.uk/service-manual/technology/designing-for-different-browsers-and-devices",
+      "path": "_evidence/webuiux-261219/sources/govuk-browsers-devices.txt",
+      "status": "ok",
+      "quotes_found": 1,
+      "quotes_total": 1,
+      "missing_atoms": []
+    },
+    {
+      "url": "https://developer.apple.com/tutorials/data/design/human-interface-guidelines/accessibility.json",
+      "path": "_evidence/webuiux-261219/sources/apple-hig-accessibility.txt",
+      "status": "ok",
+      "quotes_found": 6,
+      "quotes_total": 6,
+      "missing_atoms": []
+    },
+    {
+      "url": "https://pudding.cool/process/responsive-scrollytelling/",
+      "path": "_evidence/webuiux-261219/sources/pudding-responsive-scrollytelling.txt",
+      "status": "ok",
+      "quotes_found": 6,
+      "quotes_total": 6,
+      "missing_atoms": []
+    },
+    {
+      "url": "https://webaim.org/articles/contrast/",
+      "path": "_evidence/webuiux-261219/sources/webaim-contrast.txt",
+      "status": "ok",
+      "quotes_found": 3,
+      "quotes_total": 3,
+      "missing_atoms": []
+    },
+    {
+      "url": "https://webaim.org/projects/million/",
+      "path": "_evidence/webuiux-261219/sources/webaim-million.txt",
+      "status": "ok",
+      "quotes_found": 4,
+      "quotes_total": 4,
+      "missing_atoms": []
+    },
+    {
+      "url": "https://www.w3.org/WAI/tutorials/forms/labels/",
+      "path": "_evidence/webuiux-261219/sources/w3c-wai-forms-labels.txt",
+      "status": "ok",
+      "quotes_found": 1,
+      "quotes_total": 1,
+      "missing_atoms": []
+    },
+    {
+      "url": "https://www.nngroup.com/articles/form-design-placeholders/",
+      "path": "_evidence/webuiux-261219/sources/nng-form-placeholders.txt",
+      "status": "ok",
+      "quotes_found": 1,
+      "quotes_total": 1,
+      "missing_atoms": []
+    },
+    {
+      "url": "https://www.nngroup.com/articles/web-form-design/",
+      "path": "_evidence/webuiux-261219/sources/nng-web-form-design.txt",
+      "status": "ok",
+      "quotes_found": 3,
+      "quotes_total": 3,
+      "missing_atoms": []
+    },
+    {
+      "url": "https://www.nngroup.com/articles/scrolljacking-101/",
+      "path": "_evidence/webuiux-261219/sources/nng-scrolljacking.txt",
+      "status": "ok",
+      "quotes_found": 1,
+      "quotes_total": 1,
+      "missing_atoms": []
+    },
+    {
+      "url": "https://www.uxmatters.com/mt/archives/2013/02/how-do-users-really-hold-mobile-devices.php",
+      "path": "_evidence/webuiux-261219/sources/uxmatters-hold-mobile.txt",
+      "status": "ok",
+      "quotes_found": 2,
+      "quotes_total": 2,
+      "missing_atoms": []
+    },
+    {
+      "url": "https://web.dev/articles/font-best-practices",
+      "path": "_evidence/webuiux-261219/sources/webdev-font-best-practices.txt",
+      "status": "ok",
+      "quotes_found": 1,
+      "quotes_total": 1,
+      "missing_atoms": []
+    },
+    {
+      "url": "https://developer.mozilla.org/en-US/docs/Web/Accessibility/Guides/Mobile_accessibility_checklist",
+      "path": "_evidence/webuiux-261219/sources/mdn-mobile-accessibility-checklist.txt",
+      "status": "ok",
+      "quotes_found": 1,
+      "quotes_total": 1,
+      "missing_atoms": []
+    },
+    {
+      "url": "https://www.smashingmagazine.com/2016/09/the-thumb-zone-designing-for-mobile-users/",
+      "path": "_evidence/webuiux-261219/sources/smashing-thumb-zone.txt",
+      "status": "ok",
+      "quotes_found": 2,
+      "quotes_total": 2,
+      "missing_atoms": []
+    },
+    {
+      "url": "https://webaim.org/techniques/alttext/",
+      "path": "_evidence/webuiux-261219/sources/webaim-alt-text.txt",
+      "status": "ok",
+      "quotes_found": 2,
+      "quotes_total": 2,
+      "missing_atoms": []
+    },
+    {
+      "url": "https://www.nngroup.com/articles/mobile-carousels/",
+      "path": "_evidence/webuiux-261219/sources/nng-carousels-mobile.txt",
+      "status": "ok",
+      "quotes_found": 1,
+      "quotes_total": 1,
+      "missing_atoms": []
+    },
+    {
+      "url": "https://www.debugbear.com/docs/metrics/largest-contentful-paint",
+      "path": "_evidence/webuiux-261219/sources/debugbear-lcp.txt",
+      "status": "ok",
+      "quotes_found": 2,
+      "quotes_total": 2,
+      "missing_atoms": []
+    },
+    {
+      "url": "https://www.debugbear.com/docs/metrics/cumulative-layout-shift",
+      "path": "_evidence/webuiux-261219/sources/debugbear-cls.txt",
+      "status": "ok",
+      "quotes_found": 1,
+      "quotes_total": 1,
+      "missing_atoms": []
+    },
+    {
+      "url": "https://www.debugbear.com/docs/metrics/interaction-to-next-paint",
+      "path": "_evidence/webuiux-261219/sources/debugbear-inp.txt",
+      "status": "ok",
+      "quotes_found": 1,
+      "quotes_total": 1,
+      "missing_atoms": []
+    },
+    {
+      "url": "https://webaim.org/standards/wcag/checklist",
+      "path": "_evidence/webuiux-261219/sources/webaim-wcag-checklist.txt",
+      "status": "ok",
+      "quotes_found": 12,
+      "quotes_total": 12,
+      "missing_atoms": []
+    },
+    {
+      "url": "https://blog.datawrapper.de/datawrapper-becomes-mobile-first-charting-tool/",
+      "path": "_evidence/webuiux-261219/sources/datawrapper-mobile-first-tool.txt",
+      "status": "ok",
+      "quotes_found": 1,
+      "quotes_total": 1,
+      "missing_atoms": []
+    },
+    {
+      "url": "https://blog.datawrapper.de/better-more-responsive-annotations-in-datawrapper-data-visualizations/",
+      "path": "_evidence/webuiux-261219/sources/datawrapper-responsive-annotations.txt",
+      "status": "ok",
+      "quotes_found": 1,
+      "quotes_total": 1,
+      "missing_atoms": []
+    },
+    {
+      "url": "https://blog.datawrapper.de/new-table-tool-barcharts-fixed-rows-responsive-2/",
+      "path": "_evidence/webuiux-261219/sources/datawrapper-responsive-tables.txt",
+      "status": "ok",
+      "quotes_found": 1,
+      "quotes_total": 1,
+      "missing_atoms": []
+    },
+    {
+      "url": "https://design-system.service.gov.uk/components/table/",
+      "path": "_evidence/webuiux-261219/sources/govuk-ds-table.txt",
+      "status": "ok",
+      "quotes_found": 2,
+      "quotes_total": 2,
+      "missing_atoms": []
+    },
+    {
+      "url": "https://designsystem.digital.gov/components/typography/",
+      "path": "_evidence/webuiux-261219/sources/uswds-typography.txt",
+      "status": "ok",
+      "quotes_found": 3,
+      "quotes_total": 3,
+      "missing_atoms": []
+    },
+    {
+      "url": "https://designsystem.digital.gov/components/table/",
+      "path": "_evidence/webuiux-261219/sources/uswds-table.txt",
+      "status": "ok",
+      "quotes_found": 1,
+      "quotes_total": 1,
+      "missing_atoms": []
+    },
+    {
+      "url": "https://weblog.west-wind.com/posts/2023/Apr/17/Preventing-iOS-Textbox-Auto-Zooming-and-ViewPort-Sizing",
+      "path": "_evidence/webuiux-261219/sources/westwind-ios-input-zoom.txt",
+      "status": "ok",
+      "quotes_found": 2,
+      "quotes_total": 2,
+      "missing_atoms": []
+    },
+    {
+      "url": "https://www.a11yproject.com/checklist/",
+      "path": "_evidence/webuiux-261219/sources/a11yproject-checklist.txt",
+      "status": "ok",
+      "quotes_found": 3,
+      "quotes_total": 3,
+      "missing_atoms": []
+    },
+    {
+      "url": "https://www.gov.uk/service-manual/helping-people-to-use-your-service/understanding-wcag",
+      "path": "_evidence/webuiux-261219/sources/govuk-understanding-wcag.txt",
+      "status": "ok",
+      "quotes_found": 1,
+      "quotes_total": 1,
+      "missing_atoms": []
+    },
+    {
+      "url": "https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Values/length",
+      "path": "_evidence/webuiux-261219/sources/mdn-css-length.txt",
+      "status": "ok",
+      "quotes_found": 2,
+      "quotes_total": 2,
+      "missing_atoms": []
+    },
+    {
+      "url": "https://developer.mozilla.org/en-US/docs/Web/Accessibility/Guides/Understanding_WCAG/Perceivable",
+      "path": "_evidence/webuiux-261219/sources/mdn-wcag-perceivable.txt",
+      "status": "ok",
+      "quotes_found": 1,
+      "quotes_total": 1,
+      "missing_atoms": []
+    },
+    {
+      "url": "https://developer.mozilla.org/en-US/docs/Web/Accessibility/Guides/Understanding_WCAG/Operable",
+      "path": "_evidence/webuiux-261219/sources/mdn-wcag-operable.txt",
+      "status": "ok",
+      "quotes_found": 1,
+      "quotes_total": 1,
+      "missing_atoms": []
+    },
+    {
+      "url": "https://www.w3.org/WAI/standards-guidelines/mobile/",
+      "path": "_evidence/webuiux-261219/sources/w3c-wai-mobile.txt",
+      "status": "ok",
+      "quotes_found": 1,
+      "quotes_total": 1,
+      "missing_atoms": []
+    },
+    {
+      "url": "https://design-system.service.gov.uk/styles/layout/",
+      "path": "_evidence/webuiux-261219/sources/govuk-ds-layout.txt",
+      "status": "ok",
+      "quotes_found": 2,
+      "quotes_total": 2,
+      "missing_atoms": []
+    },
+    {
+      "url": "https://designsystem.digital.gov/utilities/layout-grid/",
+      "path": "_evidence/webuiux-261219/sources/uswds-layout-grid.txt",
+      "status": "ok",
+      "quotes_found": 2,
+      "quotes_total": 2,
+      "missing_atoms": []
+    },
+    {
+      "url": "https://webaim.org/techniques/keyboard/",
+      "path": "_evidence/webuiux-261219/sources/webaim-keyboard.txt",
+      "status": "ok",
+      "quotes_found": 3,
+      "quotes_total": 3,
+      "missing_atoms": []
+    },
+    {
+      "url": "https://web.dev/articles/prefers-reduced-motion",
+      "path": "_evidence/webuiux-261219/sources/webdev-prefers-reduced-motion.txt",
+      "status": "ok",
+      "quotes_found": 1,
+      "quotes_total": 1,
+      "missing_atoms": []
+    },
+    {
+      "url": "https://www.w3.org/WAI/WCAG22/Understanding/non-text-contrast.html",
+      "path": "_evidence/webuiux-261219/sources/w3c-understanding-non-text-contrast.txt",
+      "status": "ok",
+      "quotes_found": 2,
+      "quotes_total": 2,
+      "missing_atoms": []
+    },
+    {
+      "url": "https://web.dev/articles/optimize-lcp",
+      "path": "_evidence/webuiux-261219/sources/webdev-optimize-lcp.txt",
+      "status": "ok",
+      "quotes_found": 2,
+      "quotes_total": 2,
+      "missing_atoms": []
+    },
+    {
+      "url": "https://web.dev/articles/optimize-inp",
+      "path": "_evidence/webuiux-261219/sources/webdev-optimize-inp.txt",
+      "status": "ok",
+      "quotes_found": 1,
+      "quotes_total": 1,
+      "missing_atoms": []
+    },
+    {
+      "url": "https://developer.mozilla.org/en-US/docs/Web/CSS/Guides/Media_queries/Using",
+      "path": "_evidence/webuiux-261219/sources/mdn-using-media-queries.txt",
+      "status": "ok",
+      "quotes_found": 1,
+      "quotes_total": 1,
+      "missing_atoms": []
+    },
+    {
+      "url": "https://www.nngroup.com/articles/scrolling-and-attention/",
+      "path": "_evidence/webuiux-261219/sources/nng-scrolling-and-attention.txt",
+      "status": "ok",
+      "quotes_found": 2,
+      "quotes_total": 2,
+      "missing_atoms": []
+    }
+  ]
+}

@@ -1,0 +1,278 @@
+Source-URL: https://en.wikipedia.org/wiki/BLUF_(communication)
+Fetched: 2026-12-18T02:07:27+00:00
+
+Jump to content
+Main menu
+Main menu
+move to sidebar
+hide
+Navigation
+Main page
+Contents
+Current events
+Random article
+About Wikipedia
+Contact us
+Contribute
+Help
+Learn to edit
+Community portal
+Recent changes
+Upload file
+Special pages
+Search
+Search
+Appearance
+Donate
+Create account
+Log in
+Personal tools
+Donate
+Create account
+Log in
+Contents
+move to sidebar
+hide
+(Top)
+1
+Purpose
+2
+Origin
+Toggle Origin subsection
+2.1
+Use in the military
+2.1.1
+Effective writing
+3
+In writing
+Toggle In writing subsection
+3.1
+In conversation
+3.2
+In digital communication
+3.3
+In planning and project management
+3.4
+In psychological assessment
+3.5
+In healthcare communication
+4
+See also
+5
+References
+Toggle the table of contents
+BLUF (communication)
+1 language
+Deutsch
+Edit links
+Article
+Talk
+English
+Read
+Edit
+View history
+Save
+Tools
+Tools
+move to sidebar
+hide
+Actions
+Read
+Edit
+View history
+Save
+General
+What links here
+Related changes
+Upload file
+Permanent link
+Page information
+Cite this page
+Get shortened URL
+Switch to legacy parser
+Print/export
+Download as PDF
+Printable version
+In other projects
+Wikidata item
+Appearance
+move to sidebar
+hide
+From Wikipedia, the free encyclopedia
+Bottom line up front
+This article is about the communication principle. For other BLUF acronyms, see BLUF (disambiguation).
+This article is written like a personal reflection, personal essay, or argumentative essay that states a Wikipedia editor's personal feelings or presents an original argument about a topic. Please help improve it by rewriting it in an encyclopedic style. (August 2021) (Learn how and when to remove this message)
+Bottom Line Up Front, or BLUF,[1] is the practice of beginning a message with its key information (the "bottom line"). This provides the reader with the most important information first.[2] By extension, that information is also called a BLUF. It differs from an abstract or executive summary in that it is simpler and more concise, similar to a thesis statement, and it resembles the inverted pyramid practice in journalism and the so-called “deductive” presentation of information, in which conclusions precede the material that justifies them, in contrast to “inductive” presentation, which lays out arguments before the conclusions drawn from them.
+Bottom Line Up Front is a standard in U.S. military communication whose aim is to make military messages precise and lucid.[3][4] It differs from an older, more-traditional style in which conclusions and recommendations are included at the end, following the arguments and considerations of facts. The BLUF concept is not exclusive to writing since it can also be used in conversations and interviews.[5]
+Purpose
+[edit]
+BLUF is used for effective communication. BLUF aims to enable the receiver of a message to make faster decisions, especially for people who are busy, time-constrained, or overloaded with lots of information.[6] BLUF helps manage a reader's load as most readers' priority is to get through all text or copy quickly and efficiently. This way, the reader can grasp the main idea or the whole thought of a write-up.[citation needed ] The BLUF approach can help writers better organize their thoughts by starting with the big idea that they want to convey.[7] For writers, announcing the BLUF convention while the article is in draft form might give the author a sense of clarity because the essay's purpose is stated early on, and having it written out can keep the writer on task.[8]
+BLUF communications place the main point of a message at the beginning and then follow it up with the context.[8] In addition, it is used to enforce speed and clarity in delivering reports and emails. It is followed by essential background information that summarizes or enumerates the considerations (events or prior decisions) that led to the bottom line.
+For example:
+"BLUF: I need you to approve both the design and content of the attached flyer by noon on August 10.
+This flyer is for an upcoming conference at which we are exhibiting. I have included information about the upcoming classes we are offering, our contact information, and a list of the services we offer."
+By putting the bottom line up front, the example above gives the receiver what is expected of them and the task's level of priority.
+Origin
+[edit]
+Bottom Line Up Front is highlighted in AR 25-50.
+The phrase "bottom line up front" comes from a 100-page long document entitled Army Regulation 25–50: Information Management: Records Management: Preparing and Managing Correspondence. One of the standards for army writing for correspondences includes the use of BLUF, as cited in the following text:
+Army writing will be concise, organized, and to the point. Two essential requirements include putting the main point at the beginning of the correspondence (bottom line up front) and using the active voice (for example, "You are entitled to jump pay for the time you spent in training last year").[6]
+In a 2017 guidance on how the U.S. Defense Department answers inquiries from Capitol Hill, Defense Secretary Jim Mattis expects the department to improve its communication with Congress "at every level". According to an August 22 memo from Capt. Hallock Mohler, Mattis' executive secretary, responses to congressional inquiries directed to the secretary or deputy secretary "must be completed within five calendar days". If more time is needed, "an interim response or reply will be sent indicating when to expect a final one. Mattis' guidance includes the following two directions: "Answer the question asked. Address the issue raised. Do not avoid the question or answer a different question. If you can't answer the question or address the issue, state why." And "Give members of Congress the Bottom Line Up Front; be direct and to the point using clear, concise, and straightforward language."[9]
+Use in the military
+[edit]
+The various support units of the military also use the BLUF to convey their study and findings, as shown in the following abstract from a medical journal:
+Bottom Line Up Front: In this perspective essay, ENS Ofir Nevo and Dr Laura Lambert briefly discuss the concept of an outward mindset and how they have applied it in the context of medical education. ENS Nevo shares his story of deciding to attend medical school at the Uniformed Services University, as part of his desire and commitment to serve others. Early on, the requirements of medical school created intense demands that began to disconnect him from the commitment and connection that first drew him to a medical career. ENS Nevo describes how an awareness of the choice of mindset helped him address these challenges and stay better connected to his purpose and calling. A case analysis by Lambert further explores how the awareness and practice of an outward mindset may help students, residents, and attendings see how they can improve their own well-being and connection to the people that brought them to medicine in the first place. Their experiences demonstrate how outward mindset principles can be a valuable tool for empowering students and physicians with a perspective that invites new solutions for the challenges of life and work.[10]
+Similarly, military lawyers use BLUF to summarize the key points of their reports:
+Bottom line up front: no two states have identical national laws; even our understanding and application of the laws of International Humanitarian Law (IHL) (Geneva and Hague being the cornerstones) are not uniform. As judge advocates (JA) and legal advisors (LEGADs), we have a central role in identifying and understanding the relevant national positions within combined forces, the implications for the force, and advising how to minimize the operational or tactical impact, in order to ensure mission accomplishment.[11]
+Military officers also use short BLUF to convey a positive review, such as "Bottom line up front, you should read this book. That said, while I do recommend it, it is not without some serious issues."[12] As well as a negative review, as follows:
+Here's the bottom line up front: As physicist Wolfgang Pauli famously quipped, "This is not right. It isn't even wrong." Lt Col Robert Spalding's article "America's Two Air Forces" (Summer 2009) is deeply flawed in both premise and argument. Meaningful analysis of our aircraft requirements demands sound methodology and critical assessments that minimize internal biases. Unfortunately, the author falls far short on both counts. He describes a requirement for a bifurcated US Air Force equipped to meet the demands of peer-competitor threats and irregular warfare, and then asserts that current aircraft procurement plans will fail to meet either requirement. While there is some merit in his general assessment of roles and missions for his "Two Air Forces" (kudos to his discussion of irregular warfare), the analysis offered – which is inadequate and often specious – fails to support his conclusions. I will address his assertion that our Air Force should focus on a peer-competitor force structure.[13]
+Effective writing
+[edit]
+Among its many rules, the now-rescinded DA pamphlet mandated structuring written staff products with the main point, or bottom line, at the beginning. The pamphlet said Army writers should give the bottom line up front, or BLUF, because "the greatest weakness in ineffective writing is that it doesn't quickly transmit a focused message." This is applicable not only in the military letters but also in writing emails, conversations, digital media, and many more.[14]
+In writing
+[edit]
+When writing a document for business and academic purposes, BLUF helps in writing the message and argumentation because it features prominently a main "what" and "so what". Stating the key judgment and significance up front sets up the argument, ensures the message is clear, and highlights why the reader should care about the document. In order to create reader-friendly prose, writers structure their paragraphs using BLUF format to better aid the reader's ability to recall the paragraph's main idea or content. BLUF-structured topic sentences are applicable when writing literature review, experimental results, and argumentative essays.[15]
+The BLUF style can also be routinely seen in executive summaries, reports, subject lines in e-mails, and abstracts in scholarly articles.[16] The intention to place the bottom line at the onset is done because executives tend to focus on problem solving.[17] It may be applied directly to the format of a résumé to prevent it being too long or wordy.[18] In certain technical writing, BLUF may be considered desirable. It has also been advocated for scholarly articles.[19] BLUF gives brevity in communication.[20] This conciseness in communication comes from placing at the start the conclusion the summarized vital information and actions.
+In journalistic writing, BLUF resembles the inverted pyramid structure for the latter also aims to serve the readers well by arranging the story elements in descending order of importance. Like the inverted pyramid structure in which the story's conclusion is already contained in its lead, writing in BLUF structure adheres to brevity and clarity so that readers can understand the message right away without sacrificing essential facts and without having to reread the message.[21]
+Army writing is effective when it is functional and satisfies the writer's and the intended readers' purposes effectively (adequate to accomplish a purpose; producing the intended or expected result).[14] The BLUF model is designed to state upfront the purpose of the message and the required action to be taken. It is intended to respond quickly to the five Ws: who, what, where, when, and why. This kind of writing requires precision and direct statements that enforce fast and clear communications. Their subject lines use keywords in all caps to note the email's purpose, such as info (for informational purposes only), request (seeks permission or approval by the recipient), and action (the recipient must take some action.)[22] The following example is an example of a BLUF message from the Air Force Handbook: "BLUF: Effective 29 October 2013, all Air Force Doctrine Documents (AFDDs) have been rescinded and replaced by core doctrine volumes and doctrine annexes." Another example comes from the U.S. offensive in Iraq in 2007: "The battle against al-Qa'eda in Diyala, Operation Arrowhead Ripper, is expected to last for weeks. The end state is to destroy the al-Qa'eda influences in this province and eliminate their threat against the people."[23]
+Along with the military professionals, analysts from the intelligence community also use the BLUF. Intelligence analysts often start an assessment with their bottom line up front. Their analytic reports are often drafted for busy policymakers possessing limited time for consumption of information and who therefore prefer the main points and judgments plainly presented at the beginning. For example, CIA Reports and Estimate 34-39's bottom-line-up-front judgment assessed Soviet intentions in Latin America, especially on what the Soviets would attempt:
+(1) winning support of Soviet positions by exploiting certain patterns in Latin American life that facilitate the Communist approach and by taking advantage of specific incidents for propaganda purposes; (2) reducing the extent of Western Hemisphere solidarity by exploiting historical antagonisms, opposed intensely nationalistic sentiments, and conflicting national interests; (3) causing dissention between political factions in some countries (particularly Bolivia, Ecuador, Chile, Cuba, and Guatemala) to the point of impairing political stability and of shifting the balance of power; (4) taking direct military action by harassing sea lines of communication between the US and Latin American through submarine action and by landing sabotage agents and small commando parties; and (5) and most important, reducing Latin American economic support of the US in several important fields.[24]
+This assessment suggests that potential Soviet actions in Latin America may increase and do so nefariously. These types of BLUF judgments were discussed often at the U.S. National Security Council meetings after WWII up to the early 1950s.
+Another example would be the Muslim insurgency in Mindanao, with the following BLUF: "Substantive resolution of a decades-long Muslim insurgency in Mindanao is unlikely anytime soon despite the signing of peace agreements between Manila and the separatist militants. Several entrenched obstacles to resolution suggest that the conflict will continue to drain the Philippines' scarce security resources, thus limiting its ability to pursue greater military cooperation with its security partners, and that parts of Mindanao will remain a haven for terrorists. Endemic poverty, corruption, powerful political opposition, factionalism, Manila's weakness in resources and capacity, and inflexibility on outcome hamper both sides."
+The importance of BLUF in the intelligence community may be summarized as follows:
+"These busy men and women rely on clear, concise, and accurate intelligence reporting to make daily decisions that affect U.S. national security, U.S. policies, and the lives of U.S. servicemen and -women. Arranging your intelligence reporting in the BLUF format helps them efficiently locate and comprehend the information they need."[25]
+In a Harvard Business Review article, Kabir Sehgal enumerated three main ways to format emails with military precision: (1) Subject with key words – Key words specify the nature in email (e.g. Action, Sign, Info, Decision, etc.); (2) Bottom Line Up Front (BLUF) – Emails should be short that basically answers the 5W's: who, what, when, where, and why; (3) Be Economical – short enough to understand and convey all the details. Using of Active voice is highly mandates rather than using passive voice."[26]
+It has been recommended that BLUF be used in writing policy papers and memos.[27][28][29] This is because policymakers have short attention spans, given that they have much work to do. They may not appreciate lengthy prose and verbosity. They only want the essential information, so as not to get bogged down into details.
+In writing policy papers and memos, military professionals, intelligence analysts, policy analysts, and the like need to include any second-order or third-order effect in their BLUF. The inclusion upfront of the result of the direct result of an action or change will entice the busy policymakers to read the whole memo or set it aside and read later. To illustrate, Title IX's college sports regulation makes sure women and men have the same rights. Women and men must be equal in both athletic scholarships, and the male-female ratio of athletes needs to match the school's student ratio. This is a first-order effect – more women get to play sports and receive scholarships. However, due to financial constraints, football is the only sport that makes money, and there is not a women's sport with an equivalent number of players. Hence, if the school wants to have a football team, they will also have to have five women's sports teams before adding another men's sport. A second-order effect is schools are (economically) forced to drop some of the less common men's sports teams. A third-order effect may be the sport loses popularity over time (wrestling is an example).[30][unreliable source?]
+Applying this to the policy world, the two examples show this BLUF structure with a second-order effect: (1) The Philippine President will probably sign key legislation for the peace accord, but opposition elements are likely to challenge the law in court and thwart implementation. (2) An Islamic militant group is publicizing the terrorist activities of its supporters in the region as part of a media campaign to promote the group's network there, which encourages foreign fighters to travel to the region.
+In conversation
+[edit]
+In conversation, the BLUF model can be used to keep answers to questions or conversations concise and focused on the immediate topic, helping a person state the main point (such as in an interview).[5] The BLUF approach helps top-level managers and senior military officials in decision-making, especially under severe time constraints, when faced with numerous issues within a given timeframe, and when communication of essential information is necessary in dealing with high-pressure situations.[31]
+BLUF is also useful when conversing at the organizational level. In the BLUF framework, for effective communication, it is necessary to identify the purpose of the message and share it with the audience (e.g., bosses, workers, and colleagues). In this framework, instead of reporting a detailed chronology of all the events that led up to this point, people first report the BLUF or conclusion, then explain the premises that led to the conclusion.[32]
+In digital communication
+[edit]
+At present, 66% of consumers open their messages through mobile devices. Digital communication follows a different set of norms than direct mail, as emails require brevity and clarity of message content; hence, the BLUF framework is applicable to optimizing writing for mobile email consumption.[33] An email patterned in BLUF declares the purpose of the email and action required. The subject of the email states exactly what the email is about. The body of the message should quickly answer the five Ws: who, what, where, when, and why. The first few sentences explain the purpose of the email and continue with supporting details. The message conveyed must be clear, whether simply for information or requiring action. This helps email recipients grasp and retain the message.[34] Thus, an effective BLUF distills the most important information for the reader (receiver of the message).
+The nature of BLUF writing is short and concise; hence, it helps reduce time, most especially in the decision-making process.
+Below is an example of a traditional narrative email between colleagues who try to solve a problem:
+Jim,
+Over the course of working on the new project, we've encountered some challenges working with the data. When we try to take table A from Database 1 and load it into Database 2, we are getting an error. So far, we've tried a few methods we found online here and here but nothing seems to work. Do you have any experience with this type of data transfer? If not do you know anyone else that has experience converting Oracle data to SQL Server?
+As the example reflected, the sender's query came to an end. Further, no information on what kind of error, and even gave several links to the receiver instead of elaborating on the methods, and put a technical detail after asking for help.
+In contrast, the BLUF email version is:
+Jim,
+Do you know who can help us convert Oracle data to SQL Server? This is for the new project and we've encountered some challenges...
+In the second message, the receiver already knows if he can help or he needs the assistance of another colleague. This will lead to a faster decision-making process.
+The Persimmon Group had revealed that nearly 30% of office workdays are dedicated to reading and answering emails, and workers spend about 40% of their time in meetings. This has been rising due to the ongoing integration of technology into business processes.[35] During the COVID-19 pandemic, the National Bureau of Economic Research found that the number of meetings per person increased by 13.5%. Employees spent about 11.5% less time in meetings during the post-lockdown period.[36]
+Beyond textual discussions, BLUF in digital communication also means conveying data. This includes making a presentation filled with facts and figures. A presentation can begin with a "BLUF slide"—a compelling visual image that encapsulates the overall thesis. Before presenting research data to marketers, for instance, presenters may show a timeline of a company's sales before and after it experienced a public relations crisis.[37]
+In planning and project management
+[edit]
+The BLUF model can also be used in planning and management to ensure the purpose of plans are kept in mind, decision-maker support is more readily attainable, and impact may more easily and accurately be measured.[38]
+It is considered as the best way for intelligence analysts to communicate with policymakers and commanders, who are often too busy to read and carefully digest every word of the intelligence products they rely upon to make decisions. Summarizing each paragraph at its beginning allows decision makers to quickly skim intelligence products without sacrificing clarity. Because materials that are not in the BLUF format—such as academic texts—may contain paragraphs with several important ideas located at the beginning, middle, or end, readers who skim these publications may inadvertently miss important information.[39]
+The BLUF approach to sales talk, for example, is also called the elevator speech. It entails that the messenger should be able to pitch a story as the elevator travels from one floor to another, which is approximately 30 seconds or less.[40]
+The following are some tips on using BLUF in project management:[40]
+In order to synthesize the details well, there should be a great deal of topic mastery or familiarity of the whole story on the side of the messenger.
+For BLUF structured speech to work, all aspects of analysis must be understood such as "the critical success factors, the risks, the assumptions, and so on".
+Since BLUF is audience-centric, salient points must be addressed clearly while taking into consideration the needs and background of the listener.
+A clearly defined purpose must be kept in mind when structuring a speech in BLUF format: simple and measurable enough for a decision to be made possible.
+A BLUF allows messengers to "think through relevant views and understand these ideas as our stakeholders see them".[40]
+In psychological assessment
+[edit]
+BLUF has been used in one program to help to quickly assess the most pressing problem facing a patient.[41]
+The BLUF method is most useful as part of the cognitive-behavioral approaches in primary care to get the physician to understand information that may be beneficial for the patient.[42] Communicating the results in a format that subjects can easily understand is paramount. In a medical team setting, each member values speed and brevity. Simon and Folen (2001) suggest using the bottom line up front (BLUF) format—the recommendation first, followed by the backup reasoning or rationale in clear and straightforward terms.[43] A parallel process should be used with the patients. Building on earlier works, Conoley, Padula, Payton, and Daniels (1994), using archived footage of sessions, found that a patient was most likely to implement a recommended treatment if the following three conditions were matched: the recommendation needed to match the problem, should not be too difficult to follow [emphasis added], and should build on a patient's strengths.[44] Patients being counseled tend to follow a treatment plan if, among other things, the recommendation is explained first and followed up with the justification, which are typical features of a BLUF. Expectations with the patients in carrying out a tailored therapy are likely when the benefits are explicitly stated immediately.
+In healthcare communication
+[edit]
+BLUF communication may also be used in healthcare.
+Data shows that poor communication comprises 30 percent of all medical malpractice claims filed from 2009 to 2013. Thirty-seven percent of these claims were serious adverse events, such as debilitating conditions (e.g., extended hospital stay, loss of arms or limbs, psychological trauma), and death.[45] These errors result from miscommunications among the members of the medical team, such as when coordinating the treatment plan for the patient. Moreover, these may lead to an increase in negative patient outcomes, and customer dissatisfaction.[46] Thus, there is a need to practice effective communication to significantly avert medical errors and malpractice, and therefore contribute to best health outcomes.
+One common practice in the healthcare setting is the "hand-off" procedure. During "hand-offs" or "handovers" (i.e., change of shift report), critical information about patient care is transferred between the outgoing and the incoming staff. Usually, this process takes place in limited time. Thus, the potential for communication gaps is very likely.[47] One of the strategies to eliminate these gaps is the use of the bottom line up front (BLUF) approach to communication.[48] The BLUF approach is used to customize the information to be transferred as well as the style of "handoff" to match the specific needs of patients.[47] Additionally, BLUF communication may also be used during "code blue" (a medical emergency such as cardiac or respiratory arrest). Welu (2020) specified that BLUF fosters clarity of communication among members of a group during crisis or emergency situations.[49] Furthermore, the BLUF approach may also be used during referrals of the condition of the patients to another healthcare worker or health service providers, as in the case of nurses to nurses, nurses to physicians, or junior physicians, to attending physicians. When documenting the treatment plan and the actual care interventions that were done to the patients, the BLUF approach may also be useful.
+Providing information about the patient's condition together with the appropriate plans in a concise, direct manner is considered important for the quality of patient care and medical outcomes.
+See also
+[edit]
+TL;DR – "too long; didn't read"; Internet comment
+References
+[edit]
+↑ "BLUF". Retrieved 17 May 2017 – via The Free Dictionary.
+↑ "How to Write Email with Military Precision". Harvard Business Review. 2016-11-22. ISSN 0017-8012. Retrieved 2021-03-09.
+↑ "Army Regulation 25–50, "Preparing and Managing Correspondence," Chapter 1-IV, Effective Writing and Correspondence: The Army Writing Style, 1–36b, Standards for Army writing, page 6 (17 May 2013)" (PDF). p. 6. Archived from the original (PDF) on 17 March 2025.
+↑ Asplund, Jan-Erik (2019-09-09). "BLUF: The Military Standard That Can Make Your Writing More Powerful". Animalz. Retrieved 2021-03-09.
+1 2 "Leaders Inc. Interview Preparation Guide". leadersinc.com. Archived from the original on 2008-04-20. Retrieved 17 May 2017.
+1 2 "Bottom Line Up Front". matthewstrom.com. 17 May 2020. Retrieved 2021-03-09.
+↑ Raisor, Cindy (March 16, 2017). "Use the BLUF approach to organize your reflections". Archived from the original on 2020-10-13.
+1 2 McNitt, Allyson. "Leadership and Military Writing Direct, Organized, Strategic". ProQuest 2491992549. Archived from the original on 2021-07-02.
+↑ Thomas Duffy (September 4, 2017). "SECDEF Issues New Guidance on How to Answer Inquiries from Capitol Hill". Inside the Pentagon's Inside the Navy. Vol. 30, no. 5. Arlington.
+↑ Ofir Noah Nevo; Laura Lambert (Sep–Oct 2020). "Start the Right way: A Foundation for Improving Connection to Service and People in Medical Education". Military Medicine. 185 (suppl. 3). Oxford: 46–51. doi:10.1093/milmed/usaa161. PMID 32776105.
+↑ Paddy Larkin; Jan Bartels (2020). "A Foreign Perspective on Legal Interoperability". The Army Lawyer. No. 2. Charlottesville. pp. 20–21.
+↑ William F. Owen (Winter 2017–2018). "On Tactics: A Theory of Victory in Battle". Parameters. 47 (4). Carlisle Barracks: 125–126.
+↑ John J. Hernandez (Fall 2009). "Kansas Air National Guard". Air & Space Power Journal. Vol. 23, no. 3. Maxwell AFB. pp. 31–33.
+1 2 Desirae, Gieseman. "Effective Writing for Army Leaders: The Army Writing Standard Redefined". ProQuest 1709826966. Archived from the original on 2021-07-02.
+↑ "Communication Support – Student Academic Success Center – Carnegie Mellon University" (PDF).
+↑ "eWrite Online". Archived from the original on 2008-06-20. Retrieved 2007-11-21.
+↑ Alred, Gerald J.; Brusaw, Charles T.; Oliu, Walter E. (2015). Handbook of Technical Writing (11th ed.). Boston, MA: Bedford/St. Martin's. p. 578.
+↑ "GI Jobs". gijobs.net. Archived from the original on 2007-12-16. Retrieved 17 May 2017.
+↑ "Being Direct 1: Martin Krieger's 'Bottom Line Up Front' – writingmatterssite". sites.google.com. Retrieved 17 May 2017.
+↑ Strom, Matthew (May 17, 2020). "Bottom Line Up Front: write to make decisions faster". Archived from the original on 2020-08-11.
+↑ Kuehn, Scott A.; Lingwall, Andress (2018). The Basics of Media Writing: A Strategic Approach. Thousand Oaks, CA: Sage Publications, Inc. pp. 253–254.
+↑ "How to Write Email with Military Precision". Harvard Business Review. 2016-11-22. ISSN 0017-8012. Retrieved 2021-03-07.
+↑ Damien McElroy, "US offensive in Iraq uses Vietnam tactics," The Daily Telegraph; London (UK) June 20, 2007:O18
+↑ "Soviet Capabilities and Intentions in Latin America (CIA/RE 34–49)". www.cia.gov. 14 November 1950. Retrieved 2023-03-07.
+↑ "BLUF Writing Format" (PDF). Archived (PDF) from the original on 2021-01-10.
+↑ Sehgal, Kabir (22 November 2016). " "How to Write Email with Military Precision". Harvard Business Review.
+↑ Scotten, Ali (February 11, 2011). "Writing Effective Policy Papers" (PDF). The University of Arizona. Archived (PDF) from the original on 2013-11-26. Retrieved March 13, 2021.
+↑ Brodsky, Lauren. "How to Write Policy Memos" (PDF). Harvard Kennedy School. Archived (PDF) from the original on 2019-11-02. Retrieved March 13, 2021.
+↑ ""Bottom Line Up Front" (BLUF): Former Chief of Strategic Planning, Doctrine, and Policy at U.S. Air Force Space Command Outlines Briefing Strategy for SSI Junior Fellows". The Henry M. Jackson School of International Studies. 2015-12-03. Retrieved 2021-03-13.
+↑ "Second Order Effects Can Ruin Good Intentions". pedanticposts.com. May 23, 2010. Retrieved 2023-03-07.
+↑ "Bottom Line Up Front (How to communicate effectively with Management) – Learn.ba". 12 June 2019. Retrieved 2021-03-08.
+↑ Aller, Betsy M; Mallak, Larry A; Lyth, David M (July–August 2005). "Talk it Up (and Down and Across)". Industrial Management. 47 (4). Norcross: 27–31.
+↑ Welu, Joe (April 24, 2020). "Get to the Point: 5 Tips for Efficient Member Communications During a Crisis". ProQuest 2394435660.
+↑ Asplund, Jan-Erik (2019-09-09). "BLUF: The Military Standard That Can Make Your Writing More Powerful". Animalz. Retrieved 2021-03-11.
+↑ "BLUF: How These 4 Letters Simplify Communication". The Persimmon Group. 2019-09-26. Retrieved 2023-03-07.
+↑ Samantha Schwartz. "Meetings are shorter, but there's more of them in the pandemic". CIO Dive. Retrieved 2023-03-07.
+↑ Morey Stettner (16 January 2018). "6 Ways To Enliven A Data-Packed Presentation". Investor's Business Daily.
+↑ "Keys to Effective Health Promotion (based around a BLUF model)" (PDF). army.mil. Archived from the original (PDF) on 2007-07-16. Retrieved 17 May 2017.
+↑ https://www.ou.edu/content/dam/cins/docs/BLUF-Writing-Guide.pdf|title=[permanent dead link] How to Write an Intelligence
+Product in the Bottom Line Up Front (BLUF)
+1 2 3 "BLUF Communication in Project Management". www.brighthubpm.com. 2017-07-31. Retrieved 2021-03-14.
+↑ Christopher Munsey (January 2007). "Supplying therapy where it's needed most". Monitor on Psychology. 38 (1). American Psychological Association's publication: 42.
+↑ Morris, Harry (2010). Handbook of Cognitive Behavioral Approaches in Primary Care. New York, NY: Springer Publishing Company, LLC. p. 22. ISBN 978-0-8261-0384-0.
+↑ Simon, E. & Folen, R. (2001). "The role of the psychologist on the multidisciplinary pain management team". Professional Psychology: Research and Practice. 32 (2): 125–134. doi:10.1037/0735-7028.32.2.125.
+↑ Conoley, C. W.; Padula, M. A.; Payton, D. S. & Daniels, J. A. (1994). "Predictors of client implementation of counselor recommendations: Match with a problem, difficulty level, and building on client strengths". Journal of Counseling Psychology. 41 (1): 3–7. doi:10.1037/0022-0167.41.1.3.
+↑ Kern, Christine. "Healthcare Miscommunication Costs 2,000 Lives And $1.7 Billion". Health IT Outcomes. Retrieved 2021-03-14.
+↑ Ratna, Haran (2019-09-19). "The Importance of Effective Communication in Healthcare Practice". Harvard Public Health Review (23). doi:10.54111/0001/W4. Retrieved 2021-03-14.
+1 2 Pennathur, Priyadarshini R.; Bass, Ellen J.; Rayo, Michael F.; Perry, Shawna J.; Rosen, Michael; Gurses, Ayse P. (2012-09-01). "Handoff Communication: Implications For Design". Proceedings of the Human Factors and Ergonomics Society Annual Meeting. 56 (1): 863–866. doi:10.1177/1071181312561181. ISSN 2169-5067. S2CID 72248193.
+↑ Patterson, Emily S.; Weiss, Chad; Woods, Zachary; Mount-Campbell, Austin F.; Rayo, Michael J. (2013-09-01). "Online Training for Resilient Communication during Shift Change Handovers". Proceedings of the Human Factors and Ergonomics Society Annual Meeting. 57 (1): 1427–1431. doi:10.1177/1541931213571319. ISSN 2169-5067. S2CID 72461696.
+↑ Welu, Joe (2020-04-24). "Get to the Point: 5 Tips for Efficient Member Communications During a Crisis". Credit Union Times. Retrieved 2021-03-14.
+Retrieved from "https://en.wikipedia.org/w/index.php?title=BLUF_(communication)&oldid=1389961512"
+Categories:
+Planning
+Human communication
+Newswriting
+Hidden categories:
+Articles with short description
+Short description is different from Wikidata
+Wikipedia articles with style issues from August 2021
+All articles with style issues
+All articles with unsourced statements
+Articles with unsourced statements from August 2023
+All articles lacking reliable references
+Articles lacking reliable references from August 2023
+All articles with dead external links
+Articles with dead external links from April 2024
+Articles with permanently dead external links
+This page was last edited on 6 December 2026, at 19:22 (UTC).
+Page was rendered with Parsoid.
+Text is available under the Creative Commons Attribution-ShareAlike 4.0 License;
+additional terms may apply. By using this site, you agree to the Terms of Use and Privacy Policy. Wikipedia® is a registered trademark of the Wikimedia Foundation, Inc., a non-profit organization.
+Privacy policy
+About Wikipedia
+Disclaimers
+Contact Wikipedia
+Legal & safety contacts
+Code of Conduct
+Developers
+Statistics
+Cookie statement
+Mobile view
+Search
+Search
+Toggle the table of contents
+BLUF (communication)
+1 language
+Add topic

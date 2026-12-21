@@ -1,0 +1,34 @@
+{
+  "run_id": "tldr-fnb-261218",
+  "round": 0,
+  "status": "RUNNING",
+  "budget_used": 36,
+  "budget_total": 400,
+  "remaining_budget_calls": 364,
+  "gaps": [],
+  "resolved": [],
+  "required_claim_ids": [
+    "tldr-origin-usenet-2002",
+    "nng-users-scan-not-read",
+    "nng-users-read-20-percent",
+    "bluf-army-bottom-line-first",
+    "context-before-comprehension",
+    "direct-vs-indirect-bad-news",
+    "forced-brevity-loses-nuance"
+  ],
+  "minimum_independent_sources": 2,
+  "last_weighted_delta": 0.11904761904761904,
+  "researcher_runtime": "gemini-4-neon",
+  "resolutions": [
+    {
+      "atom": "a29",
+      "reason": "Both strategies stand under distinct audience conditions: use the indirect approach when emotional shock, relationship risk, or reader hostility dominates (e.g., critiquing a beloved F&B brand to general readers); use the direct approach (BLUF) even for bad news when the audience values blunt efficiency, time/space is constrained, prior indirect cues failed, or burying the finding risks miscomprehension (e.g., financial risk alerts for investors)."
+    }
+  ],
+  "version_applicability": "not_applicable",
+  "version_reason": "Communication methodology and cognitive-science concept pack; no software library version applies.",
+  "execution_applicability": "not_applicable",
+  "execution_reason": "Conceptual and writing-framework evidence pack; no executable code benchmark applies.",
+  "has_viable_probe_remaining": false,
+  "consecutive_low_delta_rounds": 0
+}

@@ -1,0 +1,34 @@
+{
+  "run_id": "bcs-writing-261221",
+  "round": 0,
+  "status": "RUNNING",
+  "budget_used": 34,
+  "budget_total": 400,
+  "remaining_budget_calls": 366,
+  "gaps": [],
+  "resolved": [],
+  "required_claim_ids": [
+    "minto-pyramid-governing-thought",
+    "action-titles-horizontal-storyline",
+    "abt-beats-aaa-narrative",
+    "amazon-six-page-prose-over-slides",
+    "hbs-case-decision-point-dilemma",
+    "toulmin-warrant-connects-data-claim",
+    "given-new-cohesion-chain",
+    "exec-summary-written-last-from-full-body"
+  ],
+  "minimum_independent_sources": 2,
+  "last_weighted_delta": 0.3076923076923077,
+  "researcher_runtime": "antigravity-gemini-helium",
+  "resolutions": [
+    {
+      "atom": "a34",
+      "reason": "Both modes stand for distinct reader goals: HBS interrupted narrative fits facilitated decision-forcing teaching cases; answer-first fits standalone analytical business case studies and web essays."
+    }
+  ],
+  "version_applicability": "not_applicable",
+  "version_reason": "Communication, narrative-structure, and argumentation methodology pack; no software library version applies.",
+  "execution_applicability": "not_applicable",
+  "execution_reason": "Editorial and business-writing framework evidence pack; no executable code benchmark applies.",
+  "consecutive_low_delta_rounds": 0
+}

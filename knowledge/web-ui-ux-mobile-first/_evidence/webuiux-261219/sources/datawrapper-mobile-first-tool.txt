@@ -1,0 +1,75 @@
+Source-URL: https://blog.datawrapper.de/datawrapper-becomes-mobile-first-charting-tool/
+Fetched: 2026-12-18T17:42:04+00:00
+
+Skip to main content
+Blog
+Features
+Learn
+Pricing
+Contact
+Sign in
+Sign in
+This article is brought to you by Datawrapper, a data visualization
+tool for creating charts, maps, and tables. Learn more.
+All Blog Categories
+Datawrapper News
+1 min
+November 3rd, 2016
+Datawrapper becomes mobile-first charting tool
+David Kokkelink
+For most media outlets, smartphone readership has now outgrown readership on traditional desktop or laptop computers. Today, Datawrapper launches 3 updates to make all charts mobile-first by default:
+Instant Smartphone & Desktop preview: With one click, you can compare how your chart will appear on mobile devices and on Desktop computers.
+No more gaps or scroll bars: Your charts automatically extend to the correct height when you embed them. There’s nothing to scroll for your users, and there’s no gap below the chart and the remaining article.
+Charts automatically adapt and optimize when viewed on mobile devices. For example, line charts switch from direct labeling to legend-based labeling, and sharing buttons are displayed vertically to save precious screen real-estate.
+There’s nothing you have to do or change to activate these updates. They will be applied as default for all charts published with Datawrapper. To see how you can use the new features please check out a specific post the Datawrapper Academy.
+David Kokkelink (he/him, @DavidKokkelink) is a co-founder and co-CEO of Datawrapper. Originally a software developer, he works across our customer-facing and product development teams to make sure Datawrapper is headed in the right direction. David lives in Berlin.
+Liked this article? Maybe your friends will too:
+LinkedIn Bluesky
+Newsletter
+Sign up to our newsletters to get notified about everything new on
+our blog.
+Related Posts
+New: Show multiple series in small multiple line charts
+December 14th, 2026 by Ivan Lokhov
+A new design and name for our documentation
+November 18th, 2026 by Alicia Madlangbayan
+New in locator maps: Pick from more icons or upload your own
+November 4th, 2026 by Lisa Charlotte Muth
+All Blog Categories
+Climate visColor in data visCovid visData Vis Book ClubData Vis DispatchData vis do’s & don’tsDatawrapper NewsFix my chartHow to deal with dataMap StoriesMapsOpinionsTeam news and hiringUncategorizedUnder the hoodUnwrappedUser storiesWeekly Charts
+View a chronological list of our articles Learn more about our newsletters
+Get Support
+Contact Us
+Product
+Charts
+Maps
+Tables
+Pricing
+Case Studies
+Features
+All Features
+Custom Themes
+Dark Mode
+Print Export
+Localization
+Teams
+Accessibility
+Privacy
+Security
+PowerPoint Integration
+Resources
+Blog
+Docs
+River
+Webinars
+Training Materials
+Developer Docs
+Company
+About Us
+Latest Improvements
+Careers
+Privacy Policy
+Cookie Preferences
+Terms of Service
+Imprint
+© 2026 Datawrapper is developed by Datawrapper GmbH

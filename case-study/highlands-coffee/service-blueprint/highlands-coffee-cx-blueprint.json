@@ -1,0 +1,936 @@
+{
+  "lang": "vi",
+  "title": "Service Blueprint — Trải nghiệm Khách hàng & Tối ưu Doanh thu Highlands Coffee",
+  "subtitle": "Bản đồ dịch vụ To-Be 8 chặng của chuỗi 1.117 cửa hàng Highlands Coffee (Q3/2026), nối trực tiếp hành trình tại quán với 7 đòn bẩy tối ưu doanh thu, kịch bản khôi phục sự cố (Recovery Playbook) và bộ KPI đo lường.",
+  "businessModel": "Mass-Premium Counter Self-Service (Dine-in, Take-away, Drive-Thru, Delivery)",
+  "location": "Toàn quốc Việt Nam & Philippines (1.117 cửa hàng · 983 tự vận hành)",
+  "offPeakLabel": "Giờ thấp điểm",
+  "peakLabel": "Giờ cao điểm",
+  "peakDescription": "07:30-09:30, 11:30-13:30, 17:00-19:30 ngày thường và cuối tuần tại TTTM",
+  "timeUnit": "phút",
+  "stayPhaseNote": "Chặng S7 (Ngồi làm việc / Tụ tập) là pha lưu trú tùy chọn 60-180 phút; khách mua mang đi kết thúc hành trình sau 5-15 phút.",
+  "kpis": [
+    {
+      "label": "Cấu trúc hành trình",
+      "valueOffPeak": "8 chặng · 2 Peak",
+      "valuePeak": "8 chặng · 2 Peak",
+      "accent": "default"
+    },
+    {
+      "label": "Luồng mang đi nhanh",
+      "valueOffPeak": "6 - 12 phút",
+      "valuePeak": "13 - 23 phút",
+      "accent": "dynamic"
+    },
+    {
+      "label": "Hiệu quả kinh tế quán",
+      "valueOffPeak": "Store EBIT 19,2%",
+      "valuePeak": "Labor 16,5% (tự phục vụ)",
+      "accent": "primary"
+    }
+  ],
+  "experiencePromise": {
+    "headline": "Gọi món và thanh toán dưới 60 giây tại vị trí quen thuộc ở mọi góc phố, ngồi thoải mái với hương vị đồng nhất và mỗi hóa đơn từ 50.000đ đều tích lũy đặc quyền quay lại.",
+    "pillars": [
+      "Minh bạch thứ tự: VietQRPay, thẻ rung & ưu tiên Black",
+      "Third Place phân vùng: làm việc, nhóm & ô đỏ",
+      "Tích lũy hai lớp: DRIPS & TemĐI từ 50.000đ",
+      "Khôi phục sự cố một chạm ngay tại quầy"
+    ],
+    "antiPatterns": [
+      "Không nhắc nhở hoặc đuổi khách ngồi lâu theo cách cứng nhắc trước mặt người khác",
+      "Không bịt ổ cắm điện hàng loạt làm tổn thương tệp khách làm việc học tập",
+      "Không để đơn app giao hàng chặn kín hàng chờ tại quầy mà không báo thời gian dự kiến",
+      "Không bắt khách đọc lại thông tin hoặc chuyển qua nhiều quầy khi xuất hóa đơn VAT"
+    ]
+  },
+  "targetPersonas": [
+    {
+      "name": "P1 · Dân văn phòng giờ sáng",
+      "jtbd": "Mua nhanh ly Phin Sữa Đá 29k hoặc combo bánh mì que trước giờ họp, thanh toán QR nhanh gọn không trễ giờ.",
+      "edgeOutcome": "Hết món nóng hoặc hàng chờ trên 10 phút: Thu ngân báo ngay trước khi tính tiền, gợi ý món thay thế tương đương hoặc chuyển đặt trước qua HighlandsĐI."
+    },
+    {
+      "name": "P2 · Người làm việc / Học tập (Laptop)",
+      "jtbd": "Ngồi 2-4 giờ trong không gian máy lạnh, có Wi-Fi ổn định và ổ cắm điện để làm việc hoặc học nhóm.",
+      "edgeOutcome": "Hết chỗ có ổ cắm hoặc Wi-Fi lỗi: nhân viên hướng dẫn sang vùng bàn dài còn ổ cắm gần nhất hoặc cung cấp mã Wi-Fi dự phòng và gói combo ngồi lâu lịch sự."
+    },
+    {
+      "name": "P3 · Nhóm bạn / Gia đình cuối tuần (TTTM)",
+      "jtbd": "Tụ tập trong không gian mát lạnh, gọi Trà Sen Vàng, Freeze, bánh ngọt và áp dụng voucher khuyến mãi dễ dàng.",
+      "edgeOutcome": "Mã ưu đãi không hợp lệ cho món đã chọn: Thu ngân giải thích rõ điều kiện trước khi chốt bill và gợi ý combo mua 2 tặng 1 hoặc đổi cỡ hợp lệ ngay tại quầy."
+    },
+    {
+      "name": "P4 · Khách doanh nghiệp lấy hóa đơn VAT",
+      "jtbd": "Đặt 5-20 ly phục vụ cuộc họp và nhận hóa đơn GTGT 8% chính xác trong ngày không sai mã số thuế.",
+      "edgeOutcome": "Quên khai báo tại quầy hoặc sai mã số thuế: quét mã QR trên biên lai Bkav eHoadon tự điền trong ngày hoặc liên hệ hotline 1900 1755 hỗ trợ tập trung."
+    }
+  ],
+  "actors": [
+    { "name": "Bảo vệ", "label": "Bảo vệ / Giữ xe", "color": "c4" },
+    { "name": "Thu ngân", "label": "Thu ngân / Quầy gọi món", "color": "c5" },
+    { "name": "Barista", "label": "Barista / Pha chế & Trả món", "color": "c1" },
+    { "name": "Quản lý ca", "label": "Quản lý ca / Vận hành sàn", "color": "c2" },
+    { "name": "CSKH & CRM", "label": "CSKH / Marketing & Loyalty", "color": "c3" },
+    { "name": "Hệ thống", "label": "Nền tảng số (R-Keeper / App / VAT)", "color": "c6" }
+  ],
+  "stages": [
+    {
+      "id": 1,
+      "code": "S1",
+      "name": "1. Tìm quán, gửi xe & bước vào",
+      "en": "Arrival & First Impression",
+      "goal": "Tiếp cận cửa hàng thuận tiện ngay góc ngã tư hoặc sảnh TTTM, gửi xe rõ ràng và bước vào không gian máy lạnh dễ chịu (Tối ưu Traffic tự nhiên).",
+      "timeOffPeak": "1 - 2 phút",
+      "timePeak": "2 - 3 phút",
+      "maxOff": 2,
+      "maxPeak": 3,
+      "isStayPhase": false,
+      "isBottleneck": false,
+      "cxRole": "hygiene",
+      "emotion": 3,
+      "emotionNote": "Dễ nhận diện nhờ ô đỏ và mặt tiền ngã tư, nhưng điểm rơi nhẹ tại các quán chật hẹp hoặc có thu phí giữ xe không rõ trước.",
+      "peakEndTag": "Hygiene · Ấn tượng đầu",
+      "waitDesign": {
+        "preProcessAck": "Bảo vệ chào khách, chỉ ngay ô đỗ xe trống và thông báo rõ chính sách gửi xe miễn phí hay thu phí.",
+        "occupiedStrategy": "Bảng menu ngoài trời và ô đỏ giúp khách xem trước nhóm món trong lúc di chuyển từ bãi xe vào cửa.",
+        "explanationCopy": "Khi bãi xe trước quán đầy vào giờ cao điểm, bảo vệ chỉ ngay điểm gửi xe phụ liên kết cách dưới 100m.",
+        "completionFeedback": "Khách bước qua cửa kính mát lạnh và thấy rõ quầy gọi món ngay trong tầm mắt."
+      },
+      "physicalEvidence": [
+        "Mặt tiền kính khung sắt đen cùng mái hiên ô đỏ đặc trưng tại góc ngã tư",
+        "Bảng thông báo giờ mở cửa và quy định gửi xe đặt ngay cổng vào",
+        "Không gian máy lạnh sáng ấm ngay khi mở cửa kính bước vào"
+      ],
+      "digitalEvidence": [
+        "Vị trí cửa hàng và giờ mở cửa thực tế trên Google Maps",
+        "Định vị chi nhánh gần nhất trên ứng dụng HighlandsĐI"
+      ],
+      "customerFlows": [
+        {
+          "label": "Kịch bản A: Khách vãng lai mặt phố / ngã tư",
+          "connectorBefore": null,
+          "color": "c1",
+          "steps": [
+            { "num": 1, "text": "Nhìn thấy bảng hiệu đỏ tại ngã tư hoặc tra Google Maps rồi chạy xe vào bãi giữ." },
+            { "num": 2, "text": "Nhận thẻ xe, kiểm tra phí gửi xe niêm yết và bước thẳng vào quầy gọi món." }
+          ]
+        },
+        {
+          "label": "Kịch bản B: Khách đi làm / TTTM / Drive-Thru",
+          "connectorBefore": "hoặc",
+          "color": "c4",
+          "steps": [
+            { "num": 1, "text": "Cư dân tòa nhà hoặc khách TTTM đi bộ thẳng vào sảnh quán không cần gửi xe riêng." },
+            { "num": 2, "text": "Khách đi vội rẽ thẳng vào làn Drive-Thru xe máy tại cửa hàng kiểu mới." }
+          ]
+        }
+      ],
+      "frontstageSteps": [
+        { "step": "Bước 1", "actor": "Bảo vệ", "text": "Chủ động dắt xe, phát thẻ giữ xe và chỉ dẫn vị trí còn trống kèm lời chào ngắn gọn." },
+        { "step": "Bước 2", "actor": "Quản lý ca", "text": "Kiểm tra vệ sinh mặt tiền, cửa kính, bảng thông báo phí xe và nhiệt độ điều hòa trước mỗi khung cao điểm." }
+      ],
+      "backstageSteps": [
+        { "step": "Bước 1", "actor": "CSKH & CRM", "text": "Cập nhật chính xác giờ mở cửa từng chi nhánh, tình trạng bãi xe và phản hồi review 1-2 sao về giữ xe trên Google Maps." }
+      ],
+      "support": [
+        { "actor": "Hệ thống", "text": "Dữ liệu định vị 1.117 điểm bán đồng bộ giữa website, Google Maps và app HighlandsĐI." }
+      ],
+      "failPoint": "Nhiều đánh giá thấp bắt nguồn từ phí giữ xe phát sinh bất ngờ hoặc thái độ giữ xe cộc lốc ở các quán mặt phố trung tâm chật hẹp.",
+      "mitigation": "Niêm yết công khai bảng giá/miễn phí gửi xe ngay lối vào, giao chuẩn chào hỏi 3 giây cho bảo vệ và đưa thông tin bãi xe lên Google Maps.",
+      "recoveryPlaybook": {
+        "trigger": "Bãi xe đầy gây ùn tắc vỉa hè hoặc khách bức xúc vì phát sinh phí gửi xe không được báo trước.",
+        "owner": "Quản lý ca",
+        "sla": "Dưới 60 giây tại cổng",
+        "action": "Ra xin lỗi trực tiếp, chỉ ngay bãi gửi xe phụ gần nhất và hỗ trợ hướng dẫn đặt trước mang đi nếu khách gấp giờ họp.",
+        "compensation": "Hỗ trợ hoàn phí gửi xe phát sinh (nếu lỗi không niêm yết rõ) bằng mã giảm 10.000đ trên bill tại chỗ."
+      },
+      "inventoryMapping": [
+        {
+          "actor": "Bảo vệ",
+          "action": "Sắp xếp phương tiện và minh bạch chính sách giữ xe tại cửa",
+          "items": [
+            "Thẻ giữ xe đánh số",
+            "Bảng niêm yết chính sách gửi xe"
+          ],
+          "catalogIds": ["inv-01", "inv-02"]
+        },
+        {
+          "actor": "Quản lý ca",
+          "action": "Đảm bảo không gian sảnh đón sạch mát trước ca cao điểm",
+          "items": [
+            "Phiếu kiểm tra sảnh đầu ca"
+          ],
+          "catalogIds": ["inv-03"]
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "code": "S2",
+      "name": "2. Xem menu & quyết định món",
+      "en": "Menu Browsing & Anchoring",
+      "goal": "Chọn nhanh món hợp khẩu vị và ngân sách trong vài chục giây nhờ cấu trúc giá 3 nhóm quen thuộc (Mỏ neo 29k kéo lưu lượng).",
+      "timeOffPeak": "1 - 2 phút",
+      "timePeak": "1 - 2 phút",
+      "maxOff": 2,
+      "maxPeak": 2,
+      "isStayPhase": false,
+      "isBottleneck": false,
+      "cxRole": "hygiene",
+      "emotion": 4,
+      "emotionNote": "Mức giá Phin Sữa Đá cỡ nhỏ 29.000đ khóa tâm lý dễ chịu, giúp khách không mất công cân nhắc khi ghé uống hằng ngày.",
+      "peakEndTag": "Hygiene · Phễu giá 29k",
+      "waitDesign": {
+        "preProcessAck": "Bảng menu điện tử sáng rõ phía trên quầy giúp khách đọc món ngay khi đang đứng xếp hàng.",
+        "occupiedStrategy": "Bố trí 3 cột trực quan (Phin · Trà · Freeze) cùng kệ bánh mì que nóng ngay tầm mắt để khách tận dụng thời gian chờ.",
+        "explanationCopy": "Gắn nhãn tạm hết hàng trực tiếp trên bảng món điện tử thay vì chờ khách tới quầy mới báo.",
+        "completionFeedback": "Khách chốt xong món chính và nhận ra ngay combo bánh hoặc nâng cỡ tiết kiệm."
+      },
+      "physicalEvidence": [
+        "Bảng menu 3 cột cỡ lớn nổi bật mức giá 29.000đ cho Phin Sữa Đá cỡ S",
+        "Tủ kính trưng bày bánh mì que nóng vàng giòn và bánh ngọt cạnh thu ngân",
+        "Kệ sản phẩm cà phê đóng gói mang về trưng bày gọn dọc quầy"
+      ],
+      "digitalEvidence": [
+        "Thực đơn và giá đồng nhất trên ứng dụng HighlandsĐI",
+        "Bảng giá trên ShopeeFood và GrabFood (cao hơn quầy 15-25% bù phí sàn)"
+      ],
+      "customerFlows": [
+        {
+          "label": "Kịch bản A: Khách quen uống hằng ngày",
+          "connectorBefore": null,
+          "color": "c1",
+          "steps": [
+            { "num": 1, "text": "Chọn thẳng Phin Sữa Đá, PhinDi hoặc Trà Sen Vàng quen thuộc mà không cần đọc lại toàn bộ menu." }
+          ]
+        },
+        {
+          "label": "Kịch bản B: Khách mới / Nhóm gia đình cuối tuần",
+          "connectorBefore": "hoặc",
+          "color": "c4",
+          "steps": [
+            { "num": 1, "text": "Đọc menu 3 trụ cột (Cà phê · Trà · Freeze), xem hình ảnh món theo mùa và cân nhắc thêm bánh mì que." }
+          ]
+        }
+      ],
+      "frontstageSteps": [
+        { "step": "Bước 1", "actor": "Quản lý ca", "text": "Đảm bảo tủ bánh mì que đầy hàng đúng giờ cao điểm sáng và cập nhật tức thời nhãn hết hàng nếu thiếu nguyên liệu." },
+        { "step": "Bước 2", "actor": "Thu ngân", "text": "Sẵn sàng gợi ý món bán chạy nhất theo nhu cầu (uống tỉnh táo sáng, thanh mát chiều, ít ngọt cho nhóm gia đình)." }
+      ],
+      "backstageSteps": [
+        { "step": "Bước 1", "actor": "Hệ thống", "text": "Đồng bộ giá menu, combo mùa và trạng thái còn hàng giữa R-Keeper POS và bảng menu tại quầy." }
+      ],
+      "support": [
+        { "actor": "CSKH & CRM", "text": "Chiến lược giá mỏ neo 29k kết hợp bước nhảy S lên M (+34,5%) và nhóm Trà/Freeze giúp giữ biên gộp bán lẻ quanh 73%." }
+      ],
+      "failPoint": "Khách xếp hàng 5 phút đến lượt gọi món mới biết món yêu thích hoặc bánh mì que vừa hết hàng.",
+      "mitigation": "Cập nhật trạng thái tạm hết hàng ngay trên bảng menu trước khi khách vào hàng và chuẩn bị sẵn kịch bản gợi ý món thay thế cùng tầm giá.",
+      "recoveryPlaybook": {
+        "trigger": "Món khách chọn trên bảng menu bị hết nguyên liệu hoặc hết bánh nóng.",
+        "owner": "Thu ngân",
+        "sla": "Ngay lập tức (dưới 15 giây)",
+        "action": "Xin lỗi ngắn gọn, đề xuất 1 món tương đương vị (ví dụ Trà Thạch Đào thay Trà Sen khi hết sen) kèm thời gian nướng mẻ bánh kế tiếp.",
+        "compensation": "Miễn phí nâng 1 cỡ hoặc tặng kèm 1 topping thay thế tương đương nếu món hết do lỗi chưa gỡ bảng."
+      },
+      "inventoryMapping": [
+        {
+          "actor": "Quản lý ca",
+          "action": "Duy trì trưng bày menu rõ nét và tủ bánh mì que nóng",
+          "items": [
+            "Bảng menu treo tường",
+            "Tủ kính hâm nóng bánh mì que"
+          ],
+          "catalogIds": ["inv-04", "inv-05"]
+        },
+        {
+          "actor": "Hệ thống",
+          "action": "Đồng bộ dữ liệu giá bán và trạng thái tồn món tức thời",
+          "items": [
+            "Phần mềm đồng bộ menu trung tâm"
+          ],
+          "catalogIds": ["inv-06"]
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "code": "S3",
+      "name": "3. Xếp hàng, gọi món & upsell",
+      "en": "Ordering & Smart Upsell",
+      "goal": "Gọi đúng món, áp dụng voucher mượt mà và được tư vấn nâng cỡ hoặc thêm bánh tự nhiên (Đẩy AOV vượt sàn 50.000đ).",
+      "timeOffPeak": "1 - 2 phút",
+      "timePeak": "3 - 6 phút",
+      "maxOff": 2,
+      "maxPeak": 6,
+      "isStayPhase": false,
+      "isBottleneck": true,
+      "cxRole": "hygiene",
+      "emotion": 4,
+      "emotionNote": "Khách thích cảm giác có lợi khi nâng cỡ M (+10k) hoặc ghép bánh mì que 19k để vượt mốc 50.000đ nhận 1 tem TemĐI.",
+      "peakEndTag": "Hygiene · Đòn bẩy AOV 50k",
+      "waitDesign": {
+        "preProcessAck": "Thu ngân gật đầu chào và xác nhận ánh mắt với khách kế tiếp trong vòng 10 giây khi đang chốt bill trước.",
+        "occupiedStrategy": "Kệ khuyến mãi nhỏ trước quầy nhắc rõ mốc hóa đơn 50.000đ nhận 1 TemĐI để khách tự chuẩn bị lựa chọn.",
+        "explanationCopy": "Mở thêm luồng order phụ hoặc hướng dẫn đặt qua app HighlandsĐI khi hàng xếp trên 6 người.",
+        "completionFeedback": "Thu ngân đọc lại đầy đủ tên món, cỡ ly, mức đường đá và tổng tiền trước khi thanh toán."
+      },
+      "physicalEvidence": [
+        "Quầy thu ngân sạch sẽ với bảng nhắc mốc tích TemĐI 50.000đ",
+        "Hàng chờ phân luồng gọn không chắn lối ra nhận nước"
+      ],
+      "digitalEvidence": [
+        "Gợi ý nâng cỡ M hoặc L và combo bánh trên ứng dụng HighlandsĐI",
+        "Điều kiện mã E-voucher hiển thị ngắn gọn trên màn hình ví/Zalo"
+      ],
+      "customerFlows": [
+        {
+          "label": "Nhánh chung: Khách gọi món tại quầy",
+          "connectorBefore": null,
+          "color": "c5",
+          "steps": [
+            { "num": 1, "text": "Đọc món, chọn cỡ S/M/L, tùy chỉnh mức đá/đường hoặc thêm thạch." }
+          ]
+        },
+        {
+          "label": "Nhánh A: Upsell vượt ngưỡng TemĐI 50.000đ",
+          "connectorBefore": "↓ rẽ nhánh",
+          "color": "c2",
+          "steps": [
+            { "num": 1, "text": "Đồng ý nâng từ cỡ S lên M hoặc gọi kèm bánh mì que 19k để đủ mốc 50.000đ lấy 1 tem (9 tem tặng 1 ly S)." }
+          ]
+        },
+        {
+          "label": "Nhánh B: Áp mã khuyến mãi / Đặt trước app",
+          "connectorBefore": "hoặc",
+          "color": "c3",
+          "steps": [
+            { "num": 1, "text": "Đưa mã voucher Zalo/MoMo/HighlandsĐI quét tại quầy hoặc đi thẳng tới quầy nhận đơn đã đặt trên app." }
+          ]
+        }
+      ],
+      "frontstageSteps": [
+        { "step": "Bước 1", "actor": "Thu ngân", "text": "Gợi ý đúng 1 câu ngắn nâng cỡ M/L hoặc ghép bánh mì que khi hóa đơn sát mốc 50.000đ." },
+        { "step": "Bước 2", "actor": "Thu ngân", "text": "Kiểm tra nhanh điều kiện mã khuyến mãi trước khi bấm tổng tiền và xác nhận lại khẩu vị." }
+      ],
+      "backstageSteps": [
+        { "step": "Bước 1", "actor": "Hệ thống", "text": "Tự động kiểm tra mã giảm giá, tính chiết khấu ròng và tách bill riêng cho quầy pha chế." }
+      ],
+      "support": [
+        { "actor": "CSKH & CRM", "text": "Kịch bản upsell dựa trên Goal-Gradient Effect: tặng 1 ly S (~5.5k-9.3k COGS) trên >=450k doanh thu chỉ tốn 1,2%-2,1% chi phí thưởng." }
+      ],
+      "failPoint": "Mã voucher E-voucher bị từ chối vì sai khung giờ hoặc sai cỡ ly gây ùn tắc hàng chờ và khiến khách lúng túng tại quầy.",
+      "mitigation": "Xác thực mã tự động trước khi thu tiền, in rõ điều kiện áp dụng cỡ ly bằng chữ to và trao quyền cho thu ngân chuyển nhanh sang combo tương đương.",
+      "recoveryPlaybook": {
+        "trigger": "Mã giảm giá trên app hoặc ví đối tác quét lỗi hoặc không áp dụng được cho món khách đã gọi.",
+        "owner": "Thu ngân",
+        "sla": "Dưới 30 giây tại quầy",
+        "action": "Không để khách đứng loay hoay mở nhiều app làm kẹt hàng; giải thích rõ 1 câu điều kiện mã và gợi ý đổi món/cỡ hợp lệ ngay.",
+        "compensation": "Nếu lỗi kỹ thuật hệ thống POS (mã còn hạn nhưng không quét được), Quản lý ca duyệt áp giảm tương đương tại quầy."
+      },
+      "inventoryMapping": [
+        {
+          "actor": "Thu ngân",
+          "action": "Nhập đơn nhanh, quét voucher và nhắc mốc ưu đãi",
+          "items": [
+            "Máy POS cảm ứng R-Keeper",
+            "Máy quét mã vạch voucher",
+            "Bảng standee nhắc mốc TemĐI"
+          ],
+          "catalogIds": ["inv-07", "inv-08", "inv-09"]
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "code": "S4",
+      "name": "4. Thanh toán QR & tích điểm một chạm",
+      "en": "Unified Payment & Loyalty",
+      "goal": "Thanh toán dưới 30 giây, tự động tích lũy DRIPS cùng TemĐI và biết rõ cách lấy hóa đơn VAT mà không phải quét 3 mã rời rạc.",
+      "timeOffPeak": "0,5 - 1 phút",
+      "timePeak": "1 - 2 phút",
+      "maxOff": 1,
+      "maxPeak": 2,
+      "isStayPhase": false,
+      "isBottleneck": false,
+      "cxRole": "hygiene",
+      "emotion": 4,
+      "emotionNote": "Thanh toán VietQRPay rất nhanh (15-30 giây); trải nghiệm càng mượt nếu gom bước tích điểm app và VAT trên cùng luồng.",
+      "peakEndTag": "Hygiene · Nối liền 3 hệ thống",
+      "waitDesign": {
+        "preProcessAck": "Màn hình phụ hướng về phía khách hiện rõ số tiền cuối cùng và mã QR động ngay khi bấm chốt đơn.",
+        "occupiedStrategy": "Trong lúc chờ ngân hàng xác nhận (2-5 giây), màn hình hiển thị số tem còn thiếu để đổi ly miễn phí.",
+        "explanationCopy": "Nếu mạng ngân hàng chậm trên 10 giây, Thu ngân chủ động kiểm tra trạng thái chờ trên POS thay vì bắt khách chuyển lại.",
+        "completionFeedback": "Âm báo thành công, in hóa đơn nhiệt có mã QR hóa đơn VAT và trao ngay thẻ rung."
+      },
+      "physicalEvidence": [
+        "Biên lai nhiệt rõ nét có in mã tra cứu QR hóa đơn điện tử Bkav eHoadon",
+        "Bảng mã VietQRPay đặt gọn tại mép quầy thu ngân"
+      ],
+      "digitalEvidence": [
+        "Màn hình xác nhận cộng điểm DRIPS và TemĐI tức thời trên app HighlandsĐI",
+        "Biên nhận chuyển khoản ngân hàng hoặc ví MoMo / ZaloPay"
+      ],
+      "customerFlows": [
+        {
+          "label": "Kịch bản A: Khách thanh toán VietQRPay / Ví điện tử",
+          "connectorBefore": null,
+          "color": "c1",
+          "steps": [
+            { "num": 1, "text": "Mở app HighlandsĐI quét thành viên hoặc đọc số điện thoại tích điểm." },
+            { "num": 2, "text": "Quét mã VietQRPay hiển thị trên quầy trong 15-30 giây để hoàn tất." }
+          ]
+        },
+        {
+          "label": "Nhánh mở rộng: Khách nhóm doanh nghiệp cần VAT 8%",
+          "connectorBefore": "↓ rẽ nhánh",
+          "color": "c6",
+          "steps": [
+            { "num": 1, "text": "Nhận bill nhiệt có sẵn mã QR Bkav eHoadon để tự điền MST công ty trong ngày nhận hóa đơn GTGT 8%." }
+          ]
+        }
+      ],
+      "frontstageSteps": [
+        { "step": "Bước 1", "actor": "Thu ngân", "text": "Cho phép đọc nhanh số điện thoại tích điểm khi khách vội, xác nhận chuyển khoản VietQRPay thành công rồi giao thẻ rung." },
+        { "step": "Bước 2", "actor": "Thu ngân", "text": "Khoanh tròn mã QR hóa đơn VAT và nhắc hạn nhập thông tin ngay trên bill cho đơn từ 5 ly trở lên." }
+      ],
+      "backstageSteps": [
+        { "step": "Bước 1", "actor": "Hệ thống", "text": "Liên thông dữ liệu giao dịch từ Dcorp R-Keeper sang Microsoft Dynamics 365 ERP và hệ thống Bkav eHoadon chốt ca." },
+        { "step": "Bước 2", "actor": "Hệ thống", "text": "Cộng tự động điểm DRIPS (theo giá trị tiền) và 1 TemĐI (nếu bill >=50.000đ) vào tài khoản thành viên." }
+      ],
+      "support": [
+        { "actor": "Hệ thống", "text": "Hạ tầng thanh toán VietQRPay, R-Keeper, ERP Dynamics 365 và Bkav eHoadon theo chuẩn VAT 8% (NQ 204/2025/QH15)." }
+      ],
+      "failPoint": "Khách phải thao tác tách rời giữa 3 công cụ (mã HighlandsĐI, mã VietQRPay và QR lấy VAT Bkav), hoặc bị trừ tiền app nhưng máy POS chưa nhận báo có.",
+      "mitigation": "Duy trì kịch bản đối soát chuyển khoản 20 giây cho thu ngân, cho phép tích điểm bằng SĐT trong giờ cao điểm và khoanh rõ vị trí QR VAT trên cùng 1 tờ biên lai.",
+      "recoveryPlaybook": {
+        "trigger": "Khách đã bị trừ tiền chuyển khoản nhưng POS chưa nhảy trạng thái thanh toán thành công.",
+        "owner": "Thu ngân",
+        "sla": "Dưới 60 giây tại quầy",
+        "action": "Chụp lại mã giao dịch ngân hàng, kiểm tra đối soát nhanh trên cổng thanh toán với Quản lý ca và tuyệt đối không yêu cầu khách trả thêm lần 2.",
+        "compensation": "Phát nước ngay cho khách theo bill tạm nếu lỗi nghẽn mạng ngân hàng và gửi biên nhận xác nhận qua SĐT trong 15 phút."
+      },
+      "inventoryMapping": [
+        {
+          "actor": "Thu ngân",
+          "action": "Xử lý thanh toán không tiền mặt và in biên lai VAT",
+          "items": [
+            "Bảng mã QR VietQRPay động",
+            "Máy in hóa đơn nhiệt",
+            "Cuộn giấy in nhiệt K80"
+          ],
+          "catalogIds": ["inv-10", "inv-11", "inv-12"]
+        },
+        {
+          "actor": "Hệ thống",
+          "action": "Cấp mã hóa đơn GTGT và cộng điểm thành viên tự động",
+          "items": [
+            "Phần mềm hóa đơn Bkav eHoadon",
+            "Hệ thống ERP Microsoft Dynamics 365"
+          ],
+          "catalogIds": ["inv-13", "inv-14"]
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "code": "S5",
+      "name": "5. Cầm thẻ rung chờ nước giờ cao điểm",
+      "en": "Queueing & Wait Transparency",
+      "goal": "Biết rõ tiến độ làm món, không phải đứng chen chúc trước quầy và nhận đồ trong thời gian chấp nhận được (Xóa bất an chờ đợi).",
+      "timeOffPeak": "3 - 7 phút",
+      "timePeak": "8 - 14 phút",
+      "maxOff": 7,
+      "maxPeak": 14,
+      "isStayPhase": false,
+      "isBottleneck": true,
+      "cxRole": "hygiene",
+      "emotion": 3,
+      "emotionNote": "Điểm nghẽn lớn nhất toàn hành trình: giờ vắng 3-7 phút rất thoải mái, nhưng giờ cao điểm đơn app dồn chung quầy dễ kéo lên 10-20 phút.",
+      "peakEndTag": "Hygiene · Điểm nghẽn lớn nhất",
+      "waitDesign": {
+        "preProcessAck": "Trao ngay thẻ rung đen có đèn báo và nói rõ thời gian dự kiến nếu hàng chờ trên 7 ly.",
+        "occupiedStrategy": "Thẻ rung giải phóng khách về ngồi bàn thay vì đứng xếp hàng chật cứng, hoặc đọc kệ cà phê đóng gói ngay cạnh quầy trả nước.",
+        "explanationCopy": "Khi đơn ShopeeFood/GrabFood tăng đột biến, bảng nhỏ tại quầy trả món báo trung thực thời gian chờ hiện tại (ví dụ: 10-12 phút).",
+        "completionFeedback": "Thẻ rung phát sáng đèn đỏ, rung nhẹ kèm tiếng bíp rõ; đơn hạng Black trên app được ưu tiên chuẩn bị trước."
+      },
+      "physicalEvidence": [
+        "Thiết bị thẻ rung hình vuông màu đen nhám báo hiệu rõ ràng",
+        "Kệ đặt sẵn ống hút, khăn giấy và nước lọc tự phục vụ sạch sẽ"
+      ],
+      "digitalEvidence": [
+        "Trạng thái chuẩn bị món và nhãn đơn ưu tiên hạng Black trên app HighlandsĐI",
+        "Thời gian dự kiến hoàn thành đơn hiển thị cho tài xế app giao hàng"
+      ],
+      "customerFlows": [
+        {
+          "label": "Kịch bản A: Khách ngồi tại quán",
+          "connectorBefore": null,
+          "color": "c1",
+          "steps": [
+            { "num": 1, "text": "Cầm thẻ rung về bàn tìm chỗ ngồi, cất đồ và mở điện thoại/laptop trong lúc chờ." },
+            { "num": 2, "text": "Khi thẻ rung kêu, đi tới quầy trả nước đổi thẻ lấy khay đồ uống." }
+          ]
+        },
+        {
+          "label": "Kịch bản B: Khách mua mang đi / Drive-Thru / Black Priority",
+          "connectorBefore": "hoặc",
+          "color": "c5",
+          "steps": [
+            { "num": 1, "text": "Đứng chờ thoáng cạnh kệ nhận nước hoặc ngồi trên xe máy tại làn Drive-Thru (3-5 phút)." },
+            { "num": 2, "text": "Khách hạng Black đặt qua app được ưu tiên làm trước để rút ngắn chờ giờ sáng." }
+          ]
+        }
+      ],
+      "frontstageSteps": [
+        { "step": "Bước 1", "actor": "Barista", "text": "Bấm gọi thẻ rung đúng thứ tự FIFO kết hợp tách nhãn ưu tiên đơn khách hạng Black và đơn chờ quá 10 phút." },
+        { "step": "Bước 2", "actor": "Quản lý ca", "text": "Chủ động điều phối thêm nhân sự part-time hỗ trợ ra đá xay/trà khi tồn đơn tại quầy vượt ngưỡng 8 ly." }
+      ],
+      "backstageSteps": [
+        { "step": "Bước 1", "actor": "Barista", "text": "Pha sẵn mẻ cốt cà phê Phin và trà Ô Long theo khung giờ trước cao điểm để rút ngắn thời gian từng ly xuống dưới 45 giây." },
+        { "step": "Bước 2", "actor": "Hệ thống", "text": "Gom và phân luồng vé pha chế KDS theo thứ tự ưu tiên giữa quầy, app HighlandsĐI và sàn giao hàng ngoài." }
+      ],
+      "support": [
+        { "actor": "Hệ thống", "text": "Mô hình tự phục vụ thẻ rung kết hợp 65-70% ca part-time linh hoạt nén Loaded Labor xuống 16,5% doanh thu quán." }
+      ],
+      "failPoint": "Hàng chờ tại quầy kéo dài 10-20 phút không có thông báo ETA khi đơn ShopeeFood/GrabFood đổ ồ ạt chung một quầy bar; tiếng thẻ rung kêu dày gây ồn.",
+      "mitigation": "Cảnh báo rõ ETA khi tồn đơn >7 ly, tách vạch nhận đơn cho tài xế app giao hàng đứng lệch khỏi khách ngồi và bật luồng điều phối thêm người vào quầy đá xay giờ cao điểm.",
+      "recoveryPlaybook": {
+        "trigger": "Khách chờ quá 12 phút chưa rung thẻ hoặc nhận sai món tại quầy trả nước.",
+        "owner": "Quản lý ca",
+        "sla": "Dưới 60 giây từ lúc phát hiện",
+        "action": "Xin lỗi chủ động kèm giải thích ngắn nguyên nhân dồn đơn, đẩy ly của khách lên đầu hàng làm trước ngay tại quầy.",
+        "compensation": "Tặng 1 coupon giảm 100% cỡ nhỏ cho lần kế tiếp hoặc tặng 1 bánh mì que nếu khách trễ giờ và tổng chờ vượt 15 phút."
+      },
+      "inventoryMapping": [
+        {
+          "actor": "Barista",
+          "action": "Pha chế chuẩn hóa nhanh và gọi khách nhận món không ồn",
+          "items": [
+            "Bộ thẻ rung tự phục vụ",
+            "Đế sạc thẻ rung tại quầy",
+            "Bình ủ cà phê phin mẻ lớn",
+            "Màn hình hiển thị thứ tự pha chế"
+          ],
+          "catalogIds": ["inv-15", "inv-16", "inv-17", "inv-18"]
+        },
+        {
+          "actor": "Quản lý ca",
+          "action": "Thông báo minh bạch ETA và kiểm soát lưu lượng cao điểm",
+          "items": [
+            "Bảng hiển thị thời gian chờ dự kiến"
+          ],
+          "catalogIds": ["inv-19"]
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "code": "S6",
+      "name": "6. Nhận ly nước & khoảnh khắc thưởng thức",
+      "en": "Beverage Hand-off & Signature Peak #1",
+      "goal": "Cầm trên tay ly nước chuẩn vị quen thuộc (Phin đậm, Trà Sen giòn, Freeze mát lạnh) sạch sẽ, đúng yêu cầu đường đá.",
+      "timeOffPeak": "1 - 2 phút",
+      "timePeak": "1 - 2 phút",
+      "maxOff": 2,
+      "maxPeak": 2,
+      "isStayPhase": false,
+      "isBottleneck": false,
+      "cxRole": "signature-peak",
+      "emotion": 5,
+      "emotionNote": "Đỉnh cảm xúc #1 (Peak-End Rule): vị đậm đà ổn định trên toàn hệ thống 1.117 quán cộng không gian sáng thoáng tạo cảm giác đáng tin cậy.",
+      "peakEndTag": "Signature Peak #1 · Chuẩn vị quen",
+      "waitDesign": {
+        "preProcessAck": "Kiểm tra nhanh nắp đậy, ống hút và tem món trên thành ly trước khi đẩy khay ra quầy.",
+        "occupiedStrategy": "Khu lấy đồ tự chọn sạch sẽ ngay sát điểm trả món giúp khách chủ động thêm đường, khăn và ống hút.",
+        "explanationCopy": "Barista gọi đúng tên món kèm ghi chú thay đổi (ít đá, thêm topping) khi trao tay.",
+        "completionFeedback": "Khách nhấp ngụm đầu tiên cảm nhận đúng vị chuẩn Highlands ngay tại bàn."
+      },
+      "physicalEvidence": [
+        "Ly nhựa trong suốt lộ rõ tầng Phin Sữa Đá, hạt sen củ năng Trà Sen Vàng hoặc kem tươi Freeze",
+        "Túi giấy kraft đựng bánh mì que nóng giòn không bị thấm dầu",
+        "Khay gỗ hoặc nhựa sạch sẽ không đọng nước thừa"
+      ],
+      "digitalEvidence": [
+        "Tem nhãn in rõ tên món, cỡ ly và mức đường đá dán trên thân ly"
+      ],
+      "customerFlows": [
+        {
+          "label": "Nhánh A: Khách uống tại quán",
+          "connectorBefore": null,
+          "color": "c2",
+          "steps": [
+            { "num": 1, "text": "Đổi thẻ rung nhận khay nước, tự lấy ống hút và khăn giấy tại quầy phụ rồi mang về bàn." },
+            { "num": 2, "text": "Nhấp ngụm đầu tiên cảm nhận hương vị quen thuộc giữa không gian sáng thoáng." }
+          ]
+        },
+        {
+          "label": "Nhánh B: Khách mang đi / Giao hàng",
+          "connectorBefore": "hoặc",
+          "color": "c4",
+          "steps": [
+            { "num": 1, "text": "Nhận ly đóng nắp chặt đặt trong túi quai cầm hoặc túi giao hàng niêm phong chắc chắn." }
+          ]
+        }
+      ],
+      "frontstageSteps": [
+        { "step": "Bước 1", "actor": "Barista", "text": "Kiểm tra trực quan định lượng topping, lớp foam, độ sạch miệng ly và xác nhận đúng ghi chú trước khi trao khách." },
+        { "step": "Bước 2", "actor": "Barista", "text": "Chào ngắn thân thiện và nhắc vị trí quầy tự lấy khăn giấy/nước lọc." }
+      ],
+      "backstageSteps": [
+        { "step": "Bước 1", "actor": "Barista", "text": "Hiệu chuẩn độ xay, tỷ lệ sữa đặc, trà Ô Long và kiểm tra hạn sử dụng topping theo quy trình SOP đầu mỗi ca." }
+      ],
+      "support": [
+        { "actor": "Hệ thống", "text": "Nguồn cà phê rang chuẩn hóa từ Nhà máy Cái Mép (máy PROBAT Đức) giúp đồng nhất vị trên 1.117 điểm bán." }
+      ],
+      "failPoint": "Ly nước pha lệch vị (quá ngọt hoặc quá nhạt), thiếu topping củ năng/hạt sen hoặc đổ nước khi mang đi.",
+      "mitigation": "Dùng dụng cụ định lượng tiêu chuẩn cho từng công thức, kiểm tra tem ghi chú 2 lớp và dán băng dính nắp cho đơn mang đi/giao hàng.",
+      "recoveryPlaybook": {
+        "trigger": "Khách báo nước bị pha nhầm đường đá, thiếu topping hoặc tràn nước ra ngoài ly.",
+        "owner": "Barista",
+        "sla": "Làm lại ngay dưới 90 giây",
+        "action": "Xin lỗi ngay không tranh cãi đúng sai, thu hồi ly lỗi và pha mới ưu tiên ngoài hàng chờ FIFO.",
+        "compensation": "Đổi miễn phí 100% ly mới đúng chuẩn và tặng thêm 1 topping nếu khách phải đi lại lần hai."
+      },
+      "inventoryMapping": [
+        {
+          "actor": "Barista",
+          "action": "Đóng gói chuẩn sạch và định lượng chuẩn vị cho từng món",
+          "items": [
+            "Ly nhựa nắp cầu trong suốt",
+            "Máy in tem nhãn món trên ly",
+            "Túi giấy kraft đựng bánh mì que",
+            "Bộ dụng cụ định lượng pha chế"
+          ],
+          "catalogIds": ["inv-20", "inv-21", "inv-22", "inv-23"]
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "code": "S7",
+      "name": "7. Ngồi làm việc, tụ tập & gọi món lần 2",
+      "en": "Third Place Stay & Signature Peak #2",
+      "goal": "Tận hưởng 1-3 giờ ngồi mát làm việc, học bài hoặc gặp gỡ bạn bè thoải mái với Wi-Fi, ổ cắm và nhà vệ sinh sạch sẽ (Kích hoạt gọi món lần 2).",
+      "timeOffPeak": "60 - 150 phút",
+      "timePeak": "45 - 120 phút",
+      "maxOff": 150,
+      "maxPeak": 120,
+      "isStayPhase": true,
+      "isBottleneck": true,
+      "cxRole": "signature-peak",
+      "emotion": 5,
+      "emotionNote": "Đỉnh cảm xúc #2 khi ngồi ổn định tại bàn dài/view hồ, nhưng rất dễ rớt điểm nếu Wi-Fi chập chờn, WC bẩn hoặc bị nhắc ngồi lâu thô cứng.",
+      "peakEndTag": "Signature Peak #2 · Không gian Third Place",
+      "waitDesign": {
+        "preProcessAck": "Phân vùng ghế rõ ràng ngay từ cách bài trí (bàn dài ổ cắm cho laptop, sofa/bàn tròn cho nhóm nói chuyện).",
+        "occupiedStrategy": "Âm nhạc nhẹ đều, ánh sáng vàng ấm và view kính lớn tạo cảm giác dễ chịu giúp khách ngồi lâu và phát sinh nhu cầu gọi thêm nước/bánh.",
+        "explanationCopy": "Nếu khu vực ổ cắm kín chỗ, nhân viên hướng dẫn vị trí dự phòng hoặc sạc tạm gọn gàng tại góc kỹ thuật (nếu có).",
+        "completionFeedback": "Không gian gọn gàng, nhà vệ sinh sạch định kỳ và bảng QR nhỏ trên bàn giúp khách gọi thêm món lần 2 không phải thu dọn đồ đạc."
+      },
+      "physicalEvidence": [
+        "Bàn gỗ dài có ổ cắm điện dọc tường và ghế nhóm thoải mái",
+        "Đèn thả mây tre ánh sáng vàng ấm kết hợp view cửa kính lớn (như Flagship 28 Thanh Niên)",
+        "Nhà vệ sinh sạch sẽ có bảng ký kiểm tra theo giờ"
+      ],
+      "digitalEvidence": [
+        "Mạng Wi-Fi miễn phí đăng nhập nhanh ổn định cả trên macOS và điện thoại",
+        "Thông báo gợi ý combo chiều trên app HighlandsĐI khi khách ở quán"
+      ],
+      "customerFlows": [
+        {
+          "label": "Kịch bản A: Dân văn phòng / Sinh viên ngồi làm việc 2-4 giờ",
+          "connectorBefore": null,
+          "color": "c1",
+          "steps": [
+            { "num": 1, "text": "Chọn bàn dài sát tường có ổ cắm, kết nối Wi-Fi và làm việc/học tập." },
+            { "num": 2, "text": "Sau 1,5-2 giờ có thể gọi thêm 1 chai nước, trà hoặc bánh ngọt để nạp năng lượng." }
+          ]
+        },
+        {
+          "label": "Kịch bản B: Nhóm bạn / Gia đình trò chuyện cuối tuần",
+          "connectorBefore": "hoặc",
+          "color": "c3",
+          "steps": [
+            { "num": 1, "text": "Ngồi khu bàn tròn/ngoài trời ô đỏ, chụp ảnh trò chuyện và sử dụng nhà vệ sinh tại quán." }
+          ]
+        }
+      ],
+      "frontstageSteps": [
+        { "step": "Bước 1", "actor": "Quản lý ca", "text": "Thực hiện tuần tra sàn và kiểm tra vệ sinh WC, nhiệt độ máy lạnh, độ sạch mặt bàn mỗi 60 phút trong giờ cao điểm." },
+        { "step": "Bước 2", "actor": "Quản lý ca", "text": "Áp dụng cách giao tiếp tôn trọng khi quán quá tải: chỉ gợi ý ghép bàn hoặc combo giờ làm việc, tuyệt đối không nhắc khách đứng dậy vì giá ly nước." }
+      ],
+      "backstageSteps": [
+        { "step": "Bước 1", "actor": "Hệ thống", "text": "Theo dõi tải router Wi-Fi từng quán giờ cao điểm và mở sẵn tuyến kết nối ổn định cho thiết bị macOS/iOS." }
+      ],
+      "support": [
+        { "actor": "CSKH & CRM", "text": "Chiến lược Third Place giúp lấp đầy cả 3 khung giờ sáng-trưa-tối trên cùng 1 hợp đồng thuê 88,5 tr/tháng và tăng CLV." }
+      ],
+      "failPoint": "WC nhanh bẩn giờ đông, Wi-Fi marketing bắt xem quảng cáo rớt mạng trên macOS, điều hòa không đều và nguy cơ khủng hoảng truyền thông nếu nhân viên nhắc khách ngồi quá 60 phút.",
+      "mitigation": "Lập lịch vệ sinh WC cố định 60 phút/lần, tối giản màn hình đăng nhập Wi-Fi 1 chạm, cân chỉnh nhiệt độ gió lạnh và thay quy định nhắc ngồi lâu bằng đào tạo giao tiếp tôn trọng.",
+      "recoveryPlaybook": {
+        "trigger": "Khách phàn nàn WC bẩn, Wi-Fi không kết nối được trên laptop hoặc bàn chưa dọn ly cũ.",
+        "owner": "Quản lý ca",
+        "sla": "Dọn bàn dưới 2 phút · Xử lý WC dưới 10 phút",
+        "action": "Cảm ơn khách báo tin, cử nhân sự dọn/xử lý ngay tại chỗ và bố trí tạm bàn sạch gần nhất nếu cần.",
+        "compensation": "Tặng 1 ly nước lọc hoặc voucher ưu đãi cỡ tiếp theo nếu khách bị gián đoạn làm việc hoặc bức xúc nghiêm trọng."
+      },
+      "inventoryMapping": [
+        {
+          "actor": "Quản lý ca",
+          "action": "Duy trì sạch sẽ khu vệ sinh và bàn ghế suốt 15 giờ mở cửa",
+          "items": [
+            "Bảng theo dõi vệ sinh WC theo giờ",
+            "Bộ khăn lau khử khuẩn mặt bàn"
+          ],
+          "catalogIds": ["inv-24", "inv-25"]
+        },
+        {
+          "actor": "Hệ thống",
+          "action": "Cung cấp kết nối Wi-Fi ổn định cho khách làm việc",
+          "items": [
+            "Bộ phát Wi-Fi công suất cao"
+          ],
+          "catalogIds": ["inv-26"]
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "code": "S8",
+      "name": "8. Rời quán, nhận VAT & giữ nhịp quay lại",
+      "en": "Positive Ending & Habit Retention",
+      "goal": "Rời quán nhẹ nhàng, nhận hóa đơn VAT nhanh nếu cần và thấy rõ động lực quay lại lần sau (Đóng mạch Positive Ending & tăng Frequency).",
+      "timeOffPeak": "1 - 2 phút",
+      "timePeak": "1 - 2 phút",
+      "maxOff": 2,
+      "maxPeak": 2,
+      "isStayPhase": false,
+      "isBottleneck": false,
+      "cxRole": "positive-ending",
+      "emotion": 4,
+      "emotionNote": "Kết thúc tích cực khi khách nhận thông báo tiến độ TemĐI (ví dụ: chỉ còn 2 tem tặng ly Phin), x2 DRIPS Thứ Sáu và hóa đơn VAT gửi email tự động.",
+      "peakEndTag": "Positive Ending · Vòng lặp quay lại",
+      "waitDesign": {
+        "preProcessAck": "Lời chào cảm ơn ngắn từ nhân viên gần cửa hoặc bảo vệ dắt xe ra khi khách rời đi.",
+        "occupiedStrategy": "Kệ thu gom khay nước gọn gần cửa giúp khách tự đặt lại nhẹ nhàng không vướng tay.",
+        "explanationCopy": "Nếu quên nhập mã xuất hóa đơn VAT tại quán, biên lai ghi rõ hotline CSKH 1900 1755 và đường dẫn hỗ trợ trong ngày.",
+        "completionFeedback": "Thông báo đẩy trên app HighlandsĐI cập nhật tổng điểm DRIPS, số TemĐI còn thiếu và mời tham gia Thứ Hai HighlandsĐI."
+      },
+      "physicalEvidence": [
+        "Kệ thu gom khay gọn sạch cạnh cửa ra vào",
+        "Hóa đơn nhiệt ghi rõ đường dẫn tra cứu VAT điện tử"
+      ],
+      "digitalEvidence": [
+        "Thông báo tiến độ TemĐI và hạng thành viên Gold / Platinum / Black trên app HighlandsĐI",
+        "Email hóa đơn GTGT 8% từ Bkav eHoadon",
+        "Ưu đãi x2 DRIPS Thứ Sáu và Thứ Hai HighlandsĐI kéo khách quay lại ngày vắng"
+      ],
+      "customerFlows": [
+        {
+          "label": "Kịch bản A: Khách rời quán mang theo thói quen tích điểm",
+          "connectorBefore": null,
+          "color": "c2",
+          "steps": [
+            { "num": 1, "text": "Đặt lại khay nước (hoặc mang ly đi), nhận lời chào cảm ơn và lấy xe rời quán." },
+            { "num": 2, "text": "Xem thông báo tiến độ TemĐI trên app để quay lại trong tuần." }
+          ]
+        },
+        {
+          "label": "Nhánh mở rộng: Khách có góp ý hoặc cần sửa hóa đơn VAT",
+          "connectorBefore": "↓ rẽ nhánh",
+          "color": "c3",
+          "steps": [
+            { "num": 1, "text": "Quét mã phản hồi nhanh hoặc gọi hotline 1900 1755 để xử lý hóa đơn VAT và góp ý dịch vụ." }
+          ]
+        }
+      ],
+      "frontstageSteps": [
+        { "step": "Bước 1", "actor": "Bảo vệ", "text": "Thu thẻ xe nhanh, hỗ trợ quay đầu xe an toàn và chào tạm biệt thân thiện." }
+      ],
+      "backstageSteps": [
+        { "step": "Bước 1", "actor": "CSKH & CRM", "text": "Tự động kích hoạt chuỗi nhắc nhẹ tiến độ TemĐI, ưu đãi sinh nhật và Thứ Hai HighlandsĐI theo đúng hạng Gold / Platinum / Black." },
+        { "step": "Bước 2", "actor": "CSKH & CRM", "text": "Tiếp nhận phản hồi Google Maps, App Store và yêu cầu điều chỉnh hóa đơn VAT từ khách doanh nghiệp." }
+      ],
+      "support": [
+        { "actor": "Hệ thống", "text": "Kịch bản giữ chân 2 lớp trên HighlandsĐI chuyển khách từ app giao hàng (mất 20-25% phí sàn) về kênh trực tiếp." }
+      ],
+      "failPoint": "Khách quên quét mã xuất VAT đúng ngày phải quay lại quán; đánh giá tiêu cực trên Google Maps không được phản hồi kịp thời.",
+      "mitigation": "In rõ hướng dẫn và hạn xuất VAT ngay trên biên lai, gom toàn bộ khiếu nại trực tuyến vào đầu mối CSKH 1900 1755 phản hồi trong 24 giờ.",
+      "recoveryPlaybook": {
+        "trigger": "Khách nhập sai MST hóa đơn VAT hoặc để lại đánh giá 1-2 sao công khai trên Google Maps / App.",
+        "owner": "CSKH & CRM",
+        "sla": "Phản hồi dưới 2 giờ làm việc · Xử lý VAT trong ngày",
+        "action": "Liên hệ lại qua đúng kênh khách gửi (không bắt ra lại cửa hàng), lập biên bản điều chỉnh/thay thế hóa đơn điện tử Bkav eHoadon và gửi email.",
+        "compensation": "Gửi kèm 1 voucher thức uống cỡ nhỏ cá nhân hóa trên app HighlandsĐI cho trải nghiệm chưa trọn vẹn."
+      },
+      "inventoryMapping": [
+        {
+          "actor": "Bảo vệ",
+          "action": "Hỗ trợ lấy xe an toàn và chào tạm biệt cuối hành trình",
+          "items": [
+            "Thùng thu gom khay nước tự phục vụ"
+          ],
+          "catalogIds": ["inv-27"]
+        },
+        {
+          "actor": "CSKH & CRM",
+          "action": "Chăm sóc sau mua, giữ chân khách hàng và xử lý VAT tập trung",
+          "items": [
+            "Nền tảng CRM ứng dụng HighlandsĐI"
+          ],
+          "catalogIds": ["inv-28"]
+        }
+      ]
+    }
+  ],
+  "inventoryCatalog": [
+    { "id": "inv-01", "item": "Thẻ giữ xe đánh số", "cat": "Vận hành cổng", "actor": "Bảo vệ", "action": "Phát và thu thẻ xe cho khách", "stage": "S1 • Tìm quán, gửi xe & bước vào", "cycle": "Kiểm đếm cuối mỗi ca" },
+    { "id": "inv-02", "item": "Bảng niêm yết chính sách gửi xe", "cat": "Truyền thông điểm bán", "actor": "Bảo vệ", "action": "Thông báo rõ phí hay miễn phí giữ xe", "stage": "S1 • Tìm quán, gửi xe & bước vào", "cycle": "Rà soát hàng tháng" },
+    { "id": "inv-03", "item": "Phiếu kiểm tra sảnh đầu ca", "cat": "Biểu mẫu SOP", "actor": "Quản lý ca", "action": "Kiểm vệ sinh kính, bàn ghế, nhiệt độ điều hòa", "stage": "S1 • Tìm quán, gửi xe & bước vào", "cycle": "Mỗi ca (2 lần/ngày)" },
+    { "id": "inv-04", "item": "Bảng menu treo tường", "cat": "Truyền thông điểm bán", "actor": "Quản lý ca", "action": "Hiển thị 3 nhóm món và mỏ neo 29.000đ", "stage": "S2 • Xem menu & quyết định món", "cycle": "Cập nhật khi đổi mùa/giá" },
+    { "id": "inv-05", "item": "Tủ kính hâm nóng bánh mì que", "cat": "Thiết bị quầy", "actor": "Quản lý ca", "action": "Trưng bày và giữ nóng bánh bán chéo", "stage": "S2 • Xem menu & quyết định món", "cycle": "Vệ sinh cuối mỗi ngày" },
+    { "id": "inv-06", "item": "Phần mềm đồng bộ menu trung tâm", "cat": "Hệ thống IT", "actor": "Hệ thống", "action": "Đồng bộ giá bán và trạng thái hết hàng", "stage": "S2 • Xem menu & quyết định món", "cycle": "Thời gian thực" },
+    { "id": "inv-07", "item": "Máy POS cảm ứng R-Keeper", "cat": "Hệ thống IT", "actor": "Thu ngân", "action": "Nhập đơn và in tách luồng pha chế", "stage": "S3 • Xếp hàng, gọi món & upsell", "cycle": "Bảo trì định kỳ hàng quý" },
+    { "id": "inv-08", "item": "Máy quét mã vạch voucher", "cat": "Thiết bị quầy", "actor": "Thu ngân", "action": "Quét mã HighlandsĐI, Zalo, MoMo tại quầy", "stage": "S3 • Xếp hàng, gọi món & upsell", "cycle": "Kiểm tra đầu mỗi ca" },
+    { "id": "inv-09", "item": "Bảng standee nhắc mốc TemĐI", "cat": "Truyền thông điểm bán", "actor": "Thu ngân", "action": "Nhắc mốc 50.000đ nhận 1 tem tích lũy", "stage": "S3 • Xếp hàng, gọi món & upsell", "cycle": "Thay mới theo chiến dịch" },
+    { "id": "inv-10", "item": "Bảng mã QR VietQRPay động", "cat": "Thiết bị quầy", "actor": "Thu ngân", "action": "Hiển thị số tiền và mã QR thanh toán 15-30s", "stage": "S4 • Thanh toán QR & tích điểm một chạm", "cycle": "Kiểm kết nối mỗi sáng" },
+    { "id": "inv-11", "item": "Máy in hóa đơn nhiệt", "cat": "Thiết bị quầy", "actor": "Thu ngân", "action": "In bill nhiệt kèm mã QR hóa đơn VAT", "stage": "S4 • Thanh toán QR & tích điểm một chạm", "cycle": "Vệ sinh đầu in hàng tuần" },
+    { "id": "inv-12", "item": "Cuộn giấy in nhiệt K80", "cat": "Vật tư tiêu hao", "actor": "Thu ngân", "action": "Giấy in biên lai bán hàng tại quầy", "stage": "S4 • Thanh toán QR & tích điểm một chạm", "cycle": "Bổ sung hằng ngày" },
+    { "id": "inv-13", "item": "Phần mềm hóa đơn Bkav eHoadon", "cat": "Hệ thống IT", "actor": "Hệ thống", "action": "Xuất hóa đơn GTGT 8% khởi tạo từ máy tính tiền", "stage": "S4 • Thanh toán QR & tích điểm một chạm", "cycle": "Chốt ca tự động mỗi ngày" },
+    { "id": "inv-14", "item": "Hệ thống ERP Microsoft Dynamics 365", "cat": "Hệ thống IT", "actor": "Hệ thống", "action": "Đồng bộ doanh thu, tồn kho và hạch toán toàn chuỗi", "stage": "S4 • Thanh toán QR & tích điểm một chạm", "cycle": "Đồng bộ liên tục" },
+    { "id": "inv-15", "item": "Bộ thẻ rung tự phục vụ", "cat": "Thiết bị quầy", "actor": "Barista", "action": "Báo khách tự quay lại quầy khi nước xong", "stage": "S5 • Cầm thẻ rung chờ nước giờ cao điểm", "cycle": "Khử khuẩn mỗi ngày" },
+    { "id": "inv-16", "item": "Đế sạc thẻ rung tại quầy", "cat": "Thiết bị quầy", "actor": "Barista", "action": "Sạc duy trì đủ 20-30 thẻ hoạt động giờ đông", "stage": "S5 • Cầm thẻ rung chờ nước giờ cao điểm", "cycle": "Kiểm tra cuối ca" },
+    { "id": "inv-17", "item": "Bình ủ cà phê phin mẻ lớn", "cat": "Thiết bị quầy", "actor": "Barista", "action": "Rút ngắn thời gian ra ly Phin dưới 45 giây", "stage": "S5 • Cầm thẻ rung chờ nước giờ cao điểm", "cycle": "Vệ sinh cuối mỗi ca" },
+    { "id": "inv-18", "item": "Màn hình hiển thị thứ tự pha chế", "cat": "Hệ thống IT", "actor": "Barista", "action": "Sắp xếp ưu tiên FIFO, Black và app giao hàng", "stage": "S5 • Cầm thẻ rung chờ nước giờ cao điểm", "cycle": "Hoạt động liên tục" },
+    { "id": "inv-19", "item": "Bảng hiển thị thời gian chờ dự kiến", "cat": "Truyền thông điểm bán", "actor": "Quản lý ca", "action": "Báo ETA trung thực khi hàng đợi vượt 7 ly", "stage": "S5 • Cầm thẻ rung chờ nước giờ cao điểm", "cycle": "Kích hoạt khung cao điểm" },
+    { "id": "inv-20", "item": "Ly nhựa nắp cầu trong suốt", "cat": "Vật tư tiêu hao", "actor": "Barista", "action": "Đựng Phin Sữa Đá, Trà Sen Vàng và Freeze", "stage": "S6 • Nhận ly nước & khoảnh khắc thưởng thức", "cycle": "Nhập kho 2-3 lần/tuần" },
+    { "id": "inv-21", "item": "Máy in tem nhãn món trên ly", "cat": "Thiết bị quầy", "actor": "Barista", "action": "Dán chính xác cỡ ly, đường, đá, topping", "stage": "S6 • Nhận ly nước & khoảnh khắc thưởng thức", "cycle": "Thay cuộn nhãn theo ca" },
+    { "id": "inv-22", "item": "Túi giấy kraft đựng bánh mì que", "cat": "Vật tư tiêu hao", "actor": "Barista", "action": "Đựng bánh nóng sạch sẽ, chống thấm dầu", "stage": "S6 • Nhận ly nước & khoảnh khắc thưởng thức", "cycle": "Nhập kho 2-3 lần/tuần" },
+    { "id": "inv-23", "item": "Bộ dụng cụ định lượng pha chế", "cat": "Thiết bị quầy", "actor": "Barista", "action": "Chuẩn hóa hương vị đồng nhất 1.117 quán", "stage": "S6 • Nhận ly nước & khoảnh khắc thưởng thức", "cycle": "Hiệu chuẩn đầu mỗi ca" },
+    { "id": "inv-24", "item": "Bảng theo dõi vệ sinh WC theo giờ", "cat": "Biểu mẫu SOP", "actor": "Quản lý ca", "action": "Ghi nhận tần suất dọn WC mỗi 60 phút giờ đông", "stage": "S7 • Ngồi làm việc, tụ tập & gọi món lần 2", "cycle": "Mỗi 60 phút cao điểm" },
+    { "id": "inv-25", "item": "Bộ khăn lau khử khuẩn mặt bàn", "cat": "Vật tư tiêu hao", "actor": "Quản lý ca", "action": "Lau sạch mặt bàn gỗ và tay vịn liên tục", "stage": "S7 • Ngồi làm việc, tụ tập & gọi món lần 2", "cycle": "Thay dung dịch mỗi ca" },
+    { "id": "inv-26", "item": "Bộ phát Wi-Fi công suất cao", "cat": "Hệ thống IT", "actor": "Hệ thống", "action": "Duy trì kết nối ổn định cho khách laptop", "stage": "S7 • Ngồi làm việc, tụ tập & gọi món lần 2", "cycle": "Giám sát băng thông hàng tuần" },
+    { "id": "inv-27", "item": "Thùng thu gom khay nước tự phục vụ", "cat": "Nội thất quán", "actor": "Bảo vệ", "action": "Đón khách hoàn trả khay gọn gần cửa ra", "stage": "S8 • Rời quán, nhận VAT & giữ nhịp quay lại", "cycle": "Đổ đầy mỗi 2 giờ" },
+    { "id": "inv-28", "item": "Nền tảng CRM ứng dụng HighlandsĐI", "cat": "Hệ thống IT", "actor": "CSKH & CRM", "action": "Quản lý DRIPS, TemĐI, hạng Black và chăm sóc sau mua", "stage": "S8 • Rời quán, nhận VAT & giữ nhịp quay lại", "cycle": "Phân tích hàng tuần" }
+  ],
+  "failPoints": [
+    {
+      "stage": "S1 • Tìm quán, gửi xe & bước vào",
+      "title": "Phí gửi xe bất ngờ hoặc thái độ bảo vệ tại quán mặt phố chật",
+      "impact": "Gây ấn tượng đầu tiên xấu và đánh giá 1-2 sao trên Google Maps dù khách chưa kịp thử nước.",
+      "fix": "Niêm yết rõ bảng chính sách gửi xe ngay cổng, chuẩn hóa chào hỏi 3 giây và cập nhật bãi xe phụ gần nhất dưới 100m."
+    },
+    {
+      "stage": "S3 • Xếp hàng, gọi món & upsell",
+      "title": "Mã E-voucher bị từ chối đột ngột giữa giờ cao điểm",
+      "impact": "Kéo chậm hàng chờ, gây lúng túng cho khách và tăng tỷ lệ bỏ đơn tại quầy.",
+      "fix": "Xác thực mã sớm trước khi chốt bill, ghi chú rõ điều kiện cỡ ly và cho phép Quản lý ca duyệt đổi ưu đãi nếu lỗi kỹ thuật POS."
+    },
+    {
+      "stage": "S4 • Thanh toán QR & tích điểm một chạm",
+      "title": "Đứt gãy 3 công cụ (HighlandsĐI · VietQRPay · Bkav eHoadon)",
+      "impact": "Khách mất công quét 3 mã tách rời, dễ bỏ qua bước tích điểm hoặc xuất sai VAT.",
+      "fix": "Cho phép đọc nhanh SĐT giờ cao điểm, đối soát chuyển khoản 20 giây không thu 2 lần và khoanh sẵn QR xuất VAT trên biên lai."
+    },
+    {
+      "stage": "S5 • Cầm thẻ rung chờ nước giờ cao điểm",
+      "title": "Chờ 10-20 phút không có ETA khi đơn app giao hàng dồn chung quầy bar",
+      "impact": "Khách bất an tưởng bị quên đơn, bỏ ngang hàng chờ sáng và để lại đánh giá xấu.",
+      "fix": "Dựng bảng báo ETA trung thực khi tồn đơn >7 ly, ưu tiên đơn hạng Black và điều phối thêm người vào quầy đá xay giờ đông."
+    },
+    {
+      "stage": "S7 • Ngồi làm việc, tụ tập & gọi món lần 2",
+      "title": "WC quá tải, Wi-Fi rớt trên macOS và rủi ro nhắc khách ngồi lâu phản cảm",
+      "impact": "Tụt mạnh cảm xúc tệp khách làm việc, mất đơn gọi lần 2 và từng gây khủng hoảng truyền thông.",
+      "fix": "Lập lịch vệ sinh WC mỗi 60 phút, tối giản Wi-Fi 1 chạm, tuyệt đối bỏ kiểu nhắc rời bàn cứng nhắc mà dùng combo ngồi làm việc."
+    }
+  ],
+  "cxScorecard": [
+    {
+      "metric": "Tỷ lệ hoàn tất đơn tại quầy (Completion Rate)",
+      "category": "GOV.UK Core KPI",
+      "baseline": "Chưa công bố [T3]",
+      "target": ">= 97% (giờ cao điểm >= 94%)",
+      "cadence": "Hằng tuần",
+      "owner": "Quản lý ca"
+    },
+    {
+      "metric": "Điểm hài lòng sau trải nghiệm (CSAT / Google Maps)",
+      "category": "GOV.UK Core KPI",
+      "baseline": "~4,0 - 4,3 / 5 (ước tính mẫu)",
+      "target": ">= 4,5 / 5 sau khôi phục sự cố",
+      "cadence": "Hằng tuần",
+      "owner": "CSKH & CRM"
+    },
+    {
+      "metric": "Chi phí nhân sự trên doanh thu (Cost per Transaction)",
+      "category": "GOV.UK Core KPI",
+      "baseline": "16,5% DT bán lẻ (~12.800đ/đơn)",
+      "target": "Duy trì <= 17,0% DT bán lẻ",
+      "cadence": "Hằng tháng",
+      "owner": "Quản lý ca"
+    },
+    {
+      "metric": "Tỷ trọng đơn qua kênh số riêng (Digital Take-up)",
+      "category": "GOV.UK Core KPI",
+      "baseline": "Chưa công bố [T3]",
+      "target": ">= 30% đơn qua HighlandsĐI",
+      "cadence": "Hằng tháng",
+      "owner": "CSKH & CRM"
+    },
+    {
+      "metric": "Điểm nỗ lực khách hàng (CES tại S3, S4, S5)",
+      "category": "CX Outcome",
+      "baseline": "Cần đo thực địa",
+      "target": "<= 2,0 / 5 (càng thấp càng tốt)",
+      "cadence": "Hằng tháng",
+      "owner": "CSKH & CRM"
+    },
+    {
+      "metric": "Tỷ lệ quay lại trong 30 ngày & Tỷ lệ bill >=50.000đ",
+      "category": "Revenue & Retention",
+      "baseline": "Chưa công bố [T3]",
+      "target": "Tăng tỷ lệ bill >=50k đạt >= 70%",
+      "cadence": "Hằng tháng",
+      "owner": "CSKH & CRM"
+    }
+  ],
+  "validationPlan": [
+    {
+      "stage": "S1",
+      "dropOffSignal": "Tỷ lệ review Google Maps 1-2 sao nhắc tới phí gửi xe hoặc bảo vệ vượt 10% tổng phản ánh xấu",
+      "researchQuestion": "Khách thấy bực vì mức phí gửi xe hay vì không được báo trước khi chạy vào bãi?",
+      "method": "Đếm tag review Google Maps tại 15 quán mặt phố + quan sát thực địa 30 phút",
+      "cadence": "Hằng tháng"
+    },
+    {
+      "stage": "S3",
+      "dropOffSignal": "Tỷ lệ bill dưới 50.000đ cao hơn 40% hoặc thời gian xử lý voucher quá 60 giây",
+      "researchQuestion": "Vì sao khách gọi Phin Sữa Đá 29k từ chối nâng size M + bánh mì que để lấy TemĐI?",
+      "method": "Phỏng vấn nhanh 10 khách tại quầy sau giờ sáng + đọc lịch sử bill R-Keeper",
+      "cadence": "2 tuần/lần"
+    },
+    {
+      "stage": "S4",
+      "dropOffSignal": "Tỷ lệ khách bỏ qua quét app HighlandsĐI hoặc gửi yêu cầu sửa hóa đơn VAT tăng đột biến",
+      "researchQuestion": "Bước quét nối 3 mã (app · VietQR · VAT) làm khách kẹt ở thao tác nào nhất?",
+      "method": "Quan sát bóng (shadowing) 20 lượt thanh toán giờ cao điểm tại 2 chi nhánh",
+      "cadence": "Hằng tháng"
+    },
+    {
+      "stage": "S5",
+      "dropOffSignal": "Thời gian chờ cao điểm > 10 phút hoặc có khách bỏ thẻ rung rời hàng",
+      "researchQuestion": "Khách mất kiên nhẫn vì thời gian chờ tuyệt đối hay vì không thấy đơn mình đứng thứ mấy sau đơn app giao hàng?",
+      "method": "Đo bấm giờ 30 đơn giờ cao điểm (11:30-13:00) + phỏng vấn 5 khách chờ lâu",
+      "cadence": "2 tuần/lần"
+    },
+    {
+      "stage": "S7",
+      "dropOffSignal": "Tần suất phàn nàn WC/Wi-Fi tăng hoặc tỷ lệ khách ngồi >90 phút gọi món lần 2 thấp hơn 15%",
+      "researchQuestion": "Tiện ích nào (Wi-Fi ổn, ổ cắm gần bàn, WC sạch, gợi ý gọi thêm tại bàn) khiến khách sẵn sàng gọi thêm ly thứ hai?",
+      "method": "Khảo sát QR ngắn 3 câu tại bàn + nhật ký kiểm tra WC 60 phút/lần",
+      "cadence": "Hằng tháng"
+    }
+  ]
+}

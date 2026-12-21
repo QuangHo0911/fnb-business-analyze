@@ -1,0 +1,310 @@
+Source-URL: https://thedecisionlab.com/reference-guide/psychology/cognitive-load-theory
+Fetched: 2026-12-18T02:12:13+00:00
+
+Media Center
+Careers
+Subscribe
+brain bank
+EN
+Not yet translated
+Toggle Menu
+Case Studies
+Our Way
+AI
+Main Menu
+AI
+AI Adoption
+Synthetic Data
+Artificial Populations
+Consulting
+Main Menu
+Consulting
+Data & Analytics
+Innovation & Design
+Strategy & Corporate Finance
+Operations
+People & Organization
+Marketing & Consumer Insights
+Risk & Compliance
+Industries
+Main Menu
+Industries
+Health & Wellbeing
+Education
+Consumer Behavior
+Technology & AI
+Climate & Sustainability
+Development & Social Protection
+Financial Inclusion
+Public Policy
+Impact Strategy & Governance
+Resources
+Main Menu
+Resources
+Perspectives
+Podcasts
+Biases
+Thinkers
+Reference Guide
+About / Our mission
+Careers
+Contact
+EN
+Our Way
+AI
+AI
+ServiceAI AdoptionTurn AI potential into everyday practice
+ServiceSynthetic DataDeploy high-validity synthetic data systems
+ServiceAgentic WorkflowDesign AI that fits into complex human systems
+InsightSynthetic DataSimulate future scenarios to drive decision-making
+PerspectiveAI in PracticeHow to use AI to help overcome historical biases
+Big ProblemsAI ChallengesEmpowering teachers to support students in the age of AI
+Reference GuideHuman-AI CollaborationHuman-AI collaboration brings individuals and AI systems together to help individuals, groups, or organizations achieve their goals.
+ToolsArtificial PopulationsRun Realistic AI Focus Groups, Get Insights In Minutes
+ToolsAI Adoption ToolkitRun Anonymous Surveys, Uncover AI Adoption Barriers
+Consulting
+Consulting
+Data & AnalyticsUsing machine learning and AI to deliver hyper-personalizationInnovation & DesignDesigning people-centered next generation products and servicesStrategy & Corporate FinanceUsing evidence-based approachs to solve thorny strategic problems
+OperationsLeveraging behavioral science to achieve operational excellencePeople & OrganizationCultivating talent and fostering wellbeing through behavioral designMarketing & Consumer InsightsUnderstanding consumer decision making and how to design for it
+Risk & ComplianceLeaning on science to generate positive & scalable behaviorsBehavioral Product DesignBuilding world-class digital products with behavioral science
+Industries
+Industries
+Health & WellbeingFostering holistic wellness through science and designTechnology & AIUnlocking product's potential through behavioral designPublic PolicyGenerating low cost, high impact interventions in public policy
+EducationUnlocking every classroom's potential using behavioral scienceClimate & SustainabilityBringing about a sustainable future through nudgingFinancial InclusionEmpowering people to take control of their finances
+Consumer BehaviorDesigning positive choice environments for consumers and brandsDevelopment & Social ProtectionTranslating good intentions into scalable progressImpact Strategy & GovernanceHelping investors avoid bias and grow their impact
+Resources
+Resources
+Resources
+PerspectivesThought pieces on how behavioral science creates positive impact
+PodcastsConversations with some of the world's most influential voices
+BiasesA practical guide on how our minds understand the world around us
+ThinkersHow some of the world's most influential thinkers got there
+Reference GuideFoundational concepts to help you understand decision science
+Big ProblemsA series that confronts big problems with bold solutions.
+Trending
+Consumer InsightsFrom Theory to Frameworks: Putting Behavioral Science to Work
+PodcastManagement in the WFH World with Jean-Nicolas Reyt
+About Us
+About Us
+Case StudiesA look at some of our most impactful workOur MissionWe're on a mission of empowerment through evidence based choice
+TeamDiverse perspectives, brought together by a passion for impactFellow ProgramBring your PhD research to life with real-world clients. Apply now for the January 2027 cohort!
+CareersJoin us on our mission to help the world make better decisionsColumnistsThought leadership from the front lines of behavioral science
+Get started
+Get started
+Reference Guide Cognitive Load Theory
+save to my brain bank
+cite
+share
+linkedin
+twitter
+email
+copy link
+Link copied!
+Reference Guide
+Isaac Koenig-Workman
+AI & Behavioural Science Intern @ Interhuman AI
+Save to Brain BankShare
+linkedin
+twitter
+email
+copy link
+Link copied!
+The Basic Idea
+Key Terms
+History
+People
+Impacts
+Controversies
+Case Studies
+Related TDL Content
+Sources
+Cognitive Load Theory
+PublishedOctober 21, 2024
+Last updatedDecember 3, 2026
+ByIsaac Koenig-Workman
+CategoryPsychology
+Reading time20 min read
+What is Cognitive Load Theory?
+Cognitive Load Theory (CLT) is an instructional design framework that explains how the brain processes and retains information by managing the limitations of working memory.1 It distinguishes between three types of cognitive load—intrinsic (material complexity), extraneous (distractions or poor design), and germane (schema building for long-term retention)—and aims to reduce extraneous load to improve learning efficiency.
+The Basic Idea
+Imagine you’re in the first class of the semester, excited to learn something new. But unfortunately, as soon as your professor begins lecturing, you question if this is a course you can bear for another twelve weeks—not due to your lack of passion for the material, but how the material is being presented. The slides are full of text, without color or images. Your professor is rambling about something in her personal life. And your classmate is on his iPad watching something that has absolutely nothing to do with the class.
+This all-too-familiar situation illustrates just one way that cognitive load theory is apparent in educational settings. Cognitive load theory (CLT) suggests that there are three types of cognitive loads we process when engaged in learning something new:
+Intrinsic cognitive load: How easy or difficult the content presented inherently is to learn, which stays relatively constant. In our example, this would be the material presented in the first lecture of your new course.
+Extraneous cognitive load: How easy or difficult it is to learn the content considering the environment in which it is presented, which varies. In our example, this would be your teacher being off-topic, the text-heavy slides, and your classmate on his iPad.
+Germane cognitive load: The mental resources required to fit the material into schemas, our cognitive frameworks for organizing and interpreting information. In our example, this would be how challenging it felt to sort and store the new knowledge from the lecture in your head, considering its unfocused presentation.
+John Sweller, the educational psychologist who proposed CLT, originally suggested that the total cognitive load is the sum of intrinsic, extraneous, and germane loads when a learner is engaged in learning.5 He believed that the overarching goal of CLT is to lessen the amount of extraneous load by changing the way instructions are presented when learning occurs.
+For example, in that lecture hall, let’s say the intrinsic load wasn’t too much since the material was an inherently easier topic for the introduction class. However, the extraneous and germane loads were quite overbearing—the delivery was clouded by many different distractions (extraneous) which made it awfully difficult to apply this information to your previous knowledge (germane), despite it seeming simple at face value. According to Sweller, this would mean that the overall cognitive load of the lecture was quite heavy.
+It’s important to note that the three types of cognitive loads are rooted in different stages of our memory system:2
+First, our sensory memory helps us pick up initial sensory information. It filters out unnecessary details in our environments and then communicates the important ones to our working memory for further processing.
+Our working memory is responsible for processing intrinsic and extraneous cognitive loads. Working memory has traditionally been theorized to be capable of processing between five to nine “bits” of information at a time—which today has been updated to be just four.3,4 When our working memory is active, our brain then decides what to throw away and what to pass along to long-term memory.
+Finally, our long-term memory handles germane cognitive loads by sorting the information it wants to keep into schemas to help organize and apply the information later on. Schemas have a “use it or lose it” element, where the more a schema is grown and recalled, the easier it is to refer to it in the future.
+Although so far we have focused on a hypothetical college student experiencing CLT, it is key to apply this theory to other demographics of learners as well. While it may be intuitive to then think of other age groups—such as children who still have developing working memories, or the elderly who have declining memory capacities—other demographic features like socioeconomic status are relevant to CLT too. Some research has found that those with less financial resources may experience impairments in decision-making, perhaps as poverty places higher cognitive loads on them, especially extraneous loads that might lessen their ability to focus.6
+“
+Human cognition constitutes a natural information processing system that has evolved to mimic the architecture of biological evolution…
+– John Sweller, Creator of cognitive load theory
+Key Terms
+Intrinsic Cognitive Load: The innate difficulty of processing given information, without considering how it is provided. This stays the same irrespective of extraneous and germane loads but may change over time depending on who the learner is and how much they know.
+Extraneous Cognitive Load: How the information is presented in an environment and how easy or hard it is for a learner to make sense of it. Extraneous loads also vary from person to person.
+Germane Cognitive Load: How much effort is required to apply memory and the intelligence used to make schemas for permanent storage. Germane load lessens as schemas are cemented into memory.
+Sensory Memory: The brief retention of sensory information such as sights and sounds before it is either discarded or passed to working memory. It acts as a filter, allowing only relevant stimuli to enter further cognitive processing.
+Working Memory: A limited-capacity system responsible for temporarily holding and processing information before it is either forgotten or encoded into long-term memory, with capacity typically limited to about four chunks of information.
+Long-Term Memory: The memory system responsible for storing information indefinitely, organizing it into schemas that facilitate retrieval and application of knowledge. The more frequently a schema is activated, the easier it becomes to recall and use the associated information in future tasks.
+Schemas: Cognitive frameworks that help organize and interpret information. Schemas are developed over time as individuals encounter and process related information, allowing for quicker and more efficient retrieval of knowledge when needed.
+Element Interactivity: The extent to which different elements interact with each other when a learner processes information on a continuum. Element interactivity is low when a concept may be learned alone without considering other concepts. Meanwhile, element interactivity is high when many elements must be understood and processed by the learner simultaneously.7
+Split-Attention Effect: A learning effect where a learner’s attention becomes mentally “split” when two or more pieces of information from the same resource are taken in. This effect is intrinsic to instructional materials that have an ineffective design.8
+Redundancy Effect: A learning effect where the repetition of information impedes instead of enhances learning. This effect has been linked to the split-attention effect, such as with reading comprehension.9
+Modality Effect: A learning effect where a mix of presentation mediums, or “modes” (e.g., visual and auditory), is more effective for helping learners interpret information compared to a single medium (e.g., only visual or auditory).10 With CLT, this may consider our text-heavy, pictureless slide as a single mode that is not as effective compared to a slide with a diagram or multiple modes.
+History
+Decades before cognitive learning theory was formally established, cognitive science—the field that laid the groundwork for the theory’s development—was established in the 1950s. One key figure to all of this is George Armitage Miller, one of the founders of cognitive psychology and first thinkers to propose that humans’ working memory has limits to what it is capable of holding.3 A magic number every psychology student hears at some point is seven (plus or minus two). That’s the number that Miller’s experimental results suggested that human short-term memory can only hold at a time. (Although, more recently, the “magic number” has been updated to be four.4) Such numbers and experiments of Miller’s paved the way for psychology to investigate human memory types and how well they function.
+In 1974, researchers Alan Baddeley and Graham Hitch introduced the working memory model—a critical idea for the later development of cognitive learning theory.11 The authors discovered that working memory is limited in how much information it can hold for a short period of time while simultaneously performing mental operations on that information. This theory created a blueprint for CLT in terms of the multiple types of memory involved: sensory, working, and long-term. The working memory model was the first to differentiate between short-term memory, which simply holds information, and working memory, which holds and processes information.
+Cognitive load theory was officially proposed in the 1980s when educational psychologist John Sweller conducted a study on problem-solving, investigating how the delivery of instructions impacts learning. In particular, Sweller was curious about how to intentionally design instructions to lessen the amount of cognitive load on the learner. Sweller hoped to develop guidelines that would allow teachers or other educators to present information in a way that enhances learning, rather than impedes it.
+A core aspect in the evolution of CLT—and our understanding of cognitive loads themselves—that Sweller devised were the two factors involved in learning.14 Causal factors such as the environment, task, and learner have an impact on cognitive load, in contrast to assessment factors such as mental load, mental effort, and performance that are impacted by cognitive load.
+Sweller called the complexity between causal and assessments “element interactivity,” whereby the first two types of cognitive loads were born: intrinsic and extraneous.14 In his evolution of CLT, Sweller said that element interactivity has to do with the number of concepts needed to learn something—it is low when there is only one concept that needs to be understood on its own, and high when many concepts need to be understood in relation to each other.
+Sweller continues to develop and update CLT up to this day. In 2024, he released a paper on cognitive load and individual differences in learners.15 Here, Sweller takes more of an evolutionary psychology point-of-view: our environments and biology over time have greatly influenced our cognitive abilities. Learning itself has evolved in humans over time, leading to vast individual differences. Sweller leaves us with more to think about, like how we acquire knowledge is a key cognitive element (perhaps the only one, he says) that continues to be dynamic and change with how individuals learn.
+People
+John Sweller
+An Australian educational psychologist, famous for creating cognitive load theory—one of the most cited theories in the educational psychology field. He is a Professor Emeritus at the University of New South Wales. He earned his PhD from the University of Adelaide’s Department of Psychology in 1972 as well as a B.A. (Honors) from the same school in 1969.
+George Armitage Miller
+An American psychologist who was one of the founders of both cognitive psychology and cognitive science. He is most known for his paper “The Magical Number Seven, Plus or Minus Two” on the capacity of short-term memory—which influenced theories such as CLT relative to working memory. Miller won the National Medal of Science for his work.
+Alan Baddeley
+A British psychologist famous for his work on memory, notably his model of working memory in the 1970s with Graham Hitch. He has been inducted into the Order of the British Empire, and as a Fellow of the Royal Society for his achievements in psychology. Baddeley completed his PhD at the University of Cambridge in 1962 prior to becoming a professor of psychology at the University of York.
+Graham Hitch
+A British psychologist famous for his work on memory along with Baddeley for their model of working memory in the 1970s. Before ending up at the University of York as a professor alongside Baddeley, Hitch initially pursued physics during his undergrad before focusing on experimental and cognitive psychology in grad school. Hitch completed his PhD in 1972 at Cambridge with a focus on memory organization and recall.
+behavior change 101
+Start your behavior change journey at the right place
+What is behavior change? ⮕
+Learn the tools of the trade ⮕
+Frameworks for lasting change ⮕
+Behavior change in action ⮕
+Making a career of beh change ⮕
+See real world examples ⮕
+Advanced concepts & trends ⮕
+Impacts
+One of the worst feelings as a learner is feeling overwhelmed by the material presented. Luckily, CLT continues to find ways to mitigate that feeling, helping us understand what combinations of the different types of loads may lead to such. CLT may be seen in a variety of educational settings when it comes to course design and delivery, especially when determining strategies to avoid cognitive overload. The same logic is reaching beyond the classroom: a 2025 paper by Baxter, Sachdeva and Baker applies CLT to health and behavior change programs, arguing that designing around the mental demands these programs place on people can lower their cognitive load and make it easier to learn and adopt new behaviors.
+CLT and Multimedia Learning
+Since the conception of CLT in the 1980s, how we learn has changed likely far beyond what Sweller and his colleagues could’ve imagined in terms of how cognitive loads may look in the future. With this in mind, it is key to reflect on how multimedia learning—notably with digital and online resources, and now even AI—has changed the education landscape.
+Mutlu-Bayraktar et al. conducted a systematic literature review looking into articles on cognitive load studies and multimedia learning between 2015 and 2019.16 They wanted to answer the question: how is CLT being applied in multimodal classrooms? In the 94 articles examined, the authors found that extraneous load is studied most often, where the multimedia design and presentation formats were focused on. CLT seemed to be most popular in higher education settings to do with STEM, perhaps due to STEM topics often thought to be of higher cognitive demand—with more complex, difficult intrinsic loads of subject material.
+While it was clear that multimedia environments value examining cognitive load as a lens for examining learners, there seemed to be a gap in fields outside of STEM and the need to continue replicating studies to understand specifics on CLT in multimedia settings. Playback speed is one such specific. A 2025 meta-analysis of 12 studies by Huang, Du and Yang found that speeding up instructional videos raised learners' cognitive load and lowered their scores on both retention and transfer tests, as well as their satisfaction with the lesson. AI tools add another specific, because they seem to move mental effort around rather than simply remove it. A 2026 systematic review of 31 studies on technology-enhanced language learning by Deng found that AI-assisted writing eases the lower-level work of getting words down, but asks more of the working memory's control system, which has to judge and integrate what the AI produces. Reading systems that adapt to a learner's bodily signals, by contrast, headed off overload before it built up and improved comprehension.
+CLT and Medical Education
+A field known for its rigor and tendency to overload learners is medicine. Human anatomy alone is surely enough to cause many students to feel like they have too much to memorize and store in their heads— especially when it has to be presented to patients with pressing health issues, or in more dire situations like the emergency room! CLT may provide a useful framework to break down the various loads that medical students may grapple with before they become doctors.
+Manicinetti et al. had some similar thoughts: medical specialists who diagnose and treat internal disease require complex levels of knowledge, clinical reasoning, and decision-making all the while being patient-centered in practice.17 There are many situations in daily clinical work that demand nuanced knowledge that may need to be applied in emergency situations. These authors proposed CLT as a means to help clinical education practices get the right amount of information, in efficient and useful ways for doctors-to-be. One part that Manicinetti and colleagues emphasized is that working memory is often overloaded for medicine students—which can lead to mistakes in clinical practice and even harm patients.
+While young residents and medical students may benefit from CLT, it may also be a theory in a variety of medical specialties that may help to create less cognitively demanding training. Manicinetti provided instances of CLT techniques and paired them with common medical scenarios to lessen extraneous cognitive loads.
+One relevant CLT technique may be to give learners tasks without goals, to give general encouragement of their medical knowledge without the high stress of an absolute solution to a fictional patient’s health. For example: ask students to come up with as many etiological reasons for given symptoms instead of a concrete question like which illness is indicated for a given patient. This way, medical students can appreciate the breadth of their knowledge without worrying as much about end-all-be-all answers to practice scenarios.
+Controversies
+Given its popularity, CLT comes with its fair share of criticism. Both this specific theory, along with the greater field of cognitive psychology in general, share a common struggle: we cannot observe most if not all of cognition—after all, it's all in our minds. So, how can we measure all of these mental operations?
+With this in mind, in 2009, de Jong discussed how this major limitation specifically applies to CLT in the realm of educational research and instructional design. In particular, he cited the key problem of not being able to measure cognitive load directly.18 The author highlighted how many CLT studies use post-test results to make their claims, arguing that the post-test cognitive loads may be lower than the actual cognitive loads before doing such tests. There is further nuance to CLT measurement problems, according to de Jong, like how self-report scales are one of the most used methods for measurement. This speaks to the irony behind researching CLT: when we are overloaded and trying to measure and understand CLT, we may be faulty in our own reporting of mental experiences. Physiological measures offer one possible way around self-report. A 2025 systematic review of 103 papers by Gkintoni and colleagues describes assessing cognitive load with EEG and fNIRS (recordings of the brain's electrical activity and blood flow) and other bodily signals, which AI-driven learning systems can use to adjust instruction as a learner goes.
+Jong has other problems with the conceptual aspects of CLT too—and he’s not the only one. This researcher, as well as Kalyuga (2011), wrote separate criticisms yet found similar issues with the different types of loads being distinct from each other, or if all three categories are needed at all.19 While Jong finds the definitions between the three loads blurry, Kalyuga extends this by saying that CLT may be redundant as intrinsic and germane loads are too hard to distinguish. The author points out that germane load was added based on theory alone, instead of empirical results like intrinsic and extraneous.
+Going back to our idea of schemas and their immaterial nature, even conceiving of these concept-building mechanisms in our heads is quite abstract. These types of loads are even a step further in terms of how abstract and intangible they feel. How then can we attempt to measure something so deeply entrenched in our cognition?
+Sweller has responded to his critics by updating CLT in 2019.20 The CLT originator heard his critics loud and clear, where the germane load was amended to be a separate source of cognitive load. Instead of the previous idea that germane load always adds to the total cognitive load, Sweller reconceived the role of germane load to redistribute working memory resources from extraneous to intrinsic situations.
+An update to germane loads was well-needed—after all, the mental effort humans now put into different tasks is changing faster than ever before. This leads to questions surrounding how recent technological advancements such as AI may impact the size of different cognitive loads.
+Case Studies
+Cognitive Load or Cognitive Overload?
+A key assumption of CLT is the desire to minimize the amount of extraneous load by trying to determine how information can be presented in the most fluent way possible so the learner can follow instructions easily. Since Sweller came up with CLT, the possible types of extraneous loads have increased drastically. One way to think of this is to ask yourself: what else do students actually “do” when trying to study? Any student of the past decade knows that the answer is not “just studying”—there are often social media notifications, music-listening, and other students around to distract. The amount of information we take in is simply overwhelming, an experience sometimes referred to as information overload.
+One study investigated the multitasking of postsecondary students who were doing homework over three-hour sessions, especially focused on social media multitasking.21 Over these study sessions, students had some interesting extraneous loads arise: 73 minutes of music, and 35 various distractions of six seconds or more on average over three hours.
+Calderwood and colleagues found that the more motivation and self-efficacy a student had to do homework, the less multitasking occurred in their study. An experiment like this may be connected to CLT in considering extraneous loads that are both auditory (the music) and visual (social media notifications). According to this research, germane loads may not be the only part of CLT that needs a revamping as extraneous loads such as these distractors continue to evolve in our digital age.
+The CLT Lens on Fake News and Social Media Fatigue
+With the landscape of cognitive loads continuing to evolve, two central sources of extraneous loads online today are misinformation on social media. Surely, Sweller could not account for the impact of not only the internet but social media’s influence on CLT when the theory was born. Yet, research in the 2010s has attempted to integrate CLT into these modern information problems. Looking at the time period during the pandemic, Islam et al. explored a cognitive load perspective on misinformation and social media fatigue.22
+These authors aimed to explore the possible link of social media fatigue to misinformation online and CLT, as well as how individual differences (e.g., personal attributes, motivational aspects) may play a part. In April 2020, 433 social media data from users’ responses in Bangladesh were collected via a survey, which integrated various constructs from CLT to ask questions on social media use. What the research showed is that some theoretical outcomes of CLT, such as information overload, increase the overall cognitive load that may be related to social media fatigue.
+Of course, a prominent fraction of this overload may indeed be misinformation. Islam et al. believe that CLT is an all-encompassing theory that can tie these factors of misinformation and social media fatigue together. In this sense, CLT can be adapted to these contemporary issues with new types of “online” loads—providing us with a blueprint to sort the distracting or unreliable bits of information, while sifting through what is needed. This study should make us aware of all types of overload to be more wary of, such as communication, social, and connection, to name a few.
+Related TDL Content
+Remaining Vigilant In The Era of Information Overload
+At TDL, the number of decisions we make daily is no secret—we know it's a lot. When thinking about CLT, there are always many extraneous loads going on, yet we often need to ask ourselves nowadays which of these loads are reliable pieces of information. Though during COVID-19 there were challenges like fake news, there are solutions on how to be aware of spotting such information. This article outlines how humans can sift through misinformation, without getting too tired in the process.
+Watch Out For These Cognitive Biases When Working From Home
+Students aren’t the only ones grappling with cognitive loads like distractions when doing tasks—so are full-time employees, especially when working from home. This article outlines a handful of cognitive biases that may arise when working remotely in your home, and how to make daily adjustments to be more efficient in your professional life.
+Sources
+Sweller, J. (1988). Cognitive Load During Problem Solving: Effects on Learning. Cognitive Science, 12: 257-285. https://doi.org/10.1207/s15516709cog1202_4
+Medical College of Wisconsin. (2022, May). Cognitive Load Theory A Guide to Applying Cognitive Load Theory to Your Teaching. https://www.mcw.edu/-/media/MCW/Education/Academic-Affairs/OEI/Faculty-Quick-Guides/Cognitive-Load-Theory.pdf
+Miller G.A. (1956). The magical number seven, plus or minus two: Some limits on our capacity for processing information. Psychological Review. 1956;63:81–97.
+Cowan N. (2010).The Magical Mystery Four: How is Working Memory Capacity Limited, and Why? Curr Dir Psychol Sci. 1;19(1):51-57. doi: 10.1177/0963721409359277.
+Chandler, P., & Sweller, J. (1991). Cognitive load theory and the format of instruction. Cognition and Instruction, 8(4), 293–332. https://doi.org/10.1207/s1532690xci0804_2
+Mani, A., Mullainathan, S., Shafir, E., & Zhao, J. (2013). Poverty impedes cognitive function. Science, 341(61489), 976-980. https://doi.org/10.1126/science.1238041
+Paas, F., Renkl, A., & Sweller, J. (2003). Cognitive Load Theory and Instructional Design: Recent Developments. Educational Psychologist, 38(1), 1–4. https://doi.org/10.1207/S15326985EP3801_1
+Chandler, P. and Sweller, J. (1992). The Split-Attention Effect as a Factor in the Design of Instruction. British Journal of Educational Psychology, 62: 233-246. https://doi.org/10.1111/j.2044-8279.1992.tb01017.x
+Yeung, A. S. (1999). Cognitive Load and Learner Expertise: Split-Attention and Redundancy Effects in Reading Comprehension Tasks With Vocabulary Definitions. The Journal of Experimental Education, 67(3), 197–217. https://doi.org/10.1080/00220979909598353
+Low, R. (2012). Modality Effect on Learning. In: Seel, N.M. (eds) Encyclopedia of the Sciences of Learning. Springer, Boston, MA. https://doi.org/10.1007/978-1-4419-1428-6_256
+Newell, A., & Simon, H. A. (1972). Human problem solving. Prentice-Hall.
+Burns, B. D, & Vollemeyer, R. (2000). Problem Solving: Phenomena in Search of a Thesis. Proceedings of the Annual Meeting of the Cognitive Science Society, 22. Retrieved from https://escholarship.org/uc/item/0xb6p4sk
+Baddeley, A. D., & Hitch, G. (1974). Working Memory. Psychology of Learning and Motivation, 8, 47-89.
+Orru G., Longo L. (2019) The Evolution of Cognitive Load Theory and the Measurement of Its Intrinsic, Extraneous and Germane Loads: A Review. In: Longo L., Leva M. (eds) Human Mental Workload: Models and Applications. H-WORKLOAD 2018. Communications in Computer and Information Science, vol 1012. Springer, Cham. https://doi.org/10.1007/978-3-030-14273-5_3
+Sweller, J. (2024). Cognitive load theory and individual differences. Journal of Psychology and Education, 110. doi.org/10.1016/j.lindif.2024.102423.
+Bayraktar M., Coşkun D., Tuğba, A. (2019). Cognitive load in multimedia learning environments: A systematic review. Computers & Education. 141. 103618. 10.1016/j.compedu.2019.103618.
+Mancinetti M, Guttormsen S, Berendonk C. (2019). Cognitive load in internal medicine: What every clinical teacher should know about cognitive load theory. Eur J Intern Med. 60:4-8. doi: 10.1016/j.ejim.2018.08.013. Epub 2018 Sep 1. PMID: 30181017.
+de Jong, T. (2010). Cognitive load theory, educational research, and instructional design: some food for thought. Instr Sci 38, 105–134. https://doi.org/10.1007/s11251-009-9110-0
+Kalyuga, Slava. (2011). Cognitive Load Theory: How Many Types of Load Does It Really Need?. Educational Psychology Review. 23. 1-19. 10.1007/s10648-010-9150-7.
+Sweller, John & Van Merrienboer, Jeroen J. G. & Paas, Fred. (2019). Cognitive Architecture and Instructional Design: 20 Years Later. Educational Psychology Review. 31. 261-292. 10.1007/s10648-019-09465-5.
+Calderwood, Charles & Ackerman, Phillip & Conklin, Erin. (2014). What else do college students “do” while studying? An investigation of multitasking. Computers & Education. 75. 19–29. 10.1016/j.compedu.2014.02.004.
+Islam A., Laato S., Talukder S., Sutinen E. (2020). Misinformation sharing and social media fatigue during COVID-19: An affordance and cognitive load perspective. Technol Forecast Soc Change. 2159:120201. doi: 10.1016/j.techfore.2020.120201.
+Gkintoni, E., et al. (2025). Challenging Cognitive Load Theory: The Role of Educational Neuroscience and Artificial Intelligence in Redefining Learning Efficacy. Brain Sciences. https://doi.org/10.3390/brainsci15020203
+Huang, G., Du, Y., & Yang, H. (2025). Facilitating or hindering learning - a meta-analysis of acceleration on video learning. Frontiers in Psychology. https://doi.org/10.3389/fpsyg.2025.1427609
+Deng, X. (2026). Working memory in technology-enhanced language learning: a systematic review from interactive to AI-mediated contexts. Frontiers in Psychology. https://doi.org/10.3389/fpsyg.2026.1758104
+Baxter, K. A., Sachdeva, N., & Baker, S. (2025). The Application of Cognitive Load Theory to the Design of Health and Behavior Change Programs: Principles and Recommendations. Health Education & Behavior. https://doi.org/10.1177/10901981251327185
+Case studies
+From Insight to Impact: Our Success Stories
+See Case Studies
+Is there a problem we can help with?
+See how we work
+About the Author
+Isaac Koenig-Workman
+AI & Behavioural Science Intern @ Interhuman AI
+Isaac Koenig-Workman is an applied behavioural science researcher who works on improving decisions and services in public systems and human-AI interaction. He holds a Bachelor of Arts in Psychology from the University of British Columbia and completed UBC Sauder School of Business's Advanced Certificate in Behavioural Insights. For his capstone, he worked with a local housing corporation to find the barriers in its rent review process and redesign it to improve tenant engagement and fairness.
+Isaac currently works with Interhuman AI, a Copenhagen-based startup building a social intelligence layer for AI. There, he helps develop behavioural taxonomies and interpret behavioural signals in multimodal data to evaluate and improve AI model outputs. In addition to writing for TDL, Isaac brings several years of experience supporting people through complex systems, most recently as an Early Resolution Advocate with the Community Legal Assistance Society's Mental Health Law Program. He has also contributed to research at UBC's Attentional Neuroscience Lab and Centre for Gambling Research.
+About us
+We are the leading applied research & innovation consultancy
+Our insights are leveraged by the most ambitious organizations
+“
+I was blown away with their application and translation of behavioral science into practice. They took a very complex ecosystem and created a series of interventions using an innovative mix of the latest research and creative client co-creation. I was so impressed at the final product they created, which was hugely comprehensive despite the large scope of the client being of the world's most far-reaching and best known consumer brands. I'm excited to see what we can create together in the future.
+Heather McKee
+BEHAVIORAL SCIENTIST
+GLOBAL COFFEEHOUSE CHAIN PROJECT
+OUR CLIENT SUCCESS
+$0M
+Annual Revenue Increase
+By launching a behavioral science practice at the core of the organization, we helped one of the largest insurers in North America realize $30M increase in annual revenue.
+0%
+Increase in Monthly Users
+By redesigning North America's first national digital platform for mental health, we achieved a 52% lift in monthly users and an 83% improvement on clinical assessment.
+0%
+Reduction In Design Time
+By designing a new process and getting buy-in from the C-Suite team, we helped one of the largest smartphone manufacturers in the world reduce software design time by 75%.
+0%
+Reduction in Client Drop-Off
+By implementing targeted nudges based on proactive interventions, we reduced drop-off rates for 450,000 clients belonging to USA's oldest debt consolidation organizations by 46%
+Let's chat
+Read Next
+Reference Guide
+Replication Crisis
+Reference Guide
+Expectancy Theory
+Reference Guide
+Theory of Planned Behavior
+Reference Guide
+Aesthetic and Minimalist Design
+See All
+Eager to learn about how behavioral science can help your organization?
+Contact us
+Get new behavioral science insights in your inbox every month.
+We’re hiring!
+Join our team to create meaningful impact by applying behavioral science
+Visit careers
+Collaborate With Us
+Insights
+Interventions
+Biases
+Guides
+Contact
+Behavioral Science Consulting
+Behavioral Design
+Behavioral Science Newsletters
+Collections
+Big Problems
+The Science
+Quizzes
+Facebook
+Twitter
+Linkedin
+Instagram
+© 2026 The Decision Lab. All Rights Reserved
+Terms and conditions
+Privacy Policy
+Cookie settings
+Return to Website

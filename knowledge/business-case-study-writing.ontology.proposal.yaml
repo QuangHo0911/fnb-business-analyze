@@ -1,0 +1,101 @@
+# business-case-study-writing.ontology.proposal.yaml: copy to <pack-root>/ontology.yaml only after the owner approves (Rule R1)
+# Proposed pack: business-case-study-writing
+# Question answered: Which proven long-form writing, storyline, argumentation, and cohesion frameworks
+#                    used by top consulting firms, corporations, business schools, and analytical publications
+#                    ensure that every section of a business case study connects logically to deliver one
+#                    unmistakable core message?
+version: "1"
+interfaces:
+  sourced-document:
+    properties: [title, description, when, source_attribution]
+    sections: ["## Purpose", "## When to Use / When NOT", "## Core Knowledge Content", "## Failure Modes (Mandatory)"]
+    rules: [anchors-match-cited-claims]
+  evidence-claim:
+    properties: [title, statement, claim_type, confidence, atom_ids, evidence]
+    sections: ["## Statement", "## Evidence"]
+  frozen-source:
+    properties: [title, url, kind, publisher, captures]
+    sections: ["## Capture"]
+object_types:
+  concept:
+    implements: [sourced-document]
+    properties:
+      - {name: domain, type: string}
+  guide:
+    implements: [sourced-document]
+    properties:
+      - {name: domain, type: string}
+  comparison:
+    implements: [sourced-document]
+    properties:
+      - {name: domain, type: string}
+  decision-record:
+    implements: [sourced-document]
+    properties:
+      - {name: domain, type: string}
+  claim:
+    implements: [evidence-claim]
+    folder: claims
+    properties:
+      - {name: claim_type, type: enum, values: [FACT, FAILURE_MODE, BENCHMARK, CONTRADICTION, INFERENCE]}
+      - {name: confidence, type: enum, values: [HIGH, MEDIUM, LOW]}
+      - {name: resolution, type: string}
+  source:
+    implements: [frozen-source]
+    folder: sources
+    properties:
+      - {name: kind, type: enum, values: [official, academic, vendor, practitioner, community, first-party]}
+  entity:
+    folder: entities
+  framework:
+    folder: entities
+    properties:
+      - {name: origin_domain, type: enum, values: [consulting, corporate-memo, academic-case, narrative-science, data-storytelling, argumentation, prose-craft]}
+      - {name: cohesion_layer, type: enum, values: [macro-thesis, macro-arc, section-logic, prose-transition]}
+      - {name: delivery_mode, type: enum, values: [answer-first, mystery-delayed, hybrid-tension]}
+link_types:
+  - {link_type: cites, from: sourced-document, to: claim, cardinality: many-to-many}
+  - {link_type: supported-by, from: claim, to: source, cardinality: many-to-many}
+  - {link_type: contradicts, from: claim, to: claim, cardinality: many-to-many}
+  - {link_type: compares, from: sourced-document, to: [sourced-document, framework], cardinality: many-to-many}
+  - {link_type: depends-on, from: sourced-document, to: sourced-document, cardinality: many-to-many}
+  - {link_type: about, from: [sourced-document, claim], to: [entity, framework], cardinality: many-to-many}
+extra_keys: []
+
+# Rationale & Cost (stripped when copied to ontology.yaml after approval):
+# 1. framework (folder: entities, 3 enum properties):
+#    - Why: 7 canonical long-form business writing and cohesion frameworks are referenced across
+#      multiple documents (diagnosis, guides, comparison, decision-record):
+#      (1) pyramid-action-titles (McKinsey Pyramid Principle, SCR/SCQA, Ghost Deck / Dot-Dash, Action Titles)
+#      (2) abt-narrative (Randy Olson ABT: And, But, Therefore vs AAA anti-pattern)
+#      (3) amazon-six-page-memo (Amazon 6-Page Narrative Memo & PR/FAQ Working Backwards)
+#      (4) hbs-case-arc (Harvard Business School Teaching Case Narrative & Teaching Note)
+#      (5) duarte-big-idea-sparkline (Nancy Duarte Sparkline + Knaflic Storytelling with Data Big Idea)
+#      (6) toulmin-argument (Stephen Toulmin Model: Claim, Grounds, Warrant, Backing, Qualifier, Rebuttal)
+#      (7) given-new-cohesion (Joseph M. Williams Given-New Contract & Topic-String Cohesion)
+#    - origin_domain enum: Filters frameworks by institutional lineage without free-text drift.
+#    - cohesion_layer enum: Maps each framework to the exact failure layer it solves
+#      (macro-thesis, macro-arc, section-logic, prose-transition) so authors combine them rather than conflating them.
+#    - delivery_mode enum: Separates answer-first (consulting/memo) from mystery-delayed (HBS teaching case)
+#      and hybrid-tension (ABT/Sparkline analytical essays).
+#    - Cost: 1 entity folder rule (entities/), 3 required enum properties on every framework entity,
+#      and explicit about/compares links.
+# 2. Proposed 6 documents (kebab-case; distinct from knowledge/tldr-fnb-case-study/ which covers short opening TL;DRs):
+#    - why-long-form-cases-fail (concept): Root causes of fragmented case studies (AAA trap, bottom-up data dump,
+#      topic titles, missing Warrant bridge, broken Given-New handoffs, misplaced HBS mystery arc).
+#    - consulting-storyline-frameworks (guide): End-to-end MBB storyline craft — Governing Thought, vertical/horizontal
+#      MECE logic, Dot-Dash outline, Ghost Deck, and Action Titles ("Titles-Only Test").
+#    - narrative-tension-and-data-story-arcs (guide): ABT, Duarte Sparkline, and Knaflic Big Idea for driving
+#      forward momentum through quantitative long-form essays.
+#    - corporate-and-academic-case-models (comparison): Amazon 6-Page Memo & PR/FAQ vs HBS Teaching Case vs
+#      Consulting Storyline vs Analytical Publication Essays (contrast answer-first vs decision-dilemma arcs).
+#    - argument-and-transition-cohesion (guide): Toulmin Model (making the Warrant explicit) + Given-New Contract
+#      and paragraph/section bridging to glue evidence directly to the delivery message.
+#    - long-form-case-study-selection-matrix (decision-record): Recommended 4-layer stack for long-form F&B
+#      business case studies / Visual Essays, when to skip frameworks, and pre-publish cohesion tests.
+# 3. Target library / code applicability (Rule R13):
+#    - version_applicability: not_applicable (writing, argumentation, and narrative-structure concept pack; no software library)
+#    - execution_applicability: not_applicable (conceptual & editorial methodology pack; no executable code benchmark)
+# 4. Pack boundary & relation to existing packs:
+#    - Complements knowledge/tldr-fnb-case-study/ (opening summary only) and knowledge/web-ui-ux-mobile-first/ (mobile rendering).
+#    - Pack target root (once approved): knowledge/business-case-study-writing/

@@ -1,0 +1,133 @@
+Source-URL: https://libguides.usc.edu/writingguide/executivesummary
+Fetched: 2026-12-21T12:57:53+00:00
+
+Skip to Main Content
+USC Libraries
+University of Southern California
+Research Guides
+?
+Ask Us / FAQS
+USC Libraries
+Research Guides
+Organizing Your Social Sciences Research Paper
+Executive Summary
+Search this Guide
+Search
+Organizing Your Social Sciences Research Paper
+Provides guidelines on how to prepare, organize, and write a college-level research paper in the social and behavioral sciences, along with offering practical strategies for writing effectively and with confidence.
+Purpose of Guide
+Types of Research Designs
+Design Flaws to Avoid
+Independent and Dependent Variables
+Glossary of Research Terms
+1. Choosing a Research Problem
+Reading Research Effectively
+Narrowing a Topic Idea
+Broadening a Topic Idea
+Extending the Timeliness of a Topic Idea
+2. Preparing to Write
+Academic Writing Style
+Applying Critical Thinking
+Choosing a Title
+Making an Outline
+Paragraph Development
+Research Process Video Series
+3. The Abstract
+Executive Summary
+4. The Introduction
+The C.A.R.S. Model
+Background Information
+The Research Problem/Question
+Theoretical Framework
+5. The Literature Review
+Search Strategies for Literature Reviews
+Citation Tracking
+Content Alert Services
+Evaluating Sources
+Primary Sources
+Secondary Sources
+Tiertiary Sources
+Scholarly vs. Popular Resources
+6. The Methodology
+Qualitative Methods
+Quantitative Methods
+Insiderness
+7. The Results
+Using Non-Textual Elements
+8. The Discussion
+Limitations of the Study
+9. The Conclusion
+Appendices
+10. Proofreading Your Paper
+Common Grammar Mistakes
+Writing Concisely
+11. Citing Sources
+Avoiding Plagiarism
+Footnotes or Endnotes?
+Further Readings
+Generative AI and Writing
+Publishing Your Research
+Acknowledgments
+USC Libraries Tutorials and Other Guides
+Bibliography
+Last Word
+Definition
+An executive summary is a thorough overview of a research report, policy paper, or similar type of document. It synthesizes key points for readers, saving them time and preparing them to understand the study's overall content. The executive summary is a separate, stand-alone document of sufficient detail and clarity to ensure that the reader can completely understand the contents of the main document. An executive summary can be anywhere from 1-10 pages long depending on the length of the report being summarized, or it can be the summary of more than one document [e.g., papers submitted for a group project; a summary of papers presented at a conference].
+Bailey, Edward, P. The Plain English Approach to Business Writing. (New York: Oxford University Press, 1997), p. 73-80 Todorovic, Zelimir William and Marietta Wolczacka Frye. “Writing Effective Executive Summaries: An Interdisciplinary Examination.” In United States Association for Small Business and Entrepreneurship. Conference Proceedings. (Decatur, IL: United States Association for Small Business and Entrepreneurship, 2009): pp. 662-691.
+Importance of a Good Executive Summary
+Although an executive summary is similar to an abstract in that they both summarize the contents of a study, there are several key differences. With research abstracts, the author's recommendations are rarely included, or if they are, they are implicit rather than explicit. Recommendations are generally not stated in abstracts because scholars operate in a discursive environment where debates, discussions, and dialogs are meant to precede the implementation of any new research findings. The conceptual nature of academic writing also means that recommendations arising from the findings are distributed widely and not easily or usefully encapsulated.
+Executive summaries are used mainly when a research document has been developed for an organizational partner, funding entity, or other external group that participated in the research or represents the targeted audience of the paper's findings. In such cases, the report and executive summary are often written for an audience outside of academe, while abstracts are generally written for the academic community. Professors, therefore, assign the writing of executive summaries so students can practice synthesizing and writing about the contents of comprehensive research studies for external stakeholder groups, such as, business leaders, policy makers, activists, or any other group, organization, or individual that may benefit from reading the full report.
+When preparing to write, keep in mind that:
+An executive summary is not an abstract.
+An executive summary is not an introduction.
+An executive summary is not a preface [i.e., focused only on the subject, scope, or aims of the paper]
+An executive summary is not a collection of highlights.
+In short, an executive summary serves two purposes: 1) It includes all the information necessary for the reader to understand and contemplate what is discussed and recommended in the full report, and, 2) it presents a compelling narrative aimed at encouraging the reader to examine the entire contents of the report.
+Christensen, Jay. Executive Summaries Complete The Report. California State University Northridge; Clayton, John. "Writing an Executive Summary that Means Business." Harvard Management Communication Letter (July 2003): 2-4; Keller, Chuck. "Stay Healthy with a Winning Executive Summary." Technical Communication 41 (1994): 511-517; Murphy, Herta A., Herbert W. Hildebrandt, and Jane P. Thomas. Effective Business Communications. New York: McGraw-Hill, 1997; Vassallo, Philip. "Executive Summaries: Where Less Really is More." ETC.: A Review of General Semantics 60 (Spring 2003): 83-90; Writing an Executive Summary. Writing Center. University of Arizona Global Campus.
+Structure and Writing Style
+Writing an Executive Summary
+Read the Entire Document
+Whether you are asked to write your own executive summary or you are assigned to write an executive summary of a research report, it is important that you read the entire study thoroughly from start to finish before you begin to write the executive summary. Take notes as you go along, highlighting important statements of fact, key findings, and recommended courses of action. This will better prepare you for how to organize and summarize the study
+Isolate the Major Points Within the Original Document
+Always keep in mind while reading who the report is intended to influence. This will help guide your sense of what should be emphasized in the summary. Therefore, choose which parts of the document are the most important to those who will read it. These points must be included within the executive summary in order to provide a thorough and complete explanation of what the document is trying to convey.
+Separate the Main Sections
+Closely examine each section of the original document and discern the main differences in each. After you have a firm understanding about what each section offers in respect to the other sections, write a few sentences for each section describing the main ideas. Although the format may vary, the main sections of an executive summary should include the following:
+An opening statement, with brief background information,
+The purpose of research study,
+Method of data gathering and analysis,
+Overview of findings, and,
+A description of each recommendation, accompanied by a justification. Note that the recommendations are sometimes quoted verbatim from the research study.
+Combine the Information
+Use the information gathered to combine them into an executive summary that is no longer than 10% of the original document. Be concise! The purpose is to provide a brief explanation of the entire document with a focus on the recommendations that have emerged from the research. How you word this will differ depending on your audience and what they care about most. If necessary, selectively incorporate bullet points for emphasis and brevity.
+Re-read your Executive Summary
+After you've completed your executive summary, let it sit for a while before coming back to re-read it. Check to make sure that the summary can stand alone as a separate document from the full research study. By taking some time before re-reading it, you allow yourself to see the summary with fresh, unbiased eyes.
+Common Mistakes to Avoid
+Length of the Executive Summary
+As a general rule, the correct length of an executive summary is that it meets the criteria of no more pages than 10% of the number of pages in the original document, with an upper limit of no more than ten pages [i.e., up to ten pages for a 100 page document]. This requirement keeps the document short enough to be read by your audience, but long enough to allow the reader to have a complete, stand-alone understanding of the study.
+Cutting and Pasting
+With the exception of specific recommendations made in the study, do not simply cut and paste whole sections of the original document into the executive summary. You should paraphrase information from the longer document. Avoid taking up space with excessive subtitles and lists, unless they are absolutely necessary for the reader to have a complete understanding of the original document.
+Consider the Audience
+Although unlikely to be required by your professor, there is the possibility that more than one executive summary will have to be written for a given document [e.g., one for policy-makers, one for private industry, one for philanthropists]. This may only necessitate the rewriting of the introduction and conclusion, but it could require rewriting the entire summary in order to fit the needs of the reader. If necessary, be sure to consider the types of audiences who may benefit from your study and make adjustments accordingly.
+Clarity in Writing
+One of the biggest mistakes you can make is related to the clarity of your executive summary. Always note that your audience [or audiences] are likely seeing your research study for the first time. The best way to avoid a disorganized or cluttered executive summary is to thoroughly read the study and take notes. Always follow the same strategies for proofreading that you would for any research paper. Click on the link about proofreading for more information.
+Use Strong and Positive Language
+Don’t weaken your executive summary with passive, imprecise language. The executive summary is a stand-alone document intended to convince the reader to make a decision concerning whether to implement the recommendations made in the study. Once convinced, it is assumed that the full document will provide the details needed to implement the recommendations. Although you should resist the temptation to pad your summary with pleas or opinionated statements, do pay particular attention to ensuring that a sense of urgency is created in the implications, recommendations, and conclusions presented in the executive summary. Be sure to target readers who are likely to implement the recommendations.
+Bailey, Edward, P. The Plain English Approach to Business Writing. (New York: Oxford University Press, 1997), p. 73-80; Christensen, Jay. Executive Summaries Complete The Report. California State University Northridge; Executive Summaries. Writing@CSU. Colorado State University; Clayton, John. "Writing an Executive Summary That Means Business." Harvard Management Communication Letter, 2003; Executive Summary. University Writing Center. Texas A&M University; Green, Duncan. Writing an Executive Summary. Oxfam’s Research Guidelines series; Guidelines for Writing an Executive Summary. Astia.org; Markowitz, Eric. How to Write an Executive Summary. Inc. Magazine, September, 15, 2010; Kawaski, Guy. The Art of the Executive Summary. "How to Change the World" blog; Keller, Chuck. "Stay Healthy with a Winning Executive Summary." Technical Communication 41 (1994): 511-517; The Report Abstract and Executive Summary. The Writing Lab and The OWL. Purdue University; Writing Executive Summaries. Effective Writing Center. University of Maryland; Kolin, Philip. Successful Writing at Work. 10th edition. (Boston, MA: Cengage Learning, 2013), p. 435-437; Moral, Mary. "Writing Recommendations and Executive Summaries." Keeping Good Companies 64 (June 2012): 274-278; Todorovic, Zelimir William and Marietta Wolczacka Frye. “Writing Effective Executive Summaries: An Interdisciplinary Examination.” In United States Association for Small Business and Entrepreneurship. Conference Proceedings. (Decatur, IL: United States Association for Small Business and Entrepreneurship, 2009): pp. 662-691.
+<< Previous: 3. The Abstract
+Next: 4. The Introduction >>
+Last Updated: Nov 4, 2026 8:21 AM
+URL: https://libguides.usc.edu/writingguide
+Print Page
+Login to LibApps
+Subjects:
+General Reference & Research Help
+Tags:
+citation
+writing_support
+© University of Southern California
+USC Digital Accessibility
+twitter
+instagram
+facebook
+youtube
+pinterest
