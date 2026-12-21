@@ -202,48 +202,6 @@
   gap: var(--sp-2);
 }
 
-.tbl-nav-btn {
-  appearance: none;
-  display: inline-flex;
-  align-items: center;
-  min-height: var(--tap-min);
-  padding: var(--sp-2) var(--sp-3);
-  border: 1px solid var(--border-strong);
-  border-radius: var(--r-pill);
-  background-color: var(--surface);
-  color: var(--ink-soft);
-  font-family: var(--font-sans);
-  font-size: var(--fs-xs);
-  font-weight: var(--fw-medium);
-  line-height: var(--lh-ui);
-  cursor: pointer;
-  transition: background-color 0.15s ease, border-color 0.15s ease, color 0.15s ease;
-}
-
-@media (min-width: 40em) {
-  .tbl-nav-btn {
-    min-height: 36px;
-    padding: var(--sp-1) var(--sp-3);
-  }
-}
-
-.tbl-nav-btn:hover {
-  border-color: var(--c-brand-accent);
-  color: var(--c-brand-accent);
-}
-
-.tbl-nav-btn.is-active {
-  background-color: var(--c-brand-accent);
-  border-color: var(--c-brand-accent);
-  color: var(--ink-on-accent);
-}
-
-.annot-btn.is-active {
-  background-color: var(--c-brand-accent);
-  border-color: var(--c-brand-accent);
-  color: var(--ink-on-accent);
-}
-
 .svg-chart {
   font-family: var(--font-sans);
   font-variant-numeric: tabular-nums;
@@ -285,7 +243,7 @@
 .svg-wrap svg {
   width: 100%;
   height: auto;
-  max-height: 250px;
+  max-height: calc(var(--chart-compact-h) + var(--sp-8));
   display: block;
 }
 
@@ -413,7 +371,7 @@
 
 /* Full 5 Detailed Tables */
 .tables-section {
-  max-width: 1120px;
+  max-width: var(--tables-max);
   margin: var(--sp-12) auto var(--sp-8);
   padding: 0 var(--sp-4);
 }

@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Design System & Visual Essay Ontology Gate Validator (DS-R01 .. DS-R14).
+Design System & Visual Essay Ontology Gate Validator (DS-R01 .. DS-R16).
 
 Evaluates case-study/<slug>/ against case-study/_design-system/ontology/rules.json
 and rulings.json. Works both BEFORE migration (to record an objective baseline)
@@ -247,28 +247,50 @@ def evaluate_slug(slug: str) -> dict:
     loads_inter = bool(re.search(r"fonts\.googleapis\.com[^\s\"']*family=Inter", html))
     ds_r14_pass = len(font_hits) == 0 and loads_inter
 
-    # DS-R15: Defined CSS vars across shared DS + local.css, and no duplicate core classes (R-015)
+    # DS-R15: Defined CSS vars across tokens + shared DS + local.css, and no duplicate core classes (R-015/R-016)
     comp_css_path = DS_DIR / "components.css"
     comp_css_text = strip_css_comments(comp_css_path.read_text(encoding="utf-8")) if comp_css_path.exists() else ""
     tokens_text = strip_css_comments(shared_tokens_css.read_text(encoding="utf-8")) if shared_tokens_css.exists() else ""
     all_css_for_vars = "\n".join([tokens_text, shared_essay_text, comp_css_text, css])
     declared_vars = set(re.findall(r"(--[\w-]+)\s*:", all_css_for_vars))
     undefined_vars = []
-    for label, text_src in [("essay.css", shared_essay_text), ("components.css", comp_css_text), ("local", css)]:
+    for label, text_src in [("tokens.css", tokens_text), ("essay.css", shared_essay_text), ("components.css", comp_css_text), ("local", css)]:
         for m in re.finditer(r"var\(\s*(--[\w-]+)\s*(,)?", text_src):
             vname, has_fallback = m.group(1), bool(m.group(2))
             if not has_fallback and vname not in declared_vars:
                 undefined_vars.append(f"{label}:{vname}")
     undefined_vars = sorted(set(undefined_vars))
     dup_class_patterns = [
-        r'\bclass=["\'][^"\']*(?:\b(?:intro-wrapper|intro-title|intro-kicker|intro-deck|intro-byline|tldr-kpis|tldr-kpi|tldr-list|method-box|bp-tab)\b|(?<![\w-])pill--[a-z]+)[^"\']*["\']',
+        r'\bclass=["\'][^"\']*(?:\b(?:intro-wrapper|intro-title|intro-kicker|intro-deck|intro-byline|tldr-kpis|tldr-kpi|tldr-list|method-box|bp-tab|bp-tabs|tbl-nav-btn)\b|(?<![\w-])pill--[a-z]+)[^"\']*["\']',
         r'<aside[^>]*class=["\'][^"\']*\bmethod\b(?!-section)[^"\']*["\']',
     ]
     dup_hits = []
     for pat in dup_class_patterns:
         for m in re.finditer(pat, html):
-            dup_hits.append(m.group(0)[:48])
+            dup_hits.append(f"html:{m.group(0)[:48]}")
+    dup_css_re = re.compile(
+        r"(?:\.(?:intro-wrapper|intro-title|intro-kicker|intro-deck|intro-byline|tldr-kpis|tldr-kpi|tldr-list|method-box|bp-tab|bp-tabs|tbl-nav-btn)\b|(?<![\w-])\.pill--[a-z]+)"
+    )
+    for m in dup_css_re.finditer(css):
+        dup_hits.append(f"local.css:{m.group(0)}")
     ds_r15_pass = len(undefined_vars) == 0 and len(dup_hits) == 0
+
+    # DS-R16: Lucide chevron-only arrows & aria-hidden on inline 24x24 UI SVGs (R-012/R-016)
+    dep_arrow_re = re.compile(r"\b(?:arrow-down|arrow-left|arrow-right)\b")
+    raw_tri_re = re.compile(r"[▼▾▲▸▶]")
+    arrow_hits = []
+    for label, src in [("index.html", html), ("local.css", css), ("app.js", js)]:
+        for m in dep_arrow_re.finditer(src):
+            arrow_hits.append(f"{label}:{m.group(0)}")
+        for m in raw_tri_re.finditer(src):
+            arrow_hits.append(f"{label}:glyph({m.group(0)})")
+    unhidden_svgs = []
+    for m in re.finditer(r"<svg\b[^>]*>", html, flags=re.S | re.I):
+        tag = m.group(0)
+        if 'viewBox="0 0 24 24"' in tag or "viewBox='0 0 24 24'" in tag or "ui-icon" in tag:
+            if not re.search(r'aria-hidden=["\']true["\']', tag):
+                unhidden_svgs.append(tag[:48])
+    ds_r16_pass = len(arrow_hits) == 0 and len(unhidden_svgs) == 0
 
     results = {
         "DS-R01": {"pass": ds_r01_pass, "value": f"tokens={has_tokens_link}, essay={has_essay_link}"},
@@ -286,6 +308,7 @@ def evaluate_slug(slug: str) -> dict:
         "DS-R13": {"pass": ds_r13_pass, "value": len(stripe_hits), "detail": stripe_hits[:6]},
         "DS-R14": {"pass": ds_r14_pass, "value": f"inter={loads_inter}, forbidden={len(font_hits)}", "detail": font_hits},
         "DS-R15": {"pass": ds_r15_pass, "value": f"undef_vars={len(undefined_vars)}, dup_core={len(dup_hits)}", "detail": (undefined_vars + dup_hits)[:8]},
+        "DS-R16": {"pass": ds_r16_pass, "value": f"arrows={len(arrow_hits)}, unhidden_svg={len(unhidden_svgs)}", "detail": (arrow_hits + unhidden_svgs)[:8]},
     }
 
     passed = sum(1 for r in results.values() if r["pass"])
@@ -365,7 +388,7 @@ def main():
     if args.json:
         print(json.dumps(payload, indent=2, ensure_ascii=False))
     else:
-        print("=== DESIGN SYSTEM SCORECARD (DS-R01..DS-R15) ===")
+        print("=== DESIGN SYSTEM SCORECARD (DS-R01..DS-R16) ===")
         for rep in reports:
             prev = compare_data["essays"].get(rep["slug"]) if compare_data else None
             delta = f" (was {prev['passed']}/{prev['total']})" if prev else ""

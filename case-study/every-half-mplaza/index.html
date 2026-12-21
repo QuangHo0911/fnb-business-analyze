@@ -45,11 +45,11 @@
     </div>
   </header>
 
-  <main>
+  <main id="top">
     <!-- HERO / ACT 1 -->
     <section class="hero">
       <p class="hero__kicker">Every Half Coffee Roasters · Chi nhánh mPlaza (Unit 10C)</p>
-      <h1 class="hero__title">Quán cà phê đông giờ trưa chưa chắc lời dày: tính ngược chi phí Every Half mPlaza</h1>
+      <h1 class="hero__title">Quán cà phê đông giờ trưa chưa chắc lời dày: tính ngược chi phí Every&nbsp;Half&nbsp;mPlaza</h1>
       <p class="hero__deck">Từ sự tò mò mỗi lần ghé quán, bài viết đi qua ba bước tính ngược để ước lượng chi nhánh Every Half mPlaza tốn 226,2 triệu định phí mỗi tháng và cần 119 hóa đơn mỗi ngày để hòa vốn.</p>
       <div class="hero__meta">
         <span>Đơn vị: VNĐ (chưa VAT ở chi phí P&amp;L)</span>
@@ -62,8 +62,8 @@
       </figure>
     </section>
 
-    <section class="tldr-card" id="tldr" aria-label="Tóm tắt nhanh">
-      <div class="tldr-card__head"><svg class="ui-icon ui-icon--sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 5v16" /> <path d="M20.001 19A2 2 0 0 0 22 17V5a2 2 0 0 0-1.999-2L16 3.002A5 5 0 0 0 12 5a5 5 0 0 0-4-2H4a2 2 0 0 0-2 2v12a2 2 0 0 0 1.999 2H8a5 5 0 0 1 4 2 5 5 0 0 1 4-2z" /></svg> <span>TÓM TẮT NHANH (TL;DR)</span></div>
+    <section class="tldr-card" id="tldr" aria-labelledby="tldr-heading">
+      <div class="tldr-card__head"><svg class="ui-icon ui-icon--sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 5v16" /> <path d="M20.001 19A2 2 0 0 0 22 17V5a2 2 0 0 0-1.999-2L16 3.002A5 5 0 0 0 12 5a5 5 0 0 0-4-2H4a2 2 0 0 0-2 2v12a2 2 0 0 0 1.999 2H8a5 5 0 0 1 4 2 5 5 0 0 1 4-2z" /></svg> <h2 class="tldr-card__title" id="tldr-heading">Tóm tắt nhanh (TL;DR)</h2></div>
       <ul class="tldr-card__list">
         <li>CapEx ước tính cho mặt bằng 70 m² là <strong>1,43 tỷ đồng</strong> (43 hạng mục và 5% dự phòng; đặt cọc riêng 330,7 triệu).</li>
         <li>Định phí cả khấu hao khoảng <strong>226,2 triệu đồng/tháng</strong>: thuê và CAM 110,2 tr, lương đầy đủ 66,9 tr, OpEx cố định 19,3 tr, D&amp;A 29,8 tr.</li>
@@ -296,11 +296,11 @@
         <p>Toàn bộ năm bảng dưới đây hiển thị trọn vẹn kịch bản cơ sở cho Every Half mPlaza ở quy mô 70 m² mà không gộp chung các khoản nhỏ. Trên điện thoại, vuốt ngang bên trong từng bảng để xem đủ cột số liệu.</p>
       </div>
       <nav class="tbl-nav" aria-label="Nhảy nhanh tới từng bảng tính">
-        <button type="button" class="tbl-nav-btn is-active" data-target="tbl-capex">1. CapEx &amp; D&amp;A (43 dòng)</button>
-        <button type="button" class="tbl-nav-btn" data-target="tbl-rent">2. Mặt bằng (Rent + CAM)</button>
-        <button type="button" class="tbl-nav-btn" data-target="tbl-labor">3. Bảng lương (7 vị trí)</button>
-        <button type="button" class="tbl-nav-btn" data-target="tbl-opex">4. OpEx (8 điện + 19 định + 3 biến)</button>
-        <button type="button" class="tbl-nav-btn" data-target="tbl-cogs">5. % COGS Menu (30 món)</button>
+        <button type="button" class="receipt-tab is-active" data-target="tbl-capex">1. CapEx &amp; D&amp;A (43 dòng)</button>
+        <button type="button" class="receipt-tab" data-target="tbl-rent">2. Mặt bằng (Rent + CAM)</button>
+        <button type="button" class="receipt-tab" data-target="tbl-labor">3. Bảng lương (7 vị trí)</button>
+        <button type="button" class="receipt-tab" data-target="tbl-opex">4. OpEx (8 điện + 19 định + 3 biến)</button>
+        <button type="button" class="receipt-tab" data-target="tbl-cogs">5. % COGS Menu (30 món)</button>
       </nav>
 
       <div id="allTablesMount"></div>
@@ -318,7 +318,7 @@
       <ul>
         <li><strong>Dữ liệu đã xác minh trực tiếp:</strong> Hồ sơ chi nhánh và danh mục 27 sản phẩm CPG trên everyhalf.vn, hồ sơ Google Maps gồm 73 đánh giá và giờ mở cửa hiển thị, đối chiếu bảng giá menu niêm yết đồng giá tại bốn chi nhánh Thành phố Hồ Chí Minh, cùng bảy ảnh chụp thực tế không gian và thiết bị.</li>
         <li><strong>Ba việc kiểm chứng nhanh khi ghé quán:</strong> Gọi số 0838 999 057 chốt giờ đóng cửa thật giữa 18 giờ và 21 giờ 30, mua một ly cuối ngày đọc bốn số cuối mã đơn trên bill nhiệt iPOS, và đếm gạch sàn để khóa diện tích thật của phòng 10C.</li>
-        <li><strong>Minh bạch hình minh họa AI:</strong> Ba tranh minh họa màu nước trong bài được tạo bằng công cụ AI tạo hình (chưa ghi tên phiên bản mô hình cụ thể trong Stage 4 manifest) theo house style <code>japanese-ink-warm-watercolor</code> hòa vào nền giấy #F9F9F9. Ảnh hoàn toàn không chứa chữ hay logo và chỉ minh họa bối cảnh câu chuyện, không phải ảnh chụp thực địa hay bản vẽ kỹ thuật.</li>
+        <li><strong>Minh bạch hình minh họa AI:</strong> Ba tranh minh họa màu nước trong bài được tạo bằng công cụ AI tạo hình (<code>image-generator</code> trên Antigravity, ghi trong kịch bản Stage 5 <code>04-essay-script.md</code>; chưa ghi tên phiên bản mô hình cụ thể trong Stage 4 manifest) theo house style <code>japanese-ink-warm-watercolor</code> hòa vào nền giấy #F9F9F9. Ảnh hoàn toàn không chứa chữ hay logo và chỉ minh họa bối cảnh câu chuyện, không phải ảnh chụp thực địa hay bản vẽ kỹ thuật.</li>
       </ul>
       <p>Dữ liệu CSV gốc đi kèm dự án: <a href="data/mplaza-capex.csv">CapEx</a>, <a href="data/mplaza-rent-cam.csv">Mặt bằng</a>, <a href="data/mplaza-labor.csv">Bảng lương</a>, <a href="data/mplaza-opex.csv">OpEx</a>, <a href="data/mplaza-cogs-menu.csv">COGS Menu</a> và <a href="01-monthly-financial-statements.md">Báo cáo đầy đủ</a>.</p>
     </section>

@@ -1788,9 +1788,9 @@ document.addEventListener('DOMContentLoaded', () => {
   updateSimulator();
   renderAllTables();
 
-  document.querySelectorAll('.receipt-tab').forEach(btn => {
+  document.querySelectorAll('#act2Scrolly .receipt-tab').forEach(btn => {
     btn.addEventListener('click', () => {
-      document.querySelectorAll('.receipt-tab').forEach(b => b.classList.remove('is-active'));
+      document.querySelectorAll('#act2Scrolly .receipt-tab').forEach(b => b.classList.remove('is-active'));
       btn.classList.add('is-active');
       renderFloorPlan(btn.dataset.zone);
     });
@@ -1812,9 +1812,9 @@ document.addEventListener('DOMContentLoaded', () => {
     }
   });
 
-  document.querySelectorAll('.tbl-nav-btn').forEach(btn => {
+  document.querySelectorAll('#tables .receipt-tab').forEach(btn => {
     btn.addEventListener('click', () => {
-      document.querySelectorAll('.tbl-nav-btn').forEach(b => b.classList.remove('is-active'));
+      document.querySelectorAll('#tables .receipt-tab').forEach(b => b.classList.remove('is-active'));
       btn.classList.add('is-active');
       const target = document.getElementById(btn.dataset.target);
       if (target) target.scrollIntoView({ behavior: 'smooth', block: 'start' });
@@ -1853,7 +1853,7 @@ document.addEventListener('DOMContentLoaded', () => {
         if (parent) parent.querySelectorAll('.step').forEach(s => s.classList.remove('is-active'));
         st.classList.add('is-active');
         if (st.dataset.zone) {
-          document.querySelectorAll('.receipt-tab').forEach(b => b.classList.toggle('is-active', b.dataset.zone === st.dataset.zone));
+          document.querySelectorAll('#act2Scrolly .receipt-tab').forEach(b => b.classList.toggle('is-active', b.dataset.zone === st.dataset.zone));
           renderFloorPlan(st.dataset.zone);
         }
         if (st.dataset.lever) {

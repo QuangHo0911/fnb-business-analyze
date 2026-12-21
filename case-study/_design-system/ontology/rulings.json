@@ -195,6 +195,19 @@
       "date": "2026-12-21",
       "owner": "repo-owner",
       "supersedes": null
+    },
+    {
+      "id": "R-016",
+      "title": "Tinh gọn v1.1: đồng bộ chiều cao header 56px, token khung biểu đồ/bảng, mask màu nước chung & cổng DS-R16 (R-012)",
+      "decision": "Hoàn tất nợ nhỏ từ after-evaluation-v2.md (được owner ủy quyền duyệt ngày 2026-12-21): (1) Giữ --header-height 56px trên lưới 4px và trừ border-bottom 1px ở .masthead__inner để triệt tiêu lệch 1px ở 1280x720; (2) Bổ sung 5 token kích thước layout lưới 8px (--tables-max, --chart-xs, --chart-md, --chart-lg, --chart-compact-h) vào tokens.css; (3) Gom mask tan mềm .editorial-figure img và biến thể .annot-btn.is-active / .annot-btn.data-pill--* lên essay.css; (4) Chuẩn hóa ngữ nghĩa <main id='top'>, heading #tldr, <section id='method'>, tái dùng .receipt-tabs/.receipt-tab thay cho .bp-tabs/.tbl-nav-btn; (5) Mở rộng DS-R15 (quét tokens.css + selector trùng trong local.css) và thêm DS-R16 kiểm tự động R-012 (chỉ chevron-*, cấm arrow-down/left/right và ký tự tam giác thô, icon SVG 24x24 phải có aria-hidden='true'). Không tự đoán phiên bản mô hình AI tạo ảnh cho every-half-mplaza.",
+      "scope": [
+        "all-visual-essays",
+        "design-system"
+      ],
+      "status": "active",
+      "date": "2026-12-21",
+      "owner": "repo-owner",
+      "supersedes": null
     }
   ]
 }

@@ -141,8 +141,13 @@
 
   /* --- 13. Layout Metrics --- */
   --container-max: 1440px;
+  --tables-max: 1120px;
   --prose-max: 65ch;
   --figure-max: 720px;
+  --chart-xs: 216px;
+  --chart-md: 336px;
+  --chart-lg: 464px;
+  --chart-compact-h: 216px;
   --header-height: 56px;
   --scroll-offset: 76px;
   --annotation-width: 400px;

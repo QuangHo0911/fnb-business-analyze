@@ -112,7 +112,7 @@
   }
 
   .roast-svg {
-    max-height: 215px;
+    max-height: var(--chart-compact-h);
     width: auto;
     max-width: 100%;
     margin: 0 auto;
@@ -129,7 +129,7 @@
     margin-top: var(--sp-1);
   }
 
-  .bp-stage .bp-tabs {
+  .bp-stage .receipt-tabs {
     margin: 0 0 var(--sp-2);
   }
 
@@ -222,24 +222,7 @@
   font-style: italic;
 }
 
-/* Inline (+) Annotation Drawers (uses essay.css .data-pill / .annot-btn) */
-.annot-btn {
-  vertical-align: baseline;
-  min-height: 32px;
-  padding: var(--sp-1) var(--sp-2);
-  border: 1px solid var(--border-strong);
-  border-radius: var(--r-pill);
-  font-size: var(--fs-xs);
-  font-weight: var(--fw-semibold);
-  color: var(--ink);
-}
-
-.annot-btn.data-pill--warn { background-color: var(--c-data-warn-pill); border-color: var(--c-data-warn); }
-.annot-btn.data-pill--cogs { background-color: var(--c-data-cogs-pill); border-color: var(--c-data-cogs); }
-.annot-btn.data-pill--labor { background-color: var(--c-data-labor-pill); border-color: var(--c-data-labor); }
-.annot-btn.data-pill--opex { background-color: var(--c-data-opex-pill); border-color: var(--c-data-opex); }
-.annot-btn.data-pill--ebit { background-color: var(--c-data-ebit-pill); border-color: var(--c-brand-border); color: var(--c-brand-accent); }
-
+/* Inline (+) Annotation icon (buttons & data-pill variants live in essay.css) */
 .annot-plus {
   display: inline-flex;
   align-items: center;
@@ -275,7 +258,7 @@
    ========================================================================== */
 .receipt-stage {
   width: 100%;
-  max-width: 680px;
+  max-width: var(--figure-max);
 }
 
 .receipt-tabs {
@@ -316,7 +299,7 @@
   font-size: var(--fs-xs);
   line-height: var(--lh-ui);
   color: var(--ink-muted);
-  margin-top: 2px;
+  margin-top: var(--sp-1);
 }
 
 .sample-doc__badge {
@@ -325,7 +308,7 @@
   background-color: var(--surface);
   border: 1px solid var(--paper-border);
   color: var(--ink);
-  padding: 2px var(--sp-2);
+  padding: var(--sp-1) var(--sp-2);
   border-radius: var(--r-sm);
   white-space: nowrap;
 }
@@ -353,7 +336,7 @@
   font-weight: var(--fw-medium);
   line-height: var(--lh-ui);
   color: var(--ink-muted);
-  margin-bottom: 2px;
+  margin-bottom: var(--sp-1);
 }
 
 .doc-field__val {
@@ -362,7 +345,7 @@
   font-weight: var(--fw-medium);
   font-variant-numeric: tabular-nums;
   color: var(--ink);
-  padding: 1px 4px;
+  padding: 0 var(--sp-1);
   border-radius: var(--r-sm);
 }
 
@@ -420,7 +403,7 @@
 .roastery-stage,
 .bp-stage {
   width: 100%;
-  max-width: 760px;
+  max-width: var(--figure-max);
   display: flex;
   flex-direction: column;
   align-items: center;
@@ -433,7 +416,7 @@
 
 .viz-title-bar {
   text-align: center;
-  max-width: 640px;
+  max-width: var(--prose-max);
   margin-bottom: var(--sp-2);
   display: flex;
   flex-direction: column;
@@ -465,7 +448,7 @@
   font-size: var(--fs-base);
   line-height: var(--lh-body);
   text-align: center;
-  max-width: 660px;
+  max-width: var(--prose-max);
   color: var(--ink);
 }
 
@@ -479,13 +462,13 @@
 
 .sunburst-canvas-wrap {
   width: 100%;
-  max-width: 340px;
+  max-width: var(--chart-md);
   position: relative;
 }
 
 @media (min-width: 64em) {
   .sunburst-canvas-wrap {
-    max-width: 470px;
+    max-width: var(--chart-lg);
   }
 }
 
@@ -538,7 +521,7 @@
 .oat-panel {
   display: none;
   width: 100%;
-  max-width: 580px;
+  max-width: var(--prose-max);
   background-color: var(--bg);
   border: 1px solid var(--border-subtle);
   border-radius: var(--r-lg);
@@ -672,7 +655,7 @@
   grid-template-columns: repeat(3, minmax(0, 1fr));
   gap: var(--sp-2);
   width: 100%;
-  max-width: 620px;
+  max-width: var(--prose-max);
   margin-bottom: var(--sp-2);
 }
 
@@ -701,7 +684,7 @@
 
 .unit-svg-wrap {
   width: 100%;
-  max-width: 700px;
+  max-width: var(--figure-max);
 }
 
 .unit-svg {
@@ -724,7 +707,7 @@
 .scale-panel {
   display: none;
   width: 100%;
-  max-width: 640px;
+  max-width: var(--prose-max);
   background-color: var(--bg);
   border: 1px solid var(--border-subtle);
   border-radius: var(--r-md);
@@ -766,7 +749,7 @@
   font-size: var(--fs-base);
   font-weight: var(--fw-semibold);
   font-variant-numeric: tabular-nums;
-  margin-top: 2px;
+  margin-top: var(--sp-1);
   color: var(--ink);
 }
 
@@ -785,7 +768,7 @@
 /* Store & Roaster Detail Card */
 .store-tip {
   width: 100%;
-  max-width: 640px;
+  max-width: var(--prose-max);
   background-color: var(--surface);
   border: 1px solid var(--border-strong);
   border-radius: var(--r-md);
@@ -824,7 +807,7 @@
 .store-tip__tag {
   font-size: var(--fs-xs);
   font-weight: var(--fw-semibold);
-  padding: 2px var(--sp-2);
+  padding: var(--sp-1) var(--sp-2);
   border-radius: var(--r-pill);
   color: var(--ink);
   white-space: nowrap;
@@ -918,7 +901,7 @@
   padding: var(--sp-2);
   display: flex;
   flex-direction: column;
-  gap: 2px;
+  gap: var(--sp-1);
 }
 
 .roast-be-item.is-focus {
@@ -947,7 +930,7 @@
 /* ==========================================================================
    ACT 5: STICKY SERVICE BLUEPRINT 4-SLICE STAGE
    ========================================================================== */
-.bp-tabs {
+.bp-stage .receipt-tabs {
   width: 100%;
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -956,7 +939,7 @@
 }
 
 @media (min-width: 40em) {
-  .bp-tabs {
+  .bp-stage .receipt-tabs {
     display: flex;
     flex-wrap: wrap;
   }
@@ -992,7 +975,7 @@
 .bp-badge {
   font-size: var(--fs-xs);
   font-weight: var(--fw-semibold);
-  padding: 2px var(--sp-2);
+  padding: var(--sp-1) var(--sp-2);
   border-radius: var(--r-pill);
   color: var(--ink);
 }
@@ -1030,7 +1013,7 @@
   font-weight: var(--fw-semibold);
   line-height: var(--lh-ui);
   color: var(--c-brand-accent);
-  margin-bottom: 2px;
+  margin-bottom: var(--sp-1);
 }
 
 .bp-lane p {
@@ -1178,11 +1161,6 @@
   font-size: var(--fs-xs);
   line-height: var(--lh-ui);
   color: var(--ink-soft);
-}
-
-.method-section {
-  width: 100%;
-  margin: var(--sp-10) auto var(--sp-6);
 }
 
 @media print {

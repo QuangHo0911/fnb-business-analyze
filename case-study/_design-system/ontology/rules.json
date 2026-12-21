@@ -180,7 +180,7 @@
       "id": "DS-R15",
       "scope": "system",
       "name": "Biến CSS hợp lệ & tái dùng trực tiếp component lõi essay.css",
-      "description": "Mọi var(--*) không có giá trị fallback trong essay.css, components.css và local.css phải được khai báo trong tokens.css/CSS chung; index.html không được dùng class song song trùng chức năng thay thế component lõi (.intro-*, .tldr-kpis, .tldr-kpi, .tldr-list, .pill--*, .method-box, aside.method).",
+      "description": "Mọi var(--*) không có giá trị fallback trong tokens.css, essay.css, components.css và local.css phải được khai báo trong tokens.css/CSS chung (các biến runtime JS như --slider-pct, --progress-pct phải luôn khai báo fallback). Cả index.html lẫn local.css không được dùng class song song trùng chức năng thay thế component lõi (.intro-*, .tldr-kpis, .tldr-kpi, .tldr-list, .pill--* rời, .method-box, aside.method, .bp-tab, .bp-tabs, .tbl-nav-btn).",
       "severity": "error",
       "status": "active",
       "since": "2026-12-21",
@@ -188,6 +188,19 @@
       "ruling_id": "R-015",
       "enforced_by": "gate",
       "pass_criteria": "undefined_css_vars == 0 && duplicate_core_classes == 0"
+    },
+    {
+      "id": "DS-R16",
+      "scope": "system",
+      "name": "Chuẩn icon Lucide: chỉ dùng chevron-* & aria-hidden bắt buộc",
+      "description": "Thực thi tự động R-012 trên HTML/CSS/JS của từng bài: cấm tên icon arrow-down/arrow-left/arrow-right đã deprecated, cấm ký tự tam giác thô (▼, ▾, ▲, ▸, ▶), và mọi inline icon SVG 24x24 phải gắn aria-hidden='true'.",
+      "severity": "error",
+      "status": "active",
+      "since": "2026-12-21",
+      "owner": "repo-owner",
+      "ruling_id": "R-016",
+      "enforced_by": "gate",
+      "pass_criteria": "deprecated_arrow_hits == 0 && raw_triangle_glyphs == 0 && unhidden_ui_svgs == 0"
     }
   ]
 }

@@ -194,7 +194,7 @@ p {
   position: relative;
   max-width: var(--container-max);
   margin: 0 auto;
-  min-height: var(--header-height);
+  min-height: calc(var(--header-height) - 1px);
   padding: var(--sp-2) var(--sp-4);
   display: flex;
   align-items: center;
@@ -419,6 +419,8 @@ p {
   width: 100%;
   height: auto;
   mix-blend-mode: multiply;
+  -webkit-mask-image: radial-gradient(ellipse 92% 90% at 50% 50%, var(--ink) 76%, transparent 100%);
+  mask-image: radial-gradient(ellipse 92% 90% at 50% 50%, var(--ink) 76%, transparent 100%);
 }
 
 .editorial-figure figcaption {
@@ -667,6 +669,18 @@ p {
   letter-spacing: var(--ls-body);
   font-variant-numeric: tabular-nums;
 }
+
+.annot-btn.is-active {
+  background-color: var(--c-brand-accent);
+  border-color: var(--c-brand-accent);
+  color: var(--ink-on-accent);
+}
+
+.annot-btn.data-pill--warn { background-color: var(--c-data-warn-pill); border-color: var(--c-data-warn); color: var(--ink); }
+.annot-btn.data-pill--cogs { background-color: var(--c-data-cogs-pill); border-color: var(--c-data-cogs); color: var(--ink); }
+.annot-btn.data-pill--labor { background-color: var(--c-data-labor-pill); border-color: var(--c-data-labor); color: var(--ink); }
+.annot-btn.data-pill--opex { background-color: var(--c-data-opex-pill); border-color: var(--c-data-opex); color: var(--ink); }
+.annot-btn.data-pill--ebit { background-color: var(--c-data-ebit-pill); border-color: var(--c-brand-border); color: var(--c-brand-accent); }
 
 .madlib-select,
 .control-select {
