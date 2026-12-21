@@ -1,6 +1,10 @@
 /* ==========================================================================
-   F&B Case Study Visual Essay — Base CSS Boilerplate (The Pudding DNA)
-   Compose with /product-designer + design-os-vietnamese (vn-design-system-ux)
+   DEPRECATED COPY-PASTE BOILERPLATE (see R-002)
+   Use the single shared library directly in every case-study/<slug>/index.html:
+     <link rel="stylesheet" href="../_design-system/tokens.css" />
+     <link rel="stylesheet" href="../_design-system/essay.css" />
+   Query ontology before editing:
+     python3 case-study/_design-system/scripts/query_design_system.py <keyword>
    ========================================================================== */
 
 :root {
@@ -28,7 +32,7 @@
   --c-ebit-pill: rgba(91, 182, 210, 0.45);
   --c-da: #b8c6d6;
   --c-pulse: #fc5185;
-  --c-brand-accent: #2f5d46; /* Override with Stage 4 Brand Visual DNA primary HEX */
+  --c-brand-accent: #000080; /* Locked shared Navy accent (R-006). DO NOT override with Stage 4 Brand DNA! */
 
   /* Scrollytelling Rhythm */
   --annotation-width: 400px;

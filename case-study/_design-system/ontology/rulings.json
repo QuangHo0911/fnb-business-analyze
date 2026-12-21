@@ -1,0 +1,187 @@
+{
+  "contractVersion": "1.0.0",
+  "updatedAt": "2026-12-21",
+  "rulings": [
+    {
+      "id": "R-001",
+      "title": "Phạm vi áp dụng Visual Essay Design System",
+      "decision": "Áp dụng cho 3 trang Visual Essay hiện có (every-half, highlands-coffee, every-half-mplaza) VÀ mọi trang Visual Essay mới tạo sau này bằng skill /fnb-case-study-orchestrator (tự động quét mọi case-study/<slug>/index.html, trừ thư mục bắt đầu bằng '_'). Hai file CX Blueprint (service-blueprint/*-cx-blueprint.html) nằm ngoài phạm vi.",
+      "scope": [
+        "all-visual-essays",
+        "future-orchestrator-essays",
+        "every-half",
+        "highlands-coffee",
+        "every-half-mplaza"
+      ],
+      "status": "active",
+      "date": "2026-12-21",
+      "owner": "repo-owner",
+      "supersedes": null
+    },
+    {
+      "id": "R-002",
+      "title": "Một thư viện CSS dùng chung & tách Brand Visual DNA khỏi web UI",
+      "decision": "Tất cả visual essay liên kết trực tiếp tới thư viện chung case-study/_design-system/ (zero build step, GitHub Pages ready). Hồ sơ brand-visual-dna.md (Stage 4) chỉ dùng để tạo 3 tranh màu nước, không trích mã màu thương hiệu vào CSS giao diện web.",
+      "scope": [
+        "all-visual-essays",
+        "stage4",
+        "stage6"
+      ],
+      "status": "active",
+      "date": "2026-12-21",
+      "owner": "repo-owner",
+      "supersedes": "styles.base.css#L31-brand-accent-override"
+    },
+    {
+      "id": "R-003",
+      "title": "Header sticky tích hợp thanh nhảy chương & nút Mục lục mobile",
+      "decision": "Thanh header trên cùng (header.masthead) luôn dính cố định khi cuộn (position: sticky) và chứa trực tiếp nav.chapter-nav. Trên desktop (>= 64em) các link chương xếp ngang trên header; trên mobile (< 64em) thu gọn vào nút 'Mục lục' bấm xổ ra (details.toc-menu) không tràn ngang 360px/390px. Thanh tiến độ đọc dùng chuẩn class='progress-bar' id='progress-bar'.",
+      "scope": [
+        "all-visual-essays"
+      ],
+      "status": "active",
+      "date": "2026-12-21",
+      "owner": "repo-owner",
+      "supersedes": null
+    },
+    {
+      "id": "R-004",
+      "title": "Khung bắt buộc đầu bài và cuối bài",
+      "decision": "Đầu bài bắt buộc có khối Tóm tắt nhanh (#tldr) và Lưu ý giới hạn (#disclaimer) đặt trước nội dung phân tích chính. Phần Nguồn, Phương pháp và công bố minh họa AI (#method) luôn đặt ở cuối bài trước footer.site-footer.",
+      "scope": [
+        "all-visual-essays"
+      ],
+      "status": "active",
+      "date": "2026-12-21",
+      "owner": "repo-owner",
+      "supersedes": null
+    },
+    {
+      "id": "R-005",
+      "title": "Breakpoints mobile-first theo đơn vị tương đối",
+      "decision": "Áp dụng khuyến nghị từ knowledge/web-ui-ux-mobile-first/mobile-first-responsive-foundations.md: viết CSS mobile-first mặc định cho màn hẹp (<40em / <640px), dùng @media (min-width: 40em) cho tablet/lưới 2 cột và @media (min-width: 64em) cho desktop split scrollytelling (400px cột chữ + sticky chart). Không đặt media query theo px rời rạc trong CSS từng bài.",
+      "scope": [
+        "all-visual-essays"
+      ],
+      "status": "active",
+      "date": "2026-12-21",
+      "owner": "repo-owner",
+      "supersedes": null
+    },
+    {
+      "id": "R-006",
+      "title": "Màu nhấn chung duy nhất: Navy blue #000080",
+      "decision": "Màu nhấn chính (accent) của toàn bộ chuỗi Visual Essay là Navy blue #000080 (tương phản 15.21:1 trên nền #f9f9f9, 16.01:1 trên #ffffff, 15.56:1 trên #fffcee — đạt chuẩn WCAG AAA). Dải mở rộng navy-50..950 lấy từ bản uicolors.app/generate/000080 của owner (#e8efff..#06063b).",
+      "scope": [
+        "all-visual-essays"
+      ],
+      "status": "active",
+      "date": "2026-12-21",
+      "owner": "repo-owner",
+      "supersedes": null
+    },
+    {
+      "id": "R-007",
+      "title": "Quy chuẩn local.css cho biểu đồ & bảng đặc thù từng bài",
+      "decision": "Mỗi bài visual essay được phép giữ tối đa 1 file local.css cho layout đặc thù không tái sử dụng được ở lõi essay.css (every-half: hóa đơn nhiệt, Sunburst, 47-store grid, roastery, CX slice; highlands-coffee: 4 bánh răng kinh tế, SKU margin, 1.117 quán + Cái Mép; every-half-mplaza: bộ giả lập hòa vốn, 5 bảng tính ngược). local.css bắt buộc tuân thủ DS-R02, DS-R03, DS-R08, DS-R09 (0 hex rời, 0 @media px, 0 font-size rời).",
+      "scope": [
+        "every-half",
+        "highlands-coffee",
+        "every-half-mplaza"
+      ],
+      "status": "active",
+      "date": "2026-12-21",
+      "owner": "repo-owner",
+      "supersedes": null
+    },
+    {
+      "id": "R-008",
+      "title": "Bảng màu dữ liệu ngữ nghĩa Tailwind dùng chung cho biểu đồ",
+      "decision": "Tất cả biểu đồ CSS/SVG/Canvas trong app.js phải đọc màu từ bộ token --c-data-* và --c-data-*-pill trong tokens.css (Tailwind palette: orange COGS, emerald Labor, rose Rent, sky OpEx, slate D&A, violet HQ G&A, navy-900 EBIT, amber Warning, pink Pulse) qua getComputedStyle(document.documentElement), không hardcode hex trong JS.",
+      "scope": [
+        "all-visual-essays"
+      ],
+      "status": "active",
+      "date": "2026-12-21",
+      "owner": "repo-owner",
+      "supersedes": null
+    },
+    {
+      "id": "R-009",
+      "title": "Hệ chữ Inter (√φ làm tròn 4px) & JetBrains Mono (tracking 0em)",
+      "decision": "Chuyển font chính từ Be Vietnam Pro + Lora sang Inter (subset vietnamese) với thang Nửa tỉ lệ vàng √φ làm tròn bội số 4px (12, 16, 20, 24, 32, 40, 52px), heading letter-spacing -0.04em (-4%), body và caption letter-spacing 0em (0%, chốt sau A/B test trên preview.html). Giữ JetBrains Mono riêng cho số liệu tài chính/chứng từ/tag với thang 12, 16, 24, 32px và letter-spacing 0em (không ép âm).",
+      "scope": [
+        "all-visual-essays"
+      ],
+      "status": "superseded",
+      "date": "2026-12-21",
+      "owner": "repo-owner",
+      "supersedes": null,
+      "superseded_by": "R-011"
+    },
+    {
+      "id": "R-010",
+      "title": "Cấm thanh màu nhấn dày ở một cạnh bất kỳ của thẻ/hộp",
+      "decision": "Không bao giờ sử dụng thanh/viền màu nhấn dày (>= 2px, hoặc pseudo-element ::before/::after chạy dọc 1 cạnh) ở bất kỳ cạnh nào (top, bottom, left, right) trên card, hộp TL;DR, Disclaimer, pill hay step body. Dùng viền đều mảnh 4 cạnh (1px), nền tint nhẹ, dot màu nhỏ, hoặc icon/tiêu đề mang màu nhấn. (Không cấm đường chia mảnh 1px border-bottom giữa hàng bảng/header/section.)",
+      "scope": [
+        "all-visual-essays",
+        "design-system"
+      ],
+      "status": "active",
+      "date": "2026-12-21",
+      "owner": "repo-owner",
+      "supersedes": null
+    },
+    {
+      "id": "R-011",
+      "title": "Xóa JetBrains Mono — chỉ sử dụng duy nhất font Inter",
+      "decision": "Gỡ bỏ hoàn toàn JetBrains Mono và các biến --font-mono / --fs-mono-* / --lh-mono* / --ls-mono khỏi Design System. Toàn bộ giao diện, bảng số liệu tài chính, chứng từ mẫu và tag [T1]/[T2]/[T3] chỉ sử dụng duy nhất Inter (subset vietnamese, √φ làm tròn 4px: 12, 16, 20, 24, 32, 40, 52px; heading letter-spacing -0.04em; body/caption/số liệu 0em). Số liệu bật font-variant-numeric: tabular-nums để thẳng cột.",
+      "scope": [
+        "all-visual-essays",
+        "design-system"
+      ],
+      "status": "active",
+      "date": "2026-12-21",
+      "owner": "repo-owner",
+      "supersedes": "R-009"
+    },
+    {
+      "id": "R-012",
+      "title": "Chuẩn hóa thư viện Icon duy nhất: Lucide (inline SVG zero-build)",
+      "decision": "Toàn bộ Design System và Visual Essay sử dụng duy nhất bộ icon Lucide (ISC, https://lucide.dev/icons) dưới dạng inline SVG (không cài npm, không nạp CDN JS runtime, không dùng emoji Unicode thô theo HG-07). Chuẩn cố định: viewBox='0 0 24 24', fill='none', stroke='currentColor', stroke-width='2', linecap/linejoin='round', thang kích thước 12/14/16/20/24px (mặc định 16px). Icon đi kèm chữ bắt buộc aria-hidden='true'; nút chỉ có icon bắt buộc aria-label tiếng Việt và đạt vùng chạm mobile >= 44px.",
+      "scope": [
+        "all-visual-essays",
+        "design-system"
+      ],
+      "status": "active",
+      "date": "2026-12-21",
+      "owner": "repo-owner",
+      "supersedes": null
+    },
+    {
+      "id": "R-013",
+      "title": "Phủ toàn bộ 61 component shadcn/ui (new-york-v4) theo 4 tầng zero-build",
+      "decision": "Bảng rubric-components-v1.md khóa danh mục đầy đủ 61/61 component chính thức từ shadcn-ui/ui apps/v4/registry/new-york-v4/ui/ (kiểm ngày 2026-12-21), phân rõ 4 tầng trung thực cho kiến trúc zero-build: Tầng 1 (9 đã build), Tầng 2 (29 thuần HTML+CSS, 0 JS), Tầng 3 (16 HTML+CSS + native Web API/JS mỏng như Popover/<dialog>, gồm dropdown-menu), Tầng 4 (7 phụ thuộc thư viện React chuyên dụng: chỉ chuẩn hóa lớp vỏ CSS hoặc thay bằng HTML native). Mọi component triển khai mới phải tuân thủ R-006..R-012.",
+      "scope": [
+        "design-system"
+      ],
+      "status": "active",
+      "date": "2026-12-21",
+      "owner": "repo-owner",
+      "supersedes": null
+    },
+    {
+      "id": "R-014",
+      "title": "Ontology ngữ nghĩa cho hệ khoảng cách (spacing.json)",
+      "decision": "Bổ sung ontology/spacing.json ánh xạ rõ 10 bậc token lưới 4px (--sp-1..--sp-16, 4..64px) sang vai trò bố cục cụ thể (tight 4-8px, related 12-16px, card 24px, section 48-64px) để agent chọn khoảng cách thống nhất thay vì tự gõ px lẻ.",
+      "scope": [
+        "all-visual-essays",
+        "design-system"
+      ],
+      "status": "active",
+      "date": "2026-12-21",
+      "owner": "repo-owner",
+      "supersedes": null
+    }
+  ]
+}

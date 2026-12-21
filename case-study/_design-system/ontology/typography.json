@@ -1,0 +1,111 @@
+{
+  "contractVersion": "1.0.0",
+  "updatedAt": "2026-12-21",
+  "fontFamily": "Inter",
+  "fontToken": "--font-sans",
+  "scaleFormula": "Half-Golden Ratio (sqrt(phi) ~= 1.272) rounded to multiples of 4px",
+  "ruling_id": "R-011",
+  "rules": ["DS-R09", "DS-R14"],
+  "forbiddenFonts": ["JetBrains Mono", "Be Vietnam Pro", "Lora"],
+  "textStyles": [
+    {
+      "id": "display",
+      "name": "Display",
+      "role": "Optional large hero callout / keynote number",
+      "html": ["div", "span"],
+      "tokens": { "font": "--font-sans", "size": "--fs-display", "lineHeight": "--lh-display", "letterSpacing": "--ls-heading", "weight": "--fw-semibold" },
+      "resolved": { "sizePx": 52, "lineHeight": 1.2, "letterSpacing": "-0.04em", "weight": 600, "tabularNums": false },
+      "vietnameseFloor": "line-height >= 1.18 (safe for stacked diacritics)"
+    },
+    {
+      "id": "h1",
+      "name": "Heading 1 (Hero Title)",
+      "role": "Main case study title (40px desktop, 32px mobile)",
+      "html": ["h1"],
+      "tokens": { "font": "--font-sans", "size": "--fs-h1", "mobileSize": "--fs-h2", "lineHeight": "--lh-display", "letterSpacing": "--ls-heading", "weight": "--fw-semibold" },
+      "resolved": { "sizePx": 40, "mobileSizePx": 32, "lineHeight": 1.2, "letterSpacing": "-0.04em", "weight": 600, "tabularNums": false },
+      "vietnameseFloor": "text-wrap: balance; line-height >= 1.18"
+    },
+    {
+      "id": "h2",
+      "name": "Heading 2 (Act Heading)",
+      "role": "Major story act heading / #method heading",
+      "html": ["h2"],
+      "tokens": { "font": "--font-sans", "size": "--fs-h2", "lineHeight": "--lh-h2", "letterSpacing": "--ls-heading", "weight": "--fw-semibold" },
+      "resolved": { "sizePx": 32, "lineHeight": 1.25, "letterSpacing": "-0.04em", "weight": 600, "tabularNums": false },
+      "vietnameseFloor": "text-wrap: balance; line-height >= 1.25"
+    },
+    {
+      "id": "h3",
+      "name": "Heading 3 (Card Title)",
+      "role": "Card / subsection heading",
+      "html": ["h3", ".ui-card__title"],
+      "tokens": { "font": "--font-sans", "size": "--fs-h3", "lineHeight": "--lh-h3", "letterSpacing": "--ls-heading", "weight": "--fw-semibold" },
+      "resolved": { "sizePx": 24, "lineHeight": 1.3, "letterSpacing": "-0.04em", "weight": 600, "tabularNums": false },
+      "vietnameseFloor": "never use leading-none (1.0); line-height >= 1.25"
+    },
+    {
+      "id": "lead",
+      "name": "Lead / Deck / H4",
+      "role": "Hero deck paragraph or small subheading",
+      "html": ["h4", ".hero__deck"],
+      "tokens": { "font": "--font-sans", "size": "--fs-lead", "lineHeight": "--lh-ui", "letterSpacing": "--ls-body", "weight": "--fw-regular" },
+      "resolved": { "sizePx": 20, "lineHeight": 1.5, "letterSpacing": "0em", "weight": 400, "tabularNums": false },
+      "vietnameseFloor": "text-wrap: pretty; line-height >= 1.50"
+    },
+    {
+      "id": "body",
+      "name": "Body Prose",
+      "role": "Long-form narrative paragraphs (max-width 65ch)",
+      "html": ["p", ".prose-column", ".step .body"],
+      "tokens": { "font": "--font-sans", "size": "--fs-base", "lineHeight": "--lh-body", "letterSpacing": "--ls-body", "weight": "--fw-regular" },
+      "resolved": { "sizePx": 16, "lineHeight": 1.65, "letterSpacing": "0em", "weight": 400, "tabularNums": false },
+      "vietnameseFloor": "line-height >= 1.65; avoid negative tracking"
+    },
+    {
+      "id": "ui",
+      "name": "UI Control / Input",
+      "role": "Buttons, tabs, nav links, select, input controls",
+      "html": ["button", "select", "input", ".ui-btn", ".ui-tabs__trigger", ".ui-select"],
+      "tokens": { "font": "--font-sans", "size": "--fs-ui", "lineHeight": "--lh-ui", "letterSpacing": "--ls-body", "weight": "--fw-medium" },
+      "resolved": { "sizePx": 16, "lineHeight": 1.5, "letterSpacing": "0em", "weight": 500, "tabularNums": false },
+      "vietnameseFloor": "select/input >= 16px to prevent iOS Safari auto-zoom"
+    },
+    {
+      "id": "caption",
+      "name": "Caption / Label / Badge",
+      "role": "Image captions, metadata, badges, table column headers",
+      "html": ["figcaption", "th", ".ui-badge", ".hero__meta", ".site-footer"],
+      "tokens": { "font": "--font-sans", "size": "--fs-xs", "lineHeight": "--lh-ui", "letterSpacing": "--ls-body", "weight": "--fw-medium" },
+      "resolved": { "sizePx": 12, "lineHeight": 1.5, "letterSpacing": "0em", "weight": 500, "tabularNums": true },
+      "vietnameseFloor": "12px absolute minimum floor; tabular-nums on tags/headers"
+    },
+    {
+      "id": "num-hero",
+      "name": "Numeric Hero",
+      "role": "Headline financial metric / breakeven callout",
+      "html": [".u-num-hero"],
+      "tokens": { "font": "--font-sans", "size": "--fs-h2", "lineHeight": "--lh-h2", "letterSpacing": "--ls-body", "weight": "--fw-semibold" },
+      "resolved": { "sizePx": 32, "lineHeight": 1.25, "letterSpacing": "0em", "weight": 600, "tabularNums": true },
+      "vietnameseFloor": "0em tracking + tabular-nums for aligned VND digits"
+    },
+    {
+      "id": "num-stat",
+      "name": "Numeric KPI Stat",
+      "role": "KPI card numbers, live simulator readouts",
+      "html": [".u-num-stat", ".kpi-card__value"],
+      "tokens": { "font": "--font-sans", "size": "--fs-h3", "lineHeight": "--lh-h2", "letterSpacing": "--ls-body", "weight": "--fw-semibold" },
+      "resolved": { "sizePx": 24, "lineHeight": 1.25, "letterSpacing": "0em", "weight": 600, "tabularNums": true },
+      "vietnameseFloor": "0em tracking + tabular-nums"
+    },
+    {
+      "id": "num-body",
+      "name": "Numeric Body / Table Cell",
+      "role": "Financial table cells, receipt line items",
+      "html": [".u-num-body", ".ui-table td.is-num", ".data-table td.num"],
+      "tokens": { "font": "--font-sans", "size": "--fs-base", "lineHeight": "--lh-ui", "letterSpacing": "--ls-body", "weight": "--fw-regular" },
+      "resolved": { "sizePx": 16, "lineHeight": 1.5, "letterSpacing": "0em", "weight": 400, "tabularNums": true },
+      "vietnameseFloor": "0em tracking + tabular-nums + right-aligned in tables"
+    }
+  ]
+}

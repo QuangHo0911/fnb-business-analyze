@@ -1,0 +1,277 @@
+{
+  "measuredAt": "2026-12-21T12:10:24+07:00",
+  "rulesVersion": "1.0.0",
+  "accentColor": "#000080",
+  "essays": {
+    "every-half": {
+      "slug": "every-half",
+      "passed": 4,
+      "total": 12,
+      "scorePct": 33.3,
+      "metrics": {
+        "cssLines": 1808,
+        "localRootVars": 27,
+        "cssHardcodedHex": 122,
+        "cssHardcodedHexOutsideRoot": 105,
+        "brandOverrides": 1,
+        "nonStandardMediaPx": 2,
+        "rawFontSizeDecls": 102,
+        "rawFontSizeUnique": 41,
+        "inlineStyleAttrs": 18,
+        "jsHardcodedHex": 55,
+        "jsHardcodedHexUnique": 27,
+        "minContrastRatio": 15.21
+      },
+      "rules": {
+        "DS-R01": {
+          "pass": false,
+          "value": "tokens=False, essay=False"
+        },
+        "DS-R02": {
+          "pass": false,
+          "value": 1,
+          "detail": [
+            "--c-forest"
+          ]
+        },
+        "DS-R03": {
+          "pass": false,
+          "value": 122,
+          "detail": "105 outside :root, 56 unique"
+        },
+        "DS-R04": {
+          "pass": true,
+          "value": true
+        },
+        "DS-R05": {
+          "pass": false,
+          "value": "nav_in_header=False (0 links), sticky=False"
+        },
+        "DS-R06": {
+          "pass": true,
+          "value": "tldr=True, disclaimer=True, before_act=True"
+        },
+        "DS-R07": {
+          "pass": true,
+          "value": "method_bottom=True, footer=True"
+        },
+        "DS-R08": {
+          "pass": false,
+          "value": 2,
+          "detail": [
+            "@media (max-width: 1100px)",
+            "@media (max-width: 600px)"
+          ]
+        },
+        "DS-R09": {
+          "pass": false,
+          "value": 102,
+          "detail": "41 unique"
+        },
+        "DS-R10": {
+          "pass": false,
+          "value": 18
+        },
+        "DS-R11": {
+          "pass": false,
+          "value": 55,
+          "detail": "27 unique"
+        },
+        "DS-R12": {
+          "pass": true,
+          "value": 15.21,
+          "detail": {
+            "accent_on_bg": 15.21,
+            "accent_on_surface": 16.01,
+            "accent_on_paper": 15.56,
+            "white_on_accent": 16.01
+          }
+        }
+      }
+    },
+    "highlands-coffee": {
+      "slug": "highlands-coffee",
+      "passed": 4,
+      "total": 12,
+      "scorePct": 33.3,
+      "metrics": {
+        "cssLines": 1359,
+        "localRootVars": 41,
+        "cssHardcodedHex": 41,
+        "cssHardcodedHexOutsideRoot": 17,
+        "brandOverrides": 4,
+        "nonStandardMediaPx": 2,
+        "rawFontSizeDecls": 63,
+        "rawFontSizeUnique": 30,
+        "inlineStyleAttrs": 13,
+        "jsHardcodedHex": 33,
+        "jsHardcodedHexUnique": 9,
+        "minContrastRatio": 15.21
+      },
+      "rules": {
+        "DS-R01": {
+          "pass": false,
+          "value": "tokens=False, essay=False"
+        },
+        "DS-R02": {
+          "pass": false,
+          "value": 4,
+          "detail": [
+            "--c-brand-accent=#b22830",
+            "--c-amber",
+            "--c-espresso",
+            "--c-matcha"
+          ]
+        },
+        "DS-R03": {
+          "pass": false,
+          "value": 41,
+          "detail": "17 outside :root, 32 unique"
+        },
+        "DS-R04": {
+          "pass": true,
+          "value": true
+        },
+        "DS-R05": {
+          "pass": false,
+          "value": "nav_in_header=False (0 links), sticky=True"
+        },
+        "DS-R06": {
+          "pass": true,
+          "value": "tldr=True, disclaimer=True, before_act=True"
+        },
+        "DS-R07": {
+          "pass": true,
+          "value": "method_bottom=True, footer=True"
+        },
+        "DS-R08": {
+          "pass": false,
+          "value": 2,
+          "detail": [
+            "@media (max-width: 1100px)",
+            "@media (max-width: 680px)"
+          ]
+        },
+        "DS-R09": {
+          "pass": false,
+          "value": 63,
+          "detail": "30 unique"
+        },
+        "DS-R10": {
+          "pass": false,
+          "value": 13
+        },
+        "DS-R11": {
+          "pass": false,
+          "value": 33,
+          "detail": "9 unique"
+        },
+        "DS-R12": {
+          "pass": true,
+          "value": 15.21,
+          "detail": {
+            "accent_on_bg": 15.21,
+            "accent_on_surface": 16.01,
+            "accent_on_paper": 15.56,
+            "white_on_accent": 16.01
+          }
+        }
+      }
+    },
+    "every-half-mplaza": {
+      "slug": "every-half-mplaza",
+      "passed": 3,
+      "total": 12,
+      "scorePct": 25.0,
+      "metrics": {
+        "cssLines": 829,
+        "localRootVars": 24,
+        "cssHardcodedHex": 29,
+        "cssHardcodedHexOutsideRoot": 9,
+        "brandOverrides": 11,
+        "nonStandardMediaPx": 4,
+        "rawFontSizeDecls": 48,
+        "rawFontSizeUnique": 26,
+        "inlineStyleAttrs": 0,
+        "jsHardcodedHex": 77,
+        "jsHardcodedHexUnique": 33,
+        "minContrastRatio": 15.21
+      },
+      "rules": {
+        "DS-R01": {
+          "pass": false,
+          "value": "tokens=False, essay=False"
+        },
+        "DS-R02": {
+          "pass": false,
+          "value": 11,
+          "detail": [
+            "--amber",
+            "--cool-grey",
+            "--plum",
+            "--plum-dark",
+            "--plum-tint",
+            "--rose",
+            "--sage",
+            "--slate"
+          ]
+        },
+        "DS-R03": {
+          "pass": false,
+          "value": 29,
+          "detail": "9 outside :root, 25 unique"
+        },
+        "DS-R04": {
+          "pass": false,
+          "value": false
+        },
+        "DS-R05": {
+          "pass": false,
+          "value": "nav_in_header=False (0 links), sticky=False"
+        },
+        "DS-R06": {
+          "pass": false,
+          "value": "tldr=False, disclaimer=False, before_act=False"
+        },
+        "DS-R07": {
+          "pass": true,
+          "value": "method_bottom=True, footer=True"
+        },
+        "DS-R08": {
+          "pass": false,
+          "value": 4,
+          "detail": [
+            "@media (max-width: 1100px)",
+            "@media (max-width: 960px)",
+            "@media (max-width: 600px)",
+            "@media (max-width: 480px)"
+          ]
+        },
+        "DS-R09": {
+          "pass": false,
+          "value": 48,
+          "detail": "26 unique"
+        },
+        "DS-R10": {
+          "pass": true,
+          "value": 0
+        },
+        "DS-R11": {
+          "pass": false,
+          "value": 77,
+          "detail": "33 unique"
+        },
+        "DS-R12": {
+          "pass": true,
+          "value": 15.21,
+          "detail": {
+            "accent_on_bg": 15.21,
+            "accent_on_surface": 16.01,
+            "accent_on_paper": 15.56,
+            "white_on_accent": 16.01
+          }
+        }
+      }
+    }
+  }
+}

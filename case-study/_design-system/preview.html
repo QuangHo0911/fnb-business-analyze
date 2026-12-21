@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Design System v1.0 Preview — F&amp;B Visual Essay</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="tokens.css" />
+  <link rel="stylesheet" href="essay.css" />
+  <link rel="stylesheet" href="preview.css" />
+</head>
+<body id="top">
+  <div class="progress-bar" id="progress-bar" aria-hidden="true"></div>
+
+  <header class="masthead">
+    <div class="masthead__inner">
+      <a class="masthead__brand" href="#top">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"></path>
+          <path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"></path>
+        </svg>
+        <span>F&amp;B Visual Essay DS v1.0</span>
+      </a>
+
+      <details class="toc-menu" id="toc-menu">
+        <summary class="toc-menu__trigger">
+          <span>Mục lục</span>
+          <svg class="toc-menu__chevron" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <polyline points="6 9 12 15 18 9"></polyline>
+          </svg>
+        </summary>
+        <nav class="chapter-nav" aria-label="Mục lục xem trước">
+          <a class="chapter-nav__link is-active" href="#ab-tracking">A/B Tracking</a>
+          <a class="chapter-nav__link" href="#colors">Màu sắc</a>
+          <a class="chapter-nav__link" href="#type-inter">Inter Scale</a>
+          <a class="chapter-nav__link" href="#type-num">Số liệu</a>
+          <a class="chapter-nav__link" href="#components">Component</a>
+          <a class="chapter-nav__link" href="#method">Nguồn</a>
+        </nav>
+      </details>
+    </div>
+  </header>
+
+  <main class="essay-shell">
+    <section class="hero" id="hero">
+      <div class="hero__kicker">PREVIEW NỘI BỘ · V1.0</div>
+      <h1>Thư viện Visual Essay dùng chung: Navy&nbsp;#000080 &amp;&nbsp;Inter</h1>
+      <p class="hero__deck">Trang xem trước để kiểm chứng dải màu Tailwind Navy, thang chữ Nửa tỉ lệ vàng làm tròn 4px, menu Mục lục xổ ra trên mobile, và phép so sánh A/B letter-spacing cho tiếng Việt.</p>
+      <div class="hero__meta">
+        <span>Cập nhật: 21/12/2026</span>
+        <span>Breakpoints: 40em / 64em</span>
+        <span>Trạng thái: Chờ chốt A/B</span>
+      </div>
+    </section>
+
+    <section class="tldr-card" id="tldr" aria-labelledby="tldr-heading">
+      <div class="tldr-card__head" id="tldr-heading">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <polyline points="9 11 12 14 22 4"></polyline>
+          <path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"></path>
+        </svg>
+        <span>TÓM TẮT NHANH (TL;DR)</span>
+      </div>
+      <ul class="tldr-card__list">
+        <li>Màu nhấn web thống nhất là Navy <span class="u-num-body">#000080</span> (đạt AAA <span class="u-num-body">15,21:1</span> trên nền <span class="u-num-body">#f9f9f9</span>).</li>
+        <li>Màu thương hiệu từng chuỗi F&amp;B chỉ nằm trong tranh màu nước, không đi vào CSS web (<span class="u-num-caption">R-002</span>).</li>
+        <li>Hệ chữ duy nhất là <span class="u-num-caption">Inter</span> (<span class="u-num-caption">√φ</span> làm tròn <span class="u-num-caption">4px</span>, số liệu bật <span class="u-num-caption">tabular-nums</span>).</li>
+      </ul>
+    </section>
+
+    <aside class="disclaimer-box" id="disclaimer" aria-labelledby="disclaimer-heading">
+      <div class="disclaimer-box__head" id="disclaimer-heading">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"></path>
+          <line x1="12" y1="9" x2="12" y2="13"></line>
+          <line x1="12" y1="17" x2="12.01" y2="17"></line>
+        </svg>
+        <span>LƯU Ý PHẠM VI (DISCLAIMER)</span>
+      </div>
+      <p>Đây là trang mẫu kiểm thử hệ thống thiết kế nội bộ; các con số doanh thu và hóa đơn bên dưới chỉ để minh họa kiểu trình bày, không đại diện dữ liệu tài chính thực tế của thương hiệu nào.</p>
+    </aside>
+
+    <!-- A/B Test Section: -0.02em vs 0em for Body & Caption -->
+    <section class="pv-section" id="ab-tracking">
+      <div class="pv-section__head">
+        <h2>So sánh A/B: Letter-spacing cho Body (16px) &amp; Caption (12px)</h2>
+        <p>Heading luôn giữ -4% (-0.04em). Soi kỹ mật độ dấu sắc, huyền, hỏi, ngã, nặng tiếng Việt ở hai thẻ bên dưới.</p>
+      </div>
+
+      <div class="pv-ab-controls" role="group" aria-label="Áp dụng thử lên toàn trang">
+        <button class="receipt-tab is-active" type="button" data-ls-mode="0em">Áp 0em toàn trang</button>
+        <button class="receipt-tab" type="button" data-ls-mode="-0.02em">Áp -0.02em (-2%) toàn trang</button>
+      </div>
+
+      <div class="pv-ab-grid">
+        <article class="pv-ab-card pv-ab-card--normal">
+          <span class="pv-ab-card__tag">BẢN A · 0em (0%)</span>
+          <p>Ở quy mô chuỗi 47 cửa hàng, mỗi điểm bán phải gánh chi phí thuê mặt bằng, khấu hao thiết bị và lương nhân sự đã cộng đầy đủ bảo hiểm xã hội. Khi tỷ lệ khách mua mang đi tăng lên, doanh thu ròng trên mỗi mét vuông cải thiện rõ rệt hơn so với mô hình phục vụ tại chỗ có diện tích rộng.</p>
+          <p>Các thuật ngữ có nhiều dấu chồng như <strong>kỹ thuật</strong>, <strong>tỷ trọng</strong>, <strong>đồng thời</strong>, <strong>hiệu quả</strong>, <strong>chứng từ thực địa</strong> cần khoảng thở giữa các ký tự để mắt đọc dài không bị mỏi.</p>
+          <div class="pv-ab-caption">Caption 12px (0em): Nguồn đối chiếu từ báo cáo kiểm kê nội bộ, bảng giá niêm yết tại quầy và hóa đơn điện tử có mã cơ quan thuế (MCCQT).</div>
+        </article>
+
+        <article class="pv-ab-card pv-ab-card--tight">
+          <span class="pv-ab-card__tag">BẢN B · -0.02em (-2%)</span>
+          <p>Ở quy mô chuỗi 47 cửa hàng, mỗi điểm bán phải gánh chi phí thuê mặt bằng, khấu hao thiết bị và lương nhân sự đã cộng đầy đủ bảo hiểm xã hội. Khi tỷ lệ khách mua mang đi tăng lên, doanh thu ròng trên mỗi mét vuông cải thiện rõ rệt hơn so với mô hình phục vụ tại chỗ có diện tích rộng.</p>
+          <p>Các thuật ngữ có nhiều dấu chồng như <strong>kỹ thuật</strong>, <strong>tỷ trọng</strong>, <strong>đồng thời</strong>, <strong>hiệu quả</strong>, <strong>chứng từ thực địa</strong> cần khoảng thở giữa các ký tự để mắt đọc dài không bị mỏi.</p>
+          <div class="pv-ab-caption">Caption 12px (-0.02em): Nguồn đối chiếu từ báo cáo kiểm kê nội bộ, bảng giá niêm yết tại quầy và hóa đơn điện tử có mã cơ quan thuế (MCCQT).</div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Color Palette -->
+    <section class="pv-section" id="colors">
+      <div class="pv-section__head">
+        <h2>Dải màu Navy (uicolors.app/generate/000080) &amp; Accent #000080</h2>
+        <p>Đặt đối chiếu --c-brand-accent (#000080, AAA 15,21:1) cạnh nấc navy-900 (#10149f, AAA 12,29:1).</p>
+      </div>
+      <div class="pv-swatches">
+        <div class="pv-swatch"><div class="pv-swatch__chip pv-navy-50"></div><div class="pv-swatch__meta">navy-50<div class="pv-swatch__sub">#e8efff</div></div></div>
+        <div class="pv-swatch"><div class="pv-swatch__chip pv-navy-100"></div><div class="pv-swatch__meta">navy-100<div class="pv-swatch__sub">#d5e1ff</div></div></div>
+        <div class="pv-swatch"><div class="pv-swatch__chip pv-navy-200"></div><div class="pv-swatch__meta">navy-200<div class="pv-swatch__sub">#b3c7ff</div></div></div>
+        <div class="pv-swatch"><div class="pv-swatch__chip pv-navy-300"></div><div class="pv-swatch__meta">navy-300<div class="pv-swatch__sub">#85a2ff</div></div></div>
+        <div class="pv-swatch"><div class="pv-swatch__chip pv-navy-400"></div><div class="pv-swatch__meta">navy-400<div class="pv-swatch__sub">#556fff</div></div></div>
+        <div class="pv-swatch"><div class="pv-swatch__chip pv-navy-500"></div><div class="pv-swatch__meta">navy-500<div class="pv-swatch__sub">#2f40ff</div></div></div>
+        <div class="pv-swatch"><div class="pv-swatch__chip pv-navy-600"></div><div class="pv-swatch__meta">navy-600<div class="pv-swatch__sub">#0c0dff</div></div></div>
+        <div class="pv-swatch"><div class="pv-swatch__chip pv-navy-700"></div><div class="pv-swatch__meta">navy-700<div class="pv-swatch__sub">#0603ff</div></div></div>
+        <div class="pv-swatch"><div class="pv-swatch__chip pv-navy-800"></div><div class="pv-swatch__meta">navy-800<div class="pv-swatch__sub">#0606cd</div></div></div>
+        <div class="pv-swatch"><div class="pv-swatch__chip pv-navy-900"></div><div class="pv-swatch__meta">navy-900<div class="pv-swatch__sub">#10149f</div></div></div>
+        <div class="pv-swatch"><div class="pv-swatch__chip pv-navy-950"></div><div class="pv-swatch__meta">navy-950<div class="pv-swatch__sub">#06063b</div></div></div>
+        <div class="pv-swatch"><div class="pv-swatch__chip pv-navy-exact"></div><div class="pv-swatch__meta">accent (R-006)<div class="pv-swatch__sub">#000080</div></div></div>
+      </div>
+
+      <div class="pv-section__head">
+        <h3>Bảng màu dữ liệu ngữ nghĩa Tailwind (R-008)</h3>
+      </div>
+      <div class="pv-pills">
+        <span class="data-pill data-pill--cogs">COGS · Giá vốn</span>
+        <span class="data-pill data-pill--labor">Labor · Nhân sự</span>
+        <span class="data-pill data-pill--rent">Rent · Mặt bằng</span>
+        <span class="data-pill data-pill--opex">OpEx · Vận hành</span>
+        <span class="data-pill data-pill--da">D&amp;A · Khấu hao</span>
+        <span class="data-pill data-pill--hq">HQ G&amp;A</span>
+        <span class="data-pill data-pill--ebit">EBIT · Lợi nhuận</span>
+        <span class="data-pill data-pill--warn">Cảnh báo</span>
+        <span class="data-pill data-pill--pulse">Pulse · Bộ lọc</span>
+      </div>
+    </section>
+
+    <!-- Inter Typography Scale -->
+    <section class="pv-section" id="type-inter">
+      <div class="pv-section__head">
+        <h2>Thang Typography: Inter (Nửa tỉ lệ vàng √φ làm tròn 4px)</h2>
+        <p>Heading: letter-spacing -0.04em (-4%). Kiểm tra các cụm dấu chồng: Ẫ, Ễ, Ộ, Ữ, Ậ, Ệ, Ỷ, Ỹ.</p>
+      </div>
+      <div class="pv-type-list">
+        <div class="pv-type-row"><div class="pv-type-row__meta">--fs-display · 52px / lh 1.20 / ls -4%</div><div class="pv-sample-display">Biên lợi nhuận ròng 15,25%</div></div>
+        <div class="pv-type-row"><div class="pv-type-row__meta">--fs-h1 · 40px / lh 1.20 / ls -4%</div><div class="pv-sample-h1">Mỗi ly cà phê giữ lại được bao nhiêu tiền?</div></div>
+        <div class="pv-type-row"><div class="pv-type-row__meta">--fs-h2 · 32px / lh 1.25 / ls -4%</div><div class="pv-sample-h2">Bóc tách cấu trúc chi phí cửa hàng mẫu</div></div>
+        <div class="pv-type-row"><div class="pv-type-row__meta">--fs-h3 · 24px / lh 1.30 / ls -4%</div><div class="pv-sample-h3">Tỷ trọng lương đã cộng 21,5% bảo hiểm xã hội</div></div>
+        <div class="pv-type-row"><div class="pv-type-row__meta">--fs-lead · 20px / lh 1.50</div><div class="pv-sample-lead">Đối chiếu hóa đơn nhiệt thực địa với báo cáo tài chính hợp nhất.</div></div>
+        <div class="pv-type-row"><div class="pv-type-row__meta">--fs-base · 16px / lh 1.65</div><div class="pv-sample-body">Văn xuôi tiếng Việt cần dòng thoáng để các dấu hỏi, ngã, sắc, huyền không dính nhau khi đọc dài trên màn hình điện thoại 390px.</div></div>
+        <div class="pv-type-row"><div class="pv-type-row__meta">--fs-xs · 12px / lh 1.50 (sàn tối thiểu)</div><div class="pv-sample-xs">Ghi chú nguồn: Mẫu giả định chỉ phục vụ xem trước hệ thống typography.</div></div>
+      </div>
+    </section>
+
+    <!-- Tabular Numerals (Inter) -->
+    <section class="pv-section" id="type-num">
+      <div class="pv-section__head">
+        <h2>Số liệu &amp; Tag dùng Inter tabular-nums (letter-spacing: 0em)</h2>
+        <p>Đã bỏ JetBrains Mono (R-011). Số liệu vẫn thẳng cột hoàn toàn nhờ tính năng tabular-nums có sẵn của Inter.</p>
+      </div>
+      <div class="pv-type-list">
+        <div class="pv-type-row"><div class="pv-type-row__meta">--fs-h2 · 32px / lh 1.25 / ls 0em / tabular-nums</div><div class="u-num-hero">22.000.000.000 ₫</div></div>
+        <div class="pv-type-row"><div class="pv-type-row__meta">--fs-h3 · 24px / lh 1.25 / ls 0em / tabular-nums</div><div class="u-num-stat">AOV ròng: 58.400 ₫ · +15,25%</div></div>
+        <div class="pv-type-row"><div class="pv-type-row__meta">--fs-base · 16px / lh 1.50 / ls 0em / tabular-nums</div><div class="u-num-body">HD-004192 · 01/12/2026 · 142.000 ₫ (gồm VAT 8%)</div></div>
+        <div class="pv-type-row"><div class="pv-type-row__meta">--fs-xs · 12px / lh 1.50 / ls 0em / tabular-nums</div><div class="u-num-caption">[T1: FACT] · [T2: PROXY] · [T3: ASSUMPTION] · MCCQT</div></div>
+      </div>
+    </section>
+
+    <!-- Components Sample -->
+    <section class="pv-section" id="components">
+      <div class="pv-section__head">
+        <h2>Mẫu Component lõi (essay.css)</h2>
+        <p>Thẻ KPI, thẻ chứng từ giấy vàng #fffcee, điều khiển iOS-safe (>= 16px), và bảng dữ liệu.</p>
+      </div>
+
+      <div class="kpi-strip kpi-strip--4">
+        <div class="kpi-card">
+          <div class="kpi-card__label">Doanh thu mẫu / tháng</div>
+          <div class="kpi-card__value">485 tr</div>
+          <div class="kpi-card__note">[T3: MINH HỌA]</div>
+        </div>
+        <div class="kpi-card">
+          <div class="kpi-card__label">Giá vốn (COGS)</div>
+          <div class="kpi-card__value">28,4%</div>
+          <div class="kpi-card__note">Tỷ trọng doanh thu</div>
+        </div>
+        <div class="kpi-card">
+          <div class="kpi-card__label">Tổng lương nạp đầy đủ</div>
+          <div class="kpi-card__value">1,30×</div>
+          <div class="kpi-card__note">+21,5% BH + T13</div>
+        </div>
+        <div class="kpi-card">
+          <div class="kpi-card__label">Tương phản Navy</div>
+          <div class="kpi-card__value">15,21:1</div>
+          <div class="kpi-card__note">WCAG AAA</div>
+        </div>
+      </div>
+
+      <div class="paper-card">
+        <div class="receipt-tabs" role="tablist">
+          <button class="receipt-tab is-active" type="button" role="tab" aria-selected="true">Hóa đơn mẫu A</button>
+          <button class="receipt-tab" type="button" role="tab" aria-selected="false">Hóa đơn mẫu B</button>
+          <button class="annot-btn" type="button">+ Chú thích MCCQT</button>
+        </div>
+        <div class="u-num-body">Cửa hàng mẫu · Tổng cộng: 129.600 ₫ (Net 120.000 ₫ + VAT 8%)</div>
+        <div class="pv-controls-row">
+          <select class="madlib-select" aria-label="Chọn mô hình cửa hàng">
+            <option>Cửa hàng flagship</option>
+            <option>Kiosk văn phòng</option>
+          </select>
+          <select class="control-select" aria-label="Chọn khu vực">
+            <option>TP. Hồ Chí Minh</option>
+            <option>Hà Nội</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="data-table-wrap">
+        <table class="data-table">
+          <thead>
+            <tr>
+              <th scope="col">Hạng mục</th>
+              <th scope="col">Nhóm màu</th>
+              <th scope="col" class="num">Giá trị mẫu (tr đ)</th>
+              <th scope="col" class="num">Tỷ trọng</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Nguyên liệu trực tiếp</td>
+              <td><span class="data-pill data-pill--cogs">COGS</span></td>
+              <td class="num">137,7</td>
+              <td class="num">28,4%</td>
+            </tr>
+            <tr>
+              <td>Lương cửa hàng (đã cộng BHXH)</td>
+              <td><span class="data-pill data-pill--labor">Labor</span></td>
+              <td class="num">104,8</td>
+              <td class="num">21,6%</td>
+            </tr>
+            <tr>
+              <td>Lợi nhuận cấp cửa hàng</td>
+              <td><span class="data-pill data-pill--ebit">EBIT</span></td>
+              <td class="num">74,0</td>
+              <td class="num">15,3%</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="method-section" id="method">
+      <h2>Về dữ liệu &amp; Phương pháp</h2>
+      <p>Trang xem trước sử dụng 100% biến từ <code>tokens.css</code> và component từ <code>essay.css</code> (zero build step). Trang này không chứa ảnh minh họa tạo bằng AI; các số liệu ở phần mẫu đều là số giả định chỉ phục vụ kiểm tra giao diện.</p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <span>Visual Essay Design System v1.0</span>
+    <span>tokens.css · essay.css · ontology/</span>
+  </footer>
+
+  <script>
+    (function () {
+      const bar = document.getElementById('progress-bar');
+      const tocMenu = document.getElementById('toc-menu');
+      const navLinks = Array.from(document.querySelectorAll('.chapter-nav__link'));
+      const desktopMQ = window.matchMedia('(min-width: 64em)');
+
+      function syncTocForViewport() {
+        if (!tocMenu) return;
+        if (desktopMQ.matches) {
+          tocMenu.setAttribute('open', '');
+        } else {
+          tocMenu.removeAttribute('open');
+        }
+      }
+      syncTocForViewport();
+      desktopMQ.addEventListener('change', syncTocForViewport);
+
+      navLinks.forEach((link) => {
+        link.addEventListener('click', () => {
+          navLinks.forEach((l) => l.classList.remove('is-active'));
+          link.classList.add('is-active');
+          if (!desktopMQ.matches && tocMenu) {
+            tocMenu.removeAttribute('open');
+          }
+        });
+      });
+
+      window.addEventListener('scroll', () => {
+        const doc = document.documentElement;
+        const max = doc.scrollHeight - window.innerHeight;
+        const pct = max > 0 ? Math.min(100, (window.scrollY / max) * 100) : 0;
+        if (bar) bar.style.width = pct.toFixed(1) + '%';
+      }, { passive: true });
+
+      const lsBtns = Array.from(document.querySelectorAll('[data-ls-mode]'));
+      lsBtns.forEach((btn) => {
+        btn.addEventListener('click', () => {
+          const val = btn.getAttribute('data-ls-mode');
+          document.documentElement.style.setProperty('--ls-body', val);
+          lsBtns.forEach((b) => b.classList.toggle('is-active', b === btn));
+        });
+      });
+    })();
+  </script>
+</body>
+</html>

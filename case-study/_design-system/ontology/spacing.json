@@ -1,0 +1,30 @@
+{
+  "contractVersion": "1.0.0",
+  "updatedAt": "2026-12-21",
+  "ruling_id": "R-014",
+  "baseGridPx": 4,
+  "formula": "4px base spacing grid (--sp-1 = 4px through --sp-16 = 64px)",
+  "notes": "Complements tokens.json by mapping each raw --sp-* step to semantic UI layout roles so agents do not invent arbitrary px paddings or gaps.",
+  "scale": [
+    { "token": "--sp-1", "px": 4, "rem": "0.25rem", "role": "Tight micro-gap: badge icon-to-text, dropdown menu outer padding (p-1), menu item separator margin, inline kbd gap", "examples": [".ui-badge", ".ui-dropdown__content", ".ui-pagination__list"] },
+    { "token": "--sp-2", "px": 8, "rem": "0.5rem", "role": "Default control internal gap: Button icon-to-text, Label gap, table cell padding (p-2), dropdown item px/gap, sidebar compact spacing", "examples": [".ui-btn", ".ui-table td", ".ui-dropdown__item", ".ui-label"] },
+    { "token": "--sp-3", "px": 12, "rem": "0.75rem", "role": "Compact container padding & form row gap: Alert py-3, Select/Input px-3, field gap, radio-group gap, grid gap on mobile", "examples": [".ui-alert", ".ui-input", ".ui-select", ".ui-field", ".ui-radio-group"] },
+    { "token": "--sp-4", "px": 16, "rem": "1rem", "role": "Standard mobile viewport padding & dialog/sheet/popover padding: Alert px-4, Dialog gap-4, Sheet p-4, Popover p-4, page horizontal gutter <40em", "examples": [".ui-dialog", ".ui-sheet", ".ui-popover", ".ui-hover-card", ".ui-drawer"] },
+    { "token": "--sp-5", "px": 20, "rem": "1.25rem", "role": "Card / storybook stage comfortable inset padding on mobile-tablet", "examples": [".sb-story", ".sb-story__stage"] },
+    { "token": "--sp-6", "px": 24, "rem": "1.5rem", "role": "Primary surface container padding: Card py-6 / px-6 / gap-6, Dialog p-6, FieldGroup gap-6, Empty p-6 mobile", "examples": [".ui-card", ".ui-dialog__content", ".ui-field-group", ".ui-empty"] },
+    { "token": "--sp-8", "px": 32, "rem": "2rem", "role": "Desktop inner container padding & medium section breaks", "examples": [".sb-main (desktop)", ".hero"] },
+    { "token": "--sp-10", "px": 40, "rem": "2.5rem", "role": "Desktop wide reading padding", "examples": [".sb-main (inline desktop)"] },
+    { "token": "--sp-12", "px": 48, "rem": "3rem", "role": "Major section vertical spacing (mb-12) & Empty desktop padding (md:p-12)", "examples": [".sb-section", ".ui-empty (desktop)"] },
+    { "token": "--sp-16", "px": 64, "rem": "4rem", "role": "Bottom page breathing room / act transition spacing", "examples": [".sb-main padding-bottom", ".site-footer"] }
+  ],
+  "rules": [
+    "Prefer var(--sp-*) over raw px in CSS padding, margin, and gap declarations.",
+    "Never squeeze interactive controls below --tap-min (44px) on mobile (<40em).",
+    "Keep sibling groups aligned to one rhythm: tight (4-8px), related (12-16px), distinct card (24px), section break (48-64px)."
+  ],
+  "prohibited": [
+    "arbitrary off-grid paddings like 13px, 17px, 22px, 30px",
+    "zero breathing room between KPI grid and following badge/text row",
+    "omitting horizontal page gutter (--sp-4 = 16px) on mobile 360px/390px"
+  ]
+}

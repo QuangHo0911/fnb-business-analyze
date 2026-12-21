@@ -80,8 +80,10 @@ Skill điều phối trọn gói **từ tên thương hiệu F&B đến bộ Bá
 6. **Stage 5 (`fnb-visual-essay-copy-structure`) → PASS `verify_essay_copy.py` (`HG-06`) → 🛑 `HUM-05`:**
    - Áp dụng `design-os-vietnamese` viết `04-essay-script.md` + `contracts/stage5-copy.json` (4 Hồi — 10 Steps chuẩn The Pudding).
    - Hoàn thành `MG-08..09` (nhịp đọc 10–118 từ/step & Print Test) + PASS `validate_copy.py --strict` (`0 errors`, `0 PLAIN006`, `0 PLAIN007`). Dừng xin user duyệt kịch bản.
-7. **Stage 6 (`fnb-visual-essay-web-qa`) → PASS `verify_web_qa.py` (`HG-07..11`) → Chained Gate (`HG-12`) → 🛑 `HUM-06`:**
-   - Dựng `index.html`, `styles.css`, `app.js`, `README.md`.
+7. **Stage 6 (`fnb-visual-essay-web-qa`) → PASS `verify_design_system.py` (`DS-R01..14`) + `verify_web_qa.py` (`HG-07..11`) → Chained Gate (`HG-12`) → 🛑 `HUM-06`:**
+   - **Bắt buộc tuân thủ Design System & Ontology chung (`R-001..R-011`):** nối trực tiếp `../_design-system/{tokens,essay,components}.css` (+ `local.css` riêng nếu có biểu đồ đặc thù), tra `query_design_system.py` trước khi dựng UI, chỉ dùng `Inter` (`R-011`), màu nhấn Navy `#000080` (`R-006`, cấm kéo màu brand Stage 4 vào web — `R-002`), và cấm thanh màu nhấn 1 cạnh (`R-010`).
+   - Dựng `index.html`, `local.css`, `app.js`, `README.md`.
+   - Chạy `python3 case-study/_design-system/scripts/verify_design_system.py --slug "<slug>"` (bắt buộc `14/14 PASS`) và tự chấm/chấm chéo bằng session Checker mới theo `case-study/_design-system/ontology/rubric-v1.md` (`min(C1..C4) >= 3`).
    - Chạy Playwright QA trên `1440×900`, `390×844`, `360×740` + **BẮT BUỘC soi ảnh chụp thực tế bằng `read_file` (`MG-10`)**.
    - Ghi `<slug>.pipeline-run.json` và chạy kiểm định liên hoàn:
      ```sh

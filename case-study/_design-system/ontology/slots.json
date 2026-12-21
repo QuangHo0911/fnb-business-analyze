@@ -1,0 +1,156 @@
+{
+  "contractVersion": "1.0.0",
+  "updatedAt": "2026-12-21",
+  "slots": [
+    {
+      "order": 1,
+      "id": "progress-bar",
+      "selector": "div.progress-bar#progress-bar",
+      "required": true,
+      "allowed_components": [
+        "progress-bar"
+      ],
+      "rules": [
+        "DS-R04"
+      ],
+      "ruling_id": "R-003",
+      "notes": "Cố định trên đỉnh viewport (3px), tô bằng --c-brand-accent."
+    },
+    {
+      "order": 2,
+      "id": "masthead",
+      "selector": "header.masthead",
+      "required": true,
+      "allowed_components": [
+        "masthead",
+        "toc-menu",
+        "chapter-nav"
+      ],
+      "rules": [
+        "DS-R05"
+      ],
+      "ruling_id": "R-003",
+      "notes": "Sticky top bar chứa thương hiệu bài + details.toc-menu (nút 'Mục lục' trên mobile <64em) bọc trực tiếp nav.chapter-nav (>= 2 anchor #...)."
+    },
+    {
+      "order": 3,
+      "id": "hero",
+      "selector": "section.hero",
+      "required": true,
+      "allowed_components": [
+        "hero",
+        "editorial-figure",
+        "ui-badge",
+        "ui-separator"
+      ],
+      "rules": [
+        "DS-R09"
+      ],
+      "ruling_id": "R-009",
+      "notes": "Kicker, H1 (40px desktop / 32px mobile, ls -0.04em), deck (20px), meta (dùng flexbox gap, không gõ dấu chấm ngăn cách thủ công), ảnh bìa watercolor hòa nền #f9f9f9."
+    },
+    {
+      "order": 4,
+      "id": "tldr",
+      "selector": "section.tldr-card#tldr",
+      "required": true,
+      "allowed_components": [
+        "tldr-card",
+        "kpi-strip",
+        "ui-card",
+        "ui-badge",
+        "ui-button"
+      ],
+      "rules": [
+        "DS-R06"
+      ],
+      "ruling_id": "R-004",
+      "notes": "Bắt buộc nằm trước hồi phân tích đầu tiên và trước #method."
+    },
+    {
+      "order": 5,
+      "id": "disclaimer",
+      "selector": "aside.disclaimer-box#disclaimer",
+      "required": true,
+      "allowed_components": [
+        "disclaimer-box",
+        "ui-alert"
+      ],
+      "rules": [
+        "DS-R06"
+      ],
+      "ruling_id": "R-004",
+      "notes": "Bắt buộc nằm đầu bài (sau #tldr, trước hồi phân tích đầu tiên). Nêu rõ giới hạn dữ liệu T1/T2/T3."
+    },
+    {
+      "order": 6,
+      "id": "acts",
+      "selector": "main section[id^='act-']",
+      "required": true,
+      "allowed_components": [
+        "prose-column",
+        "editorial-figure",
+        "kpi-strip",
+        "scrolly-section",
+        "paper-card",
+        "receipt-tabs",
+        "madlib-select",
+        "control-select",
+        "scale-range",
+        "data-table",
+        "data-pill",
+        "ui-button",
+        "ui-badge",
+        "ui-card",
+        "ui-alert",
+        "ui-tabs",
+        "ui-select",
+        "ui-slider",
+        "ui-table",
+        "ui-separator"
+      ],
+      "rules": [
+        "DS-R03",
+        "DS-R08",
+        "DS-R09",
+        "DS-R10",
+        "DS-R11"
+      ],
+      "ruling_id": "R-007",
+      "notes": "Biểu đồ/bố cục đặc thù riêng của bài đặt trong local.css (được phép theo R-007 nếu 0 hex rời, 0 @media px, 0 font-size rời). Mọi section[id] phải có scroll-margin-top."
+    },
+    {
+      "order": 7,
+      "id": "method",
+      "selector": "section.method-section#method",
+      "required": true,
+      "allowed_components": [
+        "method-section",
+        "data-table",
+        "ui-card",
+        "ui-table",
+        "ui-alert"
+      ],
+      "rules": [
+        "DS-R07"
+      ],
+      "ruling_id": "R-004",
+      "notes": "Luôn đặt cuối bài (sau toàn bộ các hồi, trước footer.site-footer). Bắt buộc ghi rõ nguồn dữ liệu & công bố minh họa AI (nêu cụ thể công cụ/model)."
+    },
+    {
+      "order": 8,
+      "id": "site-footer",
+      "selector": "footer.site-footer",
+      "required": true,
+      "allowed_components": [
+        "site-footer",
+        "ui-separator"
+      ],
+      "rules": [
+        "DS-R07"
+      ],
+      "ruling_id": "R-004",
+      "notes": "Dòng thông tin repo / liên kết bài khác, dùng Inter 12px tabular-nums."
+    }
+  ]
+}

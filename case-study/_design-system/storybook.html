@@ -1,0 +1,722 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Design System Storybook (Live Ontology) — F&amp;B Visual Essay</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="tokens.css" />
+  <link rel="stylesheet" href="essay.css" />
+  <link rel="stylesheet" href="components.css" />
+  <link rel="stylesheet" href="storybook.css" />
+</head>
+<body id="top">
+  <div class="progress-bar" id="progress-bar" aria-hidden="true"></div>
+
+  <header class="masthead">
+    <div class="masthead__inner">
+      <a class="masthead__brand" href="#top">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"></path>
+          <path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"></path>
+        </svg>
+        <span>DS Storybook</span>
+      </a>
+      <span class="masthead__meta" id="sb-live-stamp">Live · đang tải ontology...</span>
+      <details class="toc-menu" id="toc-menu">
+        <summary class="toc-menu__trigger">
+          <span>Mục lục</span>
+          <svg class="toc-menu__chevron" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <polyline points="6 9 12 15 18 9"></polyline>
+          </svg>
+        </summary>
+        <nav class="chapter-nav" aria-label="Điều hướng Storybook">
+          <a class="chapter-nav__link is-active" href="#overview">Tổng quan</a>
+          <a class="chapter-nav__link" href="#colors">Màu sắc</a>
+          <a class="chapter-nav__link" href="#typography">Typography</a>
+          <a class="chapter-nav__link" href="#foundations">Spacing &amp; Shadow</a>
+          <a class="chapter-nav__link" href="#icons">Icons (Lucide)</a>
+          <a class="chapter-nav__link" href="#components">Components</a>
+          <a class="chapter-nav__link" href="#slots">Slots</a>
+          <a class="chapter-nav__link" href="#rules">Rules</a>
+          <a class="chapter-nav__link" href="#rulings">Rulings</a>
+          <a class="chapter-nav__link" href="#essays">Essays</a>
+        </nav>
+      </details>
+    </div>
+  </header>
+
+  <div class="sb-shell">
+    <aside class="sb-sidebar" aria-label="Danh mục Storybook">
+      <div class="sb-sidebar__label">FOUNDATIONS</div>
+      <a class="sb-nav-link is-active" href="#overview">Tổng quan</a>
+      <a class="sb-nav-link" href="#colors">Màu sắc</a>
+      <a class="sb-nav-link" href="#typography">Typography (Inter)</a>
+      <a class="sb-nav-link" href="#foundations">Spacing · Radius · Shadow</a>
+      <a class="sb-nav-link" href="#icons">Icons (Lucide)</a>
+      <div class="sb-sidebar__label">COMPONENTS</div>
+      <a class="sb-nav-link" href="#components">All Components (61)</a>
+      <a class="sb-nav-link" href="#slots">Page Slots (8)</a>
+      <div class="sb-sidebar__label">GOVERNANCE</div>
+      <a class="sb-nav-link" href="#rules">Rules (DS-R)</a>
+      <a class="sb-nav-link" href="#rulings">Rulings (R-)</a>
+      <a class="sb-nav-link" href="#essays">Essays in Scope</a>
+    </aside>
+
+    <main class="sb-main">
+      <div class="ui-alert ui-alert--warning sb-hidden" id="sb-error" role="alert">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"></path>
+          <line x1="12" y1="9" x2="12" y2="13"></line>
+          <line x1="12" y1="17" x2="12.01" y2="17"></line>
+        </svg>
+        <div class="ui-alert__title">Không đọc được file JSON ontology</div>
+        <div class="ui-alert__description" id="sb-error-msg">Mở bằng HTTP server (<code>python3 -m http.server 8000</code>) tại <code>http://localhost:8000/case-study/_design-system/storybook.html</code> thay vì mở trực tiếp <code>file://</code>.</div>
+      </div>
+
+      <!-- 1. Overview -->
+      <section class="sb-section" id="overview">
+        <div class="sb-section__head">
+          <h1>F&amp;B Visual Essay Design System Storybook</h1>
+          <p>Render trực tiếp từ <code>tokens.css</code> và toàn bộ <code>ontology/*.json</code> (<code>cache: no-store</code>). Mọi thay đổi ở CSS hoặc JSON ontology tự động hiển thị lại ngay khi tải lại trang.</p>
+        </div>
+        <div class="sb-kpi-grid" id="sb-kpis"></div>
+        <div class="sb-row-wrap" id="sb-overview-badges"></div>
+      </section>
+
+      <!-- 2. Colors -->
+      <section class="sb-section" id="colors">
+        <div class="sb-section__head">
+          <h2>Màu sắc (đọc live từ tokens.json &amp; tokens.css)</h2>
+          <p>Màu nhấn chính khóa Navy <code>#000080</code> (<code>R-006</code>). Màu brand Stage 4 chỉ dùng cho tranh màu nước (<code>R-002</code>).</p>
+        </div>
+        <div id="sb-colors-mount"></div>
+      </section>
+
+      <!-- 3. Typography -->
+      <section class="sb-section" id="typography">
+        <div class="sb-section__head">
+          <h2>Typography — Inter duy nhất (ontology/typography.json)</h2>
+          <p id="sb-typo-summary">Đang tải thông tin thang chữ...</p>
+        </div>
+        <div class="sb-stack" id="sb-typo-mount"></div>
+      </section>
+
+      <!-- 4. Spacing / Radius / Elevation -->
+      <section class="sb-section" id="foundations">
+        <div class="sb-section__head">
+          <h2>Spacing, Radius &amp; Elevation</h2>
+          <p>Tự động dựng từ các nhóm biến <code>spacing</code>, <code>radius</code>, <code>elevation</code> trong <code>tokens.json</code>.</p>
+        </div>
+        <h3 class="sb-subgroup-title">Spacing — Ngữ nghĩa bố cục (ontology/spacing.json · R-014)</h3>
+        <div class="ui-card"><div class="ui-card__content" id="sb-spacing-mount"></div></div>
+        <div class="ui-table-wrap sb-table-gap" id="sb-spacing-table"></div>
+        <h3 class="sb-subgroup-title">Radius</h3>
+        <div class="sb-radius-grid" id="sb-radius-mount"></div>
+        <h3 class="sb-subgroup-title">Elevation (Shadows)</h3>
+        <div class="sb-radius-grid" id="sb-shadow-mount"></div>
+      </section>
+
+      <!-- 4b. Lucide Icons -->
+      <section class="sb-section" id="icons">
+        <div class="sb-section__head">
+          <h2>Icons — Lucide inline SVG (ontology/icons.json · R-012)</h2>
+          <p id="sb-icons-summary">Đang tải danh mục icon Lucide...</p>
+        </div>
+        <div class="sb-icon-sizes" id="sb-icon-sizes"></div>
+        <div class="sb-icon-grid sb-table-gap" id="sb-icons-mount"></div>
+      </section>
+
+      <!-- 5. Components -->
+      <section class="sb-section" id="components">
+        <div class="sb-section__head">
+          <h2>Components — 61/61 shadcn/ui (new-york-v4)</h2>
+          <p>9 story tương tác lõi (T1) hiển thị trực tiếp bên dưới + bảng danh mục live toàn bộ node từ <code>ontology/components.json</code> (T1..T4 + essay-core). Xem bản demo tương tác đủ 61 component tại <a href="components.html"><code>components.html</code></a>.</p>
+        </div>
+        <div class="sb-stack" id="sb-components-mount"></div>
+        <h3 class="sb-subgroup-title sb-catalog-wrap">Toàn bộ danh mục ontology/components.json (lọc theo tier hoặc tên)</h3>
+        <input class="sb-filter" id="sb-comp-filter" type="search" placeholder="Lọc component (vd: dropdown, T3, accordion, R-010)..." aria-label="Lọc component" />
+        <div class="ui-table-wrap sb-table-gap" id="sb-comp-catalog"></div>
+      </section>
+
+      <!-- 6. Slots -->
+      <section class="sb-section" id="slots">
+        <div class="sb-section__head">
+          <h2>Page Slot Architecture (ontology/slots.json)</h2>
+          <p>Thứ tự bắt buộc từ đỉnh tới chân của mọi trang Visual Essay (<code>R-003</code>, <code>R-004</code>).</p>
+        </div>
+        <div class="sb-stack" id="sb-slots-mount"></div>
+      </section>
+
+      <!-- 7. Rules -->
+      <section class="sb-section" id="rules">
+        <div class="sb-section__head">
+          <h2>Luật kiểm tra tự động (ontology/rules.json)</h2>
+          <p>Chạy bằng <code>python3 case-study/_design-system/scripts/verify_design_system.py --all</code>.</p>
+        </div>
+        <input class="sb-filter" id="sb-rule-filter" type="search" placeholder="Lọc rule theo mã hoặc từ khóa (vd: R-010, font, header)..." aria-label="Lọc luật" />
+        <div class="ui-table-wrap sb-stack" id="sb-rules-mount"></div>
+      </section>
+
+      <!-- 8. Rulings -->
+      <section class="sb-section" id="rulings">
+        <div class="sb-section__head">
+          <h2>Sổ quyết định của chủ repo (ontology/rulings.json)</h2>
+          <p>Hiển thị đầy đủ cả ruling đang hiệu lực (<code>active</code>) và ruling đã bị thay thế (<code>superseded</code>).</p>
+        </div>
+        <div class="sb-stack" id="sb-rulings-mount"></div>
+      </section>
+
+      <!-- 9. Essays -->
+      <section class="sb-section" id="essays">
+        <div class="sb-section__head">
+          <h2>Phạm vi áp dụng &amp; Case Study (ontology/essays.json)</h2>
+          <p>Áp dụng cho cả 3 bài hiện có và mọi bài mới sinh từ <code>/fnb-case-study-orchestrator</code>.</p>
+        </div>
+        <div id="sb-essays-mount"></div>
+      </section>
+    </main>
+  </div>
+
+  <footer class="site-footer">
+    <span>Visual Essay DS Storybook (live JSON ontology)</span>
+    <span>Zero build step · Inter only · Lucide · Navy #000080 · R-001..R-014</span>
+  </footer>
+
+  <script>
+    (function () {
+      const rootStyle = getComputedStyle(document.documentElement);
+      const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+      const resolvedVal = (name, fallback) => (rootStyle.getPropertyValue(name) || '').trim() || fallback || '';
+
+      function makeBadge(text, cls) {
+        return `<span class="ui-badge ${cls || 'ui-badge--outline ui-badge--tabular'}" data-slot="badge">${esc(text)}</span>`;
+      }
+
+      function renderMetaFooter(comp) {
+        if (!comp) return '';
+        const src = comp.source ? `<div class="sb-meta-line"><strong>Nguồn:</strong> <code>${esc(comp.source)}</code></div>` : '';
+        const vars = (comp.variants || []).map((v) => makeBadge(v, 'ui-badge--secondary')).join('');
+        const toks = (comp.tokens || []).slice(0, 8).map((t) => makeBadge(t, 'ui-badge--outline ui-badge--tabular')).join('');
+        const extra = (comp.tokens || []).length > 8 ? makeBadge(`+${comp.tokens.length - 8} token`, 'ui-badge--ghost') : '';
+        const rules = (comp.rules || []).map((r) => makeBadge(r, 'ui-badge--outline ui-badge--tabular')).join('');
+        const proh = (comp.prohibited || []).map((p) => makeBadge(p, 'ui-badge--destructive')).join('');
+        return `
+          <div class="sb-story__meta">
+            ${src}
+            <div class="sb-meta-line"><strong>Selector:</strong> <code>${esc(comp.selector)}</code> ${rules}</div>
+            <div class="sb-meta-line"><strong>Variants:</strong> ${vars}</div>
+            <div class="sb-meta-line"><strong>Tokens:</strong> ${toks}${extra}</div>
+            ${proh ? `<div class="sb-meta-line"><strong>Cấm:</strong> ${proh}</div>` : ''}
+          </div>
+        `;
+      }
+
+      const stories = [
+        {
+          id: 'ui-button',
+          title: 'Button',
+          html: `
+            <div class="sb-stack">
+              <div class="sb-row-wrap">
+                <button class="ui-btn" data-slot="button" type="button">Primary</button>
+                <button class="ui-btn ui-btn--secondary" data-slot="button" type="button">Secondary</button>
+                <button class="ui-btn ui-btn--outline" data-slot="button" type="button">Outline</button>
+                <button class="ui-btn ui-btn--ghost" data-slot="button" type="button">Ghost</button>
+                <button class="ui-btn ui-btn--destructive" data-slot="button" type="button">Destructive</button>
+                <button class="ui-btn ui-btn--link" data-slot="button" type="button">Link</button>
+                <button class="ui-btn is-focus-demo" data-slot="button" type="button">Focus</button>
+                <button class="ui-btn" data-slot="button" type="button" disabled>Disabled</button>
+              </div>
+              <hr class="ui-separator ui-separator--horizontal" data-slot="separator" />
+              <div class="sb-row-wrap">
+                <button class="ui-btn ui-btn--sm ui-btn--outline" type="button">Small (32px)</button>
+                <button class="ui-btn ui-btn--outline" type="button">Default (36px)</button>
+                <button class="ui-btn ui-btn--lg ui-btn--outline" type="button">Large (40px)</button>
+              </div>
+            </div>`
+        },
+        {
+          id: 'ui-badge',
+          title: 'Badge',
+          html: `
+            <div class="sb-stack">
+              <div class="sb-row-wrap">
+                <span class="ui-badge">Default</span>
+                <span class="ui-badge ui-badge--secondary">Secondary</span>
+                <span class="ui-badge ui-badge--outline">Outline</span>
+                <span class="ui-badge ui-badge--destructive">Destructive</span>
+                <span class="ui-badge ui-badge--ghost">Ghost</span>
+                <span class="ui-badge ui-badge--link">Link</span>
+                <span class="ui-badge ui-badge--outline ui-badge--tabular">[T1: FACT]</span>
+              </div>
+              <div class="sb-row-wrap">
+                <span class="ui-badge ui-badge--data ui-badge--cogs"><span class="ui-badge__dot"></span>COGS</span>
+                <span class="ui-badge ui-badge--data ui-badge--labor"><span class="ui-badge__dot"></span>Labor</span>
+                <span class="ui-badge ui-badge--data ui-badge--rent"><span class="ui-badge__dot"></span>Rent</span>
+                <span class="ui-badge ui-badge--data ui-badge--opex"><span class="ui-badge__dot"></span>OpEx</span>
+                <span class="ui-badge ui-badge--data ui-badge--da"><span class="ui-badge__dot"></span>D&amp;A</span>
+                <span class="ui-badge ui-badge--data ui-badge--hq"><span class="ui-badge__dot"></span>HQ G&amp;A</span>
+                <span class="ui-badge ui-badge--data ui-badge--ebit"><span class="ui-badge__dot"></span>EBIT</span>
+                <span class="ui-badge ui-badge--data ui-badge--warn"><span class="ui-badge__dot"></span>Cảnh báo</span>
+              </div>
+            </div>`
+        },
+        {
+          id: 'ui-card',
+          title: 'Card (default & paper)',
+          html: `
+            <div class="sb-two-col">
+              <article class="ui-card" data-slot="card">
+                <div class="ui-card__header"><h3 class="ui-card__title">Thẻ mặc định</h3><p class="ui-card__description">KPI, TL;DR hoặc khung nội dung chính.</p></div>
+                <div class="ui-card__content u-num-stat">485.000.000 ₫</div>
+                <div class="ui-card__footer"><span class="ui-badge ui-badge--secondary ui-badge--tabular">[T2: PROXY]</span></div>
+              </article>
+              <article class="ui-card ui-card--paper" data-slot="card">
+                <div class="ui-card__header"><h3 class="ui-card__title">Thẻ chứng từ (paper)</h3><p class="ui-card__description">Hóa đơn nhiệt hoặc e-invoice mẫu (#fffcee).</p></div>
+                <div class="ui-card__content u-num-body">HD-004192 · 129.600 ₫ (VAT 8%)</div>
+              </article>
+            </div>`
+        },
+        {
+          id: 'ui-alert',
+          title: 'Alert (viền đều 4 cạnh — R-010)',
+          html: `
+            <div class="sb-stack">
+              <div class="ui-alert ui-alert--info" role="alert">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><line x1="12" y1="16" x2="12" y2="12"></line><line x1="12" y1="8" x2="12.01" y2="8"></line></svg>
+                <div class="ui-alert__title">Thông tin phương pháp</div>
+                <div class="ui-alert__description">Mọi số liệu tài chính quy đổi Gross sang Net trước khi vẽ biểu đồ.</div>
+              </div>
+              <div class="ui-alert ui-alert--warning" role="alert">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"></path><line x1="12" y1="9" x2="12" y2="13"></line><line x1="12" y1="17" x2="12.01" y2="17"></line></svg>
+                <div class="ui-alert__title">Disclaimer</div>
+                <div class="ui-alert__description">Phân tích độc lập bottom-up từ dữ liệu công khai, không phải báo cáo kiểm toán.</div>
+              </div>
+              <div class="ui-alert ui-alert--destructive" role="alert">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><line x1="15" y1="9" x2="9" y2="15"></line><line x1="9" y1="9" x2="15" y2="15"></line></svg>
+                <div class="ui-alert__title">Cảnh báo lỗi gate</div>
+                <div class="ui-alert__description">Phát hiện mã màu rời hoặc viền nhấn 1 cạnh vi phạm luật hệ thống.</div>
+              </div>
+            </div>`
+        },
+        {
+          id: 'ui-tabs',
+          title: 'Tabs (default pill-track)',
+          html: `
+            <div class="ui-tabs" data-slot="tabs">
+              <div class="ui-tabs__list" role="tablist">
+                <button class="ui-tabs__trigger is-active" type="button" role="tab" aria-selected="true" data-sb-tab="sb-ta">POS Bill</button>
+                <button class="ui-tabs__trigger" type="button" role="tab" aria-selected="false" data-sb-tab="sb-tb">VAT e-Invoice</button>
+              </div>
+              <div class="ui-card ui-tabs__panel" id="sb-ta" role="tabpanel"><div class="ui-card__content u-num-body">Hóa đơn nhiệt tại quầy, ghi nhận giờ và giá trị ròng.</div></div>
+              <div class="ui-card ui-tabs__panel" id="sb-tb" role="tabpanel" hidden><div class="ui-card__content u-num-body">Hóa đơn điện tử có mã MCCQT 23 ký tự.</div></div>
+            </div>`
+        },
+        {
+          id: 'ui-select',
+          title: 'Select (16px iOS-safe)',
+          html: `
+            <div class="sb-row-wrap">
+              <select class="ui-select" aria-label="Chọn mô hình"><option>Flagship trung tâm</option><option>Kiosk văn phòng</option></select>
+              <select class="ui-select" aria-label="Disabled" disabled><option>Disabled</option></select>
+            </div>`
+        },
+        {
+          id: 'ui-slider',
+          title: 'Slider',
+          html: `
+            <div class="sb-stack">
+              <label for="sb-rng" class="u-num-caption">Số cửa hàng mô phỏng: <strong id="sb-rng-val">47</strong></label>
+              <input class="ui-slider" id="sb-rng" type="range" min="10" max="100" value="47" />
+            </div>`
+        },
+        {
+          id: 'ui-table',
+          title: 'Table (Inter tabular-nums)',
+          html: `
+            <div class="ui-table-wrap">
+              <table class="ui-table">
+                <thead><tr><th>Hạng mục</th><th>Nhóm</th><th class="is-num">Tháng (tr đ)</th><th class="is-num">Tỷ trọng</th></tr></thead>
+                <tbody>
+                  <tr><td>Nguyên liệu</td><td><span class="ui-badge ui-badge--data ui-badge--cogs"><span class="ui-badge__dot"></span>COGS</span></td><td class="is-num">137,7</td><td class="is-num">28,4%</td></tr>
+                  <tr><td>Nhân sự</td><td><span class="ui-badge ui-badge--data ui-badge--labor"><span class="ui-badge__dot"></span>Labor</span></td><td class="is-num">104,8</td><td class="is-num">21,6%</td></tr>
+                  <tr><td>Lợi nhuận EBIT</td><td><span class="ui-badge ui-badge--data ui-badge--ebit"><span class="ui-badge__dot"></span>EBIT</span></td><td class="is-num">74,0</td><td class="is-num">15,3%</td></tr>
+                </tbody>
+              </table>
+            </div>`
+        },
+        {
+          id: 'ui-separator',
+          title: 'Separator',
+          html: `
+            <div class="sb-stack">
+              <div class="u-num-caption">Ngăn cách ngang 1px</div>
+              <hr class="ui-separator ui-separator--horizontal" />
+              <div class="sb-row-wrap">
+                <span class="u-num-caption">T1: Fact</span>
+                <span class="ui-separator ui-separator--vertical" role="separator" aria-orientation="vertical"></span>
+                <span class="u-num-caption">T2: Proxy</span>
+                <span class="ui-separator ui-separator--vertical" role="separator" aria-orientation="vertical"></span>
+                <span class="u-num-caption">T3: Assumption</span>
+              </div>
+            </div>`
+        }
+      ];
+
+      async function boot() {
+        const files = ['tokens.json', 'typography.json', 'spacing.json', 'icons.json', 'slots.json', 'components.json', 'rules.json', 'rulings.json', 'essays.json'];
+        const data = {};
+        try {
+          await Promise.all(files.map(async (f) => {
+            const res = await fetch(`./ontology/${f}`, { cache: 'no-store' });
+            if (!res.ok) throw new Error(`${f}: HTTP ${res.status}`);
+            data[f.replace('.json', '')] = await res.json();
+          }));
+        } catch (err) {
+          document.getElementById('sb-error').classList.remove('sb-hidden');
+          document.getElementById('sb-live-stamp').textContent = 'Lỗi tải JSON (mở qua HTTP)';
+          return;
+        }
+
+        const tokens = data.tokens.tokens;
+        const textStyles = data.typography.textStyles;
+        const spacing = data.spacing;
+        const icons = data.icons;
+        const slots = data.slots.slots;
+        const components = data.components.components;
+        const rules = data.rules.rules;
+        const rulings = data.rulings.rulings;
+        const essays = data.essays;
+
+        const compById = Object.fromEntries(components.map((c) => [c.id, c]));
+        const activeRulings = rulings.filter((r) => r.status === 'active').length;
+        const supersededRulings = rulings.length - activeRulings;
+        document.getElementById('sb-live-stamp').textContent = `Live · cập nhật ${data.rulings.updatedAt}`;
+
+        // 1. Overview KPIs
+        const kpis = [
+          ['Tokens', tokens.length],
+          ['Text / Space', `${textStyles.length}/${spacing.scale.length}`],
+          ['Icons (Lucide)', icons.canonicalCatalog.length],
+          ['Components', components.length],
+          ['Rules', rules.length],
+          ['Rulings (active)', `${activeRulings}/${rulings.length}`]
+        ];
+        document.getElementById('sb-kpis').innerHTML = kpis.map(([l, v]) => `
+          <div class="sb-stat-card">
+            <span class="sb-stat-card__label">${esc(l)}</span>
+            <span class="sb-stat-card__val">${esc(v)}</span>
+          </div>`).join('');
+        document.getElementById('sb-overview-badges').innerHTML =
+          makeBadge(`Font duy nhất: ${data.typography.fontFamily} (R-011)`, 'ui-badge--secondary') +
+          makeBadge(`Icon: ${icons.library} (R-012)`, 'ui-badge--secondary') +
+          makeBadge('Accent: Navy #000080 (R-006)', 'ui-badge--default') +
+          makeBadge('0 thanh màu 1 cạnh (R-010)', 'ui-badge--outline') +
+          makeBadge(`${supersededRulings} ruling superseded`, 'ui-badge--ghost');
+
+        // 2. Colors
+        const colorTiers = [
+          ['core-palette', 'Navy Scale (uicolors.app/generate/000080)'],
+          ['semantic', 'Semantic Surfaces, Paper & Ink'],
+          ['data-series', 'Semantic Data Palette (R-008)'],
+          ['shadcn-alias', 'shadcn/ui Semantic Aliases']
+        ];
+        const colorsHtml = colorTiers.map(([tier, label]) => {
+          const items = tokens.filter((t) => t.tier === tier && !t.name.startsWith('--radius'));
+          if (!items.length) return '';
+          const cards = items.map((t) => {
+            const live = resolvedVal(t.name, t.value);
+            return `
+              <div class="sb-swatch">
+                <div class="sb-swatch__chip" data-token-bg="${esc(t.name)}"></div>
+                <div class="sb-swatch__meta">
+                  <span class="sb-swatch__name">${esc(t.name)}</span>
+                  <span class="sb-swatch__val">${esc(live)} · ${esc(t.ruling_id)}</span>
+                </div>
+              </div>`;
+          }).join('');
+          return `<h3 class="sb-subgroup-title">${esc(label)}</h3><div class="sb-swatch-grid">${cards}</div>`;
+        }).join('');
+        const colorsMount = document.getElementById('sb-colors-mount');
+        colorsMount.innerHTML = colorsHtml;
+        colorsMount.querySelectorAll('[data-token-bg]').forEach((el) => {
+          el.style.backgroundColor = `var(${el.getAttribute('data-token-bg')})`;
+        });
+
+        // 3. Typography (live from typography.json)
+        document.getElementById('sb-typo-summary').textContent =
+          `Font: ${data.typography.fontFamily} · ${data.typography.scaleFormula} · Font bị cấm: ${data.typography.forbiddenFonts.join(', ')}.`;
+        const typoMount = document.getElementById('sb-typo-mount');
+        typoMount.innerHTML = textStyles.map((ts, i) => {
+          const r = ts.resolved;
+          const sample = r.tabularNums
+            ? '22.000.000.000 ₫ · +15,25% · [T1: FACT]'
+            : (r.sizePx >= 24 ? 'Mỗi ly cà phê giữ lại được bao nhiêu tiền?' : 'Chi phí thuê mặt bằng, khấu hao và bảo hiểm xã hội cần khoảng thở rõ ràng (kỹ thuật, tỷ trọng, chứng từ).');
+          return `
+            <div class="sb-type-item">
+              <div class="sb-type-meta">
+                ${makeBadge(ts.name, 'ui-badge--secondary')}
+                ${makeBadge(`${r.sizePx}px`, 'ui-badge--outline ui-badge--tabular')}
+                ${makeBadge(`lh ${r.lineHeight}`, 'ui-badge--outline ui-badge--tabular')}
+                ${makeBadge(`ls ${r.letterSpacing}`, 'ui-badge--outline ui-badge--tabular')}
+                ${makeBadge(`w ${r.weight}`, 'ui-badge--outline ui-badge--tabular')}
+                ${r.tabularNums ? makeBadge('tabular-nums', 'ui-badge--default') : ''}
+              </div>
+              <div class="sb-type-sample" data-ts-idx="${i}">${esc(sample)}</div>
+              <div class="u-num-caption">${esc(ts.role)} · ${esc(ts.vietnameseFloor)}</div>
+            </div>`;
+        }).join('');
+        typoMount.querySelectorAll('[data-ts-idx]').forEach((el) => {
+          const ts = textStyles[Number(el.getAttribute('data-ts-idx'))];
+          const t = ts.tokens;
+          el.style.fontFamily = `var(${t.font})`;
+          el.style.fontSize = `var(${t.size})`;
+          el.style.lineHeight = `var(${t.lineHeight})`;
+          el.style.letterSpacing = `var(${t.letterSpacing})`;
+          el.style.fontWeight = `var(${t.weight})`;
+          if (ts.resolved.tabularNums) el.style.fontVariantNumeric = 'tabular-nums';
+        });
+
+        // 4. Spacing / Radius / Shadow
+        const spacingToks = tokens.filter((t) => t.tier === 'spacing');
+        const spMount = document.getElementById('sb-spacing-mount');
+        spMount.innerHTML = spacingToks.map((t) => `
+          <div class="sb-scale-row">
+            <span class="u-num-caption"><strong>${esc(t.name)}</strong></span>
+            <div class="sb-bar" data-sp-var="${esc(t.name)}"></div>
+            <span class="u-num-caption">${esc(resolvedVal(t.name, t.value))}</span>
+          </div>`).join('');
+        spMount.querySelectorAll('[data-sp-var]').forEach((el) => {
+          el.style.width = `var(${el.getAttribute('data-sp-var')})`;
+        });
+        document.getElementById('sb-spacing-table').innerHTML = `
+          <table class="ui-table">
+            <thead><tr><th>Token</th><th>Px</th><th>Vai trò ngữ nghĩa</th><th>Ví dụ</th></tr></thead>
+            <tbody>${spacing.scale.map((s) => `
+              <tr>
+                <td class="is-num"><code>${esc(s.token)}</code></td>
+                <td class="is-num">${esc(s.px)}px</td>
+                <td class="sb-cell-wrap">${esc(s.role)}</td>
+                <td class="sb-cell-wrap">${s.examples.map((ex) => `<code>${esc(ex)}</code>`).join(' ')}</td>
+              </tr>`).join('')}</tbody>
+          </table>`;
+
+        // 4b. Lucide Icons live from ontology/icons.json
+        document.getElementById('sb-icons-summary').textContent =
+          `Thư viện: ${icons.library} (${icons.license}) · Chiến lược: ${icons.zeroBuildStrategy} · stroke-width=${icons.svgDefaults.strokeWidth} · ${icons.canonicalCatalog.length} icon chuẩn (R-012).`;
+        const demoIcon = icons.canonicalCatalog.find((i) => i.name === 'search') || icons.canonicalCatalog[0];
+        const sizeClsMap = { xs: 'ui-icon--xs', sm: 'ui-icon--sm', default: '', md: 'ui-icon--md', lg: 'ui-icon--lg' };
+        document.getElementById('sb-icon-sizes').innerHTML = icons.sizeScale.map((sz) => `
+          <div class="sb-icon-size-item">
+            <svg class="ui-icon ${sizeClsMap[sz.id] || ''}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${demoIcon.svgInner || ''}</svg>
+            <span class="u-num-caption"><strong>${esc(sz.id)}</strong> · ${esc(sz.px)}px</span>
+          </div>`).join('');
+        document.getElementById('sb-icons-mount').innerHTML = icons.canonicalCatalog.map((ic) => `
+          <div class="sb-icon-card">
+            <svg class="ui-icon ui-icon--md" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${ic.svgInner || ''}</svg>
+            <span class="sb-icon-card__name">${esc(ic.name)}</span>
+            ${makeBadge(ic.group, ic.group === 'shadcn-v4' ? 'ui-badge--secondary' : 'ui-badge--outline')}
+          </div>`).join('');
+
+        const radToks = tokens.filter((t) => t.tier === 'radius' || t.name.startsWith('--radius'));
+        const radMount = document.getElementById('sb-radius-mount');
+        radMount.innerHTML = radToks.map((t) => `
+          <div class="sb-box-sample" data-rad-var="${esc(t.name)}">
+            <span class="u-num-caption"><strong>${esc(t.name)}</strong></span>
+            <span class="u-num-caption">${esc(resolvedVal(t.name, t.value))}</span>
+          </div>`).join('');
+        radMount.querySelectorAll('[data-rad-var]').forEach((el) => {
+          el.style.borderRadius = `var(${el.getAttribute('data-rad-var')})`;
+        });
+
+        const shToks = tokens.filter((t) => t.tier === 'elevation');
+        const shMount = document.getElementById('sb-shadow-mount');
+        shMount.innerHTML = shToks.map((t) => `
+          <div class="sb-box-sample" data-sh-var="${esc(t.name)}">
+            <span class="u-num-caption"><strong>${esc(t.name)}</strong></span>
+          </div>`).join('');
+        shMount.querySelectorAll('[data-sh-var]').forEach((el) => {
+          el.style.boxShadow = `var(${el.getAttribute('data-sh-var')})`;
+          el.style.borderRadius = 'var(--radius-lg)';
+        });
+
+        // 5. Components stories wired to live components.json
+        const compMount = document.getElementById('sb-components-mount');
+        compMount.innerHTML = stories.map((st) => `
+          <article class="sb-story" id="story-${esc(st.id)}">
+            <div class="sb-story__head">
+              <h3>${esc(st.title)}</h3>
+              ${makeBadge(st.id, 'ui-badge--secondary ui-badge--tabular')}
+            </div>
+            <div class="sb-story__stage">${st.html}</div>
+            ${renderMetaFooter(compById[st.id])}
+          </article>`).join('');
+
+        // Wire interactive tabs & slider inside Storybook
+        const sbTabs = Array.from(compMount.querySelectorAll('[data-sb-tab]'));
+        sbTabs.forEach((btn) => {
+          btn.addEventListener('click', () => {
+            const target = btn.getAttribute('data-sb-tab');
+            sbTabs.forEach((t) => {
+              const act = t === btn;
+              t.classList.toggle('is-active', act);
+              t.setAttribute('aria-selected', String(act));
+              const p = document.getElementById(t.getAttribute('data-sb-tab'));
+              if (p) p.hidden = !act;
+            });
+            const ap = document.getElementById(target);
+            if (ap) ap.hidden = false;
+          });
+        });
+        const rng = document.getElementById('sb-rng');
+        const rngVal = document.getElementById('sb-rng-val');
+        if (rng && rngVal) {
+          const syncRng = () => {
+            rngVal.textContent = rng.value;
+            const pct = ((Number(rng.value) - Number(rng.min)) / (Number(rng.max) - Number(rng.min))) * 100;
+            rng.style.setProperty('--slider-pct', pct.toFixed(1) + '%');
+          };
+          syncRng();
+          rng.addEventListener('input', syncRng);
+        }
+
+        // 5b. Full live catalog table (all 80 components + 2 native HTML replacements)
+        function renderCompCatalog(q) {
+          const kw = (q || '').toLowerCase().trim();
+          const filtered = kw ? components.filter((c) => JSON.stringify(c).toLowerCase().includes(kw)) : components;
+          const nativeRows = (data.components.nativeReplacements || []).filter((n) => !kw || JSON.stringify(n).toLowerCase().includes(kw));
+          document.getElementById('sb-comp-catalog').innerHTML = `
+            <table class="ui-table">
+              <thead><tr><th>ID</th><th>Tier</th><th>Selector</th><th>Rules</th><th>Variants</th></tr></thead>
+              <tbody>
+                ${filtered.map((c) => `
+                  <tr>
+                    <td><strong>${esc(c.id)}</strong></td>
+                    <td>${makeBadge(c.tier || 'essay-core', 'ui-badge--secondary ui-badge--tabular')}</td>
+                    <td><code>${esc(c.selector)}</code></td>
+                    <td>${(c.rules || []).map((r) => makeBadge(r, 'ui-badge--outline ui-badge--tabular')).join(' ')}</td>
+                    <td class="sb-cell-wrap">${esc((c.variants || []).join(', '))}</td>
+                  </tr>`).join('')}
+                ${nativeRows.map((n) => `
+                  <tr>
+                    <td><strong>ui-${esc(n.name)}</strong></td>
+                    <td>${makeBadge('T4-native', 'ui-badge--ghost')}</td>
+                    <td colspan="3" class="sb-cell-wrap">${esc(n.replacement)}</td>
+                  </tr>`).join('')}
+              </tbody>
+            </table>`;
+        }
+        renderCompCatalog('');
+        document.getElementById('sb-comp-filter').addEventListener('input', (e) => renderCompCatalog(e.target.value));
+
+        // 6. Slots
+        document.getElementById('sb-slots-mount').innerHTML = slots.map((s) => `
+          <div class="sb-slot-card">
+            <div class="sb-slot-card__num">${esc(s.order)}</div>
+            <div class="sb-stack">
+              <div class="sb-row-wrap">
+                <strong>${esc(s.id)}</strong>
+                <code>${esc(s.selector)}</code>
+                ${s.required ? makeBadge('Bắt buộc', 'ui-badge--default') : makeBadge('Tùy chọn', 'ui-badge--outline')}
+                ${makeBadge(s.ruling_id, 'ui-badge--secondary ui-badge--tabular')}
+              </div>
+              <div class="u-num-caption">${esc(s.notes)}</div>
+              <div class="sb-row-wrap">${s.allowed_components.map((c) => makeBadge(c, 'ui-badge--outline')).join('')}</div>
+            </div>
+          </div>`).join('');
+
+        // 7. Rules table with live filter
+        function renderRules(q) {
+          const kw = (q || '').toLowerCase().trim();
+          const filtered = kw ? rules.filter((r) => JSON.stringify(r).toLowerCase().includes(kw)) : rules;
+          document.getElementById('sb-rules-mount').innerHTML = `
+            <table class="ui-table">
+              <thead><tr><th>ID</th><th>Luật</th><th>Mức</th><th>Ruling</th><th>Scope</th><th>Điều kiện PASS</th></tr></thead>
+              <tbody>
+                ${filtered.map((r) => `
+                  <tr>
+                    <td class="is-num">${esc(r.id)}</td>
+                    <td class="sb-cell-wrap"><strong>${esc(r.name)}</strong><div class="u-num-caption">${esc(r.description)}</div></td>
+                    <td>${makeBadge(r.severity, r.severity === 'error' ? 'ui-badge--destructive' : 'ui-badge--secondary')}</td>
+                    <td>${makeBadge(r.ruling_id, 'ui-badge--outline ui-badge--tabular')}</td>
+                    <td>${makeBadge(r.scope || 'slot/comp', 'ui-badge--ghost')}</td>
+                    <td><code>${esc(r.pass_criteria)}</code></td>
+                  </tr>`).join('')}
+              </tbody>
+            </table>`;
+        }
+        renderRules('');
+        document.getElementById('sb-rule-filter').addEventListener('input', (e) => renderRules(e.target.value));
+
+        // 8. Rulings ledger (active + superseded)
+        document.getElementById('sb-rulings-mount').innerHTML = rulings.map((u) => {
+          const sup = u.status !== 'active';
+          return `
+            <article class="ui-card ${sup ? 'sb-ruling--superseded' : ''}">
+              <div class="ui-card__header">
+                <div class="sb-row-wrap">
+                  ${makeBadge(u.id, sup ? 'ui-badge--outline ui-badge--tabular' : 'ui-badge--default ui-badge--tabular')}
+                  ${makeBadge(u.status, sup ? 'ui-badge--ghost' : 'ui-badge--secondary')}
+                  <span class="u-num-caption">${esc(u.date)} · ${esc(u.owner)}</span>
+                  ${u.supersedes ? makeBadge(`thay ${u.supersedes}`, 'ui-badge--outline') : ''}
+                  ${u.superseded_by ? makeBadge(`bị thay bởi ${u.superseded_by}`, 'ui-badge--outline') : ''}
+                </div>
+                <h3 class="ui-card__title">${esc(u.title)}</h3>
+              </div>
+              <div class="ui-card__content">${esc(u.decision)}</div>
+            </article>`;
+        }).join('');
+
+        // 9. Essays in scope
+        document.getElementById('sb-essays-mount').innerHTML = `
+          <div class="sb-stack">
+            <div class="ui-alert ui-alert--info" role="alert">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><line x1="12" y1="16" x2="12" y2="12"></line><line x1="12" y1="8" x2="12.01" y2="8"></line></svg>
+              <div class="ui-alert__title">Chính sách phạm vi (${esc(essays.ruling_id)})</div>
+              <div class="ui-alert__description">${esc(essays.policy)}</div>
+            </div>
+            <div class="ui-table-wrap">
+              <table class="ui-table">
+                <thead><tr><th>Slug</th><th>Trạng thái</th><th>local.css</th><th>Ruling</th></tr></thead>
+                <tbody>
+                  ${essays.essays.map((e) => `
+                    <tr>
+                      <td><strong>${esc(e.slug)}</strong></td>
+                      <td>${makeBadge(e.status, 'ui-badge--secondary')}</td>
+                      <td><code>${esc(e.localCss)}</code></td>
+                      <td>${makeBadge(e.ruling_id, 'ui-badge--outline ui-badge--tabular')}</td>
+                    </tr>`).join('')}
+                </tbody>
+              </table>
+            </div>
+            <div class="u-num-caption">Ngoài phạm vi: ${essays.out_of_scope.map((x) => `<code>${esc(x)}</code>`).join(' · ')}</div>
+          </div>`;
+      }
+
+      // Header progress + mobile toc sync
+      const tocMenu = document.getElementById('toc-menu');
+      const desktopMQ = window.matchMedia('(min-width: 64em)');
+      const syncToc = () => { if (tocMenu) desktopMQ.matches ? tocMenu.setAttribute('open', '') : tocMenu.removeAttribute('open'); };
+      syncToc();
+      desktopMQ.addEventListener('change', syncToc);
+      document.querySelectorAll('.chapter-nav__link, .sb-nav-link').forEach((a) => {
+        a.addEventListener('click', () => {
+          document.querySelectorAll('.chapter-nav__link, .sb-nav-link').forEach((l) => l.classList.remove('is-active'));
+          a.classList.add('is-active');
+          if (!desktopMQ.matches && tocMenu) tocMenu.removeAttribute('open');
+        });
+      });
+      const bar = document.getElementById('progress-bar');
+      window.addEventListener('scroll', () => {
+        const max = document.documentElement.scrollHeight - window.innerHeight;
+        if (bar) bar.style.width = (max > 0 ? Math.min(100, (window.scrollY / max) * 100) : 0).toFixed(1) + '%';
+      }, { passive: true });
+
+      boot();
+    })();
+  </script>
+</body>
+</html>

@@ -56,4 +56,5 @@ Skill bắt buộc thực thi **Rule 0 (Brand Visual DNA Gate)** trước khi si
 
 ### DON'T
 - **KHÔNG** gọi `image-generator` khi chưa có `brand-visual-dna.md`.
+- **KHÔNG** trích mã màu thương hiệu từ `brand-visual-dna.md` sang CSS/JS giao diện web (`R-002`): Brand Visual DNA chỉ dùng để sinh 3 tranh màu nước; màu UI web luôn lấy từ `case-study/_design-system/tokens.css` (Navy `#000080`).
 - **KHÔNG** dùng ảnh AI photorealistic 3D bóng lộn hay nhồi chữ/logo vào prompt tạo ảnh.

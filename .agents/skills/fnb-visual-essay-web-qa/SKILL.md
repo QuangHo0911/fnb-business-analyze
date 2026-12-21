@@ -10,18 +10,21 @@ Turns the approved Stage 1–5 data, brand watercolor artwork, and Vietnamese es
 ## Mandatory Composed Skills (DO NOT Duplicate Their Rules)
 
 1. **`/product-designer`** (`/Users/apple/.gemini/config/skills/product-designer/SKILL.md`): Read before building UI, charts, scrollytelling cards, and micro-interactions.
-2. **`vn-design-system-ux`** (`/Users/apple/.gemini/config/plugins/design-os-vietnamese/skills/vn-design-system-ux/SKILL.md`): Follow stacked-diacritic line-height gates, Vietnamese typography (`Be Vietnam Pro` + `Lora` + `JetBrains Mono`), and microcopy character caps.
+2. **`vn-design-system-ux`** (`/Users/apple/.gemini/config/plugins/design-os-vietnamese/skills/vn-design-system-ux/SKILL.md`): Follow stacked-diacritic line-height gates and microcopy character caps.
+3. **Shared Design System & Ontology (Mandatory — `R-001..R-010`):**
+   - Link directly to `../_design-system/tokens.css` and `../_design-system/essay.css` (do **not** copy `styles.base.css`).
+   - Query `python3 case-study/_design-system/scripts/query_design_system.py "<keyword>"` before coding components.
+   - Read `case-study/_design-system/ontology/rubric-v1.md` (`min(C1..C4) >= 3`).
+   - Put essay-specific chart layout inside `local.css` (`R-007`), reading chart colors from `--c-data-*` via `getComputedStyle` (`R-008`).
 
-## The Pudding Layout & Visual Architecture
+## Shared Visual Essay Design System (`case-study/_design-system/`)
 
-Use `assets/pudding-essay-boilerplate/styles.base.css` as the starting foundation:
-- **Canvas:** `#f9f9f9` warm paper background, `#1a1a1a` ink, `#ffffff` crisp cards, `#fffcee` / `#d8ce78` for the Sample Primary Document Card.
-- **Typography:**
-  - Long-form narrative prose: `Lora` (Serif, `max-width: 600px`, `line-height: 1.68`).
-  - Headlines, UI controls, data labels: `Be Vietnam Pro` (H1 `36px`, `font-weight: 400`, `text-wrap: balance`).
-  - Financial numbers & badges: `JetBrains Mono` (`font-variant-numeric: tabular-nums`).
-- **Desktop Scrollytelling (`> 1100px`):** `400px` left `.text-column` scrolling beside a `sticky 100vh` right `.viz-tile`.
-- **Mobile Scrollytelling (`<= 1100px`):** Stacked overlay (`margin-left: 0; width: 100%`) where narrative cards float cleanly over the sticky graphic with `margin-bottom: 90vh` breathing room.
+- **Canvas & Accent:** `#f9f9f9` warm paper, `#171717` ink, `#ffffff` cards, `#fffcee` / `#d8ce78` Primary Document Card, single shared Navy accent **`#000080`** (`R-006`, never override with Stage 4 Brand DNA colors — `R-002`).
+- **Typography (`R-011` supersedes `R-009`):**
+  - **Inter only** (vietnamese subset; `JetBrains Mono` removed): `√φ` 4px scale (`12 / 16 / 20 / 24 / 32 / 40 / 52px`), headings `-0.04em`, body/caption/numbers `0em`, prose `line-height: 1.65`, UI `line-height: 1.50`. Enable `tabular-nums` on financial numbers, receipts, `[T1]/[T2]/[T3]` tags, and table headers.
+- **Breakpoints (`R-005`):** Mobile-first default `< 40em`, tablet/2-col `@media (min-width: 40em)`, desktop scrollytelling `@media (min-width: 64em)` (`400px` `.text-column` + sticky `.viz-tile`).
+- **Required Slots (`R-003`, `R-004`):** `#progress-bar` -> sticky `header.masthead` wrapping `details.toc-menu` ("Mục lục" dropdown on mobile) + `nav.chapter-nav` -> `.hero` -> `#tldr` -> `#disclaimer` -> `main` acts -> `#method` (AI disclosure) -> `footer.site-footer`.
+- **Single-side Accent Bar Prohibition (`R-010`):** Never put a thick colored stripe (`>= 2px` border or `::before`/`::after` edge bar) on any single edge (`top`, `bottom`, `left`, `right`) of cards, boxes, pills, or step bodies.
 - **Watercolor Paper Blend:** All Stage 4 watercolor editorial illustrations render with `mix-blend-mode: multiply` so `#f9f9f9` paper merges seamlessly without hard rectangular borders.
 - **Interactive Modules (Vanilla JS, Zero Build Step):**
   - Sample Document Tabs + `(+)` expandable annotations (`.receipt-tab`, `.annot-btn`).
@@ -52,6 +55,7 @@ Use `assets/pudding-essay-boilerplate/styles.base.css` as the starting foundatio
 ### Hard Gates (`HG-07` through `HG-11`)
 Run:
 ```sh
+python3 case-study/_design-system/scripts/verify_design_system.py --slug "<slug>"
 python3 .agents/skills/fnb-visual-essay-web-qa/scripts/verify_web_qa.py \
   --project-dir "<projectDir>"
 ```

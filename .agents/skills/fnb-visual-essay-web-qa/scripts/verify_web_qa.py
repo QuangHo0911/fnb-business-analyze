@@ -294,6 +294,19 @@ def main():
                             "HG-10",
                             f"Mobile horizontal overflow at {label}: scrollWidth={dims['scrollWidth']} > innerWidth={dims['innerWidth']}",
                         )
+                        # Also verify mobile collapsible "Mục lục" menu (R-003) does not overflow when opened
+                        toc_trigger = mpage.locator("details.toc-menu > summary")
+                        if toc_trigger.count() > 0 and toc_trigger.first.is_visible():
+                            toc_trigger.first.click(timeout=3000)
+                            mpage.wait_for_timeout(120)
+                            dims_open = mpage.evaluate("() => ({ scrollWidth: document.documentElement.scrollWidth, innerWidth: window.innerWidth })")
+                            check(
+                                dims_open["scrollWidth"] <= dims_open["innerWidth"],
+                                "HG-10",
+                                f"Mobile open 'Mục lục' horizontal overflow at {label}: scrollWidth={dims_open['scrollWidth']} > innerWidth={dims_open['innerWidth']}",
+                            )
+                            toc_trigger.first.click(timeout=3000)
+                            mpage.wait_for_timeout(80)
                         check(len(m_errors) == 0, "HG-09", f"Mobile {label} pageerror(s): {m_errors}")
                         if shot_dir and vw == 390:
                             mpage.screenshot(path=str(shot_dir / "mobile_390_top.png"), full_page=False)

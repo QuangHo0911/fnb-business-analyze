@@ -1,0 +1,2109 @@
+{
+  "contractVersion": "1.0.0",
+  "updatedAt": "2026-12-21",
+  "ruling_id": "R-013",
+  "source": "case-study/_design-system/essay.css",
+  "components": [
+    {
+      "id": "progress-bar",
+      "selector": ".progress-bar#progress-bar",
+      "slot": "progress-bar",
+      "tokens": [
+        "--c-brand-accent",
+        "--z-progress"
+      ],
+      "rules": [
+        "DS-R04"
+      ],
+      "variants": [
+        "default"
+      ],
+      "prohibited": [
+        "id='progressBar'",
+        "hardcoded hex bar color"
+      ],
+      "tier": "essay-core"
+    },
+    {
+      "id": "masthead",
+      "selector": "header.masthead",
+      "slot": "masthead",
+      "tokens": [
+        "--header-bg",
+        "--header-height",
+        "--border-subtle",
+        "--z-header",
+        "--c-brand-accent",
+        "--ink"
+      ],
+      "rules": [
+        "DS-R05"
+      ],
+      "variants": [
+        "sticky"
+      ],
+      "prohibited": [
+        "position: static",
+        "placing nav.chapter-nav outside header.masthead"
+      ],
+      "tier": "essay-core"
+    },
+    {
+      "id": "toc-menu",
+      "selector": "details.toc-menu",
+      "slot": "masthead",
+      "tokens": [
+        "--surface",
+        "--border-strong",
+        "--tap-min",
+        "--fs-ui",
+        "--c-brand-accent",
+        "--c-brand-tint"
+      ],
+      "rules": [
+        "DS-R05"
+      ],
+      "variants": [
+        "mobile-collapsible",
+        "desktop-inline"
+      ],
+      "prohibited": [
+        "div fake button",
+        "tap target < 44px on mobile"
+      ],
+      "tier": "essay-core"
+    },
+    {
+      "id": "chapter-nav",
+      "selector": "nav.chapter-nav",
+      "slot": "masthead",
+      "tokens": [
+        "--ink-soft",
+        "--c-brand-tint",
+        "--c-brand-accent",
+        "--fs-ui"
+      ],
+      "rules": [
+        "DS-R05"
+      ],
+      "variants": [
+        "default",
+        "is-active"
+      ],
+      "prohibited": [
+        "< 2 anchor links",
+        "horizontal overflow on 360px/390px"
+      ],
+      "tier": "essay-core"
+    },
+    {
+      "id": "hero",
+      "selector": "section.hero",
+      "slot": "hero",
+      "tokens": [
+        "--fs-h1",
+        "--fs-h2",
+        "--fs-lead",
+        "--ls-heading",
+        "--c-brand-pill",
+        "--c-brand-accent",
+        "--ink-muted"
+      ],
+      "rules": [
+        "DS-R09"
+      ],
+      "variants": [
+        "default"
+      ],
+      "prohibited": [
+        "literal middot separators causing dangling punctuation on wrap",
+        "raw font-size outside var(--fs-*)"
+      ],
+      "tier": "essay-core"
+    },
+    {
+      "id": "editorial-figure",
+      "selector": "figure.editorial-figure",
+      "slot": "hero|acts",
+      "tokens": [
+        "--figure-max",
+        "--fs-xs",
+        "--ink-muted",
+        "--bg"
+      ],
+      "rules": [
+        "DS-R10"
+      ],
+      "variants": [
+        "default"
+      ],
+      "prohibited": [
+        "hard rectangular border around watercolor",
+        "missing mix-blend-mode: multiply"
+      ],
+      "tier": "essay-core"
+    },
+    {
+      "id": "tldr-card",
+      "selector": "section.tldr-card#tldr",
+      "slot": "tldr",
+      "tokens": [
+        "--surface",
+        "--border-subtle",
+        "--c-brand-accent",
+        "--shadow-sm"
+      ],
+      "rules": [
+        "DS-R06"
+      ],
+      "variants": [
+        "default"
+      ],
+      "prohibited": [
+        "omitting #tldr",
+        "placing #tldr after acts",
+        "single-side colored accent stripe (R-010)"
+      ],
+      "tier": "essay-core"
+    },
+    {
+      "id": "disclaimer-box",
+      "selector": "aside.disclaimer-box#disclaimer",
+      "slot": "disclaimer",
+      "tokens": [
+        "--c-status-warn-bg",
+        "--c-status-warn-border",
+        "--c-data-warn",
+        "--c-status-warn"
+      ],
+      "rules": [
+        "DS-R06"
+      ],
+      "variants": [
+        "default"
+      ],
+      "prohibited": [
+        "omitting #disclaimer",
+        "placing #disclaimer after acts",
+        "single-side colored accent stripe (R-010)"
+      ],
+      "tier": "essay-core"
+    },
+    {
+      "id": "kpi-strip",
+      "selector": ".kpi-strip > .kpi-card",
+      "slot": "tldr|acts",
+      "tokens": [
+        "--surface",
+        "--border-subtle",
+        "--fs-xs",
+        "--fs-h3",
+        "--ls-body"
+      ],
+      "rules": [
+        "DS-R08",
+        "DS-R09"
+      ],
+      "variants": [
+        "2-col-tablet",
+        "4-col-desktop (.kpi-strip--4)"
+      ],
+      "prohibited": [
+        "using negative letter-spacing on KPI numbers"
+      ],
+      "tier": "essay-core"
+    },
+    {
+      "id": "data-pill",
+      "selector": ".data-pill",
+      "slot": "acts",
+      "tokens": [
+        "--c-data-cogs",
+        "--c-data-labor",
+        "--c-data-rent",
+        "--c-data-opex",
+        "--c-data-da",
+        "--c-data-hq",
+        "--c-data-ebit",
+        "--c-data-warn",
+        "--c-data-pulse"
+      ],
+      "rules": [
+        "DS-R03",
+        "DS-R08"
+      ],
+      "variants": [
+        "cogs",
+        "labor",
+        "rent",
+        "opex",
+        "da",
+        "hq",
+        "ebit",
+        "warn",
+        "pulse"
+      ],
+      "prohibited": [
+        "custom brand pill colors outside R-008",
+        "single-side colored accent stripe (R-010)"
+      ],
+      "tier": "essay-core"
+    },
+    {
+      "id": "paper-card",
+      "selector": ".paper-card",
+      "slot": "acts",
+      "tokens": [
+        "--paper-card",
+        "--paper-border",
+        "--shadow-sm",
+        "--fs-base"
+      ],
+      "rules": [
+        "DS-R03"
+      ],
+      "variants": [
+        "default"
+      ],
+      "prohibited": [
+        "hardcoded #fffcee outside tokens.css"
+      ],
+      "tier": "essay-core"
+    },
+    {
+      "id": "receipt-tabs",
+      "selector": ".receipt-tabs > button.receipt-tab",
+      "slot": "acts",
+      "tokens": [
+        "--surface",
+        "--border-strong",
+        "--c-brand-accent",
+        "--ink-on-accent",
+        "--tap-min"
+      ],
+      "rules": [
+        "DS-R03"
+      ],
+      "variants": [
+        "default",
+        "is-active"
+      ],
+      "prohibited": [
+        "using brand-specific accent instead of #000080"
+      ],
+      "tier": "essay-core"
+    },
+    {
+      "id": "annot-btn",
+      "selector": "button.annot-btn",
+      "slot": "acts",
+      "tokens": [
+        "--c-brand-border",
+        "--c-brand-tint",
+        "--c-brand-accent",
+        "--fs-xs"
+      ],
+      "rules": [
+        "DS-R03"
+      ],
+      "variants": [
+        "default"
+      ],
+      "prohibited": [
+        "raw hex styling"
+      ],
+      "tier": "essay-core"
+    },
+    {
+      "id": "data-table",
+      "selector": ".data-table-wrap > table.data-table",
+      "slot": "acts|method",
+      "tokens": [
+        "--surface",
+        "--surface-tint",
+        "--border-subtle",
+        "--fs-xs",
+        "--fs-base",
+        "--ls-body"
+      ],
+      "rules": [
+        "DS-R08"
+      ],
+      "variants": [
+        "default"
+      ],
+      "prohibited": [
+        "overflowing page body instead of scrolling inside .data-table-wrap"
+      ],
+      "tier": "essay-core"
+    },
+    {
+      "id": "scrolly-section",
+      "selector": ".tile-wrapper / .scrolly-section",
+      "slot": "acts",
+      "tokens": [
+        "--annotation-width",
+        "--header-height",
+        "--spacer-desktop",
+        "--spacer-mobile",
+        "--c-brand-accent"
+      ],
+      "rules": [
+        "DS-R08"
+      ],
+      "variants": [
+        "mobile-stacked",
+        "desktop-split-64em"
+      ],
+      "prohibited": [
+        "bare 100vh trap ignoring header height",
+        "scrolljacking",
+        "single-side colored accent stripe on .step .body (R-010)"
+      ],
+      "tier": "essay-core"
+    },
+    {
+      "id": "method-section",
+      "selector": "section.method-section#method",
+      "slot": "method",
+      "tokens": [
+        "--surface",
+        "--border-subtle",
+        "--fs-h3",
+        "--ink-soft"
+      ],
+      "rules": [
+        "DS-R07"
+      ],
+      "variants": [
+        "default"
+      ],
+      "prohibited": [
+        "missing AI illustration tool/model disclosure",
+        "placing #method at top"
+      ],
+      "tier": "essay-core"
+    },
+    {
+      "id": "site-footer",
+      "selector": "footer.site-footer",
+      "slot": "site-footer",
+      "tokens": [
+        "--border-subtle",
+        "--fs-xs",
+        "--ink-muted"
+      ],
+      "rules": [
+        "DS-R07"
+      ],
+      "variants": [
+        "default"
+      ],
+      "prohibited": [
+        "placing before #method"
+      ],
+      "tier": "essay-core"
+    },
+    {
+      "id": "prose-column",
+      "selector": ".prose-column",
+      "slot": "acts",
+      "tokens": [
+        "--prose-max",
+        "--fs-base",
+        "--lh-body",
+        "--ls-body",
+        "--ink"
+      ],
+      "rules": [
+        "DS-R09"
+      ],
+      "variants": [
+        "default"
+      ],
+      "prohibited": [
+        "line-height < 1.50 for vi-VN prose"
+      ],
+      "tier": "essay-core"
+    },
+    {
+      "id": "madlib-select",
+      "selector": "select.madlib-select",
+      "slot": "acts",
+      "tokens": [
+        "--fs-ui",
+        "--tap-min",
+        "--c-data-pulse",
+        "--c-data-pulse-pill"
+      ],
+      "rules": [
+        "DS-R03",
+        "DS-R09"
+      ],
+      "variants": [
+        "default"
+      ],
+      "prohibited": [
+        "font-size < 16px (causes iOS auto-zoom)"
+      ],
+      "tier": "essay-core"
+    },
+    {
+      "id": "control-select",
+      "selector": "select.control-select",
+      "slot": "acts",
+      "tokens": [
+        "--fs-ui",
+        "--tap-min",
+        "--border-strong",
+        "--surface"
+      ],
+      "rules": [
+        "DS-R03",
+        "DS-R09"
+      ],
+      "variants": [
+        "default"
+      ],
+      "prohibited": [
+        "font-size < 16px (causes iOS auto-zoom)"
+      ],
+      "tier": "essay-core"
+    },
+    {
+      "id": "scale-range",
+      "selector": "input.scale-range",
+      "slot": "acts",
+      "tokens": [
+        "--tap-min",
+        "--c-brand-accent"
+      ],
+      "rules": [
+        "DS-R03"
+      ],
+      "variants": [
+        "default"
+      ],
+      "prohibited": [
+        "tap height < 44px on mobile"
+      ],
+      "tier": "essay-core"
+    },
+    {
+      "id": "ui-button",
+      "selector": ".ui-btn",
+      "slot": "any",
+      "source": "shadcn-ui/ui apps/v4/registry/new-york-v4/ui/button.tsx",
+      "tokens": [
+        "--primary",
+        "--primary-foreground",
+        "--secondary",
+        "--secondary-foreground",
+        "--accent",
+        "--accent-foreground",
+        "--destructive",
+        "--border",
+        "--ring",
+        "--radius-md",
+        "--fs-ui",
+        "--tap-min"
+      ],
+      "rules": [
+        "DS-R03",
+        "DS-R13"
+      ],
+      "variants": [
+        "default",
+        "secondary",
+        "outline",
+        "ghost",
+        "destructive",
+        "link",
+        "sm",
+        "lg",
+        "icon"
+      ],
+      "prohibited": [
+        "single-side accent stripe (R-010)",
+        "mobile tap height < 44px"
+      ],
+      "tier": "T1-core"
+    },
+    {
+      "id": "ui-badge",
+      "selector": ".ui-badge",
+      "slot": "any",
+      "source": "shadcn-ui/ui apps/v4/registry/new-york-v4/ui/badge.tsx",
+      "tokens": [
+        "--primary",
+        "--primary-foreground",
+        "--secondary",
+        "--secondary-foreground",
+        "--destructive",
+        "--border",
+        "--radius-full",
+        "--fs-xs",
+        "--c-data-cogs",
+        "--c-data-labor",
+        "--c-data-rent",
+        "--c-data-opex",
+        "--c-data-da",
+        "--c-data-hq",
+        "--c-data-ebit",
+        "--c-data-warn"
+      ],
+      "rules": [
+        "DS-R03",
+        "DS-R13"
+      ],
+      "variants": [
+        "default",
+        "secondary",
+        "outline",
+        "destructive",
+        "ghost",
+        "link",
+        "tabular",
+        "data"
+      ],
+      "prohibited": [
+        "single-side accent stripe (R-010)",
+        "font-size < 12px"
+      ],
+      "tier": "T1-core"
+    },
+    {
+      "id": "ui-card",
+      "selector": ".ui-card",
+      "slot": "any",
+      "source": "shadcn-ui/ui apps/v4/registry/new-york-v4/ui/card.tsx",
+      "tokens": [
+        "--card",
+        "--card-foreground",
+        "--border",
+        "--radius-xl",
+        "--shadow-sm",
+        "--paper-card",
+        "--paper-border",
+        "--fs-h3",
+        "--lh-h3"
+      ],
+      "rules": [
+        "DS-R03",
+        "DS-R13"
+      ],
+      "variants": [
+        "default",
+        "paper"
+      ],
+      "prohibited": [
+        "single-side accent stripe (R-010)",
+        "CardTitle leading-none clipping vi-VN marks"
+      ],
+      "tier": "T1-core"
+    },
+    {
+      "id": "ui-alert",
+      "selector": ".ui-alert",
+      "slot": "any",
+      "source": "shadcn-ui/ui apps/v4/registry/new-york-v4/ui/alert.tsx",
+      "tokens": [
+        "--card",
+        "--card-foreground",
+        "--border",
+        "--radius-lg",
+        "--secondary",
+        "--c-status-warn-bg",
+        "--c-status-warn-border",
+        "--c-status-warn",
+        "--destructive"
+      ],
+      "rules": [
+        "DS-R03",
+        "DS-R13"
+      ],
+      "variants": [
+        "default",
+        "info",
+        "warning",
+        "destructive"
+      ],
+      "prohibited": [
+        "single-side colored accent stripe (R-010)"
+      ],
+      "tier": "T1-core"
+    },
+    {
+      "id": "ui-tabs",
+      "selector": ".ui-tabs",
+      "slot": "acts",
+      "source": "shadcn-ui/ui apps/v4/registry/new-york-v4/ui/tabs.tsx",
+      "tokens": [
+        "--muted",
+        "--muted-foreground",
+        "--card",
+        "--foreground",
+        "--radius-lg",
+        "--radius-md",
+        "--shadow-xs",
+        "--ring"
+      ],
+      "rules": [
+        "DS-R03",
+        "DS-R13"
+      ],
+      "variants": [
+        "default"
+      ],
+      "prohibited": [
+        "variant='line' (omitted per R-010)"
+      ],
+      "tier": "T1-core"
+    },
+    {
+      "id": "ui-select",
+      "selector": "select.ui-select",
+      "slot": "acts",
+      "source": "shadcn-ui/ui apps/v4/registry/new-york-v4/ui/select.tsx",
+      "tokens": [
+        "--input",
+        "--card",
+        "--foreground",
+        "--radius-md",
+        "--fs-ui",
+        "--tap-min",
+        "--ring",
+        "--shadow-xs"
+      ],
+      "rules": [
+        "DS-R03",
+        "DS-R09"
+      ],
+      "variants": [
+        "default",
+        "disabled"
+      ],
+      "prohibited": [
+        "font-size < 16px (causes iOS auto-zoom)"
+      ],
+      "tier": "T1-core"
+    },
+    {
+      "id": "ui-slider",
+      "selector": "input.ui-slider",
+      "slot": "acts",
+      "source": "shadcn-ui/ui apps/v4/registry/new-york-v4/ui/slider.tsx",
+      "tokens": [
+        "--muted",
+        "--border",
+        "--primary",
+        "--card",
+        "--radius-full",
+        "--shadow-sm",
+        "--tap-min"
+      ],
+      "rules": [
+        "DS-R03"
+      ],
+      "variants": [
+        "default",
+        "disabled"
+      ],
+      "prohibited": [
+        "tap height < 44px"
+      ],
+      "tier": "T1-core"
+    },
+    {
+      "id": "ui-table",
+      "selector": ".ui-table-wrap > table.ui-table",
+      "slot": "acts|method",
+      "source": "shadcn-ui/ui apps/v4/registry/new-york-v4/ui/table.tsx",
+      "tokens": [
+        "--card",
+        "--border",
+        "--muted",
+        "--muted-foreground",
+        "--foreground",
+        "--radius-lg",
+        "--font-sans",
+        "--ls-body"
+      ],
+      "rules": [
+        "DS-R03"
+      ],
+      "variants": [
+        "default"
+      ],
+      "prohibited": [
+        "overflowing page body instead of .ui-table-wrap"
+      ],
+      "tier": "T1-core"
+    },
+    {
+      "id": "ui-separator",
+      "selector": ".ui-separator",
+      "slot": "any",
+      "source": "shadcn-ui/ui apps/v4/registry/new-york-v4/ui/separator.tsx",
+      "tokens": [
+        "--border"
+      ],
+      "rules": [
+        "DS-R03"
+      ],
+      "variants": [
+        "horizontal",
+        "vertical"
+      ],
+      "prohibited": [
+        "thickness > 1px"
+      ],
+      "tier": "T1-core"
+    },
+    {
+      "id": "ui-accordion",
+      "selector": ".ui-accordion",
+      "slot": "any",
+      "tier": "T2-html-css",
+      "source": "shadcn-ui/ui apps/v4/registry/new-york-v4/ui/accordion.tsx",
+      "tokens": [
+        "--border",
+        "--sp-4",
+        "--tap-min",
+        "--fs-base",
+        "--fw-medium",
+        "--muted-foreground"
+      ],
+      "rules": [
+        "DS-R03",
+        "DS-R13"
+      ],
+      "variants": [
+        "default"
+      ],
+      "prohibited": [
+        "hardcoded hex colors",
+        "single-side colored accent stripe (R-010)",
+        "raw Unicode emojis (use Lucide inline SVG per R-012)"
+      ]
+    },
+    {
+      "id": "ui-aspect-ratio",
+      "selector": ".ui-aspect-ratio",
+      "slot": "any",
+      "tier": "T2-html-css",
+      "source": "shadcn-ui/ui apps/v4/registry/new-york-v4/ui/aspect-ratio.tsx",
+      "tokens": [
+        "--radius-lg",
+        "--muted"
+      ],
+      "rules": [
+        "DS-R03"
+      ],
+      "variants": [
+        "16-9",
+        "4-3",
+        "1-1"
+      ],
+      "prohibited": [
+        "hardcoded hex colors",
+        "single-side colored accent stripe (R-010)",
+        "raw Unicode emojis (use Lucide inline SVG per R-012)"
+      ]
+    },
+    {
+      "id": "ui-attachment",
+      "selector": ".ui-attachment",
+      "slot": "any",
+      "tier": "T2-html-css",
+      "source": "shadcn-ui/ui apps/v4/registry/new-york-v4/ui/attachment.tsx",
+      "tokens": [
+        "--border",
+        "--radius-lg",
+        "--card",
+        "--muted",
+        "--fs-base",
+        "--fs-xs"
+      ],
+      "rules": [
+        "DS-R03",
+        "DS-R13"
+      ],
+      "variants": [
+        "default"
+      ],
+      "prohibited": [
+        "hardcoded hex colors",
+        "single-side colored accent stripe (R-010)",
+        "raw Unicode emojis (use Lucide inline SVG per R-012)"
+      ]
+    },
+    {
+      "id": "ui-avatar",
+      "selector": ".ui-avatar",
+      "slot": "any",
+      "tier": "T2-html-css",
+      "source": "shadcn-ui/ui apps/v4/registry/new-york-v4/ui/avatar.tsx",
+      "tokens": [
+        "--border",
+        "--radius-full",
+        "--muted",
+        "--muted-foreground",
+        "--fs-xs"
+      ],
+      "rules": [
+        "DS-R03"
+      ],
+      "variants": [
+        "sm",
+        "default",
+        "lg",
+        "group"
+      ],
+      "prohibited": [
+        "hardcoded hex colors",
+        "single-side colored accent stripe (R-010)",
+        "raw Unicode emojis (use Lucide inline SVG per R-012)"
+      ]
+    },
+    {
+      "id": "ui-breadcrumb",
+      "selector": ".ui-breadcrumb__list",
+      "slot": "any",
+      "tier": "T2-html-css",
+      "source": "shadcn-ui/ui apps/v4/registry/new-york-v4/ui/breadcrumb.tsx",
+      "tokens": [
+        "--muted-foreground",
+        "--foreground",
+        "--fs-base",
+        "--sp-2"
+      ],
+      "rules": [
+        "DS-R03"
+      ],
+      "variants": [
+        "default"
+      ],
+      "prohibited": [
+        "hardcoded hex colors",
+        "single-side colored accent stripe (R-010)",
+        "raw Unicode emojis (use Lucide inline SVG per R-012)"
+      ]
+    },
+    {
+      "id": "ui-bubble",
+      "selector": ".ui-bubble",
+      "slot": "any",
+      "tier": "T2-html-css",
+      "source": "shadcn-ui/ui apps/v4/registry/new-york-v4/ui/bubble.tsx",
+      "tokens": [
+        "--border",
+        "--radius-xl",
+        "--card",
+        "--secondary",
+        "--c-brand-border",
+        "--muted"
+      ],
+      "rules": [
+        "DS-R03",
+        "DS-R13"
+      ],
+      "variants": [
+        "start",
+        "end"
+      ],
+      "prohibited": [
+        "hardcoded hex colors",
+        "single-side colored accent stripe (R-010)",
+        "raw Unicode emojis (use Lucide inline SVG per R-012)"
+      ]
+    },
+    {
+      "id": "ui-button-group",
+      "selector": ".ui-btn-group",
+      "slot": "any",
+      "tier": "T2-html-css",
+      "source": "shadcn-ui/ui apps/v4/registry/new-york-v4/ui/button-group.tsx",
+      "tokens": [
+        "--border",
+        "--radius-md",
+        "--muted",
+        "--fs-base"
+      ],
+      "rules": [
+        "DS-R03"
+      ],
+      "variants": [
+        "default"
+      ],
+      "prohibited": [
+        "hardcoded hex colors",
+        "single-side colored accent stripe (R-010)",
+        "raw Unicode emojis (use Lucide inline SVG per R-012)"
+      ]
+    },
+    {
+      "id": "ui-checkbox",
+      "selector": ".ui-checkbox",
+      "slot": "any",
+      "tier": "T2-html-css",
+      "source": "shadcn-ui/ui apps/v4/registry/new-york-v4/ui/checkbox.tsx",
+      "tokens": [
+        "--input",
+        "--radius-sm",
+        "--card",
+        "--primary",
+        "--primary-foreground",
+        "--ring",
+        "--tap-min"
+      ],
+      "rules": [
+        "DS-R03"
+      ],
+      "variants": [
+        "default",
+        "checked",
+        "disabled"
+      ],
+      "prohibited": [
+        "hardcoded hex colors",
+        "single-side colored accent stripe (R-010)",
+        "raw Unicode emojis (use Lucide inline SVG per R-012)"
+      ]
+    },
+    {
+      "id": "ui-collapsible",
+      "selector": ".ui-collapsible__trigger",
+      "slot": "any",
+      "tier": "T2-html-css",
+      "source": "shadcn-ui/ui apps/v4/registry/new-york-v4/ui/collapsible.tsx",
+      "tokens": [
+        "--border",
+        "--radius-md",
+        "--card",
+        "--tap-min",
+        "--fs-ui"
+      ],
+      "rules": [
+        "DS-R03"
+      ],
+      "variants": [
+        "default"
+      ],
+      "prohibited": [
+        "hardcoded hex colors",
+        "single-side colored accent stripe (R-010)",
+        "raw Unicode emojis (use Lucide inline SVG per R-012)"
+      ]
+    },
+    {
+      "id": "ui-empty",
+      "selector": ".ui-empty",
+      "slot": "any",
+      "tier": "T2-html-css",
+      "source": "shadcn-ui/ui apps/v4/registry/new-york-v4/ui/empty.tsx",
+      "tokens": [
+        "--border-strong",
+        "--radius-lg",
+        "--card",
+        "--muted",
+        "--fs-lead",
+        "--fs-base"
+      ],
+      "rules": [
+        "DS-R03",
+        "DS-R13"
+      ],
+      "variants": [
+        "default"
+      ],
+      "prohibited": [
+        "hardcoded hex colors",
+        "single-side colored accent stripe (R-010)",
+        "raw Unicode emojis (use Lucide inline SVG per R-012)"
+      ]
+    },
+    {
+      "id": "ui-field",
+      "selector": ".ui-field",
+      "slot": "any",
+      "tier": "T2-html-css",
+      "source": "shadcn-ui/ui apps/v4/registry/new-york-v4/ui/field.tsx",
+      "tokens": [
+        "--sp-2",
+        "--sp-6",
+        "--fs-xs",
+        "--muted-foreground",
+        "--destructive"
+      ],
+      "rules": [
+        "DS-R03"
+      ],
+      "variants": [
+        "default",
+        "invalid"
+      ],
+      "prohibited": [
+        "hardcoded hex colors",
+        "single-side colored accent stripe (R-010)",
+        "raw Unicode emojis (use Lucide inline SVG per R-012)"
+      ]
+    },
+    {
+      "id": "ui-input",
+      "selector": ".ui-input",
+      "slot": "any",
+      "tier": "T2-html-css",
+      "source": "shadcn-ui/ui apps/v4/registry/new-york-v4/ui/input.tsx",
+      "tokens": [
+        "--input",
+        "--radius-md",
+        "--card",
+        "--foreground",
+        "--fs-ui",
+        "--tap-min",
+        "--ring",
+        "--destructive"
+      ],
+      "rules": [
+        "DS-R03",
+        "DS-R09"
+      ],
+      "variants": [
+        "default",
+        "invalid",
+        "disabled"
+      ],
+      "prohibited": [
+        "hardcoded hex colors",
+        "single-side colored accent stripe (R-010)",
+        "raw Unicode emojis (use Lucide inline SVG per R-012)"
+      ]
+    },
+    {
+      "id": "ui-input-group",
+      "selector": ".ui-input-group",
+      "slot": "any",
+      "tier": "T2-html-css",
+      "source": "shadcn-ui/ui apps/v4/registry/new-york-v4/ui/input-group.tsx",
+      "tokens": [
+        "--input",
+        "--radius-md",
+        "--card",
+        "--ring",
+        "--muted-foreground",
+        "--tap-min"
+      ],
+      "rules": [
+        "DS-R03"
+      ],
+      "variants": [
+        "default"
+      ],
+      "prohibited": [
+        "hardcoded hex colors",
+        "single-side colored accent stripe (R-010)",
+        "raw Unicode emojis (use Lucide inline SVG per R-012)"
+      ]
+    },
+    {
+      "id": "ui-item",
+      "selector": ".ui-item",
+      "slot": "any",
+      "tier": "T2-html-css",
+      "source": "shadcn-ui/ui apps/v4/registry/new-york-v4/ui/item.tsx",
+      "tokens": [
+        "--border",
+        "--radius-md",
+        "--card",
+        "--sp-4",
+        "--fs-base",
+        "--fs-xs"
+      ],
+      "rules": [
+        "DS-R03",
+        "DS-R13"
+      ],
+      "variants": [
+        "default",
+        "sm"
+      ],
+      "prohibited": [
+        "hardcoded hex colors",
+        "single-side colored accent stripe (R-010)",
+        "raw Unicode emojis (use Lucide inline SVG per R-012)"
+      ]
+    },
+    {
+      "id": "ui-kbd",
+      "selector": ".ui-kbd",
+      "slot": "any",
+      "tier": "T2-html-css",
+      "source": "shadcn-ui/ui apps/v4/registry/new-york-v4/ui/kbd.tsx",
+      "tokens": [
+        "--border",
+        "--radius-sm",
+        "--muted",
+        "--muted-foreground",
+        "--fs-xs",
+        "--font-sans"
+      ],
+      "rules": [
+        "DS-R03",
+        "DS-R14"
+      ],
+      "variants": [
+        "default"
+      ],
+      "prohibited": [
+        "hardcoded hex colors",
+        "single-side colored accent stripe (R-010)",
+        "raw Unicode emojis (use Lucide inline SVG per R-012)"
+      ]
+    },
+    {
+      "id": "ui-label",
+      "selector": ".ui-label",
+      "slot": "any",
+      "tier": "T2-html-css",
+      "source": "shadcn-ui/ui apps/v4/registry/new-york-v4/ui/label.tsx",
+      "tokens": [
+        "--foreground",
+        "--fs-base",
+        "--fw-medium",
+        "--lh-ui"
+      ],
+      "rules": [
+        "DS-R03"
+      ],
+      "variants": [
+        "default"
+      ],
+      "prohibited": [
+        "hardcoded hex colors",
+        "single-side colored accent stripe (R-010)",
+        "raw Unicode emojis (use Lucide inline SVG per R-012)"
+      ]
+    },
+    {
+      "id": "ui-marker",
+      "selector": ".ui-marker",
+      "slot": "any",
+      "tier": "T2-html-css",
+      "source": "shadcn-ui/ui apps/v4/registry/new-york-v4/ui/marker.tsx",
+      "tokens": [
+        "--border",
+        "--muted-foreground",
+        "--fs-xs"
+      ],
+      "rules": [
+        "DS-R03"
+      ],
+      "variants": [
+        "default"
+      ],
+      "prohibited": [
+        "hardcoded hex colors",
+        "single-side colored accent stripe (R-010)",
+        "raw Unicode emojis (use Lucide inline SVG per R-012)"
+      ]
+    },
+    {
+      "id": "ui-message",
+      "selector": ".ui-message",
+      "slot": "any",
+      "tier": "T2-html-css",
+      "source": "shadcn-ui/ui apps/v4/registry/new-york-v4/ui/message.tsx",
+      "tokens": [
+        "--sp-2",
+        "--sp-3",
+        "--fs-base",
+        "--fs-xs",
+        "--muted-foreground"
+      ],
+      "rules": [
+        "DS-R03"
+      ],
+      "variants": [
+        "start",
+        "end"
+      ],
+      "prohibited": [
+        "hardcoded hex colors",
+        "single-side colored accent stripe (R-010)",
+        "raw Unicode emojis (use Lucide inline SVG per R-012)"
+      ]
+    },
+    {
+      "id": "ui-native-select",
+      "selector": ".ui-native-select",
+      "slot": "any",
+      "tier": "T2-html-css",
+      "source": "shadcn-ui/ui apps/v4/registry/new-york-v4/ui/native-select.tsx",
+      "tokens": [
+        "--input",
+        "--radius-md",
+        "--card",
+        "--fs-ui",
+        "--tap-min",
+        "--ring",
+        "--muted-foreground"
+      ],
+      "rules": [
+        "DS-R03",
+        "DS-R09"
+      ],
+      "variants": [
+        "default"
+      ],
+      "prohibited": [
+        "hardcoded hex colors",
+        "single-side colored accent stripe (R-010)",
+        "raw Unicode emojis (use Lucide inline SVG per R-012)"
+      ]
+    },
+    {
+      "id": "ui-pagination",
+      "selector": ".ui-pagination",
+      "slot": "any",
+      "tier": "T2-html-css",
+      "source": "shadcn-ui/ui apps/v4/registry/new-york-v4/ui/pagination.tsx",
+      "tokens": [
+        "--border",
+        "--radius-md",
+        "--card",
+        "--accent",
+        "--foreground",
+        "--tap-min"
+      ],
+      "rules": [
+        "DS-R03"
+      ],
+      "variants": [
+        "default",
+        "current"
+      ],
+      "prohibited": [
+        "hardcoded hex colors",
+        "single-side colored accent stripe (R-010)",
+        "raw Unicode emojis (use Lucide inline SVG per R-012)"
+      ]
+    },
+    {
+      "id": "ui-progress",
+      "selector": ".ui-progress",
+      "slot": "any",
+      "tier": "T2-html-css",
+      "source": "shadcn-ui/ui apps/v4/registry/new-york-v4/ui/progress.tsx",
+      "tokens": [
+        "--secondary",
+        "--c-brand-border",
+        "--primary",
+        "--radius-full"
+      ],
+      "rules": [
+        "DS-R03"
+      ],
+      "variants": [
+        "default"
+      ],
+      "prohibited": [
+        "hardcoded hex colors",
+        "single-side colored accent stripe (R-010)",
+        "raw Unicode emojis (use Lucide inline SVG per R-012)"
+      ]
+    },
+    {
+      "id": "ui-radio-group",
+      "selector": ".ui-radio-group",
+      "slot": "any",
+      "tier": "T2-html-css",
+      "source": "shadcn-ui/ui apps/v4/registry/new-york-v4/ui/radio-group.tsx",
+      "tokens": [
+        "--input",
+        "--card",
+        "--primary",
+        "--ring",
+        "--radius-full",
+        "--tap-min"
+      ],
+      "rules": [
+        "DS-R03"
+      ],
+      "variants": [
+        "default",
+        "checked",
+        "disabled"
+      ],
+      "prohibited": [
+        "hardcoded hex colors",
+        "single-side colored accent stripe (R-010)",
+        "raw Unicode emojis (use Lucide inline SVG per R-012)"
+      ]
+    },
+    {
+      "id": "ui-scroll-area",
+      "selector": ".ui-scroll-area",
+      "slot": "any",
+      "tier": "T2-html-css",
+      "source": "shadcn-ui/ui apps/v4/registry/new-york-v4/ui/scroll-area.tsx",
+      "tokens": [
+        "--border",
+        "--border-strong",
+        "--radius-lg",
+        "--card"
+      ],
+      "rules": [
+        "DS-R03"
+      ],
+      "variants": [
+        "default"
+      ],
+      "prohibited": [
+        "hardcoded hex colors",
+        "single-side colored accent stripe (R-010)",
+        "raw Unicode emojis (use Lucide inline SVG per R-012)"
+      ]
+    },
+    {
+      "id": "ui-skeleton",
+      "selector": ".ui-skeleton",
+      "slot": "any",
+      "tier": "T2-html-css",
+      "source": "shadcn-ui/ui apps/v4/registry/new-york-v4/ui/skeleton.tsx",
+      "tokens": [
+        "--border",
+        "--radius-md",
+        "--radius-full"
+      ],
+      "rules": [
+        "DS-R03"
+      ],
+      "variants": [
+        "text",
+        "title",
+        "circle"
+      ],
+      "prohibited": [
+        "hardcoded hex colors",
+        "single-side colored accent stripe (R-010)",
+        "raw Unicode emojis (use Lucide inline SVG per R-012)"
+      ]
+    },
+    {
+      "id": "ui-spinner",
+      "selector": ".ui-spinner",
+      "slot": "any",
+      "tier": "T2-html-css",
+      "source": "shadcn-ui/ui apps/v4/registry/new-york-v4/ui/spinner.tsx",
+      "tokens": [
+        "--primary",
+        "--icon-stroke",
+        "--fs-base"
+      ],
+      "rules": [
+        "DS-R03"
+      ],
+      "variants": [
+        "default"
+      ],
+      "prohibited": [
+        "hardcoded hex colors",
+        "single-side colored accent stripe (R-010)",
+        "raw Unicode emojis (use Lucide inline SVG per R-012)"
+      ]
+    },
+    {
+      "id": "ui-switch",
+      "selector": ".ui-switch",
+      "slot": "any",
+      "tier": "T2-html-css",
+      "source": "shadcn-ui/ui apps/v4/registry/new-york-v4/ui/switch.tsx",
+      "tokens": [
+        "--input",
+        "--primary",
+        "--card",
+        "--radius-full",
+        "--ring",
+        "--tap-min"
+      ],
+      "rules": [
+        "DS-R03"
+      ],
+      "variants": [
+        "default",
+        "sm",
+        "checked",
+        "disabled"
+      ],
+      "prohibited": [
+        "hardcoded hex colors",
+        "single-side colored accent stripe (R-010)",
+        "raw Unicode emojis (use Lucide inline SVG per R-012)"
+      ]
+    },
+    {
+      "id": "ui-textarea",
+      "selector": ".ui-textarea",
+      "slot": "any",
+      "tier": "T2-html-css",
+      "source": "shadcn-ui/ui apps/v4/registry/new-york-v4/ui/textarea.tsx",
+      "tokens": [
+        "--input",
+        "--radius-md",
+        "--card",
+        "--fs-ui",
+        "--lh-body",
+        "--ring",
+        "--destructive"
+      ],
+      "rules": [
+        "DS-R03",
+        "DS-R09"
+      ],
+      "variants": [
+        "default",
+        "invalid",
+        "disabled"
+      ],
+      "prohibited": [
+        "hardcoded hex colors",
+        "single-side colored accent stripe (R-010)",
+        "raw Unicode emojis (use Lucide inline SVG per R-012)"
+      ]
+    },
+    {
+      "id": "ui-toggle",
+      "selector": ".ui-toggle",
+      "slot": "any",
+      "tier": "T2-html-css",
+      "source": "shadcn-ui/ui apps/v4/registry/new-york-v4/ui/toggle.tsx",
+      "tokens": [
+        "--input",
+        "--card",
+        "--accent",
+        "--c-brand-border",
+        "--radius-md",
+        "--tap-min"
+      ],
+      "rules": [
+        "DS-R03"
+      ],
+      "variants": [
+        "default",
+        "outline",
+        "pressed"
+      ],
+      "prohibited": [
+        "hardcoded hex colors",
+        "single-side colored accent stripe (R-010)",
+        "raw Unicode emojis (use Lucide inline SVG per R-012)"
+      ]
+    },
+    {
+      "id": "ui-toggle-group",
+      "selector": ".ui-toggle-group",
+      "slot": "any",
+      "tier": "T2-html-css",
+      "source": "shadcn-ui/ui apps/v4/registry/new-york-v4/ui/toggle-group.tsx",
+      "tokens": [
+        "--input",
+        "--radius-md",
+        "--accent"
+      ],
+      "rules": [
+        "DS-R03"
+      ],
+      "variants": [
+        "single",
+        "multiple"
+      ],
+      "prohibited": [
+        "hardcoded hex colors",
+        "single-side colored accent stripe (R-010)",
+        "raw Unicode emojis (use Lucide inline SVG per R-012)"
+      ]
+    },
+    {
+      "id": "ui-dropdown-menu",
+      "selector": ".ui-dropdown",
+      "slot": "any",
+      "tier": "T3-thin-js",
+      "source": "shadcn-ui/ui apps/v4/registry/new-york-v4/ui/dropdown-menu.tsx",
+      "tokens": [
+        "--popover",
+        "--popover-foreground",
+        "--border",
+        "--radius-md",
+        "--radius-sm",
+        "--shadow-md",
+        "--z-popover",
+        "--accent",
+        "--destructive",
+        "--tap-min"
+      ],
+      "rules": [
+        "DS-R03",
+        "DS-R13"
+      ],
+      "variants": [
+        "default",
+        "checkbox",
+        "destructive",
+        "inset"
+      ],
+      "prohibited": [
+        "hardcoded hex colors",
+        "single-side colored accent stripe (R-010)",
+        "raw Unicode emojis (use Lucide inline SVG per R-012)"
+      ]
+    },
+    {
+      "id": "ui-popover",
+      "selector": ".ui-popover",
+      "slot": "any",
+      "tier": "T3-thin-js",
+      "source": "shadcn-ui/ui apps/v4/registry/new-york-v4/ui/popover.tsx",
+      "tokens": [
+        "--popover",
+        "--popover-foreground",
+        "--border",
+        "--radius-md",
+        "--shadow-md",
+        "--z-popover",
+        "--sp-4"
+      ],
+      "rules": [
+        "DS-R03"
+      ],
+      "variants": [
+        "default"
+      ],
+      "prohibited": [
+        "hardcoded hex colors",
+        "single-side colored accent stripe (R-010)",
+        "raw Unicode emojis (use Lucide inline SVG per R-012)"
+      ]
+    },
+    {
+      "id": "ui-tooltip",
+      "selector": ".ui-tooltip",
+      "slot": "any",
+      "tier": "T3-thin-js",
+      "source": "shadcn-ui/ui apps/v4/registry/new-york-v4/ui/tooltip.tsx",
+      "tokens": [
+        "--foreground",
+        "--card",
+        "--radius-md",
+        "--radius-xs",
+        "--z-popover",
+        "--fs-xs"
+      ],
+      "rules": [
+        "DS-R03"
+      ],
+      "variants": [
+        "default"
+      ],
+      "prohibited": [
+        "hardcoded hex colors",
+        "single-side colored accent stripe (R-010)",
+        "raw Unicode emojis (use Lucide inline SVG per R-012)"
+      ]
+    },
+    {
+      "id": "ui-hover-card",
+      "selector": ".ui-hover-card",
+      "slot": "any",
+      "tier": "T3-thin-js",
+      "source": "shadcn-ui/ui apps/v4/registry/new-york-v4/ui/hover-card.tsx",
+      "tokens": [
+        "--popover",
+        "--border",
+        "--radius-md",
+        "--shadow-md",
+        "--z-popover",
+        "--sp-4"
+      ],
+      "rules": [
+        "DS-R03"
+      ],
+      "variants": [
+        "default"
+      ],
+      "prohibited": [
+        "hardcoded hex colors",
+        "single-side colored accent stripe (R-010)",
+        "raw Unicode emojis (use Lucide inline SVG per R-012)"
+      ]
+    },
+    {
+      "id": "ui-dialog",
+      "selector": "dialog.ui-dialog",
+      "slot": "any",
+      "tier": "T3-thin-js",
+      "source": "shadcn-ui/ui apps/v4/registry/new-york-v4/ui/dialog.tsx",
+      "tokens": [
+        "--card",
+        "--border",
+        "--radius-lg",
+        "--shadow-lg",
+        "--overlay-scrim",
+        "--sp-6"
+      ],
+      "rules": [
+        "DS-R03",
+        "DS-R13"
+      ],
+      "variants": [
+        "default"
+      ],
+      "prohibited": [
+        "hardcoded hex colors",
+        "single-side colored accent stripe (R-010)",
+        "raw Unicode emojis (use Lucide inline SVG per R-012)"
+      ]
+    },
+    {
+      "id": "ui-alert-dialog",
+      "selector": "dialog.ui-alert-dialog",
+      "slot": "any",
+      "tier": "T3-thin-js",
+      "source": "shadcn-ui/ui apps/v4/registry/new-york-v4/ui/alert-dialog.tsx",
+      "tokens": [
+        "--card",
+        "--border",
+        "--radius-lg",
+        "--shadow-lg",
+        "--overlay-scrim",
+        "--sp-6"
+      ],
+      "rules": [
+        "DS-R03",
+        "DS-R13"
+      ],
+      "variants": [
+        "default"
+      ],
+      "prohibited": [
+        "hardcoded hex colors",
+        "single-side colored accent stripe (R-010)",
+        "raw Unicode emojis (use Lucide inline SVG per R-012)"
+      ]
+    },
+    {
+      "id": "ui-sheet",
+      "selector": "dialog.ui-sheet",
+      "slot": "any",
+      "tier": "T3-thin-js",
+      "source": "shadcn-ui/ui apps/v4/registry/new-york-v4/ui/sheet.tsx",
+      "tokens": [
+        "--card",
+        "--border",
+        "--shadow-lg",
+        "--overlay-scrim",
+        "--sp-4"
+      ],
+      "rules": [
+        "DS-R03",
+        "DS-R13"
+      ],
+      "variants": [
+        "right",
+        "left"
+      ],
+      "prohibited": [
+        "hardcoded hex colors",
+        "single-side colored accent stripe (R-010)",
+        "raw Unicode emojis (use Lucide inline SVG per R-012)"
+      ]
+    },
+    {
+      "id": "ui-drawer",
+      "selector": "dialog.ui-drawer",
+      "slot": "any",
+      "tier": "T3-thin-js",
+      "source": "shadcn-ui/ui apps/v4/registry/new-york-v4/ui/drawer.tsx",
+      "tokens": [
+        "--card",
+        "--border",
+        "--radius-xl",
+        "--shadow-lg",
+        "--overlay-scrim",
+        "--sp-4"
+      ],
+      "rules": [
+        "DS-R03",
+        "DS-R13"
+      ],
+      "variants": [
+        "bottom"
+      ],
+      "prohibited": [
+        "hardcoded hex colors",
+        "single-side colored accent stripe (R-010)",
+        "raw Unicode emojis (use Lucide inline SVG per R-012)"
+      ]
+    },
+    {
+      "id": "ui-context-menu",
+      "selector": ".ui-context-menu",
+      "slot": "any",
+      "tier": "T3-thin-js",
+      "source": "shadcn-ui/ui apps/v4/registry/new-york-v4/ui/context-menu.tsx",
+      "tokens": [
+        "--popover",
+        "--border",
+        "--border-strong",
+        "--radius-md",
+        "--shadow-lg",
+        "--z-overlay"
+      ],
+      "rules": [
+        "DS-R03"
+      ],
+      "variants": [
+        "default"
+      ],
+      "prohibited": [
+        "hardcoded hex colors",
+        "single-side colored accent stripe (R-010)",
+        "raw Unicode emojis (use Lucide inline SVG per R-012)"
+      ]
+    },
+    {
+      "id": "ui-menubar",
+      "selector": ".ui-menubar",
+      "slot": "any",
+      "tier": "T3-thin-js",
+      "source": "shadcn-ui/ui apps/v4/registry/new-york-v4/ui/menubar.tsx",
+      "tokens": [
+        "--card",
+        "--popover",
+        "--border",
+        "--radius-md",
+        "--radius-sm",
+        "--shadow-xs",
+        "--shadow-md",
+        "--z-popover"
+      ],
+      "rules": [
+        "DS-R03"
+      ],
+      "variants": [
+        "default"
+      ],
+      "prohibited": [
+        "hardcoded hex colors",
+        "single-side colored accent stripe (R-010)",
+        "raw Unicode emojis (use Lucide inline SVG per R-012)"
+      ]
+    },
+    {
+      "id": "ui-navigation-menu",
+      "selector": ".ui-nav-menu",
+      "slot": "any",
+      "tier": "T3-thin-js",
+      "source": "shadcn-ui/ui apps/v4/registry/new-york-v4/ui/navigation-menu.tsx",
+      "tokens": [
+        "--popover",
+        "--border",
+        "--radius-md",
+        "--shadow-md",
+        "--accent",
+        "--z-popover"
+      ],
+      "rules": [
+        "DS-R03"
+      ],
+      "variants": [
+        "default"
+      ],
+      "prohibited": [
+        "hardcoded hex colors",
+        "single-side colored accent stripe (R-010)",
+        "raw Unicode emojis (use Lucide inline SVG per R-012)"
+      ]
+    },
+    {
+      "id": "ui-sidebar",
+      "selector": ".ui-sidebar-wrapper",
+      "slot": "any",
+      "tier": "T3-thin-js",
+      "source": "shadcn-ui/ui apps/v4/registry/new-york-v4/ui/sidebar.tsx",
+      "tokens": [
+        "--background",
+        "--muted",
+        "--border",
+        "--accent",
+        "--radius-lg",
+        "--radius-md"
+      ],
+      "rules": [
+        "DS-R03",
+        "DS-R13"
+      ],
+      "variants": [
+        "expanded",
+        "collapsed"
+      ],
+      "prohibited": [
+        "hardcoded hex colors",
+        "single-side colored accent stripe (R-010)",
+        "raw Unicode emojis (use Lucide inline SVG per R-012)"
+      ]
+    },
+    {
+      "id": "ui-input-otp",
+      "selector": ".ui-otp",
+      "slot": "any",
+      "tier": "T3-thin-js",
+      "source": "shadcn-ui/ui apps/v4/registry/new-york-v4/ui/input-otp.tsx",
+      "tokens": [
+        "--input",
+        "--card",
+        "--ring",
+        "--radius-md",
+        "--fs-ui",
+        "--font-sans"
+      ],
+      "rules": [
+        "DS-R03",
+        "DS-R09"
+      ],
+      "variants": [
+        "default"
+      ],
+      "prohibited": [
+        "hardcoded hex colors",
+        "single-side colored accent stripe (R-010)",
+        "raw Unicode emojis (use Lucide inline SVG per R-012)"
+      ]
+    },
+    {
+      "id": "ui-combobox",
+      "selector": ".ui-combobox",
+      "slot": "any",
+      "tier": "T3-thin-js",
+      "source": "shadcn-ui/ui apps/v4/registry/new-york-v4/ui/combobox.tsx",
+      "tokens": [
+        "--popover",
+        "--border",
+        "--radius-md",
+        "--radius-sm",
+        "--shadow-md",
+        "--accent",
+        "--z-popover"
+      ],
+      "rules": [
+        "DS-R03",
+        "DS-R09"
+      ],
+      "variants": [
+        "default"
+      ],
+      "prohibited": [
+        "hardcoded hex colors",
+        "single-side colored accent stripe (R-010)",
+        "raw Unicode emojis (use Lucide inline SVG per R-012)"
+      ]
+    },
+    {
+      "id": "ui-command",
+      "selector": ".ui-command",
+      "slot": "any",
+      "tier": "T3-thin-js",
+      "source": "shadcn-ui/ui apps/v4/registry/new-york-v4/ui/command.tsx",
+      "tokens": [
+        "--popover",
+        "--border",
+        "--radius-lg",
+        "--shadow-md",
+        "--accent",
+        "--fs-ui"
+      ],
+      "rules": [
+        "DS-R03"
+      ],
+      "variants": [
+        "inline",
+        "dialog"
+      ],
+      "prohibited": [
+        "hardcoded hex colors",
+        "single-side colored accent stripe (R-010)",
+        "raw Unicode emojis (use Lucide inline SVG per R-012)"
+      ]
+    },
+    {
+      "id": "ui-sonner",
+      "selector": ".ui-toaster > .ui-toast",
+      "slot": "any",
+      "tier": "T3-thin-js",
+      "source": "shadcn-ui/ui apps/v4/registry/new-york-v4/ui/sonner.tsx",
+      "tokens": [
+        "--popover",
+        "--border",
+        "--radius-lg",
+        "--shadow-md",
+        "--z-toast",
+        "--c-status-info-bg",
+        "--c-status-warn-bg",
+        "--destructive"
+      ],
+      "rules": [
+        "DS-R03",
+        "DS-R13"
+      ],
+      "variants": [
+        "default",
+        "info",
+        "warning",
+        "destructive"
+      ],
+      "prohibited": [
+        "hardcoded hex colors",
+        "single-side colored accent stripe (R-010)",
+        "raw Unicode emojis (use Lucide inline SVG per R-012)"
+      ]
+    },
+    {
+      "id": "ui-calendar",
+      "selector": ".ui-calendar",
+      "slot": "any",
+      "tier": "T4-css-shell",
+      "source": "shadcn-ui/ui apps/v4/registry/new-york-v4/ui/calendar.tsx",
+      "tokens": [
+        "--card",
+        "--border",
+        "--radius-lg",
+        "--primary",
+        "--primary-foreground",
+        "--fs-xs"
+      ],
+      "rules": [
+        "DS-R03"
+      ],
+      "variants": [
+        "shell"
+      ],
+      "prohibited": [
+        "hardcoded hex colors",
+        "single-side colored accent stripe (R-010)",
+        "raw Unicode emojis (use Lucide inline SVG per R-012)"
+      ]
+    },
+    {
+      "id": "ui-carousel",
+      "selector": ".ui-carousel",
+      "slot": "any",
+      "tier": "T4-css-shell",
+      "source": "shadcn-ui/ui apps/v4/registry/new-york-v4/ui/carousel.tsx",
+      "tokens": [
+        "--sp-2",
+        "--sp-3"
+      ],
+      "rules": [
+        "DS-R03"
+      ],
+      "variants": [
+        "scroll-snap"
+      ],
+      "prohibited": [
+        "hardcoded hex colors",
+        "single-side colored accent stripe (R-010)",
+        "raw Unicode emojis (use Lucide inline SVG per R-012)"
+      ]
+    },
+    {
+      "id": "ui-chart",
+      "selector": ".ui-chart-container",
+      "slot": "any",
+      "tier": "T4-css-shell",
+      "source": "shadcn-ui/ui apps/v4/registry/new-york-v4/ui/chart.tsx",
+      "tokens": [
+        "--card",
+        "--border",
+        "--radius-lg",
+        "--radius-xs",
+        "--shadow-md",
+        "--c-data-cogs",
+        "--c-data-labor",
+        "--c-data-rent"
+      ],
+      "rules": [
+        "DS-R03",
+        "DS-R11"
+      ],
+      "variants": [
+        "shell"
+      ],
+      "prohibited": [
+        "hardcoded hex colors",
+        "single-side colored accent stripe (R-010)",
+        "raw Unicode emojis (use Lucide inline SVG per R-012)"
+      ]
+    },
+    {
+      "id": "ui-message-scroller",
+      "selector": ".ui-message-scroller",
+      "slot": "any",
+      "tier": "T4-css-shell",
+      "source": "shadcn-ui/ui apps/v4/registry/new-york-v4/ui/message-scroller.tsx",
+      "tokens": [
+        "--background",
+        "--border",
+        "--radius-lg",
+        "--sp-3"
+      ],
+      "rules": [
+        "DS-R03"
+      ],
+      "variants": [
+        "shell"
+      ],
+      "prohibited": [
+        "hardcoded hex colors",
+        "single-side colored accent stripe (R-010)",
+        "raw Unicode emojis (use Lucide inline SVG per R-012)"
+      ]
+    },
+    {
+      "id": "ui-resizable",
+      "selector": ".ui-resizable",
+      "slot": "any",
+      "tier": "T4-css-shell",
+      "source": "shadcn-ui/ui apps/v4/registry/new-york-v4/ui/resizable.tsx",
+      "tokens": [
+        "--card",
+        "--muted",
+        "--border",
+        "--radius-lg",
+        "--sp-4"
+      ],
+      "rules": [
+        "DS-R03"
+      ],
+      "variants": [
+        "shell"
+      ],
+      "prohibited": [
+        "hardcoded hex colors",
+        "single-side colored accent stripe (R-010)",
+        "raw Unicode emojis (use Lucide inline SVG per R-012)"
+      ]
+    }
+  ],
+  "nativeReplacements": [
+    {
+      "name": "direction",
+      "source": "shadcn-ui/ui apps/v4/registry/new-york-v4/ui/direction.tsx",
+      "replacement": "HTML native dir='ltr' / dir='rtl' attribute (R-013)"
+    },
+    {
+      "name": "form",
+      "source": "shadcn-ui/ui apps/v4/registry/new-york-v4/ui/form.tsx",
+      "replacement": "ui-field + native HTML5 constraint validation (R-013)"
+    }
+  ]
+}

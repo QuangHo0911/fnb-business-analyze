@@ -1,0 +1,637 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>shadcn/ui new-york-v4 (61 Components) &amp; Lucide Showcase — F&amp;B Visual Essay DS</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="tokens.css" />
+  <link rel="stylesheet" href="essay.css" />
+  <link rel="stylesheet" href="components.css" />
+  <link rel="stylesheet" href="preview.css" />
+</head>
+<body id="top">
+  <div class="progress-bar" id="progress-bar" aria-hidden="true"></div>
+
+  <header class="masthead">
+    <div class="masthead__inner">
+      <a class="masthead__brand" href="#top">
+        <svg class="ui-icon ui-icon--md" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6 22a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h8a2.4 2.4 0 0 1 1.704.706l3.588 3.588A2.4 2.4 0 0 1 20 8v12a2 2 0 0 1-2 2z" /> <path d="M14 2v5a1 1 0 0 0 1 1h5" /> <path d="M10 9H8" /> <path d="M16 13H8" /> <path d="M16 17H8" /></svg>
+        <span>UI Components</span>
+      </a>
+      <details class="toc-menu" id="toc-menu">
+        <summary class="toc-menu__trigger">
+          <span>Mục lục</span>
+          <svg class="ui-icon toc-menu__chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m6 9 6 6 6-6" /></svg>
+        </summary>
+        <nav class="chapter-nav" aria-label="Danh mục component">
+          <a class="chapter-nav__link is-active" href="#c-button">T1 Core (9)</a>
+          <a class="chapter-nav__link" href="#t2-forms">T2 Forms &amp; Inputs</a>
+          <a class="chapter-nav__link" href="#t2-layout">T2 Layout &amp; Display</a>
+          <a class="chapter-nav__link" href="#t3-menus">T3 Dropdown &amp; Menus</a>
+          <a class="chapter-nav__link" href="#t3-overlays">T3 Dialog &amp; Overlays</a>
+          <a class="chapter-nav__link" href="#t4-shells">T4 Shells &amp; Native (7)</a>
+        </nav>
+      </details>
+    </div>
+  </header>
+
+  <main class="essay-shell">
+    <section class="hero" id="hero">
+      <div class="hero__kicker">SHADCN/UI NEW-YORK-V4 · 61/61 CATALOG · LUCIDE ICONS</div>
+      <h1>Thư viện Component HTML + CSS (61/61 shadcn/ui)</h1>
+      <p class="hero__deck">Đủ <strong>9</strong> Tầng 1 lõi + <strong>29</strong> Tầng 2 thuần HTML/CSS + <strong>16</strong> Tầng 3 HTML/CSS kèm <code>components.js</code> mỏng (gồm <code>dropdown-menu</code>, <code>dialog</code>, <code>popover</code>, <code>combobox</code>, <code>command</code>, <code>sonner</code>) + <strong>5</strong> vỏ CSS Tầng 4 (<code>direction</code> &amp; <code>form</code> dùng HTML native). Navy <code>#000080</code>, duy nhất <code>Inter</code> (<code>R-011</code>), icon <code>Lucide</code> inline SVG (<code>R-012</code>), <code>0</code> thanh màu nhấn 1 cạnh (<code>R-010</code>).</p>
+      <div class="hero__meta">
+        <span>Đối chiếu: rubric-components-v1.md (v1.1)</span>
+        <span>Zero build step · 0 React · 0 npm</span>
+      </div>
+    </section>
+
+    <!-- ==================== TIER 1 (9 Core) ==================== -->
+    <section class="pv-section" id="c-button">
+      <div class="pv-section__head">
+        <h2>Tầng 1 · 1. Button</h2>
+        <p>Nguồn: <code>registry/new-york-v4/ui/button.tsx</code> · Variants, sizes &amp; states.</p>
+      </div>
+      <div class="ui-card" data-slot="card">
+        <div class="ui-card__content pv-pills">
+          <button class="ui-btn" data-slot="button" type="button">Primary</button>
+          <button class="ui-btn ui-btn--secondary" data-slot="button" type="button">Secondary</button>
+          <button class="ui-btn ui-btn--outline" data-slot="button" type="button">Outline</button>
+          <button class="ui-btn ui-btn--ghost" data-slot="button" type="button">Ghost</button>
+          <button class="ui-btn ui-btn--destructive" data-slot="button" type="button">Destructive</button>
+          <button class="ui-btn ui-btn--link" data-slot="button" type="button">Link</button>
+          <button class="ui-btn is-focus-demo" data-slot="button" type="button">Focus ring</button>
+          <button class="ui-btn" data-slot="button" type="button" disabled>Disabled</button>
+        </div>
+        <hr class="ui-separator ui-separator--horizontal" data-slot="separator" />
+        <div class="ui-card__content pv-pills">
+          <button class="ui-btn ui-btn--sm ui-btn--outline" data-slot="button" type="button">Small (32px)</button>
+          <button class="ui-btn ui-btn--outline" data-slot="button" type="button">Default (36px)</button>
+          <button class="ui-btn ui-btn--lg ui-btn--outline" data-slot="button" type="button">Large (40px)</button>
+          <button class="ui-btn ui-btn--icon ui-btn--outline" data-slot="button" type="button" aria-label="Tìm kiếm"><svg class="ui-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m21 21-4.34-4.34" /> <circle cx="11" cy="11" r="8" /></svg></button>
+        </div>
+      </div>
+    </section>
+
+    <section class="pv-section" id="c-badge">
+      <div class="pv-section__head">
+        <h2>Tầng 1 · 2. Badge</h2>
+        <p>Nguồn: <code>badge.tsx</code> · Variants chuẩn + nhãn dữ liệu dot 8px (<code>R-008</code>, <code>R-010</code>).</p>
+      </div>
+      <div class="ui-card" data-slot="card">
+        <div class="ui-card__content pv-pills">
+          <span class="ui-badge" data-slot="badge">Default</span>
+          <span class="ui-badge ui-badge--secondary" data-slot="badge">Secondary</span>
+          <span class="ui-badge ui-badge--outline" data-slot="badge">Outline</span>
+          <span class="ui-badge ui-badge--destructive" data-slot="badge">Destructive</span>
+          <span class="ui-badge ui-badge--ghost" data-slot="badge">Ghost</span>
+          <span class="ui-badge ui-badge--link" data-slot="badge">Link</span>
+          <span class="ui-badge ui-badge--outline ui-badge--tabular" data-slot="badge">[T1: FACT]</span>
+        </div>
+        <hr class="ui-separator ui-separator--horizontal" data-slot="separator" />
+        <div class="ui-card__content pv-pills">
+          <span class="ui-badge ui-badge--data ui-badge--cogs" data-slot="badge"><span class="ui-badge__dot" aria-hidden="true"></span>COGS</span>
+          <span class="ui-badge ui-badge--data ui-badge--labor" data-slot="badge"><span class="ui-badge__dot" aria-hidden="true"></span>Labor</span>
+          <span class="ui-badge ui-badge--data ui-badge--rent" data-slot="badge"><span class="ui-badge__dot" aria-hidden="true"></span>Rent</span>
+          <span class="ui-badge ui-badge--data ui-badge--opex" data-slot="badge"><span class="ui-badge__dot" aria-hidden="true"></span>OpEx</span>
+          <span class="ui-badge ui-badge--data ui-badge--da" data-slot="badge"><span class="ui-badge__dot" aria-hidden="true"></span>D&amp;A</span>
+          <span class="ui-badge ui-badge--data ui-badge--hq" data-slot="badge"><span class="ui-badge__dot" aria-hidden="true"></span>HQ G&amp;A</span>
+          <span class="ui-badge ui-badge--data ui-badge--ebit" data-slot="badge"><span class="ui-badge__dot" aria-hidden="true"></span>EBIT</span>
+          <span class="ui-badge ui-badge--data ui-badge--warn" data-slot="badge"><span class="ui-badge__dot" aria-hidden="true"></span>Cảnh báo</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="pv-section" id="c-card">
+      <div class="pv-section__head">
+        <h2>Tầng 1 · 3. Card</h2>
+        <p>Nguồn: <code>card.tsx</code> · Bản <code>default</code> và <code>paper</code> (<code>#fffcee</code>).</p>
+      </div>
+      <div class="pv-ab-grid">
+        <article class="ui-card" data-slot="card">
+          <div class="ui-card__header" data-slot="card-header">
+            <h3 class="ui-card__title" data-slot="card-title">Doanh thu cấp cửa hàng</h3>
+            <p class="ui-card__description" data-slot="card-description">Ước tính từ hóa đơn thực địa và tần suất đánh giá.</p>
+          </div>
+          <div class="ui-card__content" data-slot="card-content"><div class="u-num-stat">485.000.000 ₫</div></div>
+          <div class="ui-card__footer" data-slot="card-footer">
+            <span class="ui-badge ui-badge--secondary ui-badge--tabular" data-slot="badge">[T2: PROXY]</span>
+            <button class="ui-btn ui-btn--sm ui-btn--outline" data-slot="button" type="button">Xem chi tiết</button>
+          </div>
+        </article>
+        <article class="ui-card ui-card--paper" data-slot="card">
+          <div class="ui-card__header" data-slot="card-header">
+            <h3 class="ui-card__title" data-slot="card-title">Hóa đơn nhiệt mẫu</h3>
+            <p class="ui-card__description" data-slot="card-description">Chứng từ giấy vàng (The Pudding primary document card).</p>
+          </div>
+          <div class="ui-card__content u-num-body" data-slot="card-content">HD-004192 · 129.600 ₫ (Net 120.000 ₫ + VAT 8%)</div>
+          <div class="ui-card__footer" data-slot="card-footer">
+            <span class="ui-badge ui-badge--outline ui-badge--tabular" data-slot="badge">MCCQT 23 ký tự</span>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="pv-section" id="c-alert">
+      <div class="pv-section__head">
+        <h2>Tầng 1 · 4. Alert</h2>
+        <p>Nguồn: <code>alert.tsx</code> · Viền đều 4 cạnh <code>1px</code>, icon Lucide (<code>R-010</code>, <code>R-012</code>).</p>
+      </div>
+      <div class="pv-type-list">
+        <div class="ui-alert" data-slot="alert" role="alert"><svg class="ui-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="10" /> <path d="M12 16v-4" /> <path d="M12 8h.01" /></svg><div class="ui-alert__title" data-slot="alert-title">Ghi chú mặc định</div><div class="ui-alert__description" data-slot="alert-description">Số liệu tài chính đã chuyển từ Gross sang Net trước khi vẽ biểu đồ.</div></div>
+        <div class="ui-alert ui-alert--info" data-slot="alert" role="alert"><svg class="ui-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="10" /> <path d="m16 9-5.5 5.5L8 12" /></svg><div class="ui-alert__title" data-slot="alert-title">Phương pháp đối chiếu</div><div class="ui-alert__description" data-slot="alert-description">Mọi biến thể cửa hàng khớp tổng P&amp;L hợp nhất cấp bán lẻ.</div></div>
+        <div class="ui-alert ui-alert--warning" data-slot="alert" role="alert"><svg class="ui-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m21.73 18-8-14a2 2 0 0 0-3.48 0l-8 14A2 2 0 0 0 4 21h16a2 2 0 0 0 1.73-3" /> <path d="M12 9v4" /> <path d="M12 17h.01" /></svg><div class="ui-alert__title" data-slot="alert-title">Lưu ý phạm vi (Disclaimer)</div><div class="ui-alert__description" data-slot="alert-description">Mô hình bottom-up dùng dữ liệu công khai, không phải báo cáo kiểm toán.</div></div>
+        <div class="ui-alert ui-alert--destructive" data-slot="alert" role="alert"><svg class="ui-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m15 9-6 6" /> <path d="M2.586 16.726A2 2 0 0 1 2 15.312V8.688a2 2 0 0 1 .586-1.414l4.688-4.688A2 2 0 0 1 8.688 2h6.624a2 2 0 0 1 1.414.586l4.688 4.688A2 2 0 0 1 22 8.688v6.624a2 2 0 0 1-.586 1.414l-4.688 4.688a2 2 0 0 1-1.414.586H8.688a2 2 0 0 1-1.414-.586z" /> <path d="m9 9 6 6" /></svg><div class="ui-alert__title" data-slot="alert-title">Chưa đạt ngưỡng kiểm tra</div><div class="ui-alert__description" data-slot="alert-description">Phát hiện mã màu rời ngoài bảng biến chuẩn trong tệp cục bộ.</div></div>
+      </div>
+    </section>
+
+    <section class="pv-section" id="c-tabs">
+      <div class="pv-section__head">
+        <h2>Tầng 1 · 5. Tabs (default pill-track)</h2>
+        <p>Nguồn: <code>tabs.tsx</code> · Bỏ <code>variant="line"</code> theo <code>R-010</code>.</p>
+      </div>
+      <div class="ui-tabs" data-slot="tabs">
+        <div class="ui-tabs__list" data-slot="tabs-list" role="tablist" aria-label="Chọn chứng từ">
+          <button class="ui-tabs__trigger" data-slot="tabs-trigger" type="button" role="tab" aria-selected="true" data-tab-target="panel-a">Hóa đơn POS</button>
+          <button class="ui-tabs__trigger" data-slot="tabs-trigger" type="button" role="tab" aria-selected="false" data-tab-target="panel-b">Hóa đơn VAT</button>
+          <button class="ui-tabs__trigger" data-slot="tabs-trigger" type="button" role="tab" aria-selected="false" data-tab-target="panel-c">Bảng giá quầy</button>
+        </div>
+        <div class="ui-card ui-tabs__panel" id="panel-a" data-slot="tabs-content" role="tabpanel"><div class="ui-card__content u-num-body">Tab A: Hóa đơn nhiệt tại quầy, ghi nhận giờ giao dịch và mã đơn.</div></div>
+        <div class="ui-card ui-tabs__panel" id="panel-b" data-slot="tabs-content" role="tabpanel" hidden><div class="ui-card__content u-num-body">Tab B: Hóa đơn điện tử máy tính tiền (MCCQT 23 ký tự).</div></div>
+        <div class="ui-card ui-tabs__panel" id="panel-c" data-slot="tabs-content" role="tabpanel" hidden><div class="ui-card__content u-num-body">Tab C: Ảnh chụp menu niêm yết tại quầy cho đối chiếu giá Gross.</div></div>
+      </div>
+    </section>
+
+    <section class="pv-section" id="c-inputs">
+      <div class="pv-section__head">
+        <h2>Tầng 1 · 6. Select &amp; Slider</h2>
+        <p>Nguồn: <code>select.tsx</code> &amp; <code>slider.tsx</code> · Khóa <code>16px</code> chống tự zoom iOS.</p>
+      </div>
+      <div class="ui-card" data-slot="card">
+        <div class="ui-card__content pv-controls-row">
+          <select class="ui-select" data-slot="select-trigger" aria-label="Chọn mô hình cửa hàng">
+            <option>Flagship trung tâm</option><option>Kiosk văn phòng</option><option>Cửa hàng khu dân cư</option>
+          </select>
+          <select class="ui-select" data-slot="select-trigger" aria-label="Chọn thành phố" disabled><option>Disabled select</option></select>
+        </div>
+        <div class="ui-card__content">
+          <label for="sim-slider" class="u-num-caption">Số cửa hàng giả lập: <strong id="sim-val">47</strong></label>
+          <input class="ui-slider" id="sim-slider" data-slot="slider" type="range" min="10" max="100" value="47" oninput="document.getElementById('sim-val').textContent=this.value" />
+        </div>
+      </div>
+    </section>
+
+    <section class="pv-section" id="c-table">
+      <div class="pv-section__head"><h2>Tầng 1 · 7. Table</h2><p>Nguồn: <code>table.tsx</code> · Cuộn ngang trong khung, cột số căn phải <code>tabular-nums</code>.</p></div>
+      <div class="ui-table-wrap" data-slot="table-container">
+        <table class="ui-table" data-slot="table">
+          <thead><tr><th scope="col">Hạng mục</th><th scope="col">Nhóm</th><th scope="col" class="is-num">Tháng (tr đ)</th><th scope="col" class="is-num">Tỷ trọng</th></tr></thead>
+          <tbody>
+            <tr><td>Nguyên liệu trực tiếp</td><td><span class="ui-badge ui-badge--data ui-badge--cogs" data-slot="badge"><span class="ui-badge__dot" aria-hidden="true"></span>COGS</span></td><td class="is-num">137,7</td><td class="is-num">28,4%</td></tr>
+            <tr><td>Nhân sự (+21,5% BHXH)</td><td><span class="ui-badge ui-badge--data ui-badge--labor" data-slot="badge"><span class="ui-badge__dot" aria-hidden="true"></span>Labor</span></td><td class="is-num">104,8</td><td class="is-num">21,6%</td></tr>
+            <tr><td>Lợi nhuận cửa hàng</td><td><span class="ui-badge ui-badge--data ui-badge--ebit" data-slot="badge"><span class="ui-badge__dot" aria-hidden="true"></span>EBIT</span></td><td class="is-num">74,0</td><td class="is-num">15,3%</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="pv-section" id="c-separator">
+      <div class="pv-section__head"><h2>Tầng 1 · 8. Separator</h2><p>Nguồn: <code>separator.tsx</code> · Đường chia mảnh <code>1px</code>.</p></div>
+      <div class="ui-card" data-slot="card"><div class="ui-card__content">
+        <div class="u-num-caption">Trên đường ngang</div>
+        <hr class="ui-separator ui-separator--horizontal pv-sep-gap" data-slot="separator" />
+        <div class="pv-pills"><span class="u-num-caption">T1: Fact</span><span class="ui-separator ui-separator--vertical" data-slot="separator" role="separator" aria-orientation="vertical"></span><span class="u-num-caption">T2: Proxy</span><span class="ui-separator ui-separator--vertical" data-slot="separator" role="separator" aria-orientation="vertical"></span><span class="u-num-caption">T3: Assumption</span></div>
+      </div></div>
+    </section>
+
+    <!-- ==================== TIER 2 (29 Pure HTML+CSS) ==================== -->
+    <section class="pv-section" id="t2-forms">
+      <div class="pv-section__head">
+        <h2>Tầng 2 · Forms, Inputs &amp; Selection (thuần HTML + CSS)</h2>
+        <p>Gồm: <code>field</code>, <code>label</code>, <code>input</code>, <code>input-group</code>, <code>textarea</code>, <code>native-select</code>, <code>checkbox</code>, <code>radio-group</code>, <code>switch</code>, <code>toggle</code>, <code>toggle-group</code>, <code>button-group</code>.</p>
+      </div>
+      <div class="pv-ab-grid">
+        <div class="ui-card" data-slot="card"><div class="ui-card__content ui-field-group" data-slot="field-group">
+          <div class="ui-field" data-slot="field">
+            <label class="ui-label" data-slot="label" for="demo-email">Email báo cáo</label>
+            <input class="ui-input" data-slot="input" id="demo-email" type="email" placeholder="ten@congty.vn" />
+            <span class="ui-field__desc">Cỡ chữ 16px chống tự zoom trên Safari iOS.</span>
+          </div>
+          <div class="ui-field" data-slot="field">
+            <label class="ui-label" data-slot="label" for="demo-group">Giá ly trung bình</label>
+            <div class="ui-input-group" data-slot="input-group">
+              <span class="ui-input-group__addon"><svg class="ui-icon ui-icon--sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 17V7" /> <path d="M16 8h-6a2 2 0 0 0 0 4h4a2 2 0 0 1 0 4H8" /> <path d="M4 3a1 1 0 0 1 1-1 1.3 1.3 0 0 1 .7.2l.933.6a1.3 1.3 0 0 0 1.4 0l.934-.6a1.3 1.3 0 0 1 1.4 0l.933.6a1.3 1.3 0 0 0 1.4 0l.933-.6a1.3 1.3 0 0 1 1.4 0l.934.6a1.3 1.3 0 0 0 1.4 0l.933-.6A1.3 1.3 0 0 1 19 2a1 1 0 0 1 1 1v18a1 1 0 0 1-1 1 1.3 1.3 0 0 1-.7-.2l-.933-.6a1.3 1.3 0 0 0-1.4 0l-.934.6a1.3 1.3 0 0 1-1.4 0l-.933-.6a1.3 1.3 0 0 0-1.4 0l-.933.6a1.3 1.3 0 0 1-1.4 0l-.934-.6a1.3 1.3 0 0 0-1.4 0l-.933.6a1.3 1.3 0 0 1-.7.2 1 1 0 0 1-1-1z" /></svg> VND</span>
+              <input class="ui-input u-num-body" data-slot="input" id="demo-group" type="text" value="55.000" />
+            </div>
+          </div>
+          <div class="ui-field" data-slot="field">
+            <label class="ui-label" data-slot="label" for="demo-ta">Ghi chú kiểm định</label>
+            <textarea class="ui-textarea" data-slot="textarea" id="demo-ta" placeholder="Ghi lại giả định cần Channel Check..."></textarea>
+          </div>
+          <div class="ui-field" data-slot="field">
+            <label class="ui-label" data-slot="label" for="demo-ns">Native Select (icon Lucide)</label>
+            <div class="ui-native-select" data-slot="native-select">
+              <select id="demo-ns"><option>TP. Hồ Chí Minh</option><option>Hà Nội</option><option>Đà Nẵng</option></select>
+              <svg class="ui-icon ui-native-select__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m6 9 6 6 6-6" /></svg>
+            </div>
+          </div>
+        </div></div>
+
+        <div class="ui-card" data-slot="card"><div class="ui-card__content ui-field-group">
+          <div class="ui-field">
+            <span class="ui-label">Checkbox (icon Lucide check mask)</span>
+            <label class="ui-check-wrap"><input class="ui-checkbox" data-slot="checkbox" type="checkbox" checked /> Đã đối chiếu hóa đơn VAT</label>
+            <label class="ui-check-wrap"><input class="ui-checkbox" data-slot="checkbox" type="checkbox" /> Gồm 21,5% BHXH chủ sử dụng</label>
+            <label class="ui-check-wrap"><input class="ui-checkbox" data-slot="checkbox" type="checkbox" disabled /> Tùy chọn đang khóa</label>
+          </div>
+          <fieldset class="ui-radio-group" data-slot="radio-group">
+            <legend class="ui-label">Radio Group</legend>
+            <label class="ui-radio-wrap"><input class="ui-radio" data-slot="radio-group-item" type="radio" name="tax" checked /> Thuế GTGT 8%</label>
+            <label class="ui-radio-wrap"><input class="ui-radio" data-slot="radio-group-item" type="radio" name="tax" /> Thuế GTGT 10%</label>
+          </fieldset>
+          <div class="ui-field">
+            <label class="ui-switch-wrap"><input class="ui-switch" data-slot="switch" type="checkbox" role="switch" checked /> Hiện chú thích nguồn [T1/T2]</label>
+            <label class="ui-switch-wrap"><input class="ui-switch ui-switch--sm" data-slot="switch" type="checkbox" role="switch" /> Chế độ gọn (sm)</label>
+          </div>
+          <div class="pv-pills">
+            <button class="ui-toggle ui-toggle--outline" data-slot="toggle" type="button" aria-pressed="true">Tháng</button>
+            <div class="ui-toggle-group" data-slot="toggle-group" data-type="single">
+              <button class="ui-toggle ui-toggle--outline" data-slot="toggle" type="button" aria-pressed="true">Q1</button>
+              <button class="ui-toggle ui-toggle--outline" data-slot="toggle" type="button" aria-pressed="false">Q2</button>
+              <button class="ui-toggle ui-toggle--outline" data-slot="toggle" type="button" aria-pressed="false">Q3</button>
+            </div>
+            <div class="ui-btn-group" data-slot="button-group">
+              <button class="ui-btn ui-btn--outline ui-btn--sm" type="button">Trái</button>
+              <button class="ui-btn ui-btn--outline ui-btn--sm" type="button">Giữa</button>
+              <button class="ui-btn ui-btn--outline ui-btn--sm" type="button">Phải</button>
+            </div>
+          </div>
+        </div></div>
+      </div>
+    </section>
+
+    <section class="pv-section" id="t2-layout">
+      <div class="pv-section__head">
+        <h2>Tầng 2 · Display, Feedback &amp; Navigation (thuần HTML + CSS)</h2>
+        <p>Gồm: <code>accordion</code>, <code>collapsible</code>, <code>breadcrumb</code>, <code>pagination</code>, <code>avatar</code>, <code>attachment</code>, <code>item</code>, <code>empty</code>, <code>bubble</code>, <code>message</code>, <code>marker</code>, <code>kbd</code>, <code>progress</code>, <code>skeleton</code>, <code>spinner</code>, <code>scroll-area</code>, <code>aspect-ratio</code>.</p>
+      </div>
+      <div class="pv-type-list">
+        <div class="ui-card" data-slot="card"><div class="ui-card__content pv-type-list">
+          <nav aria-label="Breadcrumb" data-slot="breadcrumb">
+            <ol class="ui-breadcrumb__list">
+              <li class="ui-breadcrumb__item"><a class="ui-breadcrumb__link" href="#top">Trang chủ</a><svg class="ui-icon ui-icon--sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m9 18 6-6-6-6" /></svg></li>
+              <li class="ui-breadcrumb__item"><a class="ui-breadcrumb__link" href="#t2-layout">Case Study</a><svg class="ui-icon ui-icon--sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m9 18 6-6-6-6" /></svg></li>
+              <li class="ui-breadcrumb__item"><span class="ui-breadcrumb__page">Báo cáo P&amp;L</span></li>
+            </ol>
+          </nav>
+          <div class="ui-accordion" data-slot="accordion">
+            <details class="ui-accordion__item" open>
+              <summary class="ui-accordion__trigger"><span>Total Loaded Labor tính như thế nào?</span><svg class="ui-icon ui-accordion__chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m6 9 6 6 6-6" /></svg></summary>
+              <div class="ui-accordion__content">Bao gồm lương Gross cộng 21,5% bảo hiểm xã hội phần chủ sử dụng và 8,33% dự phòng tháng 13 (xấp xỉ 1,30×).</div>
+            </details>
+            <details class="ui-accordion__item">
+              <summary class="ui-accordion__trigger"><span>Tại sao không dùng màu brand lên CSS web?</span><svg class="ui-icon ui-accordion__chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m6 9 6 6 6-6" /></svg></summary>
+              <div class="ui-accordion__content">Theo ruling R-002, hồ sơ brand-visual-dna chỉ dùng cho tranh màu nước; toàn bộ web dùng Navy #000080 thống nhất.</div>
+            </details>
+          </div>
+          <details data-slot="collapsible">
+            <summary class="ui-collapsible__trigger"><svg class="ui-icon ui-icon--sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M10 5H3" /> <path d="M12 19H3" /> <path d="M14 3v4" /> <path d="M16 17v4" /> <path d="M21 12h-9" /> <path d="M21 19h-5" /> <path d="M21 5h-7" /> <path d="M8 10v4" /> <path d="M8 12H3" /></svg> Collapsible: hiện ghi chú kỹ thuật</summary>
+            <div class="ui-collapsible__content">Dùng thẻ HTML native <code>&lt;details&gt;</code>, hoạt động 100% không cần JS.</div>
+          </details>
+          <div class="ui-marker" data-slot="marker">Cột mốc giữa tài liệu</div>
+          <div class="pv-pills">
+            <div class="ui-avatar-group" data-slot="avatar-group">
+              <span class="ui-avatar ui-avatar--sm" data-slot="avatar">EH</span>
+              <span class="ui-avatar" data-slot="avatar">HL</span>
+              <span class="ui-avatar ui-avatar--lg" data-slot="avatar">DS</span>
+            </div>
+            <span class="ui-kbd-group" data-slot="kbd-group"><kbd class="ui-kbd" data-slot="kbd">⌘</kbd><kbd class="ui-kbd" data-slot="kbd">K</kbd></span>
+            <span class="ui-spinner" data-slot="spinner"><svg class="ui-icon ui-icon--spin" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M21 12a9 9 0 1 1-6.219-8.56" /></svg> Đang tải...</span>
+          </div>
+          <div class="ui-progress" data-slot="progress" role="progressbar" aria-valuenow="68" aria-valuemin="0" aria-valuemax="100"><div class="ui-progress__bar"></div></div>
+          <div class="pv-type-list" aria-label="Skeleton demo">
+            <span class="ui-skeleton ui-skeleton--title" data-slot="skeleton"></span>
+            <span class="ui-skeleton" data-slot="skeleton"></span>
+            <span class="ui-skeleton ui-skeleton--short" data-slot="skeleton"></span>
+          </div>
+        </div></div>
+
+        <div class="pv-ab-grid">
+          <div class="ui-card" data-slot="card"><div class="ui-card__content pv-type-list">
+            <div class="ui-attachment-group" data-slot="attachment-group">
+              <div class="ui-attachment" data-slot="attachment">
+                <div class="ui-attachment__media"><svg class="ui-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6 22a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h8a2.4 2.4 0 0 1 1.704.706l3.588 3.588A2.4 2.4 0 0 1 20 8v12a2 2 0 0 1-2 2z" /> <path d="M14 2v5a1 1 0 0 0 1 1h5" /> <path d="M10 9H8" /> <path d="M16 13H8" /> <path d="M16 17H8" /></svg></div>
+                <div><div class="ui-attachment__title">pnl-monthly.csv</div><div class="ui-attachment__desc">T1: Fact · 14 KB</div></div>
+              </div>
+            </div>
+            <div class="ui-item-group" data-slot="item-group">
+              <div class="ui-item ui-item--sm" data-slot="item">
+                <div class="ui-item__media"><svg class="ui-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M3 3v16a2 2 0 0 0 2 2h16" /> <path d="M18 17V9" /> <path d="M13 17V5" /> <path d="M8 17v-3" /></svg></div>
+                <div class="ui-item__content"><div class="ui-item__title">Báo cáo cửa hàng</div><div class="ui-item__desc">Đã khớp 3 bảng tài chính</div></div>
+                <div class="ui-item__actions"><button class="ui-btn ui-btn--sm ui-btn--outline" type="button">Mở</button></div>
+              </div>
+            </div>
+            <div class="ui-message-group" data-slot="message-group">
+              <div class="ui-message" data-slot="message"><span class="ui-avatar ui-avatar--sm">MC</span><div class="ui-bubble" data-slot="bubble">Biên lợi nhuận gộp tháng 10 đạt 71,6%.<div class="ui-bubble__reactions">Đã xác minh</div></div></div>
+              <div class="ui-message ui-message--end" data-slot="message"><span class="ui-avatar ui-avatar--sm">OW</span><div class="ui-bubble ui-bubble--end" data-slot="bubble">Chốt số liệu đưa lên biểu đồ!</div></div>
+            </div>
+          </div></div>
+
+          <div class="ui-empty" data-slot="empty">
+            <div class="ui-empty__media"><svg class="ui-icon ui-icon--lg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 5v16" /> <path d="M20.001 19A2 2 0 0 0 22 17V5a2 2 0 0 0-1.999-2L16 3.002A5 5 0 0 0 12 5a5 5 0 0 0-4-2H4a2 2 0 0 0-2 2v12a2 2 0 0 0 1.999 2H8a5 5 0 0 1 4 2 5 5 0 0 1 4-2z" /></svg></div>
+            <div class="ui-empty__header">
+              <div class="ui-empty__title">Chưa có chứng từ cho kỳ này</div>
+              <div class="ui-empty__desc">Tải hóa đơn nhiệt hoặc đối chiếu e-invoice để cập nhật bảng Net AOV.</div>
+            </div>
+            <button class="ui-btn ui-btn--sm ui-btn--outline" type="button">Xem quy trình</button>
+          </div>
+        </div>
+
+        <div class="pv-ab-grid">
+          <div class="ui-card" data-slot="card"><div class="ui-card__content">
+            <div class="ui-scroll-area" data-slot="scroll-area">
+              <div class="u-num-caption"><strong>Scroll Area (CSS custom thin scrollbar)</strong></div>
+              <p class="u-num-body">Dòng 1: Chi phí nguyên liệu (COGS) theo giá sỉ.</p>
+              <p class="u-num-body">Dòng 2: Chi phí mặt bằng (Occupancy / Rent).</p>
+              <p class="u-num-body">Dòng 3: Chi phí nhân sự Total Loaded Labor.</p>
+              <p class="u-num-body">Dòng 4: Chi phí vận hành khác (Store OpEx).</p>
+              <p class="u-num-body">Dòng 5: Khấu hao thiết bị &amp; fit-out (D&amp;A).</p>
+              <p class="u-num-body">Dòng 6: Chi phí quản lý trụ sở (HQ G&amp;A).</p>
+            </div>
+          </div></div>
+          <div class="ui-card" data-slot="card"><div class="ui-card__content pv-type-list">
+            <div class="ui-aspect-ratio ui-aspect-ratio--16-9" data-slot="aspect-ratio">
+              <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 160 90'%3E%3Crect width='160' height='90' fill='%23e8efff'/%3E%3Ctext x='80' y='49' text-anchor='middle' fill='%23000080' font-family='sans-serif' font-size='11'%3E16 : 9%3C/text%3E%3C/svg%3E" alt="Tỉ lệ khung hình 16:9" />
+            </div>
+            <nav class="ui-pagination" data-slot="pagination" aria-label="Phân trang">
+              <ul class="ui-pagination__list">
+                <li><a class="ui-pagination__link" href="#t2-layout" aria-label="Trang trước"><svg class="ui-icon ui-icon--sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m15 18-6-6 6-6" /></svg></a></li>
+                <li><a class="ui-pagination__link" href="#t2-layout">1</a></li>
+                <li><a class="ui-pagination__link" href="#t2-layout" aria-current="page">2</a></li>
+                <li><a class="ui-pagination__link" href="#t2-layout">3</a></li>
+                <li><span class="ui-pagination__link"><svg class="ui-icon ui-icon--sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="1" /> <circle cx="19" cy="12" r="1" /> <circle cx="5" cy="12" r="1" /></svg></span></li>
+                <li><a class="ui-pagination__link" href="#t2-layout" aria-label="Trang sau"><svg class="ui-icon ui-icon--sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m9 18 6-6-6-6" /></svg></a></li>
+              </ul>
+            </nav>
+          </div></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== TIER 3 (16 Thin-JS / Native Web API) ==================== -->
+    <section class="pv-section" id="t3-menus">
+      <div class="pv-section__head">
+        <h2>Tầng 3 · Dropdown Menu, Popover, Combobox, Command, Menubar &amp; Nav</h2>
+        <p>Tương tác sống bằng <code>components.js</code> (zero-build, <code>0</code> dependency, đóng bằng <code>Esc</code> / click ngoài, lọc tiếng Việt không dấu).</p>
+      </div>
+      <div class="ui-card" data-slot="card"><div class="ui-card__content pv-type-list">
+        <div class="pv-pills">
+          <!-- DropdownMenu -->
+          <div class="ui-dropdown" data-slot="dropdown-menu">
+            <button class="ui-btn ui-btn--outline" type="button" data-dropdown-trigger aria-expanded="false">Dropdown Menu <svg class="ui-icon ui-icon--sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m6 9 6 6 6-6" /></svg></button>
+            <div class="ui-dropdown__content" data-dropdown-panel role="menu" hidden>
+              <div class="ui-dropdown__label">Tùy chọn bảng</div>
+              <button class="ui-dropdown__item" data-slot="dropdown-menu-item" type="button" role="menuitem">Xuất CSV <span class="ui-dropdown__shortcut">⌘E</span></button>
+              <button class="ui-dropdown__item ui-dropdown__item--inset" data-slot="dropdown-menu-item" data-menu-checkable type="button" role="menuitemcheckbox" aria-checked="true"><span class="ui-dropdown__check"><svg class="ui-icon ui-icon--sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M20 6 9 17l-5-5" /></svg></span>Hiện thuế VAT</button>
+              <hr class="ui-dropdown__separator" />
+              <button class="ui-dropdown__item ui-dropdown__item--destructive" data-slot="dropdown-menu-item" type="button" role="menuitem">Đặt lại giả định</button>
+            </div>
+          </div>
+
+          <!-- Popover -->
+          <div class="ui-popover" data-slot="popover">
+            <button class="ui-btn ui-btn--outline" type="button" data-dropdown-trigger aria-expanded="false">Mở Popover</button>
+            <div class="ui-popover__content" data-popover-panel hidden>
+              <h4 class="ui-popover__title">Công thức Net Sales</h4>
+              <p class="ui-popover__desc">Gross / (1 + VAT%) × (1 - Discount%). Dùng để quy đổi hóa đơn niêm yết về doanh thu thuần.</p>
+            </div>
+          </div>
+
+          <!-- Tooltip -->
+          <span class="ui-tooltip" data-slot="tooltip">
+            <button class="ui-btn ui-btn--ghost" type="button">Hover Tooltip</button>
+            <span class="ui-tooltip__content" role="tooltip">Chuẩn viền đều 1px (R-010)</span>
+          </span>
+
+          <!-- HoverCard -->
+          <span class="ui-hover-card" data-slot="hover-card">
+            <button class="ui-btn ui-btn--link" type="button">Hover Card</button>
+            <span class="ui-hover-card__content"><strong>MCCQT 23 ký tự</strong><br /><span class="u-num-caption">Mã cơ quan thuế cấp cho hóa đơn máy tính tiền.</span></span>
+          </span>
+        </div>
+
+        <div class="pv-controls-row">
+          <!-- Menubar -->
+          <div class="ui-menubar" data-slot="menubar" role="menubar">
+            <div class="ui-menubar__menu" data-slot="menubar-menu">
+              <button class="ui-menubar__trigger" type="button" data-dropdown-trigger aria-expanded="false">Tệp</button>
+              <div class="ui-menubar__content" data-menubar-panel role="menu" hidden>
+                <button class="ui-dropdown__item" data-slot="menubar-item" type="button">Tạo case study</button>
+                <button class="ui-dropdown__item" data-slot="menubar-item" type="button">Lưu bản nháp</button>
+              </div>
+            </div>
+            <div class="ui-menubar__menu" data-slot="menubar-menu">
+              <button class="ui-menubar__trigger" type="button" data-dropdown-trigger aria-expanded="false">Kiểm tra</button>
+              <div class="ui-menubar__content" data-menubar-panel role="menu" hidden>
+                <button class="ui-dropdown__item" data-slot="menubar-item" type="button">Chạy Hard Gate</button>
+              </div>
+            </div>
+          </div>
+
+          <!-- NavigationMenu -->
+          <nav class="ui-nav-menu" data-slot="navigation-menu" aria-label="Menu ngang demo">
+            <details>
+              <summary>Tài liệu <svg class="ui-icon ui-icon--xs ui-nav-menu__chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m6 9 6 6 6-6" /></svg></summary>
+              <div class="ui-nav-menu__panel"><a class="ui-dropdown__item" href="#c-button">Thành phần lõi (T1)</a><a class="ui-dropdown__item" href="#t2-forms">Biểu mẫu thuần CSS (T2)</a></div>
+            </details>
+          </nav>
+        </div>
+
+        <div class="pv-ab-grid">
+          <!-- Combobox -->
+          <div class="ui-field">
+            <label class="ui-label" for="demo-combo">Combobox (lọc không dấu)</label>
+            <div class="ui-combobox" data-slot="combobox">
+              <input class="ui-input" id="demo-combo" type="text" placeholder="Gõ 'ha noi' hoặc 'sai gon'..." autocomplete="off" />
+              <ul class="ui-combobox__list" data-slot="combobox-list" role="listbox" hidden>
+                <li class="ui-combobox__item" data-slot="combobox-item" role="option" aria-selected="false">TP. Hồ Chí Minh (Sài Gòn)</li>
+                <li class="ui-combobox__item" data-slot="combobox-item" role="option" aria-selected="false">Hà Nội</li>
+                <li class="ui-combobox__item" data-slot="combobox-item" role="option" aria-selected="false">Đà Nẵng</li>
+                <li class="ui-combobox__empty" data-slot="combobox-empty" hidden>Không tìm thấy kết quả.</li>
+              </ul>
+            </div>
+          </div>
+          <!-- InputOTP -->
+          <div class="ui-field">
+            <span class="ui-label">Input OTP</span>
+            <div class="ui-otp" data-slot="input-otp">
+              <div class="ui-otp__group">
+                <input class="ui-otp__slot" type="text" inputmode="numeric" maxlength="1" aria-label="Số 1" />
+                <input class="ui-otp__slot" type="text" inputmode="numeric" maxlength="1" aria-label="Số 2" />
+                <input class="ui-otp__slot" type="text" inputmode="numeric" maxlength="1" aria-label="Số 3" />
+              </div>
+              <svg class="ui-icon ui-icon--sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14" /></svg>
+              <div class="ui-otp__group">
+                <input class="ui-otp__slot" type="text" inputmode="numeric" maxlength="1" aria-label="Số 4" />
+                <input class="ui-otp__slot" type="text" inputmode="numeric" maxlength="1" aria-label="Số 5" />
+                <input class="ui-otp__slot" type="text" inputmode="numeric" maxlength="1" aria-label="Số 6" />
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Inline Command -->
+        <div class="ui-command" data-slot="command">
+          <div class="ui-command__input-wrap"><svg class="ui-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m21 21-4.34-4.34" /> <circle cx="11" cy="11" r="8" /></svg><input class="ui-command__input" data-slot="command-input" type="search" placeholder="Tìm nhanh component (vd: dropdown, card, icon)..." aria-label="Command search" /></div>
+          <div class="ui-command__list">
+            <div class="ui-command__item" data-slot="command-item"><svg class="ui-icon ui-icon--sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6 22a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h8a2.4 2.4 0 0 1 1.704.706l3.588 3.588A2.4 2.4 0 0 1 20 8v12a2 2 0 0 1-2 2z" /> <path d="M14 2v5a1 1 0 0 0 1 1h5" /> <path d="M10 9H8" /> <path d="M16 13H8" /> <path d="M16 17H8" /></svg> Dropdown Menu</div>
+            <div class="ui-command__item" data-slot="command-item"><svg class="ui-icon ui-icon--sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect width="16" height="20" x="4" y="2" rx="2" /> <line x1="8" x2="16" y1="6" y2="6" /> <line x1="16" x2="16" y1="14" y2="18" /> <path d="M16 10h.01" /> <path d="M12 10h.01" /> <path d="M8 10h.01" /> <path d="M12 14h.01" /> <path d="M8 14h.01" /> <path d="M12 18h.01" /> <path d="M8 18h.01" /></svg> Bottom-Up P&amp;L Model</div>
+            <div class="ui-command__item" data-slot="command-item"><svg class="ui-icon ui-icon--sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M3 3v16a2 2 0 0 0 2 2h16" /> <path d="M18 17V9" /> <path d="M13 17V5" /> <path d="M8 17v-3" /></svg> Semantic Data Palette</div>
+            <div class="ui-command__empty" data-slot="command-empty" hidden>Không khớp lệnh nào.</div>
+          </div>
+        </div>
+      </div></div>
+    </section>
+
+    <section class="pv-section" id="t3-overlays">
+      <div class="pv-section__head">
+        <h2>Tầng 3 · Dialog, AlertDialog, Sheet, Drawer, ContextMenu, Sidebar &amp; Sonner</h2>
+        <p>Sử dụng thẻ <code>&lt;dialog&gt;</code> native của trình duyệt (<code>showModal()</code>) và toast <code>aria-live="polite"</code>.</p>
+      </div>
+      <div class="ui-card" data-slot="card"><div class="ui-card__content pv-type-list">
+        <div class="pv-pills">
+          <button class="ui-btn ui-btn--outline" type="button" data-dialog-open="demo-dialog">Mở Dialog</button>
+          <button class="ui-btn ui-btn--outline" type="button" data-dialog-open="demo-alert-dialog">Mở Alert Dialog</button>
+          <button class="ui-btn ui-btn--outline" type="button" data-dialog-open="demo-sheet">Mở Sheet</button>
+          <button class="ui-btn ui-btn--outline" type="button" data-dialog-open="demo-drawer">Mở Drawer</button>
+          <button class="ui-btn" type="button" data-toast-demo data-toast-title="Đã đồng bộ token" data-toast-desc="Toàn bộ 61 component sẵn sàng kiểm chéo." data-toast-variant="info">Bắn Toast (Sonner)</button>
+        </div>
+
+        <div class="ui-context-zone" data-context-target="demo-ctx">Nhấn chuột phải tại đây để mở Context Menu</div>
+
+        <div class="ui-sidebar-wrapper" data-slot="sidebar-wrapper">
+          <aside class="ui-sidebar" data-slot="sidebar">
+            <button class="ui-btn ui-btn--ghost ui-btn--sm" type="button" data-sidebar-toggle aria-label="Thu gọn sidebar"><svg class="ui-icon ui-icon--sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect width="18" height="18" x="3" y="3" rx="2" /> <path d="M9 3v18" /></svg><span class="ui-sidebar__text">Thu gọn</span></button>
+            <a class="ui-sidebar__item is-active" href="#t3-overlays"><svg class="ui-icon ui-icon--sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M3 3v16a2 2 0 0 0 2 2h16" /> <path d="M18 17V9" /> <path d="M13 17V5" /> <path d="M8 17v-3" /></svg><span class="ui-sidebar__text">Tổng quan</span></a>
+            <a class="ui-sidebar__item" href="#t3-overlays"><svg class="ui-icon ui-icon--sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 17V7" /> <path d="M16 8h-6a2 2 0 0 0 0 4h4a2 2 0 0 1 0 4H8" /> <path d="M4 3a1 1 0 0 1 1-1 1.3 1.3 0 0 1 .7.2l.933.6a1.3 1.3 0 0 0 1.4 0l.934-.6a1.3 1.3 0 0 1 1.4 0l.933.6a1.3 1.3 0 0 0 1.4 0l.933-.6a1.3 1.3 0 0 1 1.4 0l.934.6a1.3 1.3 0 0 0 1.4 0l.933-.6A1.3 1.3 0 0 1 19 2a1 1 0 0 1 1 1v18a1 1 0 0 1-1 1 1.3 1.3 0 0 1-.7-.2l-.933-.6a1.3 1.3 0 0 0-1.4 0l-.934.6a1.3 1.3 0 0 1-1.4 0l-.933-.6a1.3 1.3 0 0 0-1.4 0l-.933.6a1.3 1.3 0 0 1-1.4 0l-.934-.6a1.3 1.3 0 0 0-1.4 0l-.933.6a1.3 1.3 0 0 1-.7.2 1 1 0 0 1-1-1z" /></svg><span class="ui-sidebar__text">Hóa đơn</span></a>
+          </aside>
+          <div class="ui-sidebar__main"><strong>Sidebar Preview</strong><p class="u-num-caption">Bấm nút "Thu gọn" để chuyển sang chế độ icon-rail 52px trên desktop.</p></div>
+        </div>
+      </div></div>
+    </section>
+
+    <!-- ==================== TIER 4 (5 CSS Shells + 2 Native HTML) ==================== -->
+    <section class="pv-section" id="t4-shells">
+      <div class="pv-section__head">
+        <h2>Tầng 4 · Vỏ CSS trung thực (5) &amp; Native HTML (2)</h2>
+        <p>Không kéo <code>react-day-picker</code>, <code>embla</code>, <code>recharts</code>, <code>react-resizable-panels</code>, <code>react-hook-form</code> vào repo zero-build (<code>R-013</code>).</p>
+      </div>
+      <div class="pv-ab-grid">
+        <div class="ui-calendar" data-slot="calendar">
+          <div class="ui-calendar__head"><span>Tháng 12, 2026</span><span class="pv-pills"><svg class="ui-icon ui-icon--sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m15 18-6-6 6-6" /></svg><svg class="ui-icon ui-icon--sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m9 18 6-6-6-6" /></svg></span></div>
+          <div class="ui-calendar__grid">
+            <span class="ui-calendar__dow">T2</span><span class="ui-calendar__dow">T3</span><span class="ui-calendar__dow">T4</span><span class="ui-calendar__dow">T5</span><span class="ui-calendar__dow">T6</span><span class="ui-calendar__dow">T7</span><span class="ui-calendar__dow">CN</span>
+            <span class="ui-calendar__day">18</span><span class="ui-calendar__day">19</span><span class="ui-calendar__day">20</span><span class="ui-calendar__day is-selected">21</span><span class="ui-calendar__day">22</span><span class="ui-calendar__day">23</span><span class="ui-calendar__day">24</span>
+          </div>
+        </div>
+        <div class="ui-chart-container" data-slot="chart">
+          <div class="ui-chart-tooltip"><strong>Tháng 10 · P&amp;L</strong><span>COGS: 28,4%</span><span>Labor: 21,6%</span></div>
+          <div class="ui-chart-legend">
+            <span class="ui-chart-legend__item"><span class="ui-chart-legend__dot ui-chart-legend__dot--cogs"></span>COGS</span>
+            <span class="ui-chart-legend__item"><span class="ui-chart-legend__dot ui-chart-legend__dot--labor"></span>Labor</span>
+            <span class="ui-chart-legend__item"><span class="ui-chart-legend__dot ui-chart-legend__dot--rent"></span>Rent</span>
+          </div>
+        </div>
+      </div>
+      <div class="ui-card pv-sep-gap" data-slot="card"><div class="ui-card__content pv-type-list">
+        <div class="ui-carousel" data-slot="carousel">
+          <div class="ui-carousel__content" data-slot="carousel-content">
+            <div class="ui-carousel__item ui-card"><div class="ui-card__content">Slide 1 (CSS scroll-snap)</div></div>
+            <div class="ui-carousel__item ui-card"><div class="ui-card__content">Slide 2 (CSS scroll-snap)</div></div>
+            <div class="ui-carousel__item ui-card"><div class="ui-card__content">Slide 3 (CSS scroll-snap)</div></div>
+          </div>
+          <div class="ui-carousel__controls">
+            <button class="ui-btn ui-btn--icon ui-btn--outline" type="button" data-carousel-dir="-1" aria-label="Slide trước"><svg class="ui-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m12 19-7-7 7-7" /> <path d="M19 12H5" /></svg></button>
+            <button class="ui-btn ui-btn--icon ui-btn--outline" type="button" data-carousel-dir="1" aria-label="Slide sau"><svg class="ui-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14" /> <path d="m12 5 7 7-7 7" /></svg></button>
+          </div>
+        </div>
+        <div class="ui-message-scroller" data-slot="message-scroller">
+          <div class="ui-message-scroller__viewport" data-slot="message-scroller-viewport">
+            <div class="ui-bubble">MessageScroller line 1</div><div class="ui-bubble">MessageScroller line 2</div><div class="ui-bubble">MessageScroller line 3</div><div class="ui-bubble">MessageScroller line 4</div>
+          </div>
+          <button class="ui-btn ui-btn--icon ui-btn--outline ui-message-scroller__btn" type="button" data-scroll-bottom aria-label="Cuộn xuống cuối"><svg class="ui-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 5v14" /> <path d="m19 12-7 7-7-7" /></svg></button>
+        </div>
+        <div class="ui-resizable" data-slot="resizable">
+          <div class="ui-resizable__panel">Panel A (shell)</div>
+          <div class="ui-resizable__handle"><svg class="ui-icon ui-icon--xs" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="9" cy="12" r="1" /> <circle cx="9" cy="5" r="1" /> <circle cx="9" cy="19" r="1" /> <circle cx="15" cy="12" r="1" /> <circle cx="15" cy="5" r="1" /> <circle cx="15" cy="19" r="1" /></svg></div>
+          <div class="ui-resizable__panel">Panel B (shell)</div>
+        </div>
+        <div class="ui-alert ui-alert--info" data-slot="alert" role="alert">
+          <svg class="ui-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="10" /> <path d="M12 16v-4" /> <path d="M12 8h.01" /></svg>
+          <div class="ui-alert__title">2 mục dùng thẳng chuẩn HTML native</div>
+          <div class="ui-alert__description"><code>direction</code> → thuộc tính <code>dir="ltr" / dir="rtl"</code> · <code>form</code> → <code>ui-field</code> + validation HTML5 native (<code>required</code>, <code>min</code>, <code>max</code>).</div>
+        </div>
+      </div></div>
+    </section>
+  </main>
+
+  <!-- Native Dialogs & Context Menu -->
+  <dialog class="ui-dialog" id="demo-dialog" data-slot="dialog">
+    <button class="ui-btn ui-btn--ghost ui-btn--icon ui-dialog__close" type="button" data-dialog-close aria-label="Đóng"><svg class="ui-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M18 6 6 18" /> <path d="m6 6 12 12" /></svg></button>
+    <div class="ui-dialog__header"><h3 class="ui-dialog__title">Chỉnh giả định cửa hàng</h3><p class="ui-dialog__desc">Native <code>&lt;dialog&gt;</code>, đóng được bằng nút Đóng, Esc hoặc bấm ra ngoài.</p></div>
+    <div class="ui-dialog__footer"><button class="ui-btn ui-btn--outline" type="button" data-dialog-close>Hủy</button><button class="ui-btn" type="button" data-dialog-close>Lưu</button></div>
+  </dialog>
+
+  <dialog class="ui-alert-dialog" id="demo-alert-dialog" data-slot="alert-dialog">
+    <div class="ui-dialog__header"><h3 class="ui-dialog__title">Xác nhận đặt lại số liệu?</h3><p class="ui-dialog__desc">AlertDialog KHÔNG tự đóng khi bấm ra ngoài backdrop — bắt buộc chọn Hủy hoặc Xác nhận.</p></div>
+    <div class="ui-dialog__footer"><button class="ui-btn ui-btn--outline" type="button" data-dialog-close>Hủy</button><button class="ui-btn ui-btn--destructive" type="button" data-dialog-close>Xác nhận</button></div>
+  </dialog>
+
+  <dialog class="ui-sheet" id="demo-sheet" data-slot="sheet">
+    <button class="ui-btn ui-btn--ghost ui-btn--icon ui-dialog__close" type="button" data-dialog-close aria-label="Đóng"><svg class="ui-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M18 6 6 18" /> <path d="m6 6 12 12" /></svg></button>
+    <div class="ui-dialog__header"><h3 class="ui-dialog__title">Sheet trượt cạnh phải</h3><p class="ui-dialog__desc">Hiển thị chi tiết nguồn [T1/T2/T3] hoặc bộ lọc nâng cao.</p></div>
+  </dialog>
+
+  <dialog class="ui-drawer" id="demo-drawer" data-slot="drawer">
+    <div class="ui-drawer__handle" aria-hidden="true"></div>
+    <div class="ui-dialog__header"><h3 class="ui-dialog__title">Drawer neo đáy (mobile)</h3><p class="ui-dialog__desc">Bản native <code>&lt;dialog&gt;</code> (không bao gồm vật lý kéo vuốt của <code>vaul</code>).</p></div>
+    <div class="ui-dialog__footer"><button class="ui-btn ui-btn--outline" type="button" data-dialog-close>Đóng</button></div>
+  </dialog>
+
+  <div class="ui-context-menu" id="demo-ctx" data-slot="context-menu" role="menu" hidden>
+    <button class="ui-dropdown__item" data-slot="context-menu-item" type="button">Sao chép số liệu</button>
+    <button class="ui-dropdown__item" data-slot="context-menu-item" type="button">Mở bảng nguồn</button>
+  </div>
+
+  <footer class="site-footer">
+    <span>shadcn/ui new-york-v4 (61/61) + Lucide Showcase</span>
+    <span>Zero build step · Inter only · Navy #000080 · R-001..R-014</span>
+  </footer>
+
+  <script src="components.js"></script>
+  <script>
+    (function () {
+      const tocMenu = document.getElementById('toc-menu');
+      const desktopMQ = window.matchMedia('(min-width: 64em)');
+      const syncToc = () => { if (tocMenu) desktopMQ.matches ? tocMenu.setAttribute('open', '') : tocMenu.removeAttribute('open'); };
+      syncToc();
+      desktopMQ.addEventListener('change', syncToc);
+      document.querySelectorAll('.chapter-nav__link').forEach((a) => {
+        a.addEventListener('click', () => {
+          document.querySelectorAll('.chapter-nav__link').forEach((l) => l.classList.remove('is-active'));
+          a.classList.add('is-active');
+          if (!desktopMQ.matches && tocMenu) tocMenu.removeAttribute('open');
+        });
+      });
+      const bar = document.getElementById('progress-bar');
+      window.addEventListener('scroll', () => {
+        const max = document.documentElement.scrollHeight - window.innerHeight;
+        if (bar) bar.style.width = (max > 0 ? Math.min(100, (window.scrollY / max) * 100) : 0).toFixed(1) + '%';
+      }, { passive: true });
+    })();
+  </script>
+</body>
+</html>

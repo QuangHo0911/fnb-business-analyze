@@ -77,3 +77,65 @@ if (!fs.existsSync(manifestPath)) {
 } else {
   console.log(`Project manifest already exists (preserved): ${manifestPath}`);
 }
+
+// Scaffold Design System-compliant starter HTML + local.css + empty theme if absent (R-001..R-010)
+const indexPath = path.join(projectDir, 'index.html');
+if (!fs.existsSync(indexPath)) {
+  const starterHtml = `<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta property="og:image" content="assets/hero-${args.slug}.jpg" />
+  <title>${args.brand} — Case Study</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../_design-system/tokens.css" />
+  <link rel="stylesheet" href="../_design-system/essay.css" />
+  <link rel="stylesheet" href="../_design-system/components.css" />
+  <link rel="stylesheet" href="local.css" />
+</head>
+<body id="top">
+  <div class="progress-bar" id="progress-bar" aria-hidden="true"></div>
+  <header class="masthead">
+    <div class="masthead__inner">
+      <a class="masthead__brand" href="#top"><span>${args.brand}</span></a>
+      <details class="toc-menu" id="toc-menu">
+        <summary class="toc-menu__trigger"><span>Mục lục</span></summary>
+        <nav class="chapter-nav" aria-label="Mục lục bài viết">
+          <a class="chapter-nav__link" href="#act-1">Hồi 1</a>
+          <a class="chapter-nav__link" href="#method">Nguồn</a>
+        </nav>
+      </details>
+    </div>
+  </header>
+  <main class="essay-shell">
+    <section class="hero" id="hero">
+      <div class="hero__kicker">CASE STUDY</div>
+      <h1>${args.brand}</h1>
+      <p class="hero__deck">Tóm tắt câu hỏi nghiên cứu chính.</p>
+      <div class="hero__meta"><span>Chờ cập nhật Stage 5–6</span></div>
+    </section>
+    <section class="tldr-card" id="tldr"><div class="tldr-card__head"><span>TÓM TẮT NHANH</span></div><p>Chờ điền Stage 5.</p></section>
+    <aside class="disclaimer-box" id="disclaimer"><div class="disclaimer-box__head"><span>LƯU Ý GIỚI HẠN</span></div><p>Chờ điền Stage 5.</p></aside>
+    <section id="act-1" class="prose-column"><p>Nội dung Hồi 1.</p></section>
+    <section class="method-section" id="method"><h2>Về dữ liệu &amp; Phương pháp</h2><p>Chờ công bố nguồn dữ liệu và công cụ/model AI tạo minh họa.</p></section>
+  </main>
+  <footer class="site-footer"><span>${args.brand}</span><span>Visual Essay DS v1.0</span></footer>
+  <script src="app.js"></script>
+</body>
+</html>
+`;
+  fs.writeFileSync(indexPath, starterHtml, 'utf8');
+  console.log(`Starter index.html created (linked to ../_design-system/): ${indexPath}`);
+}
+const localCssPath = path.join(projectDir, 'local.css');
+if (!fs.existsSync(localCssPath)) {
+  fs.writeFileSync(
+    localCssPath,
+    `/* Essay-specific chart layout only (R-007). 0 raw hex, 0 @media px, 0 raw font-size, 0 single-side accent stripes (R-010). */\n`,
+    'utf8'
+  );
+  console.log(`Starter local.css created: ${localCssPath}`);
+}
