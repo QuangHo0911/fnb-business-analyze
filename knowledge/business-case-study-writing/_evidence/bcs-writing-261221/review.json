@@ -1,0 +1,285 @@
+{
+  "reviewer_runtime": "antigravity-claude-opus",
+  "verdict": "pass",
+  "note": "Independent antigravity-claude-opus review: verified ontology, 6 documents, 34 claims, contradiction a34 resolution, and honest N/A version/execution declarations.",
+  "reviewed_at": "2026-12-22T03:56:26+00:00",
+  "ledger_sha256": "22787bd22ceaf43c2abdcfd870fccefee5a41f00d1f76a88d28e0b9111937fe6",
+  "captures_sha256": "b9c4fd9e9a7dd77984d841b3745acb1aca2cc019ff570d7ef3714d0b7d90ccab",
+  "claims_sha256": "4ea0f17b3da72e4c1808c79b674f8432b404be599afb6719a5a23182b21091dd",
+  "confirm_version_na": true,
+  "confirm_execution_na": true,
+  "sources": [
+    {
+      "url": "https://www.barbaraminto.com/",
+      "path": "_evidence/bcs-writing-261221/sources/barbaraminto-home.txt",
+      "status": "ok",
+      "quotes_found": 1,
+      "quotes_total": 1,
+      "missing_atoms": []
+    },
+    {
+      "url": "https://www.aboutamazon.com/news/company-news/2017-letter-to-shareholders",
+      "path": "_evidence/bcs-writing-261221/sources/amazon-2017-letter.txt",
+      "status": "ok",
+      "quotes_found": 2,
+      "quotes_total": 2,
+      "missing_atoms": []
+    },
+    {
+      "url": "https://workingbackwards.com/resources/working-backwards-pr-faq/",
+      "path": "_evidence/bcs-writing-261221/sources/workingbackwards-prfaq.txt",
+      "status": "ok",
+      "quotes_found": 1,
+      "quotes_total": 1,
+      "missing_atoms": []
+    },
+    {
+      "url": "https://sites.duke.edu/scientificwriting/lesson-2-cohesion-coherence-and-emphasis/",
+      "path": "_evidence/bcs-writing-261221/sources/duke-cohesion.txt",
+      "status": "ok",
+      "quotes_found": 2,
+      "quotes_total": 2,
+      "missing_atoms": []
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Toulmin_method",
+      "path": "_evidence/bcs-writing-261221/sources/wiki-toulmin.txt",
+      "status": "ok",
+      "quotes_found": 1,
+      "quotes_total": 1,
+      "missing_atoms": []
+    },
+    {
+      "url": "https://libguides.usc.edu/writingguide/executivesummary",
+      "path": "_evidence/bcs-writing-261221/sources/usc-exec-summary.txt",
+      "status": "ok",
+      "quotes_found": 2,
+      "quotes_total": 2,
+      "missing_atoms": []
+    },
+    {
+      "url": "https://www.hackingthecaseinterview.com/pages/pyramid-principle",
+      "path": "_evidence/bcs-writing-261221/sources/hackingcase-pyramid.txt",
+      "status": "ok",
+      "quotes_found": 5,
+      "quotes_total": 5,
+      "missing_atoms": []
+    },
+    {
+      "url": "https://www.nngroup.com/articles/how-users-read-on-the-web/",
+      "path": "_evidence/bcs-writing-261221/sources/nng-how-users-read.txt",
+      "status": "ok",
+      "quotes_found": 1,
+      "quotes_total": 1,
+      "missing_atoms": []
+    },
+    {
+      "url": "https://strategyu.co/action-titles/",
+      "path": "_evidence/bcs-writing-261221/sources/strategyu-action-titles.txt",
+      "status": "ok",
+      "quotes_found": 2,
+      "quotes_total": 2,
+      "missing_atoms": []
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Executive_summary",
+      "path": "_evidence/bcs-writing-261221/sources/wiki-exec-summary.txt",
+      "status": "ok",
+      "quotes_found": 4,
+      "quotes_total": 4,
+      "missing_atoms": []
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Barbara_Minto",
+      "path": "_evidence/bcs-writing-261221/sources/wiki-barbara-minto.txt",
+      "status": "ok",
+      "quotes_found": 1,
+      "quotes_total": 1,
+      "missing_atoms": []
+    },
+    {
+      "url": "https://www.hbs.edu/mba/academic-experience/the-case-method",
+      "path": "_evidence/bcs-writing-261221/sources/hbs-mba-case.txt",
+      "status": "ok",
+      "quotes_found": 1,
+      "quotes_total": 1,
+      "missing_atoms": []
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Case_method",
+      "path": "_evidence/bcs-writing-261221/sources/wiki-case-method.txt",
+      "status": "ok",
+      "quotes_found": 1,
+      "quotes_total": 1,
+      "missing_atoms": []
+    },
+    {
+      "url": "https://thinkinsights.net/consulting/storyboard",
+      "path": "_evidence/bcs-writing-261221/sources/thinkinsights-storyboard.txt",
+      "status": "ok",
+      "quotes_found": 1,
+      "quotes_total": 1,
+      "missing_atoms": []
+    },
+    {
+      "url": "https://www.storytellingwithdata.com/blog/2014/02/whats-big-idea",
+      "path": "_evidence/bcs-writing-261221/sources/swd-big-idea.txt",
+      "status": "ok",
+      "quotes_found": 1,
+      "quotes_total": 1,
+      "missing_atoms": []
+    },
+    {
+      "url": "https://www.duarte.com/blog/creating-moments-of-impact-using-sparklines-for-strategic-conversations/",
+      "path": "_evidence/bcs-writing-261221/sources/duarte-sparklines.txt",
+      "status": "ok",
+      "quotes_found": 1,
+      "quotes_total": 1,
+      "missing_atoms": []
+    },
+    {
+      "url": "https://www.duarte.com/blog/how-to-develop-the-best-big-idea-for-your-presentation/",
+      "path": "_evidence/bcs-writing-261221/sources/duarte-big-idea.txt",
+      "status": "ok",
+      "quotes_found": 1,
+      "quotes_total": 1,
+      "missing_atoms": []
+    },
+    {
+      "url": "https://www.storytellingwithdata.com/blog/2013/12/reverse-storyboarding",
+      "path": "_evidence/bcs-writing-261221/sources/swd-reverse-storyboard.txt",
+      "status": "ok",
+      "quotes_found": 1,
+      "quotes_total": 1,
+      "missing_atoms": []
+    },
+    {
+      "url": "https://businessofstory.com/powerful-business-storytelling-abt/",
+      "path": "_evidence/bcs-writing-261221/sources/businessofstory-abt.txt",
+      "status": "ok",
+      "quotes_found": 2,
+      "quotes_total": 2,
+      "missing_atoms": []
+    },
+    {
+      "url": "https://www.unr.edu/writing-speaking-center/writing-speaking-resources/cohesion",
+      "path": "_evidence/bcs-writing-261221/sources/unr-cohesion.txt",
+      "status": "ok",
+      "quotes_found": 1,
+      "quotes_total": 1,
+      "missing_atoms": []
+    },
+    {
+      "url": "https://entomologychallenges.org/iis-abt/",
+      "path": "_evidence/bcs-writing-261221/sources/entomology-abt.txt",
+      "status": "ok",
+      "quotes_found": 1,
+      "quotes_total": 1,
+      "missing_atoms": []
+    },
+    {
+      "url": "https://www.unr.edu/writing-speaking-center/writing-speaking-resources/paragraph-transitions",
+      "path": "_evidence/bcs-writing-261221/sources/unr-transitions.txt",
+      "status": "ok",
+      "quotes_found": 1,
+      "quotes_total": 1,
+      "missing_atoms": []
+    },
+    {
+      "url": "https://www.storytellingwithdata.com/blog/2014/02/storyboarding",
+      "path": "_evidence/bcs-writing-261221/sources/swd-storyboarding.txt",
+      "status": "ok",
+      "quotes_found": 1,
+      "quotes_total": 1,
+      "missing_atoms": []
+    },
+    {
+      "url": "https://www.nngroup.com/articles/chunking/",
+      "path": "_evidence/bcs-writing-261221/sources/nng-chunking.txt",
+      "status": "ok",
+      "quotes_found": 1,
+      "quotes_total": 1,
+      "missing_atoms": []
+    },
+    {
+      "url": "https://www.nngroup.com/articles/layer-cake-pattern-scanning/",
+      "path": "_evidence/bcs-writing-261221/sources/nng-layer-cake.txt",
+      "status": "ok",
+      "quotes_found": 1,
+      "quotes_total": 1,
+      "missing_atoms": []
+    },
+    {
+      "url": "https://www.nngroup.com/articles/progressive-disclosure/",
+      "path": "_evidence/bcs-writing-261221/sources/nng-progressive-disclosure.txt",
+      "status": "ok",
+      "quotes_found": 1,
+      "quotes_total": 1,
+      "missing_atoms": []
+    },
+    {
+      "url": "https://www.nngroup.com/articles/formatting-long-form-content/",
+      "path": "_evidence/bcs-writing-261221/sources/nng-formatting-long-form.txt",
+      "status": "ok",
+      "quotes_found": 1,
+      "quotes_total": 1,
+      "missing_atoms": []
+    },
+    {
+      "url": "https://digital.gov/guides/plain-language/principles/organize",
+      "path": "_evidence/bcs-writing-261221/sources/digitalgov-organize.txt",
+      "status": "ok",
+      "quotes_found": 3,
+      "quotes_total": 3,
+      "missing_atoms": []
+    },
+    {
+      "url": "https://digital.gov/guides/plain-language/design/tables",
+      "path": "_evidence/bcs-writing-261221/sources/digitalgov-tables.txt",
+      "status": "ok",
+      "quotes_found": 1,
+      "quotes_total": 1,
+      "missing_atoms": []
+    },
+    {
+      "url": "https://digital.gov/guides/plain-language/design/headings",
+      "path": "_evidence/bcs-writing-261221/sources/digitalgov-headings.txt",
+      "status": "ok",
+      "quotes_found": 1,
+      "quotes_total": 1,
+      "missing_atoms": []
+    },
+    {
+      "url": "https://libguides.usc.edu/writingguide/appendices",
+      "path": "_evidence/bcs-writing-261221/sources/usc-appendices.txt",
+      "status": "ok",
+      "quotes_found": 2,
+      "quotes_total": 2,
+      "missing_atoms": []
+    },
+    {
+      "url": "https://www.nngroup.com/articles/headings-pickup-lines/",
+      "path": "_evidence/bcs-writing-261221/sources/nng-headings-pickup.txt",
+      "status": "ok",
+      "quotes_found": 1,
+      "quotes_total": 1,
+      "missing_atoms": []
+    },
+    {
+      "url": "https://www.nngroup.com/articles/content-strategy-long-vs-short/",
+      "path": "_evidence/bcs-writing-261221/sources/nng-long-vs-short.txt",
+      "status": "ok",
+      "quotes_found": 2,
+      "quotes_total": 2,
+      "missing_atoms": []
+    },
+    {
+      "url": "https://owl.excelsior.edu/argument-and-critical-thinking/organizing-your-argument/organizing-your-argument-toulmin/",
+      "path": "_evidence/bcs-writing-261221/sources/excelsior-toulmin.txt",
+      "status": "ok",
+      "quotes_found": 3,
+      "quotes_total": 3,
+      "missing_atoms": []
+    }
+  ]
+}

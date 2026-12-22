@@ -1,0 +1,140 @@
+Source-URL: https://libguides.usc.edu/writingguide/appendices
+Fetched: 2026-12-22T01:25:16+00:00
+
+Skip to Main Content
+USC Libraries
+University of Southern California
+Research Guides
+?
+Ask Us / FAQS
+USC Libraries
+Research Guides
+Organizing Your Social Sciences Research Paper
+Appendices
+Search this Guide
+Search
+Organizing Your Social Sciences Research Paper
+Provides guidelines on how to prepare, organize, and write a college-level research paper in the social and behavioral sciences, along with offering practical strategies for writing effectively and with confidence.
+Purpose of Guide
+Types of Research Designs
+Design Flaws to Avoid
+Independent and Dependent Variables
+Glossary of Research Terms
+1. Choosing a Research Problem
+Reading Research Effectively
+Narrowing a Topic Idea
+Broadening a Topic Idea
+Extending the Timeliness of a Topic Idea
+2. Preparing to Write
+Academic Writing Style
+Applying Critical Thinking
+Choosing a Title
+Making an Outline
+Paragraph Development
+Research Process Video Series
+3. The Abstract
+Executive Summary
+4. The Introduction
+The C.A.R.S. Model
+Background Information
+The Research Problem/Question
+Theoretical Framework
+5. The Literature Review
+Search Strategies for Literature Reviews
+Citation Tracking
+Content Alert Services
+Evaluating Sources
+Primary Sources
+Secondary Sources
+Tiertiary Sources
+Scholarly vs. Popular Resources
+6. The Methodology
+Qualitative Methods
+Quantitative Methods
+Insiderness
+7. The Results
+Using Non-Textual Elements
+8. The Discussion
+Limitations of the Study
+9. The Conclusion
+Appendices
+10. Proofreading Your Paper
+Common Grammar Mistakes
+Writing Concisely
+11. Citing Sources
+Avoiding Plagiarism
+Footnotes or Endnotes?
+Further Readings
+Generative AI and Writing
+Publishing Your Research
+Acknowledgments
+USC Libraries Tutorials and Other Guides
+Bibliography
+Last Word
+Definition
+An appendix contains supplementary material that is not an essential part of the text itself, but which may be helpful in providing a more comprehensive understanding of the research problem. An appendix may also contain information that is too cumbersome to be included in the body of the paper. A separate appendix should be used for each distinct topic or set of data and always have a title descriptive of its contents [e.g., Appendix 1: Interview Protocol].
+Tables, Appendices, Footnotes and Endnotes. The Writing Lab and The OWL. Purdue University.
+Importance of...
+Appendices are always supplementary to the research paper. As such, your study must be able to stand alone without the appendices, and the paper must contain all information including tables, diagrams, and results necessary to understand the research problem. In contemplating if information should be placed in an appendix, consider asking yourself, if it were removed, the reader would still be able to comprehend the significance, validity, and implications of your research even if that additional data or information was missing or is the information so voluminous that it would breakup the narrative flow of the paper.
+It is appropriate to include appendices for the following reasons:
+Including this material in the body of the paper that would render it poorly structured or interrupt the narrative flow;
+Information is too lengthy and detailed to be easily summarized in the body of the paper;
+Inclusion of helpful, supporting, or useful material would otherwise distract the reader from the main content of the paper;
+Provides relevant information or data that is more easily understood or analyzed in a self-contained section of the paper;
+Can be used when there are constraints placed on the length of your paper; and,
+Provides a place to further demonstrate your understanding of the research problem by giving additional details about a new or innovative method, technical details, or design protocols.
+Appendices. Academic Skills Office, University of New England; Chapter 12, "Use of Appendices." In Guide to Effective Grant Writing: How to Write a Successful NIH Grant. Otto O. Yang. (New York: Kluwer Academic, 2005), pp. 55-57; Tables, Appendices, Footnotes and Endnotes. The Writing Lab and The OWL. Purdue University.
+Structure and Writing Style
+I. General Points to Consider
+When considering whether to include content in an appendix, keep in mind the following:
+It is usually good practice to include your raw data in an appendix, laying it out in a clear format so the reader can re-check your results. Another option if you have a large amount of raw data is to consider uploading it to an online site [e.g., in a Google drive file] and note that this is an appendix to your research paper.
+Any tables and figures included in the appendix should be numbered as a separate sequence from the main paper. Remember that appendices contain non-essential information that, if removed, would not diminish a reader's ability to understand the research problem being investigated. This is why non-textual elements should not carry over the sequential numbering of non-textual elements in the body of your paper.
+If you have more than three appendices, consider listing them on a separate page in the table of contents. This will help the reader know what information is included in the appendices. Note that some works list appendices in the table of contents before the first chapter while other writing style guidelines list the appendices after the conclusion but before your references. Consult with your professor to confirm if there is a preferred approach.
+The appendix can be a good place to put maps, photographs, diagrams, and other images, if you feel that it will help the reader to understand the content of your paper, while keeping in mind the study should be understood without them.
+An appendix should be streamlined and not loaded with a lot information. If you have a very long and complex appendix, it is a good idea to break it down into separate appendices, allowing the reader to find relevant information quickly when that information is described in the text of the paper.
+The name of an appendix should be concise. The label you choose to identify an appendix should be short and to the point, even if the information presented is complex or multi-layered. If needed, include the time period covered or the geographic coverage [e.g., Patterns of Change Among Trading Partners in Sub-Saharan Africa, 1980-2000"] but, otherwise, any explanation of the content, such as, information that was excluded or selectively included should be described in the text.
+II. Content
+Never include an appendix that isn’t referred to in the text. All appendices should be summarized in your paper where it is relevant to the content. Appendices should also be arranged sequentially by the order they were first referenced in the text [i.e., Appendix 1 should not described on page eight of your paper and Appendix 2 described on page six].
+There are few rules regarding what type of material can be included in an appendix, but here are some common examples:
+Correspondence -- if your research included collaborations with others or outreach to others, then correspondence in the form of letters, memorandums, or copies of emails from those you interacted with could be included.
+Examples -- an appendix can include further examples of an issue, object, event, or group described in the text of the paper. [e.g., "See appendix C for additional examples of street signs required at school crossings"]. The purpose of creating an appendix of more examples is to provide additional information that helps the reader understand further what is being described in the text.
+Interview Transcripts -- in qualitative research, interviewing people is often used to gather information. The full transcript from an interview is important so the reader can read the entire dialog between researcher and respondent. The interview protocol [list of questions] should also be included.
+Non-textual elements -- as noted above, if there are a lot of non-textual items, such as, figures, tables, maps, charts, photographs, drawings, or graphs, think about highlighting examples in the text of the paper but include the remainder in an appendix.
+Questionnaires or surveys -- this is a common form of data gathering. Always include the survey instrument or questionnaires in an appendix so the reader understands not only the questions asked but the sequence in which they were asked. Include all variations of the instruments as well if different items were sent to different groups [e.g., those given to teachers in one appendix and those given to administrators in another].
+Raw statistical data -- this can include any numerical data that is too lengthy to include in charts or tables in its entirety within the text. This is important because the entire source of data should be included even if you are referring to only certain parts of a chart or table in the text of your paper.
+Research instruments -- if you used a camera, or a recorder, or some other device to gather information and it is important for the reader to understand how, when, and/or where that device was used.
+Sample calculations -- this can include quantitative research formulas or detailed descriptions of how calculations were used to determine relationships and significance.
+NOTE: Appendices should not be a dumping ground for information. Do not include extraneous or irrelevant information in an appendix; this additional information will not help the reader’s overall understanding and interpretation of your research and may only distract the reader from understanding the significance of your overall study.
+ANOTHER NOTE: Appendices are intended to provide supplementary information that you have gathered or created; it is not intended to replicate or provide a copy of the work of others. For example, if you need to contrast the techniques of analysis used by other authors with your own method of analysis, summarize that information, and cite to the original work. In this case, a citation to the original work is sufficient enough to lead the reader to where you got the information. You do not need to provide a copy of this in an appendix unless your professor requires you to do so.
+III. Format
+Here are some general guidelines on how to format appendices. If needed, consult the writing style guide [e.g., APA, MLS, Chicago] your professor wants you to use for more detail or choose the style you are most familiar with:
+Appendices may precede or follow your list of references.
+Each appendix begins on a new page.
+The order they are presented is dictated by the order they are mentioned in the text of your research paper.
+The heading should be "Appendix," followed by a letter or number [e.g., "Appendix A" or "Appendix 1"], centered and written in bold type.
+If there is a table of contents, the appendices must be listed.
+Depending on the type of information, the content can be presented in landscape format rather than regular portrait format.
+The page number(s) of the appendix/appendices will continue on with the numbering from the last page of the text.
+Appendices. The Structure, Format, Content, and Style of a Journal-Style Scientific Paper. Department of Biology. Bates College; Appendices. Academic Skills Office, University of New England; Appendices. Writing Center, Walden University; Chapter 12, "Use of Appendices." In Guide to Effective Grant Writing: How to Write a Successful NIH Grant. Otto O. Yang. (New York: Kluwer Academic, 2005), pp. 55-57; Tables, Appendices, Footnotes and Endnotes. The Writing Lab and The OWL. Purdue University; Lunsford, Andrea A. and Robert Connors. The St. Martin's Handbook. New York: St. Martin's Press, 1989; What To Know About The Purpose And Format Of A Research Paper Appendix. LoyolaCollegeCulion.com.
+Writing Tip
+Consider Putting Your Appendices Online
+Appendices are useful because they provide the reader with information that supports your study without breaking up the narrative or distracting from the main purpose of your paper. If you have a lot of raw data or information that is difficult to present in textual form, consider uploading it to an online site. This prevents your paper from having a large and unwieldy set of appendices and it supports a growing movement within academe to make data more freely available for re-analysis. If you do create an online portal to your data, note it prominently in your paper with the correct URL and access procedures if it is a secured site, or if needed, with clear directions on how to contact the author to obtain access.
+Piwowar, Heather A., Roger S. Day, and Douglas B. Fridsma. “Sharing Detailed Research Data Is Associated with Increased Citation Rate.” PloS ONE (March 21, 2007); Wicherts, Jelte M., Marjan Bakker, and Dylan Molenaar. “Willingness to Share Research Data Is Related to the Strength of the Evidence and the Quality of Reporting of Statistical Results.” PLoS ONE (November 2, 2011).
+<< Previous: 9. The Conclusion
+Next: 10. Proofreading Your Paper >>
+Last Updated: Nov 4, 2026 8:21 AM
+URL: https://libguides.usc.edu/writingguide
+Print Page
+Login to LibApps
+Subjects:
+General Reference & Research Help
+Tags:
+citation
+writing_support
+© University of Southern California
+USC Digital Accessibility
+twitter
+instagram
+facebook
+youtube
+pinterest

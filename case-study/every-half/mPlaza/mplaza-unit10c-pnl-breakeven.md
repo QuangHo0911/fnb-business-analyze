@@ -1,7 +1,8 @@
-# Every Half Coffee Roasters — Phân Tích P&L, CapEx, OpEx & Điểm Hòa Vốn Chi Nhánh mPlaza (`Unit 10C`)
+# Every Half Coffee Roasters — Hồ Sơ Thẩm Định P&L, CapEx, OpEx & Điểm Hòa Vốn Chi Nhánh mPlaza (`Unit 10C`)
 
+> **Loại tài liệu:** *Working Dossier* (hồ sơ tra cứu & kiểm toán giả định — áp dụng `Dossier Checklist D1–D6`).
 > **Phạm vi:** Hồ sơ độc lập cho chi nhánh **Every Half Coffee Roasters - mPlaza (`STORE #31`, `Phòng 10C, Tầng Trệt, mPlaza Saigon, 39 Lê Duẩn, Q.1, TP.HCM`)** — **không** ghi đè lên mô hình hợp nhất 47 cửa hàng trong [01-monthly-financial-statements.md](../01-monthly-financial-statements.md).
-> **Ngày lập:** 20/12/2026 | **Đơn vị:** Triệu VNĐ (trừ khi ghi rõ `VNĐ` / `USD`) | **Tỷ giá tham chiếu:** `25.400 VNĐ/USD`
+> **Ngày lập:** 20/12/2026 *(tái cấu trúc thân bài/phụ lục ngày 22/12/2026)* | **Đơn vị:** Triệu VNĐ (trừ khi ghi rõ `VNĐ` / `USD`) | **Tỷ giá tham chiếu:** `25.400 VNĐ/USD`
 > **Chuẩn trình bày:** USAR cấp cửa hàng (`Net Sales − COGS − Total Loaded Labor − Controllable OpEx − Occupancy − D&A = Store EBIT`), ghi nhận chi phí theo giá **chưa VAT** (chuẩn P&L doanh nghiệp kê khai thuế GTGT khấu trừ; phần dòng tiền gồm VAT được ghi chú tách bạch).
 
 ---
@@ -27,64 +28,186 @@
 | **Doanh thu Net để đạt `15%` Store EBIT (chuẩn DSG)** | — | `299,1` | **`445,4`** | `732,4` |
 | **Store EBIT tại mốc `370,0 tr` Net của V1** | **`+75,85` (`20,5%`)** | `+94,6` (`25,6%`) | **`+17,2` (`4,7%`)** | `-110,0` (`-29,7%`) |
 
-**Phát hiện cốt lõi:** 3 giả định của Baseline V1 (`30–40 m²`, CapEx `800 tr`, thuê `55,5 tr`) **thấp hơn đáng kể thực tế nhìn thấy tại `Unit 10C` mPlaza** (`~60–80 m²` với `~24` chỗ ngồi, bộ máy `La Marzocco 2G` + `2 Anfim` + `1 single-dose` + `4` vòi Cold Brew/Nitro + máy làm đá + nội thất gỗ/inox). Ở kịch bản **Cơ sở**, tại đúng doanh thu `370 tr/tháng` của V1, **Store EBIT của mPlaza chỉ đạt `+17,2 tr/tháng` (`4,7%`)** thay vì `20,5%`. Để đạt biên **`15%`** (mốc quán trưởng thành của DSG), chi nhánh phải đạt khoảng **`445,4 tr Net/tháng`** (`~155 bill/ngày` mở đủ `30` ngày `@ Net AOV 96.000đ`).
+> **Phát hiện cốt lõi (`D1`):** 3 giả định của Baseline V1 (`30–40 m²`, CapEx `800 tr`, thuê `55,5 tr`) **thấp hơn đáng kể thực tế nhìn thấy tại `Unit 10C` mPlaza** (`~60–80 m²` với `~24` chỗ ngồi, bộ máy `La Marzocco 2G` + `2 Anfim` + `1 single-dose` + `4` vòi Cold Brew/Nitro + máy làm đá + nội thất gỗ/inox). Ở kịch bản **Cơ sở**, tại đúng doanh thu `370 tr/tháng` của V1, **Store EBIT của mPlaza chỉ đạt `+17,2 tr/tháng` (`4,7%`)** thay vì `20,5%`. Để đạt biên **`15%`** (mốc quán trưởng thành của DSG), chi nhánh phải đạt **`445,4 tr Net/tháng`** (`~155 bill/ngày` mở đủ `30` ngày `@ Net AOV 96.000đ`).
+>
+> **Quyết định / biến `[T3]` cần xác minh trước tiên (`D2`):** Trước khi dùng mô hình này cho bất kỳ quyết định đầu tư hay so sánh hiệu quả chuỗi nào, cần **chốt giờ đóng cửa thật (`18:00` trên Google Maps hay `21:30` trên website) qua số `0838 999 057`**, vì biến này quyết định trực tiếp ca tối (`Labor`), phụ phí điện cao điểm EVN (`17:30–22:30`) và số ngày mở cửa (`26` hay `30` ngày → dịch ngưỡng hòa vốn từ `119` lên `138 bill/ngày`). Sau đó lấy `1` bill nhiệt cuối ngày đọc `DDxxxx` và đếm gạch sàn để khóa `m²` (`xem Phần 6.2`).
+
+### Bản đồ tra cứu nhanh (Thân bài quyết định vs. Phụ lục chi tiết)
+
+- **Thân bài (`Phần 1–6`):** chỉ giữ bằng chứng hiện trường, bảng tổng hợp biến số quyết định, điểm hòa vốn, đối chất rủi ro cạnh tranh và checklist xác minh `15` phút.
+- **Phụ lục (`A–D`):** toàn bộ bảng dòng-một-mục (`> 15` dòng) để kiểm toán đối chiếu — đồng bộ với 5 file CSV gốc:
+  - [Phụ lục A — Menu baseline 30 món `beFood`](./mplaza-cogs-menu.csv)
+  - [Phụ lục B — Dự toán CapEx 43 hạng mục](./mplaza-capex.csv)
+  - [Phụ lục C — Điện năng 8 thiết bị & Định phí OpEx 19 dòng](./mplaza-opex.csv)
+  - [Phụ lục D — Giá vốn COGS 30 món & hao hụt](./mplaza-cogs-menu.csv)
+  - CSV tổng hợp: [mplaza-labor.csv](./mplaza-labor.csv) · [mplaza-pnl-breakeven.csv](./mplaza-pnl-breakeven.csv)
 
 ---
 
-## Bộ dữ liệu CSV đi kèm
+## PHẦN 1: HỒ SƠ CỬA HÀNG, MÂU THUẪN DỮ LIỆU & KHOẢNG TRỐNG BẰNG CHỨNG
 
-- [mplaza-capex.csv](./mplaza-capex.csv) — 43 dòng CapEx (`1 hạng mục = 1 dòng`), dự phòng `5%`, cọc `3` tháng và `D&A`.
-- [mplaza-opex.csv](./mplaza-opex.csv) — 8 dòng điện năng thiết bị, 19 dòng Định phí OpEx, 3 dòng Biến phí OpEx `%`.
-- [mplaza-cogs-menu.csv](./mplaza-cogs-menu.csv) — 30 món `beFood` (`1 món = 1 dòng`), giá Gross/Net, COGS từng món, Mix `%` và Actual COGS `%`.
-- [mplaza-labor.csv](./mplaza-labor.csv) — 7 dòng nhân sự Cơ sở (`1 vị trí = 1 dòng`), gắn nhãn bằng chứng riêng từng dòng.
-- [mplaza-pnl-breakeven.csv](./mplaza-pnl-breakeven.csv) — Tổng hợp P&L, hòa vốn, mục tiêu `15%` EBIT và đối chiếu mốc `370 tr` của V1.
-
----
-
-## PHẦN 1: HỒ SƠ CỬA HÀNG, BỐI CẢNH KHU VỰC & KHOẢNG TRỐNG DỮ LIỆU
-
-### 1.1. Thông tin đã xác minh về chi nhánh mPlaza
+### 1.1. Thông tin xác minh & mâu thuẫn giờ mở cửa (`D4`)
 - **Tên & Mã:** `Every Half Coffee Roasters - mPlaza` (`STORE #31`) `[T1 — everyhalf.vn/page/store]`.
 - **Địa chỉ:** `Phòng 10C (Unit 10C), Tầng Trệt (Ground Floor), Tòa nhà mPlaza Saigon, 39 Lê Duẩn, P. Bến Nghé (P. Sài Gòn), Q.1, TP.HCM` `[T1 — everyhalf.vn; mã phòng 10C từ food.be.com.vn]`.
 - **Điện thoại:** `0838 999 057` · **Google Maps:** `4,9★ / 73 đánh giá` · **Mức giá hiển thị:** `₫1–100.000/người` `[T1 — google.com]`.
 - **Pháp nhân:** `CÔNG TY CỔ PHẦN EVERY HALF BEAN` (`MST 0316718291`, trụ sở `232/15 Võ Thị Sáu, P. Xuân Hòa, TP.HCM`) `[T1 — everyhalf.vn]`.
-- **Mâu thuẫn giờ mở cửa cần gọi xác minh:**
+- **Mâu thuẫn giờ mở cửa chưa đóng:**
   - **Google Maps** *(kiểm tra trực tiếp tối Chủ nhật lúc ~21:50 hiển thị `Closed · Opens 7 AM Mon`)*: **`07:00 – 18:00` cả 7 ngày/tuần** `[T1 — google.com]`.
   - **Website chính thức** (`everyhalf.vn/location` & `/en/location`): **`07:00 – 21:30` mỗi ngày** `[T1 — everyhalf.vn]`.
-  - Mô hình này tạm chốt **`07:00 – 18:00`** theo Google Maps; nếu thực tế mở tới `21:30`, quỹ lương phải cộng thêm 1 ca tối và tiền điện tăng do dính trọn khung cao điểm EVN (`17:30–22:30`).
+  - **Xử lý tạm & hệ quả:** Tạm chốt **`07:00 – 18:00`** theo Google Maps; nếu thực tế mở tới `21:30`, quỹ lương phải cộng thêm `1` ca tối và tiền điện dính trọn khung cao điểm EVN (`17:30–22:30`, cao hơn `72%` so với giờ bình thường).
 
-### 1.2. Kết quả rà soát hóa đơn & Popular Times
-- **Hóa đơn / bill riêng của mPlaza:** **`0` chứng từ công khai online** (đã kiểm tra Google Search, `scribd.com`, `tiktok.com` và hơn 40 ảnh Google Maps; các bài nhắc "hóa đơn trên 100.000đ" chỉ là khuyến mãi tặng túi tote). Các HĐĐT công khai của cùng MST `0316718291` trong [03-source-register-and-evidence-audit.md](../03-source-register-and-evidence-audit.md) đều thuộc chi nhánh khác (Ngô Văn Năm `1C25MVN #10049`, Ngọc Hà `1C26MAR #2399`).
-- **Google Maps Popular Times:** **Không hiển thị** biểu đồ `Popular times` / `Giờ cao điểm` cho mPlaza (`hasPopular: false`, chi nhánh mới có `73` đánh giá trong ~`7` tháng).
-- **Tín hiệu định tính từ reviews Google Maps (`[T1]`):**
-  - *Hien Anh Dao* (Local Guide): *"Quán cafe khá nhỏ trong toà nhà văn phòng nên **giờ trưa khá đông**, phù hợp mua mang đi"* (`Loud, but you can still talk`).
-  - *Bùi Thị Lệ Thúy*: *"Dù **quán khá đông vào giờ cao điểm** nhưng phục vụ vẫn nhanh, chuyên nghiệp..."*
-  - *Toan Nguyen* (Local Guide): *"Shop nhỏ, trang trí đẹp. **Xếp hàng lâu**"* (`Take out`, chờ `10–30 min`).
-  - *Kien Quoc Bui* (Local Guide): *"small corner in mPlaza... **around 24 seats**... open bar... **La Marzocco**"*.
-  - Ảnh bảng tại quầy tháng 05/2026 có thông điệp **`DON'T SKIP BREAKFAST Từ 7 AM - 11 AM`**.
+### 1.2. Hiện trường từ 7 ảnh thực tế & khoảng trống chứng từ
+- **Hóa đơn / Popular Times:** **`0` chứng từ riêng của mPlaza online** và **không có biểu đồ Popular Times** (`hasPopular: false`). Các HĐĐT công khai cùng MST `0316718291` đều thuộc chi nhánh khác (Ngô Văn Năm `1C25MVN #10049`, Ngọc Hà `1C26MAR #2399`).
+- **Tín hiệu reviews Google Maps (`[T1]`):** Đông và xếp hàng chờ `10–30 phút` giờ trưa (*Toan Nguyen*, *Hien Anh Dao*, *Bùi Thị Lệ Thúy*); `~24` chỗ ngồi, open bar, máy `La Marzocco` (*Kien Quoc Bui*); bảng quầy tháng 05/2026 ghi `DON'T SKIP BREAKFAST Từ 7 AM - 11 AM`.
+- **Ước lượng bố cục & nhân sự (`[T3]` từ 7 ảnh):** Hành lang sảnh tầng trệt chữ nhật hẹp `~5,0–5,8 m × 11–14 m` (**`~60–80 m²`**, gồm phòng `STAFF ONLY`); ca thường `1–3` người, giờ đông/giao ca `5–6` người.
+- **Thiết bị chính nhìn thấy:** `1 × La Marzocco` đen nhám, `2 × Anfim Milano`, `1 × single-dose`, hệ `4` vòi Cold Brew/Nitro kèm `4` màn hình số, tủ kính bánh (`45k–75k`), boiler `95°C`, máy làm đá công nghiệp, POS tablet + camera trần.
 
-### 1.3. Quan sát từ 7 ảnh thực tế Google Maps
-- **Vị trí & bố cục:** Mặt bằng nằm bên trong hành lang tầng trệt (bảng **`EXIT`** mở ra sảnh trong nhà mPlaza), hình chữ nhật dài hẹp gồm 2 dải song song: 1 dải bàn tròn 2–3 ghế + ghế băng (banquette) cuối quán (`~24` chỗ), 1 dải quầy bar mở hình đảo + kệ hậu + phòng `STAFF ONLY` (chứa máy làm đá công nghiệp, tủ đồ NV, xô vệ sinh).
-- **Ước lượng diện tích:** Ngang `~5,0–5,8 m` × sâu `~11–14 m` (gồm phòng `STAFF ONLY`) → **`~60–80 m²` `[T3: ước lượng thị giác từ ảnh]`** (mô hình chọn **`60 / 70 / 80 m²`**).
-- **Số nhân viên nhìn thấy cùng lúc (đếm theo đồng phục áo trắng/tạp dề navy `EH` & áo đen `EV HA`):**
-  - Ảnh giờ đông (khách xếp hàng, gần kín bàn): **`5–6` người** (`4` rõ đồng phục ở quầy/bưng khay + `1` nam áo đen `EV HA` + `1` người đeo kính đứng sát máy order).
-  - Các ảnh giờ thường/vắng: **`1–3` người**. Nhận định hợp lý là **`2–3` người/ca thường**, chồng **`5–6` người** vào khung giao ca/cao điểm trưa.
-- **Thiết bị thật thấy trên ảnh:** `1 × La Marzocco` đen nhám (`Florence`), `2 × Anfim Milano` trắng–đen (nhãn phễu *The Little Prince's Love* và *Fine Robusta Cư M'Gar*), `1 ×` máy xay single-dose nằm ngang, hệ **`4` vòi Cold Brew/Nitro kèm `4` màn hình số** (*Ethiopia*, *Fine Robusta*, *Kenya*, *Liberica*), tủ kính trưng bày bánh, boiler `95°C`, `2` ấm cổ ngỗng, bồn rửa + vòi nước lọc âm quầy, máy làm đá công nghiệp, tablet POS + máy quẹt/QR, camera gắn trần.
-- **Giá bánh thật thấy trong tủ:** **`45k · 55k · 60k · 65k` (*Salt Croissant*) `· 70k · 75k` (*... & Cheese*)**. *(Thấy xấp bill nhiệt in logo `EVERY HALF` ở ảnh vòi tap nhưng lật ngược/gấp, không đọc được `Số HĐ`).*
-
-### 1.4. Bối cảnh mật độ văn phòng & cạnh tranh quanh mPlaza (`~200–300 m` đi bộ)
-> *Nguồn bất động sản/đối thủ từ tìm kiếm web `[T2]` — chưa mở trực tiếp từng trang gốc.*
-
-- **Tháp văn phòng mPlaza Saigon (`39 Lê Duẩn`):** 21 tầng, NLA **`32.000–35.700 m²`** (*Savills / Cushman & Wakefield / JLL*), tỷ lệ lấp đầy hạng A TP.HCM **`83%–88%`** (*CBRE / Savills*), mật độ **`7–10 m²/người`** (*Maison Office*) → sức chứa ~`2.650–4.490` nhân sự đăng ký (**`~2.100–3.800` người đi làm thực tế/ngày** sau khi trừ vắng/hybrid `15%–20%`).
-- **Khối khách sạn/căn hộ dịch vụ gắn liền:** **JW Marriott Hotel & Suites Saigon** (`305` phòng KS + `260` căn hộ dịch vụ = `565 keys`, `marriott.com`).
-- **Tòa văn phòng lân cận (`~200–300 m` đi bộ):** Deutsches Haus (`33 Lê Duẩn`, `~30.000 m²` NLA), Friendship Tower (`31 Lê Duẩn`, `~13.700 m²` NLA), Diamond Plaza (`34 Lê Duẩn`, VP `~14.400–15.500 m²` NLA).
-- **Cảnh báo chia khách nội bộ & cạnh tranh:**
-  - **`Every Half Saigon Tower` (`29 Lê Duẩn`)** chỉ cách mPlaza **`~150–200 m`** → hút phần lớn khách phía đầu đường Lê Duẩn.
-  - Cùng tầng trệt/khu mPlaza đã có **Starbucks**, **Phúc Long**, và **The Coffee Bean & Tea Leaf**.
+> **Takeaway Phần 1:** Bảy ảnh thực tế đủ bác bỏ giả định kiosk `30–40 m²` của V1, nhưng thiếu bill nhiệt `iPOS` và mâu thuẫn giờ `18:00` vs `21:30` là hai lỗ hổng dữ liệu lớn nhất cần đóng bằng field check.
 
 ---
 
-## PHẦN 2: MENU BASELINE MỚI NHẤT *(ĐÃ KIỂM CHỨNG ĐỒNG GIÁ)*
+## PHẦN 2: TỔNG HỢP BIẾN ĐẦU TƯ, ĐỊNH PHÍ & LƯƠNG ĐẦY ĐỦ
+
+*Chi tiết từng dòng nằm tại Phụ lục B (`43` dòng CapEx), Phụ lục C (`8` dòng điện + `19` dòng OpEx) và [mplaza-labor.csv](./mplaza-labor.csv).*
+
+### 2.1. Tổng hợp CapEx, Đặt cọc & Khấu hao (`D&A`)
+
+| Hạng mục (Triệu VNĐ) | Thấp *(`60 m²`)* | **Cơ sở *(`70 m²`)* ** | Cao *(`80 m²`)* | Tham chiếu chi tiết |
+| :--- | :---: | :---: | :---: | :--- |
+| Thiết bị quầy bar, kho phụ & POS (`30` dòng) | `505,6` | **`714,9`** | `960,7` | Phụ lục B.1 (`[T1+T2]`) |
+| Thiết kế, thi công Grade A & nội thất (`13` dòng) | `400,0` | **`648,0`** | `942,0` | Phụ lục B.2 (`[T2+T3]`) |
+| Dự phòng thi công đêm/PCCC (`5%`) | `45,3` | **`68,1`** | `95,1` | `5% × (A + B)` |
+| **TỔNG CapEx ĐẦU TƯ BAN ĐẦU** | **`950,9`** | **`1.431,0`** | **`1.997,8`** | [mplaza-capex.csv](./mplaza-capex.csv) |
+| *Cọc `3` tháng thuê + CAM (chưa VAT — ghi BS)* | *`235,5`* | *`330,7`* | *`499,9`* | Tài sản dài hạn, không khấu hao |
+| **Tổng tiền mặt ban đầu (`CapEx + Cọc`)** | **`1.186,4`** | **`1.761,7`** | **`2.497,7`** | |
+| **Khấu hao / tháng (`D&A` — `60 / 48 / 36` tháng)** | **`15,8`** | **`29,8`** | **`55,5`** | *Nếu thuê 36th ở CS → `39,8 tr/th`* |
+
+> **Takeaway Bảng 2.1:** CapEx cơ sở `1,43 tỷ` (chưa gồm cọc `330,7 tr`) cao hơn V1 `+79%`, kéo riêng chi phí khấu hao lên `29,8 tr/tháng` và đặt gánh nặng thu hồi vốn lên lưu lượng khách thực tế.
+
+### 2.2. Chi phí mặt bằng (`Rent + CAM` — khối đế hạng A Mapletree)
+
+| Kịch bản | Diện tích | Thuê + CAM (`USD/m²`, chưa VAT) | **P&L chưa VAT (`Tr/tháng`)** | Dòng tiền gồm VAT `10%` (`Tr/tháng`) |
+| :--- | :---: | :---: | :---: | :---: |
+| **Thấp** | `60 m²` | `45 + 6,5 = 51,5` | **`78,5`** | `86,4` |
+| **Cơ sở** | `70 m²` | `55 + 7,0 = 62,0` | **`110,2`** | `121,2` |
+| **Cao** | `80 m²` | `75 + 7,0 = 82,0` | **`166,6`** | `183,3` |
+
+*(Điều khoản chuẩn `[T2]`: Base rent từ `45 USD/m²+`, CAM `6,5–7,5 USD/m²`, HĐ `3–5` năm cho F&B, cọc `3` tháng, trả theo quý. Chênh `~0,1 tr` ở cột gồm VAT so với `70 × 68,2 × 25.400 = 121,26 tr` do làm tròn bước trung gian trong CSV.)*
+
+> **Takeaway Bảng 2.2:** Ở diện tích `70 m²`, riêng tiền thuê và CAM chiếm **`48,7%` tổng định phí (`110,2 / 226,17 tr`)**, và ngốn gần **`30%` doanh thu** tại mốc `370 tr/tháng`.
+
+### 2.3. Nhân sự đầy đủ (`Total Loaded Labor` — `07:00–18:00`, hệ số FT `1,2983×`)
+
+| # | Vị trí & phân ca (Cơ sở) | Giờ/tháng | Lương Gross | BHXH DN (`21,5%`) | T13 (`8,33%`) | **Tổng Loaded** | Tầng bằng chứng |
+| :---: | :--- | :---: | :---: | :---: | :---: | :---: | :--- |
+| 1 | Store Manager (SM) | `208` | `14,50` | `3,12` | `1,21` | **`18,83`** | `[T2]` lương · `[T3]` định biên |
+| 2 | Shift Supervisor (Giám sát ca) | `208` | `10,80` | `2,32` | `0,90` | **`14,02`** | `[T2]` lương · `[T3]` định biên |
+| 3 | Barista FT #1 *(sáng / mở cửa)* | `208` | `8,50` | `1,83` | `0,71` | **`11,04`** | `[T1]` lương · `[T3]` định biên |
+| 4 | Barista FT #2 *(trưa–chiều / đóng cửa)* | `208` | `8,50` | `1,83` | `0,71` | **`11,04`** | `[T1]` lương · `[T3]` định biên |
+| 5 | Barista PT #1 *(`07:30–11:30`)* | `130` | `3,90` | `0,00` | `0,00` | **`3,90`** | `[T1]` đơn giá · `[T3]` giờ |
+| 6 | Barista PT #2 *(`10:30–14:30`)* | `130` | `3,90` | `0,00` | `0,00` | **`3,90`** | `[T1]` đơn giá · `[T3]` giờ |
+| 7 | Barista PT #3 *(giao ca / bù nghỉ FT)* | `140` | `4,20` | `0,00` | `0,00` | **`4,20`** | `[T1]` đơn giá · `[T3]` giờ |
+| **↳** | **TỔNG CƠ SỞ** *(chưa KPCĐ `2%`)* | **`1.232`** | **`54,30`** | **`9,09`** | **`3,52`** | **`66,92`** | *Thấp: `58,78` · Cao: `82,25 tr`* |
+
+*(Cộng KPCĐ `2%` FT `+0,85` = `67,77 tr`. Kịch bản Thấp `1.082h` ≈ `36,1h/ngày`; Cao `1.540h` ≈ `51,3h/ngày`. Lưu ý: nếu thực tế đóng BHXH trên lương cơ bản tách phụ cấp thì số thực chi thấp hơn nhẹ.)*
+
+> **Takeaway Bảng 2.3:** Ca mở cửa `07:00–18:00` giúp giữ lương đầy đủ ở **`66,92 tr/tháng`** (`~18,1%` tại mốc `370 tr`), nhưng nếu xác minh thực tế mở tới `21:30`, khoản này sẽ đội lên đáng kể.
+
+### 2.4. Tổng hợp Định phí OpEx (`19` dòng — xem Phụ lục C)
+
+| Nhóm OpEx cố định (Triệu VNĐ/tháng, chưa VAT) | Thấp | **Cơ sở** | Cao | Ghi chú chính |
+| :--- | :---: | :---: | :---: | :--- |
+| Điện thiết bị, chiếu sáng & HVAC riêng | `3,96` | **`6,42`** | `9,45` | EVN `01/11/2026` — đóng `18:00` né cao điểm `5.313đ/kWh` |
+| Nước, Internet, iPOS, POS NH & bảo hiểm | `1,76` | **`2,76`** | `4,29` | SAWACO, `iPOS FABi`, cháy nổ & trách nhiệm |
+| Vệ sinh, bảo trì máy, lọc nước, diệt côn trùng & N2 | `2,70` | **`4,65`** | `7,25` | `La Marzocco`, `Pentair`, khí `N2` 4 vòi |
+| Gửi xe NV (`480k/xe`), MKT sảnh, rác & dự phòng | `3,24` | **`5,42`** | `9,20` | `3 / 4 / 5` xe tại mPlaza + sampling tại chỗ |
+| **TỔNG ĐỊNH PHÍ OpEx (chưa VAT)** | **`11,66`** | **`19,25`** | **`30,19`** | Đối chiếu đủ 19 dòng tại Phụ lục C.2 |
+
+*(Tổng từng nhóm khớp tuyệt đối với 19 dòng chi tiết tại Phụ lục C.2 và `mplaza-opex.csv`: `11,66` / `19,25` / `30,19`.)*
+
+> **Takeaway Bảng 2.4:** Định phí OpEx (`19,25 tr`) chỉ chiếm **`8,5%`** tổng định phí; lợi thế rõ nhất là việc đóng cửa lúc `18:00` giúp né phần lớn khung điện cao điểm `+72%` (`17:30–22:30`).
+
+---
+
+## PHẦN 3: BIẾN PHÍ (`COGS` + `VAR OpEx`) & BIÊN ĐÓNG GÓP
+
+*Xác minh menu đồng giá tại 4 chi nhánh (`mPlaza`, `Thi Sách`, `Saigon Riverside`, `Sala`) trên `beFood` nằm ở **Phụ lục A**. Chi tiết 30 món COGS nằm ở **Phụ lục D**.*
+
+| Cấu phần `%` trên Net Sales (`Net = Gross ÷ 1,08 × 0,96`) | Thấp | **Cơ sở** | Cao | Ghi chú chính |
+| :--- | :---: | :---: | :---: | :--- |
+| COGS lý thuyết theo mix 30 món `beFood` | — | **`24,72%`** | — | Giá TB `66.650đ` Gross / `59.244đ` Net; `~1,62–1,65` món/bill → `Net AOV ~96k` |
+| Hao hụt thực tế (xả cối, sữa hết hạn, đồ uống ca NV) | — | **`+3,94%`** | — | Đưa về Actual COGS % |
+| **Actual COGS %** | **`27,16%`** | **`28,66%`** | **`30,16%`** | Đổi miễn phí sữa yến mạch Oatside tiết kiệm `~3.500đ/ly` so với Meiji |
+| Hoa hồng App giao hàng *(Grab/Shopee/beFood)* | `2,20%` | **`4,80%`** | `8,10%` | Tỷ trọng App `10%×22%` / `20%×24%` / `30%×27%` |
+| Phí quẹt thẻ / QR + xuất HĐĐT `M-Invoice` | `0,56%` | **`0,76%`** | `1,06%` | Card/QR `0,30/0,50/0,80%` + `~250đ/HĐ` (`0,26%`) |
+| **TỔNG BIẾN PHÍ (`COGS + Var OpEx`)** | **`29,92%`** | **`34,22%`** | **`39,32%`** | CTCP tự kê khai VAT, không chịu khấu trừ hộ `4,5%` |
+| **BIÊN ĐÓNG GÓP (`Contribution Margin %`)** | **`70,08%`** | **`65,78%`** | **`60,68%`** | Cơ sở giữ `65,78đ` trên mỗi `100đ` Net Sales để bù định phí |
+
+> **Takeaway Phần 3:** Chính sách đồng giá và miễn phí đổi sữa yến mạch giúp giữ `Actual COGS` ở mức gọn **`28,66%`**, nhưng hoa hồng app giao hàng (`4,80%`) nhanh chóng kéo **Biên đóng góp xuống `65,78%`** (và còn `60,68%` nếu tỷ trọng app lên `30%`).
+
+---
+
+## PHẦN 4: ĐIỂM HÒA VỐN, MA TRẬN ĐỘ NHẠY & PAYBACK CAPEX
+
+### 4.1. Tổng hợp Điểm hòa vốn (`P&L chuẩn chưa VAT`)
+Chi tiết đầy đủ dạng CSV: [mplaza-pnl-breakeven.csv](./mplaza-pnl-breakeven.csv).
+
+- **Thấp (`60 m²`):** `EBITDA = 0` = **`212,5 tr`** · `EBIT = 0` = **`235,1 tr` Net** (`~264,5 tr` Gross) · Mục tiêu `15%` EBIT = **`299,1 tr` Net** (`104 bill/ngày`).
+- **Cơ sở (`70 m²`):** `EBITDA = 0` = **`298,5 tr`** · `EBIT = 0` = **`343,8 tr` Net** (`~386,8 tr` Gross; *tính dòng tiền gồm VAT 10% tiền thuê cần `360,6 tr` Net*) · Mục tiêu `15%` EBIT = **`445,4 tr` Net** (`155 bill/ngày`).
+- **Cao (`80 m²`):** `EBITDA = 0` = **`459,9 tr`** · `EBIT = 0` = **`551,3 tr` Net** (`~620,2 tr` Gross) · Mục tiêu `15%` EBIT = **`732,4 tr` Net** (`254 bill/ngày`).
+
+### 4.2. Ma trận Độ nhạy (`30` ngày/tháng, `Net AOV = 96.000đ`)
+
+| Bill / ngày | Net Sales (`Tr/tháng`) | **Thấp (`60 m²`)**<br>*Store EBIT (%)* | **Cơ sở (`70 m²`)**<br>*Store EBIT (%)* | **Cơ sở**<br>*Store EBITDA* | **Cơ sở**<br>*Payback CapEx* | **Cao (`80 m²`)**<br>*Store EBIT (%)* |
+| :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+| **`90`** | `259,2` | `+16,9` (`+6,5%`) | `-55,7` (`-21,5%`) | `-25,9` | *Âm* | `-177,3` (`-68,4%`) |
+| **`110`** | `316,8` | `+57,3` (`+18,1%`) | `-17,8` (`-5,6%`) | `+12,0` | `119,0 th` | `-142,3` (`-44,9%`) |
+| **`119`** *(Hòa vốn CS)* | `342,7` | `+75,4` (`+22,0%`) | **`-0,7` (`-0,2%`)** | `+29,1` | `49,2 th` | `-126,6` (`-36,9%`) |
+| **`128`** *(~V1 `370 tr`)* | `368,6` | `+93,6` (`+25,4%`) | **`+16,3` (`+4,4%`)** | `+46,1` | `31,0 th` | `-110,8` (`-30,1%`) |
+| **`140`** | `403,2` | `+117,8` (`+29,2%`) | `+39,1` (`+9,7%`) | `+68,9` | `20,8 th` | `-89,9` (`-22,3%`) |
+| **`155`** *(~DSG `15%`)* | `446,4` | `+148,1` (`+33,2%`) | **`+67,5` (`+15,1%`)** | `+97,3` | **`14,7 th`** | `-63,7` (`-14,3%`) |
+| **`175`** | `504,0` | `+188,5` (`+37,4%`) | `+105,4` (`+20,9%`) | `+135,2` | `10,6 th` | `-28,7` (`-5,7%`) |
+| **`200`** | `576,0` | `+238,9` (`+41,5%`) | `+152,7` (`+26,5%`) | `+182,5` | `7,8 th` | `+15,0` (`+2,6%`) |
+
+*(Công thức **Payback = `CapEx ÷ Store EBITDA`**, với CapEx Cơ sở `1.431,0 tr`.)*
+
+> **Takeaway Bảng 4.2:** Sai số diện tích chỉ `±10 m²` làm điểm hòa vốn dịch chuyển cực mạnh (`82 → 119 → 191 bill/ngày`); tại kịch bản Cơ sở, biên an toàn từ mốc `155 bill` (`15% EBIT`) xuống lỗ (`119 bill`) chỉ là `36 bill/ngày` (`-23%`).
+
+---
+
+## PHẦN 5: ĐỐI CHẤT RỦI RO CẠNH TRANH & CHIA KHÁCH NỘI BỘ VỚI NGƯỠNG HÒA VỐN (`D5`)
+
+> *Nguồn bất động sản/đối thủ từ tìm kiếm web `[T2]` — chưa mở trực tiếp từng trang gốc.*
+
+- **Quy mô tập khách ngay trong tòa nhà:** Tháp văn phòng **mPlaza Saigon (`39 Lê Duẩn`)** có 21 tầng, NLA **`32.000–35.700 m²`**, lấp đầy **`83%–88%`**, mật độ **`7–10 m²/người`** → **`~2.100–3.800` người đi làm thực tế/ngày** *(trừ vắng/hybrid `15%–20%`)*. Cộng thêm khối khách sạn/căn hộ **JW Marriott (`565 keys`)** và ba tòa kế cận trong bán kính `200–300 m` (**Deutsches Haus `30.000 m²`**, **Friendship Tower `13.700 m²`**, **Diamond Plaza `14.400–15.500 m²`**).
+- **Đối chiếu trực tiếp thị phần cần đạt so với tập khách nội khu mPlaza:**
+
+| Ngưỡng mục tiêu (`Cơ sở 70 m²`, `Net AOV 96k`) | Bill/ngày cần đạt | Tỷ lệ chuyển đổi trên **`2.100–3.800` dân VP mPlaza** *(nếu 100% nội khu)* | Rủi ro cạnh tranh trực tiếp làm giảm tỷ lệ này |
+| :--- | :---: | :---: | :--- |
+| **Hòa vốn `EBIT = 0` (`30` ngày/tháng)** | **`119 bill`** | **`3,1% – 5,7%`** | Đã có **Starbucks, Phúc Long, The Coffee Bean & Tea Leaf** cùng sảnh trệt/khu mPlaza |
+| **Hòa vốn `EBIT = 0` (`26` ngày/tháng — nghỉ CN)** | **`138 bill`** | **`3,6% – 6,6%`** | **Every Half Saigon Tower (`29 Lê Duẩn`)** cách `~150–200 m`, hút trước khách phía đầu đường Lê Duẩn |
+| **Đạt biên `15%` Store EBIT (`30` ngày)** | **`155 bill`** | **`4,1% – 7,4%`** | Với tốc độ chờ `10–30 phút` giờ trưa (*reviews Google Maps*), công suất quầy có thể chặn trần bill/ngày |
+
+> **Takeaway Phần 5 (Rebuttal):** Nếu không có khách ngoài tòa nhà, mPlaza phải thắng **`~4,1%–7,4%` toàn bộ dân văn phòng nội khu mỗi ngày** để chạm `15%` EBIT dù bị **Saigon Tower** chia khách cách `150–200 m` và đứng sát 3 chuỗi lớn. Con số `155 bill/ngày` không hề dễ nếu cuối tuần vắng khách hoặc giờ trưa kẹt hàng chờ `10–30` phút — biến kiểm chứng quan trọng nhất vẫn là **`Số HĐ` cuối ngày**.
+
+---
+
+## PHẦN 6: SỔ NGUỒN & CHECKLIST KIỂM CHỨNG THỰC ĐỊA (`15` PHÚT)
+
+### 6.1. Phân loại nguồn
+- **Truy cập trực tiếp trong phiên (`BROWSER_HOST_FACTS`):** `google.com` (Google Maps hồ sơ, giờ mở cửa, 73 reviews, ảnh menu), `everyhalf.vn` (`/location`, `/en/location`, `/page/store`, `/product`), `food.be.com.vn` (beFood đối chiếu giá 4 chi nhánh), `coffeemenuz.com`.
+- **Ảnh do người dùng cung cấp (7 ảnh Google Maps):** xác nhận thiết bị (`La Marzocco`, `2× Anfim Milano`, `single-dose`, `4` vòi tap, tủ bánh, máy làm đá), giá bánh `45k–75k`, số nhân sự `5–6` người lúc đông / `1–3` người giờ thường, bố cục `~24` chỗ + `STAFF ONLY`.
+- **Tham khảo qua tìm kiếm web (`[T2]` — chưa mở trực tiếp từng domain):** JLL / Savills / CBRE / Cushman & Wakefield / Office Saigon / Saigon Office / Galaxy Office / SeeTheSpace / Maison Office; EVN / `evnspc.vn` / `luatvietnam.vn` / `vioit.org.vn`; `sawaco.com.vn`; Viettel / FPT / VNPT; `ipos.vn` / `posapp.vn` / `heypeko.com` / `delfi.com.vn` / `loopin.one` / `sapo.vn`; các nhà cung cấp máy pha/thiết bị & nguyên liệu (`lamarzoccovietnam.com`, `kiennambarista.com`, `phadincoffee.com`, `baristashop.com.vn`, `vietblend.vn`, `homebarista.vn`, `ditek.vn`, `ducminhhoreca.com`, `kegoutlet.com`, `dienmaybigstar.com`, `meta.vn`, `beptoancau.com`, `thienbinhgroup.com`, `anybuy.vn`, `tanlocphat.vn`, `karofivietnam.vn`, `icup.vn`, `fellow.vn`, `sieuthicafe.vn`, `thegioisonsi.com`, `dedcor.vn`, `vsggas.vn`, `khitinhkhiet24h.com`, `cubes-asia.com`, `vinbarista.com`, `khutrungtoancau.vn`, `cleanwatersolutions.vn`, `newtec.vn`, `azbaohiem.com`); tuyển dụng (`viecoday.com`, `chotca.com`, `vieclam24h.vn`, `jobsgo.vn`, `careerviet.vn`, `hoteljob.vn`, `indeed.com`).
+- **Tài liệu nội bộ repo:** [01-monthly-financial-statements.md](../01-monthly-financial-statements.md), [02-bottom-up-workings-and-assumptions.md](../02-bottom-up-workings-and-assumptions.md), [03-source-register-and-evidence-audit.md](../03-source-register-and-evidence-audit.md), [stage2-demand.json](../contracts/stage2-demand.json).
+
+### 6.2. Checklist 3 việc nhỏ nhất để khóa nốt các biến `[T3]`
+1. **Gọi `0838 999 057`:** chốt giờ mở–đóng T2–T6 và T7–CN (**`18:00`** hay **`21:30`**) → khóa số ngày/tháng, ca tối và khung giá điện cao điểm.
+2. **Mua `1` ly lúc `~17:45` ngày thường** (và `1` lần cuối tuần nếu quán mở): đọc 4 số cuối **`Số HĐ`** (`DDxxxx`) trên bill nhiệt `iPOS.vn` → so thẳng với mốc hòa vốn **`119–138 bill/ngày`** và mốc **`155 bill/ngày`** (`15%` EBIT).
+3. **Quan sát nhanh lúc nhận nước:** đếm gạch sàn để chốt `m²` thật của `Unit 10C`, nhìn model trên mặt trước `La Marzocco` & `Anfim`, và đếm số barista mặc đồng phục trong ca.
+
+---
+
+## PHỤ LỤC A: MENU BASELINE ĐẦY ĐỦ (`beFood` — ĐÃ KIỂM CHỨNG ĐỒNG GIÁ 4 CHI NHÁNH)
 
 Đối chiếu trực tiếp trên **`food.be.com.vn` (beFood)** giữa **4 chi nhánh** (**mPlaza**, **Thi Sách**, **Saigon Riverside**, **Sala**) xác nhận: **mọi món đồ uống và bánh ngọt đều đồng giá 100%, mPlaza không đắt hơn chi nhánh khác.** Riêng website **`everyhalf.vn`** chỉ bán online 27 sản phẩm CPG (không đăng menu đồ uống/bánh; `/menu` và `/page/espresso-bar` đang trống).
 
@@ -121,11 +244,11 @@
 
 ---
 
-## PHẦN 3: DỰ TOÁN CAPEX & KHẤU HAO (`D&A`) — `43` DÒNG (`1 item = 1 row`)
+## PHỤ LỤC B: DỰ TOÁN CAPEX CHI TIẾT `43` DÒNG (`1 item = 1 row`)
 
-Chi tiết đầy đủ dạng CSV: [mplaza-capex.csv](./mplaza-capex.csv). *(Đơn vị: **Triệu VNĐ** | Chưa đọc được model in nhỏ trên máy nên chia 3 kịch bản Thấp / Cơ sở / Cao).*
+Chi tiết dạng CSV: [mplaza-capex.csv](./mplaza-capex.csv). *(Đơn vị: **Triệu VNĐ**).*
 
-### 3.1. Thiết bị quầy bar, kho phụ & công nghệ (Mục A)
+### B.1. Thiết bị quầy bar, kho phụ & công nghệ (`30` dòng)
 
 | # | Hạng mục thiết bị | Thấp | **Cơ sở** | Cao | Bằng chứng & ghi chú `[T2]` |
 | :---: | :--- | :---: | :---: | :---: | :--- |
@@ -161,7 +284,7 @@ Chi tiết đầy đủ dạng CSV: [mplaza-capex.csv](./mplaza-capex.csv). *(Đ
 | 30 | Hệ thống loa & ampli nhạc nền | `3,0` | **`5,0`** | `8,0` | `T2+T3` · Loa âm trần / gắn tường |
 | **↳** | **Tổng phụ A (Thiết bị)** | **`505,6`** | **`714,9`** | **`960,7`** | |
 
-### 3.2. Thiết kế, thi công Grade A & nội thất rời (Mục B)
+### B.2. Thiết kế, thi công Grade A & nội thất rời (`13` dòng)
 
 | # | Hạng mục xây dựng & nội thất *(`60 / 70 / 80 m²`)* | Thấp | **Cơ sở** | Cao |
 | :---: | :--- | :---: | :---: | :---: |
@@ -180,67 +303,15 @@ Chi tiết đầy đủ dạng CSV: [mplaza-capex.csv](./mplaza-capex.csv). *(Đ
 | 43 | Ly gốm/thủy tinh, khay bưng & kệ hàng merch ban đầu | `10,0` | **`18,0`** | `26,0` |
 | **↳** | **Tổng phụ B (Thiết kế + Thi công + Nội thất)** | **`400,0`** | **`648,0`** | **`942,0`** |
 
-### 3.3. Tổng CapEx, Đặt cọc & Khấu hao (`D&A`)
-
-| Chỉ tiêu (Triệu VNĐ) | Thấp *(`60 m²`)* | **Cơ sở *(`70 m²`)* ** | Cao *(`80 m²`)* |
-| :--- | :---: | :---: | :---: |
-| Tổng phụ CapEx (`A + B`) | `905,6` | **`1.362,9`** | `1.902,7` |
-| Dự phòng phát sinh thi công đêm/PCCC (`5%`) | `45,3` | **`68,1`** | `95,1` |
-| **TỔNG CapEx ĐẦU TƯ BAN ĐẦU** | **`950,9`** | **`1.431,0`** | **`1.997,8`** |
-| *Cọc `3` tháng (thuê + CAM, chưa VAT — ghi Tài sản dài hạn BS)* | *`235,5`* | *`330,7`* | *`499,9`* |
-| **Tổng tiền mặt ban đầu (`CapEx + Cọc`)** | **`1.186,4`** | **`1.761,7`** | **`2.497,7`** |
-| **Khấu hao / tháng (`D&A` — `60 / 48 / 36` tháng)** | **`15,8`** | **`29,8`** | **`55,5`** |
-
-*(Độ nhạy khấu hao ở CapEx Cơ sở `1.431,0 tr`: thuê `36` tháng → `39,8 tr/tháng`; `48` tháng → **`29,8 tr/tháng`**; `60` tháng → `23,9 tr/tháng`.)*
-
 ---
 
-## PHẦN 4: CHI PHÍ MẶT BẰNG (`RENT + CAM`) — `UNIT 10C`
+## PHỤ LỤC C: CHI TIẾT ĐIỆN NĂNG (`8` DÒNG) & ĐỊNH/BIẾN PHÍ `OpEx` (`22` DÒNG)
 
-Điều khoản khối đế thương mại mPlaza Saigon (Mapletree quản lý; nguồn tìm kiếm web `[T2]`: `joneslanglasalle.com.vn`, `savills.com.vn`, `cbrevietnam.com`, `officesaigon.vn`, `saigonoffice.com.vn`, `galaxyoffice.vn`, `seethespace.vn`):
-- **Giá thuê cơ sở (Base Rent):** tham khảo từ **`45 USD/m²/tháng` trở lên** (giá chốt riêng từng lô là `Price on Application`, không công bố công khai).
-- **Phí quản lý (CAM):** **`6,50 – 7,50 USD/m²/tháng`** (chuẩn LEED Platinum, chưa VAT).
-- **Thuế VAT:** `10%` · **Kỳ hạn HĐ:** tối thiểu `2–3` năm (F&B thường `3–5` năm) · **Đặt cọc:** `3` tháng tiền thuê + CAM · **Thanh toán:** theo quý.
+Chi tiết dạng CSV: [mplaza-opex.csv](./mplaza-opex.csv). Không tính trùng Rent, Labor, bao bì/ly (trong COGS) và D&A.
 
-| Kịch bản | Diện tích | Thuê + CAM (`USD/m²`, chưa VAT) | **P&L chưa VAT (`Tr/tháng`)** | Dòng tiền gồm VAT `10%` (`Tr/tháng`) |
-| :--- | :---: | :---: | :---: | :---: |
-| **Thấp** | `60 m²` | `45 + 6,5 = 51,5` | **`78,5`** | `86,4` |
-| **Cơ sở** | `70 m²` | `55 + 7,0 = 62,0` | **`110,2`** | `121,2` |
-| **Cao** | `80 m²` | `75 + 7,0 = 82,0` | **`166,6`** | `183,3` |
-
-*(Ghi chú: chênh `~0,1 tr` ở cột gồm VAT so với phép nhân trực tiếp chưa làm tròn `70 × 68,2 × 25.400 = 121,26 tr` là do làm tròn bước `Rent ex-VAT` về 1 số lẻ trong CSV).*
-
----
-
-## PHẦN 5: BẢNG LƯƠNG `TOTAL LOADED LABOR` (`1 vị trí = 1 dòng`)
-
-Chi tiết đầy đủ dạng CSV: [mplaza-labor.csv](./mplaza-labor.csv).
-Khung vận hành: mở **`07:00–18:00`** (`~12h/ngày` tính cả mở/đóng, `30` ngày/tháng), **ca thường `2–3` người**, **đỉnh trưa/giao ca `5–6` người**. Hệ số Loaded cho Full-time = **BHXH/BHYT/BHTN DN `21,5%`** + **trích trước lương T13 `8,33%`** = **`1,2983×` (`~1,30×`)**.
-
-| # | Vị trí & phân ca (Cơ sở) | Giờ/tháng | Lương Gross | BHXH DN (`21,5%`) | T13 (`8,33%`) | **Tổng Loaded** | Tầng bằng chứng (tách rõ!) |
-| :---: | :--- | :---: | :---: | :---: | :---: | :---: | :--- |
-| 1 | Store Manager (SM) | `208` | `14,50` | `3,12` | `1,21` | **`18,83`** | **`[T2]` lương · `[T3]` định biên** *(tin tuyển ghi Thỏa thuận)* |
-| 2 | Shift Supervisor (Giám sát ca) | `208` | `10,80` | `2,32` | `0,90` | **`14,02`** | **`[T2]` lương · `[T3]` định biên** *(tin tuyển ghi Thỏa thuận)* |
-| 3 | Barista FT #1 *(sáng / mở cửa)* | `208` | `8,50` | `1,83` | `0,71` | **`11,04`** | **`[T1]` lương · `[T3]` định biên** *(repo S10: `7–10tr`; tin hiện tại `6–9tr`)* |
-| 4 | Barista FT #2 *(trưa–chiều / đóng cửa)* | `208` | `8,50` | `1,83` | `0,71` | **`11,04`** | **`[T1]` lương · `[T3]` định biên** *(repo S10: `7–10tr`; tin hiện tại `6–9tr`)* |
-| 5 | Barista PT #1 *(`07:30–11:30`)* | `130` | `3,90` | `0,00` | `0,00` | **`3,90`** | **`[T1]` đơn giá · `[T3]` giờ** *(`28–33k/h`, `viecoday`, `chotca`)* |
-| 6 | Barista PT #2 *(`10:30–14:30`)* | `130` | `3,90` | `0,00` | `0,00` | **`3,90`** | **`[T1]` đơn giá · `[T3]` giờ** *(`28–33k/h`, `viecoday`, `chotca`)* |
-| 7 | Barista PT #3 *(giao ca / bù nghỉ FT)* | `140` | `4,20` | `0,00` | `0,00` | **`4,20`** | **`[T1]` đơn giá · `[T3]` giờ** *(`28–33k/h`, `viecoday`, `chotca`)* |
-| **↳** | **TỔNG CƠ SỞ** *(chưa gồm KPCĐ `2%`)* | **`1.232`** | **`54,30`** | **`9,09`** | **`3,52`** | **`66,92`** | *`41,1h/ngày`; cộng KPCĐ `2%` FT (`+0,85`) = `67,77 tr`* |
-
-- **Kịch bản Thấp** (`1 SM 14,0 + 3 FT 8,5 + 250h PT = 1.082h` ≈ `36,1h/ngày`): **`58,78 tr/tháng`**.
-- **Kịch bản Cao** (`1 SM 15,5 + 1 Sup 10,8 + 3 FT 8,5 + 500h PT = 1.540h` ≈ `51,3h/ngày`): **`82,25 tr/tháng`**.
-- *Lưu ý trung thực:* chế độ BHXH, phép năm, lương T13, thưởng doanh thu và đơn giá PT/FT là `[T1]`; lương SM/Sup là `[T2]`; riêng định biên ca mPlaza là `[T3]`. Nếu công ty chỉ đóng BHXH trên lương cơ bản tách khỏi phụ cấp, số BHXH thực tế có thể thấp hơn chút.
-
----
-
-## PHẦN 6: BẢNG `OpEx` (`1 khoản = 1 dòng`, CHƯA VAT)
-
-Chi tiết đầy đủ dạng CSV: [mplaza-opex.csv](./mplaza-opex.csv). Không tính trùng Rent, Labor, bao bì/ly (trong COGS) và D&A.
-
-### 6.1. Điện năng từng thiết bị *(biểu giá điện kinh doanh hạ áp EVN từ `01/11/2026`, chưa VAT 10%)*
+### C.1. Điện năng từng thiết bị *(biểu giá EVN hạ áp từ `01/11/2026`, chưa VAT 10%)*
 - Bình thường (`06:00–17:30` & `22:30–24:00`; CN cả ngày): `3.089đ/kWh` · Thấp điểm (`00:00–06:00`): `1.880đ/kWh` · Cao điểm (`17:30–22:30` T2–T7): `5.313đ/kWh` (`evnspc.vn`, `luatvietnam.vn`, `vioit.org.vn`).
-- **Nhờ đóng cửa `18:00`, quán né gần hết giờ cao điểm** — bình quân gia quyền ban ngày **`~3.177đ/kWh`**, lạnh `24/7` **`~3.188đ/kWh`**.
+- **Đóng cửa `18:00` né gần hết giờ cao điểm** — bình quân gia quyền ban ngày **`~3.177đ/kWh`**, lạnh `24/7` **`~3.188đ/kWh`**.
 
 | Thiết bị | `kWh/ngày` *(Thấp / CS / Cao)* | Thấp | **Cơ sở** | Cao |
 | :--- | :---: | :---: | :---: | :---: |
@@ -254,11 +325,11 @@ Chi tiết đầy đủ dạng CSV: [mplaza-opex.csv](./mplaza-opex.csv). Không
 | Đèn trần L-shape + spotlight + `4` màn hình tap + POS/loa | `5 / 7 / 10` | `0,48` | **`0,67`** | `0,95` |
 | **Tổng điện thiết bị & chiếu sáng** | **`1.242 / 1.716 / 2.220` kWh/tháng** | **`3,96`** | **`5,47`** | **`7,07`** |
 
-### 6.2. Định phí OpEx (`19` dòng — Triệu VNĐ/tháng)
+### C.2. Định phí OpEx (`19` dòng — Triệu VNĐ/tháng)
 
 | # | Khoản mục | Thấp | **Cơ sở** | Cao | Căn cứ đơn giá `[T2]` |
 | :---: | :--- | :---: | :---: | :---: | :--- |
-| 1 | Tiền điện thiết bị & chiếu sáng | `3,96` | **`5,47`** | `7,07` | Bảng 6.1 (EVN `01/11/2026`) |
+| 1 | Tiền điện thiết bị & chiếu sáng | `3,96` | **`5,47`** | `7,07` | Bảng C.1 (EVN `01/11/2026`) |
 | 2 | Phụ phí điện lạnh / HVAC riêng *(ngoài CAM)* | `0,00` | **`0,95`** | `2,38` | `0 / 10 / 25 kWh/ngày` |
 | 3 | Nước sạch + thoát nước thải (`SAWACO`) | `0,69` | **`0,97`** | `1,38` | `27.690đ/m³` chưa VAT × `25/35/50 m³` |
 | 4 | Internet cáp quang doanh nghiệp | `0,35` | **`0,50`** | `0,80` | *Viettel PRO / FPT Biz* |
@@ -279,7 +350,7 @@ Chi tiết đầy đủ dạng CSV: [mplaza-opex.csv](./mplaza-opex.csv). Không
 | 19 | Dự phòng sửa chữa lặt vặt | `0,50` | **`1,00`** | `2,00` | Ước `[T3]` |
 | **↳** | **TỔNG ĐỊNH PHÍ OpEx (chưa VAT)** | **`11,66`** | **`19,25`** | **`30,19`** | |
 
-### 6.3. Biến phí OpEx (`3` dòng — `%` trên Net Sales)
+### C.3. Biến phí OpEx (`3` dòng — `%` trên Net Sales)
 
 | # | Khoản mục | Thấp | **Cơ sở** | Cao | Căn cứ `[T2+T3]` |
 | :---: | :--- | :---: | :---: | :---: | :--- |
@@ -290,10 +361,9 @@ Chi tiết đầy đủ dạng CSV: [mplaza-opex.csv](./mplaza-opex.csv). Không
 
 ---
 
-## PHẦN 7: BẢNG `% COGS` THEO MENU BASELINE `beFood` (`30` DÒNG, `1 món = 1 dòng`)
+## PHỤ LỤC D: `% COGS` THEO MENU BASELINE `beFood` (`30` DÒNG, `1 món = 1 dòng`)
 
-Chi tiết đầy đủ dạng CSV: [mplaza-cogs-menu.csv](./mplaza-cogs-menu.csv).
-Công thức: `Net = Gross ÷ 1,08 × 0,96`. Đơn giá sỉ `[T2]` từ [02-bottom-up-workings-and-assumptions.md](../02-bottom-up-workings-and-assumptions.md).
+Chi tiết dạng CSV: [mplaza-cogs-menu.csv](./mplaza-cogs-menu.csv). Công thức: `Net = Gross ÷ 1,08 × 0,96`. Đơn giá sỉ `[T2]` từ [02-bottom-up-workings-and-assumptions.md](../02-bottom-up-workings-and-assumptions.md).
 
 | # | Nhóm | Tên món (`beFood`) | Gross | Net | COGS (`đ`) | `COGS %` | Mix `%` `[T3]` | Đóng góp |
 | :---: | :--- | :--- | :---: | :---: | :---: | :---: | :---: | :---: |
@@ -332,44 +402,3 @@ Công thức: `Net = Gross ÷ 1,08 × 0,96`. Đơn giá sỉ `[T2]` từ [02-bot
 | **↳** | **CHỐT** | **Actual COGS % (Cơ sở)** *(Thấp `27,16%` / Cao `30,16%`)* | — | — | — | — | — | **`28,66%`** |
 
 *(Kiểm chứng chéo `Net AOV`: với giá TB `66.650đ` Gross / `59.244đ` Net mỗi món, `~1,62–1,65 món/bill` cho ra **`Net AOV ≈ 96.000–97.800đ`** — khớp mốc `96.000đ`.)*
-
----
-
-## PHẦN 8: ĐIỂM HÒA VỐN, MA TRẬN ĐỘ NHẠY & PAYBACK CAPEX
-
-### 8.1. Tổng hợp Điểm hòa vốn (`P&L chuẩn chưa VAT`)
-Chi tiết đầy đủ dạng CSV: [mplaza-pnl-breakeven.csv](./mplaza-pnl-breakeven.csv).
-
-- **Thấp (`60 m²`):** `EBITDA = 0` = **`212,5 tr`** · `EBIT = 0` = **`235,1 tr` Net** (`~264,5 tr` Gross) · Mục tiêu `15%` EBIT = **`299,1 tr` Net**
-- **Cơ sở (`70 m²`):** `EBITDA = 0` = **`298,5 tr`** · `EBIT = 0` = **`343,8 tr` Net** (`~386,8 tr` Gross; *nếu tính dòng tiền gồm VAT 10% tiền thuê thì cần `360,6 tr` Net*) · Mục tiêu `15%` EBIT = **`445,4 tr` Net**
-- **Cao (`80 m²`):** `EBITDA = 0` = **`459,9 tr`** · `EBIT = 0` = **`551,3 tr` Net** (`~620,2 tr` Gross) · Mục tiêu `15%` EBIT = **`732,4 tr` Net**
-
-### 8.2. Ma trận Độ nhạy (`30` ngày/tháng, `Net AOV = 96.000đ`)
-
-| Bill / ngày | Net Sales (`Tr/tháng`) | **Thấp (`60 m²`)**<br>*Store EBIT (%)* | **Cơ sở (`70 m²`)**<br>*Store EBIT (%)* | **Cơ sở**<br>*Store EBITDA* | **Cơ sở**<br>*Payback CapEx* | **Cao (`80 m²`)**<br>*Store EBIT (%)* |
-| :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| **`90`** | `259,2` | `+16,9` (`+6,5%`) | `-55,7` (`-21,5%`) | `-25,9` | *Âm* | `-177,3` (`-68,4%`) |
-| **`110`** | `316,8` | `+57,3` (`+18,1%`) | `-17,8` (`-5,6%`) | `+12,0` | `119,0 th` | `-142,3` (`-44,9%`) |
-| **`119`** *(Hòa vốn CS)* | `342,7` | `+75,4` (`+22,0%`) | **`-0,7` (`-0,2%`)** | `+29,1` | `49,2 th` | `-126,6` (`-36,9%`) |
-| **`128`** *(~V1 `370 tr`)* | `368,6` | `+93,6` (`+25,4%`) | **`+16,3` (`+4,4%`)** | `+46,1` | `31,0 th` | `-110,8` (`-30,1%`) |
-| **`140`** | `403,2` | `+117,8` (`+29,2%`) | `+39,1` (`+9,7%`) | `+68,9` | `20,8 th` | `-89,9` (`-22,3%`) |
-| **`155`** *(~DSG `15%`)* | `446,4` | `+148,1` (`+33,2%`) | **`+67,5` (`+15,1%`)** | `+97,3` | **`14,7 th`** | `-63,7` (`-14,3%`) |
-| **`175`** | `504,0` | `+188,5` (`+37,4%`) | `+105,4` (`+20,9%`) | `+135,2` | `10,6 th` | `-28,7` (`-5,7%`) |
-| **`200`** | `576,0` | `+238,9` (`+41,5%`) | `+152,7` (`+26,5%`) | `+182,5` | `7,8 th` | `+15,0` (`+2,6%`) |
-
-*(Ngưỡng **Payback = `CapEx ÷ Store EBITDA`**, với CapEx Cơ sở `1.431,0 tr`.)*
-
----
-
-## PHẦN 9: SỔ NGUỒN & CHECKLIST KIỂM CHỨNG THỰC ĐỊA (`15` PHÚT)
-
-### 9.1. Phân loại nguồn
-- **Truy cập trực tiếp trong phiên (`BROWSER_HOST_FACTS`):** `google.com` (Google Maps hồ sơ, giờ mở cửa, 73 reviews, ảnh menu), `everyhalf.vn` (`/location`, `/en/location`, `/page/store`, `/product`), `food.be.com.vn` (beFood đối chiếu giá 4 chi nhánh), `coffeemenuz.com`.
-- **Ảnh do người dùng cung cấp (7 ảnh Google Maps):** xác nhận thiết bị (`La Marzocco`, `2× Anfim Milano`, `single-dose`, `4` vòi tap, tủ bánh, máy làm đá), giá bánh `45k–75k`, số nhân sự `5–6` người lúc đông / `1–3` người giờ thường, bố cục `~24` chỗ + `STAFF ONLY`.
-- **Tham khảo qua tìm kiếm web (`[T2]` — chưa mở trực tiếp từng domain):** JLL / Savills / CBRE / Cushman & Wakefield / Office Saigon / Saigon Office / Galaxy Office / SeeTheSpace / Maison Office (thông số tòa nhà mPlaza, giá thuê, CAM, phí gửi xe `480k/xe`); EVN / `evnspc.vn` / `luatvietnam.vn` / `vioit.org.vn` (biểu điện `01/11/2026`); `sawaco.com.vn`; Viettel / FPT / VNPT; `ipos.vn` / `posapp.vn` / `heypeko.com` / `delfi.com.vn` / `loopin.one` / `sapo.vn`; `lamarzoccovietnam.com` / `kiennambarista.com` / `phadincoffee.com` / `baristashop.com.vn` / `vietblend.vn` / `homebarista.vn` / `ditek.vn` / `ducminhhoreca.com` / `kegoutlet.com` / `dienmaybigstar.com` / `meta.vn` / `beptoancau.com` / `thienbinhgroup.com` / `anybuy.vn` / `tanlocphat.vn` / `karofivietnam.vn` / `icup.vn` / `fellow.vn` / `sieuthicafe.vn` / `thegioisonsi.com` / `dedcor.vn` / `vsggas.vn` / `khitinhkhiet24h.com` / `cubes-asia.com` / `vinbarista.com` / `khutrungtoancau.vn` / `cleanwatersolutions.vn` / `newtec.vn` / `azbaohiem.com`; tuyển dụng (`viecoday.com`, `chotca.com`, `vieclam24h.vn`, `jobsgo.vn`, `careerviet.vn`, `hoteljob.vn`, `indeed.com`).
-- **Tài liệu nội bộ repo:** [01-monthly-financial-statements.md](../01-monthly-financial-statements.md), [02-bottom-up-workings-and-assumptions.md](../02-bottom-up-workings-and-assumptions.md), [03-source-register-and-evidence-audit.md](../03-source-register-and-evidence-audit.md), [stage2-demand.json](../contracts/stage2-demand.json).
-
-### 9.2. Checklist 3 việc nhỏ nhất để khóa nốt các biến `[T3]`
-1. **Gọi `0838 999 057`:** chốt giờ mở–đóng T2–T6 và T7–CN (**`18:00`** hay **`21:30`**) → khóa số ngày/tháng, ca tối và khung giá điện cao điểm.
-2. **Mua `1` ly lúc `~17:45` ngày thường** (và 1 lần cuối tuần nếu quán mở): đọc 4 số cuối **`Số HĐ`** (`DDxxxx`) trên bill nhiệt `iPOS.vn` → so thẳng với mốc hòa vốn **`119–138 bill/ngày`** và mốc **`155 bill/ngày`** (`15%` EBIT).
-3. **Quan sát nhanh lúc nhận nước:** đếm gạch sàn để chốt `m²` thật của `Unit 10C`, nhìn model trên mặt trước `La Marzocco` & `Anfim`, và đếm số barista mặc đồng phục trong ca.

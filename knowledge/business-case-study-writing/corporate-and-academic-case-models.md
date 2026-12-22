@@ -20,6 +20,12 @@ source_attribution:
     sha256: "b98f600734a914c29b6e431735d69ae910a89affea9abab9f7b314d6599d4002"
   - uri: "_evidence/bcs-writing-261221/sources/barbaraminto-home.txt"
     sha256: "8252932654d83a91719e8823d96800fd008ba1eb8a44b97551067becd671e53f"
+  - uri: "_evidence/bcs-writing-261221/sources/wiki-barbara-minto.txt"
+    sha256: "6b001f40bca9722677bbadbeeb4e514eab96c2ee7b199ae0c5be77bcdd0a8b6d"
+  - uri: "_evidence/bcs-writing-261221/sources/digitalgov-organize.txt"
+    sha256: "accac7234d09d2d9da0d522198ed374189319ba1eb787c56a375df080d30f7ef"
+  - uri: "_evidence/bcs-writing-261221/sources/digitalgov-tables.txt"
+    sha256: "075f99a59776766132b50807d33a4ef4bb94b84c14aae7c069bf81679ae152f5"
 link_types:
   - link_type: "cites"
     target_id: "amazon-six-page-prose-over-slides"
@@ -47,6 +53,8 @@ link_types:
     target_id: "pyramid-action-titles"
   - link_type: "depends-on"
     target_id: "consulting-storyline-frameworks"
+  - link_type: "cites"
+    target_id: "reference-docs-layer-general-before-specialized"
 ---
 
 ## Purpose
@@ -86,9 +94,12 @@ Ngược lại, các case study kiểu buộc người học ra quyết định 
 
 Derived: Mâu thuẫn trên được giải quyết bằng mục tiêu người đọc: khi bài viết nhằm **thuyết giảng tương tác hoặc kiểm tra tư duy quản trị**, dùng mô hình HBS (trì hoãn đáp án + Teaching Note riêng); khi bài viết nhằm **giải mã mô hình kinh doanh, báo cáo phân tích hoặc xuất bản công khai cho người đọc lướt trên web**, dùng chế độ answer-first (Pyramid + prose hoàn chỉnh kiểu Amazon) để không đánh mất thông điệp chính.
 
-### Bảng đối chiếu nhanh 3 mô hình
+### 4. Tách biệt bài phân tích tự sự với hồ sơ tra cứu kỹ thuật (Working Dossier)
 
-Derived: Tổng hợp từ các claim trên — **Minto Pyramid / Tư vấn**: answer-first, mạnh nhất về kiểm chứng logic dọc-ngang và tốc độ quét ý chính; **Amazon 6-Page Memo & PR/FAQ**: văn xuôi liền mạch + FAQ chặn trước phản biện, rất hợp khi cần phơi bày lỗ hổng lập luận và giữ đầy đủ ngữ cảnh nhân quả (chi phí viết cao: >= 1 tuần); **HBS Teaching Case**: interrupted narrative hướng tới điểm quyết định mở, không phù hợp nếu độc giả mục tiêu đọc một mình để tìm ngay câu trả lời tổng hợp.
+Với tài liệu tra cứu dài và phức tạp (như hồ sơ dự toán tài chính, bảng thông số hoặc quy trình kỹ thuật), hướng dẫn của Digital.gov khuyến nghị mở đầu bằng mục đích và kết luận cốt lõi, cung cấp mục lục làm bản đồ điều hướng, đồng thời đặt thông tin tổng quát trước chi tiết chuyên sâu. Danh sách và bảng biểu được dùng để phơi bày quan hệ ẩn trong văn bản dày mà không ép mọi độc giả đọc hết mọi điều kiện biên.
+<!-- ease:claim id=reference-docs-layer-general-before-specialized -->
+
+Derived: Tổng hợp ranh giới 4 dạng tài liệu — **Minto Pyramid / Tư vấn**: answer-first, mạnh nhất về kiểm chứng logic dọc-ngang và tốc độ quét ý chính; **Amazon 6-Page Memo & PR/FAQ**: văn xuôi liền mạch + FAQ chặn trước phản biện, hợp khi cần giữ đầy đủ ngữ cảnh nhân quả (chi phí viết cao: >= 1 tuần); **HBS Teaching Case**: interrupted narrative hướng tới điểm quyết định mở cho lớp học; **Working Dossier / Hồ sơ tra cứu**: ưu tiên Executive Summary + mục lục + bảng rõ ràng thay vì ép kể chuyện `ABT` hay chuyển đoạn văn xuôi dài.
 
 ## Failure Modes (Mandatory)
 

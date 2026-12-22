@@ -1,10 +1,10 @@
 {
   "run_id": "bcs-writing-261221",
-  "round": 0,
+  "round": 5,
   "status": "RUNNING",
-  "budget_used": 34,
+  "budget_used": 46,
   "budget_total": 400,
-  "remaining_budget_calls": 366,
+  "remaining_budget_calls": 354,
   "gaps": [],
   "resolved": [],
   "required_claim_ids": [
@@ -18,7 +18,7 @@
     "exec-summary-written-last-from-full-body"
   ],
   "minimum_independent_sources": 2,
-  "last_weighted_delta": 0.3076923076923077,
+  "last_weighted_delta": 0.10638297872340426,
   "researcher_runtime": "antigravity-gemini-helium",
   "resolutions": [
     {

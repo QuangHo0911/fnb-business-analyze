@@ -26,6 +26,28 @@ source_attribution:
     sha256: "85042950eae8dfc526d96dea3e7c4bede15a0a619210ef2c99ab37b10cea6a2b"
   - uri: "_evidence/bcs-writing-261221/sources/wiki-case-method.txt"
     sha256: "b98f600734a914c29b6e431735d69ae910a89affea9abab9f7b314d6599d4002"
+  - uri: "_evidence/bcs-writing-261221/sources/swd-storyboarding.txt"
+    sha256: "869128cf413559030b99dbb083f6324dabc810d162aae49dc58bc20283cc330b"
+  - uri: "_evidence/bcs-writing-261221/sources/businessofstory-abt.txt"
+    sha256: "bb6348d224543910fd838e4849fbf85f8ff2ff576d0ae505f2a32a2e2d125cbc"
+  - uri: "_evidence/bcs-writing-261221/sources/excelsior-toulmin.txt"
+    sha256: "34dc258a12662e49133dad470504c206bb4d5434b675de0151e6cb84b7791045"
+  - uri: "_evidence/bcs-writing-261221/sources/unr-cohesion.txt"
+    sha256: "fc3f18ce31c0054c0f537260f2770e6a10ee56fc2d17f3d64d688d2744dae47f"
+  - uri: "_evidence/bcs-writing-261221/sources/digitalgov-organize.txt"
+    sha256: "accac7234d09d2d9da0d522198ed374189319ba1eb787c56a375df080d30f7ef"
+  - uri: "_evidence/bcs-writing-261221/sources/digitalgov-tables.txt"
+    sha256: "075f99a59776766132b50807d33a4ef4bb94b84c14aae7c069bf81679ae152f5"
+  - uri: "_evidence/bcs-writing-261221/sources/usc-appendices.txt"
+    sha256: "0527ae166622211ac30bf78176767712728fa41d95a50755adf614d058939902"
+  - uri: "_evidence/bcs-writing-261221/sources/nng-progressive-disclosure.txt"
+    sha256: "284b0a16640cdf8a9cfec8615d5770740eb4b5d292015e9e285962665fd6fc72"
+  - uri: "_evidence/bcs-writing-261221/sources/nng-long-vs-short.txt"
+    sha256: "cc01b8e0c02a5dc089164da29342aa9aab2814599288249fb1dec2b7dbe1f8f8"
+  - uri: "_evidence/bcs-writing-261221/sources/nng-headings-pickup.txt"
+    sha256: "02004ab83a155259f0bfd4ee8900a33d99016ecd5b6e1fb573413724f6eef640"
+  - uri: "_evidence/bcs-writing-261221/sources/digitalgov-headings.txt"
+    sha256: "f6143113307b902e2a816e748575931a103ea465188543bea3207591ef7981ef"
 link_types:
   - link_type: "cites"
     target_id: "exec-summary-written-last-from-full-body"
@@ -69,6 +91,18 @@ link_types:
     target_id: "corporate-and-academic-case-models"
   - link_type: "depends-on"
     target_id: "argument-and-transition-cohesion"
+  - link_type: "cites"
+    target_id: "reference-docs-layer-general-before-specialized"
+  - link_type: "cites"
+    target_id: "appendix-separates-narrative-from-raw-data"
+  - link_type: "cites"
+    target_id: "nng-short-vs-long-abandonment-tradeoff"
+  - link_type: "cites"
+    target_id: "headlines-must-stand-alone-as-microcontent"
+  - link_type: "cites"
+    target_id: "fm-appendix-dumping-ground"
+  - link_type: "cites"
+    target_id: "nng-readers-abandon-long-winded-sites"
 ---
 
 ## Purpose
@@ -111,13 +145,32 @@ Chuẩn độ dài tham chiếu của các báo cáo kinh doanh và hướng d�
 
 Derived: Để kết nối trực tiếp pack này với `knowledge/tldr-fnb-case-study/`, quy trình bắt buộc gồm 3 bước khóa sau khi thân bài xong: (1) chạy Reverse Storyboarding rút 1 câu ý chính cho mỗi Hồi/Step; (2) đối chiếu danh sách đó với chuỗi Action Titles và Big Idea để bảo đảm không rơi mất điều kiện biên hay giả định `[T2/T3]`; (3) sau đó mới chọn khung trình bày TL;DR phù hợp kênh (BLUF, Pyramid/SCQA hoặc Smart Brevity từ pack `tldr-fnb-case-study`) dựa trên 100% nội dung đã viết.
 
-### 3. Hai cổng kiểm định trước khi xuất bản
+### 3. Kỷ luật phạm vi: Tách Thân bài khỏi Phụ lục và phân loại tài liệu trước khi viết
+
+Trước khi áp dụng stack 4 tầng, cần phân biệt tài liệu dạng **bài phân tích tự sự (Narrative / Visual Essay)** với **hồ sơ tra cứu kỹ thuật (Working Dossier)**. Tài liệu tra cứu phức tạp cần mở đầu bằng mục đích và kết luận cốt lõi, kèm mục lục điều hướng và sắp xếp thông tin chung trước chi tiết chuyên sâu thay vì ép kể chuyện kiểu bài essay.
+<!-- ease:claim id=reference-docs-layer-general-before-specialized -->
+
+Trong thân bài phân tích, mọi bảng biểu thô, chi tiết kỹ thuật dài dòng hoặc nhánh chuyên đề làm gián đoạn dòng chảy lập luận phải chuyển sang Phụ lục (Appendix) hoặc hiển thị theo yêu cầu (áp dụng theo phép tương đồng liên ngành từ nguyên lý Progressive Disclosure trong thiết kế giao diện).
+<!-- ease:claim id=appendix-separates-narrative-from-raw-data -->
+
+Khảo sát thực nghiệm của Nielsen Norman Group cho thấy độc giả web ưu tiên bài ngắn và sẵn sàng rời bỏ các trang dài dòng để lướt ý chính.
+<!-- ease:claim id=nng-readers-abandon-long-winded-sites -->
+
+Riêng con số bài ngắn bằng 60% độ dài nhưng giữ 70% giá trị chỉ là **giả định minh họa** trong mô hình bài tập của tác giả (không phải số đo thực nghiệm), dùng để nhấn mạnh nguyên tắc cắt gọn phạm vi.
+<!-- ease:claim id=nng-short-vs-long-abandonment-tradeoff -->
+
+Khi chuyển từ kịch bản dàn ý sang giao diện web, mỗi tiêu đề mục (`H2/H3`) vẫn phải đứng vững độc lập như microcontent và khớp nhất quán với bản dàn ý đã chốt.
+<!-- ease:claim id=headlines-must-stand-alone-as-microcontent -->
+
+### 4. Hai cổng kiểm định trước khi xuất bản
 
 Thực hiện phép thử Reverse Storyboarding sau cùng để đảm bảo mọi phần thực tế trong bản hoàn chỉnh vẫn khớp khít với thông điệp dự định ban đầu.
 <!-- ease:claim id=swd-storyboard-and-reverse-test -->
 
 ## Failure Modes (Mandatory)
 
+- **Biến Phụ lục thành bãi chứa dữ liệu rác**: Nhồi thông tin không liên quan vào Phụ lục không giúp ích cho việc hiểu nghiên cứu mà chỉ làm phân tán trọng tâm của toàn bài.
+<!-- ease:claim id=fm-appendix-dumping-ground -->
 - **Viết TL;DR trước rồi ép thân bài đuổi theo hoặc bỏ sót cảnh báo rủi ro**: Việc tóm tắt sơ sài hoặc tách rời khỏi thân bài hoàn chỉnh làm người ra quyết định bỏ qua các vấn đề trọng yếu nằm sâu trong báo cáo.
 <!-- ease:claim id=fm-exec-summary-oversimplifies-risks -->
 - **Dừng ở việc vẽ khung 4 tầng mà bỏ kiểm định thực tế**: Không chạy Titles-Only Test và Reverse Storyboard khiến các đoạn chỉnh sửa muộn âm thầm phá vỡ mạch liên kết toàn bài.

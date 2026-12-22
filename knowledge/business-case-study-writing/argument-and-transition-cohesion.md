@@ -18,6 +18,14 @@ source_attribution:
     sha256: "fc3f18ce31c0054c0f537260f2770e6a10ee56fc2d17f3d64d688d2744dae47f"
   - uri: "_evidence/bcs-writing-261221/sources/unr-transitions.txt"
     sha256: "eb3739f3e7e95349d39e9006c48a95af13a4129260b4fb9dc8492b3a8349ffe0"
+  - uri: "_evidence/bcs-writing-261221/sources/excelsior-toulmin.txt"
+    sha256: "34dc258a12662e49133dad470504c206bb4d5434b675de0151e6cb84b7791045"
+  - uri: "_evidence/bcs-writing-261221/sources/nng-chunking.txt"
+    sha256: "f03bdc36ffc419ac058b2cc881690d76949f2d5a7399113335b5c489ecf4ff47"
+  - uri: "_evidence/bcs-writing-261221/sources/nng-layer-cake.txt"
+    sha256: "5ecc70cc80ad41ee60b3326f1d3a7b328cf4ed4087bec145f3ed385c1ea1b502"
+  - uri: "_evidence/bcs-writing-261221/sources/nng-formatting-long-form.txt"
+    sha256: "0a09caf8962f1556f7a8b9973c9a094d52619aac33f330a90881824cd631a85b"
 link_types:
   - link_type: "cites"
     target_id: "toulmin-warrant-connects-data-claim"
@@ -33,6 +41,12 @@ link_types:
     target_id: "given-new-cohesion"
   - link_type: "depends-on"
     target_id: "why-long-form-cases-fail"
+  - link_type: "cites"
+    target_id: "toulmin-qualifier-and-rebuttal-strengthen-claims"
+  - link_type: "cites"
+    target_id: "web-chunking-and-layer-cake-scanning"
+  - link_type: "cites"
+    target_id: "midpoint-summaries-prevent-long-form-fatigue"
 ---
 
 ## Purpose
@@ -48,8 +62,11 @@ Cung cấp kỹ thuật ở tầng vi mô và trung mô giúp mỗi đoạn, m�
 
 ### 1. Mô hình Toulmin: Đặt lộ thiên cầu nối Warrant giữa dữ liệu và kết luận
 
-Trong mô hình lập luận của Stephen Toulmin, ba thành phần thiết yếu của mọi lập luận thực tế gồm Claim (luận điểm), Grounds (dữ liệu, bằng chứng) và Warrant (cầu nối logic giải thích vì sao dữ liệu đó dẫn tới luận điểm). Khi cần thiết, tác giả bổ sung ba thành phần gia cố là Backing (cơ sở xác thực cho Warrant), Qualifier (mức độ chắc chắn và điều kiện biên) và Rebuttal (giải đáp phản biện hoặc ngoại lệ).
+Trong mô hình lập luận của Stephen Toulmin, ba thành phần thiết yếu của mọi lập luận thực tế gồm Claim (luận điểm), Grounds (dữ liệu, bằng chứng) và Warrant (cầu nối logic giải thích vì sao dữ liệu đó dẫn tới luận điểm). Khi cần thiết, tác giả bổ sung ba thành phần gia cố là Backing (cơ sở xác thực cho Warrant), Qualifier (mức độ chắc chắn và điều kiện biên) và Rebuttal (giải đáp phản biện hoặc ngoại lệ). Hướng dẫn học thuật của Excelsior University cũng nhấn mạnh Warrant có thể ngầm hiểu hoặc viết thẳng ra để người đọc thấy rõ dữ liệu nâng đỡ luận điểm như thế nào.
 <!-- ease:claim id=toulmin-warrant-connects-data-claim -->
+
+Trong phân tích kinh doanh có nhiều giả định ước tính, bộ phận Qualifier giúp giới hạn phạm vi áp dụng của luận điểm (tránh khẳng định tuyệt đối "luôn luôn" hay "không bao giờ") để tăng độ tin cậy, trong khi Rebuttal chủ động xử lý góc nhìn phản biện.
+<!-- ease:claim id=toulmin-qualifier-and-rebuttal-strengthen-claims -->
 
 Derived: Nhiều bài phân tích tài chính chỉ nêu Grounds (con số từ bảng Excel hoặc hóa đơn) rồi nhảy thẳng sang Claim (kết luận chiến lược) mà bỏ qua Warrant (quy luật kinh tế trung gian), khiến người đọc hiểu con số nhưng không hiểu vì sao nó chứng minh được thông điệp chính.
 
@@ -68,7 +85,15 @@ Theo hướng dẫn của Duke University và University of Nevada, Reno, câu v
 Một đoạn văn vẫn có thể có liên kết câu tốt nhờ lặp lại từ cuối câu trước ở đầu câu sau nhưng lại mất hoàn toàn tính mạch lạc nếu trượt dài sang chủ đề khác ngoài câu chủ đề.
 <!-- ease:claim id=fm-cohesive-without-coherence -->
 
-Derived: Quy tắc biên tập nhanh là kiểm tra hai đầu mỗi mục phân tích: (1) đoạn mở đầu phải bám lại thông tin cũ từ mục trước (`Given`), (2) thân mục phải có đủ bộ `Grounds -> Warrant -> Claim` (kèm `Qualifier` cho dữ liệu giả định), và (3) câu cuối phải trao lại biến số mới (`New`) cho mục tiếp theo.
+### 5. Áp dụng Given-New trên bài web dạng thẻ ngắn (Chunking, Layer-Cake & Midpoint Summaries)
+
+Trên giao diện web và di động, kỹ thuật chia khối (chunking) tách văn bản thành từng đơn vị trực quan dễ lướt nhưng từng khối vẫn phải có nghĩa khi đặt trong bức tranh tổng thể. Khi tiêu đề chính và tiêu đề phụ nổi bật, mô tả rõ ràng, người đọc sẽ quét theo mẫu layer-cake để tìm đúng điểm cần đọc.
+<!-- ease:claim id=web-chunking-and-layer-cake-scanning -->
+
+Với bài viết dài trên 1.000 từ, các đoạn tóm tắt ngắn giữa bài (midpoint summaries) giúp giảm mệt mỏi khi đọc và kéo người đọc quay lại đúng mạch thông điệp chính trước khi đi tiếp sang hồi mới.
+<!-- ease:claim id=midpoint-summaries-prevent-long-form-fatigue -->
+
+Derived: Quy tắc biên tập nhanh cho cả văn xuôi lẫn thẻ ngắn kiểu *The Pudding* là kiểm tra hai đầu mỗi mục: (1) câu mở đầu mục/hồi (có thể chỉ cần 1 câu ngắn trên mobile) bám lại thông tin cũ từ mục trước (`Given`), (2) thân mục có đủ bộ `Grounds -> Warrant -> Claim` (kèm `Qualifier` và `Rebuttal` cho dữ liệu giả định), (3) câu cuối trao lại biến số mới (`New`) cho mục kế tiếp, và chèn 1 nhịp tóm gọn giữa bài khi mạch kéo qua nhiều hồi.
 
 ## Failure Modes (Mandatory)
 

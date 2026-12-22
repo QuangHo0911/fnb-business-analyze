@@ -1,0 +1,130 @@
+Source-URL: https://digital.gov/guides/plain-language/principles/organize
+Fetched: 2026-12-22T01:24:56+00:00
+
+Skip to main content
+An official website of the United States government
+Here’s how you know
+Here’s how you know
+Official websites use .gov
+A .gov website belongs to an official government
+organization in the United States.
+Secure .gov websites use HTTPS
+A
+lock (
+) or https:// means you’ve safely connected to
+the .gov website. Share sensitive information only on official,
+secure websites.
+Guidance on building better digital services in government
+Menu
+Join communities
+Browse resources
+Explore guides
+Read blogs
+Search Digital.gov
+Plain Language Guide Series
+Principles of plain language
+Overview of plain language principles, writing for your audience, and the Plain Writing Act of 2010.
+Overview
+Audience
+Organize
+Short and simple
+Avoid jargon
+Sections
+Overview
+Audience
+Organize
+Short and simple
+Avoid jargon
+Organize the information
+Guide your audience through the topic
+Guide them through the information
+Think about what your audience knows about the situation or topic you’re writing about. Then, guide them through the information they need to know. To help you do this, try answering the following questions:
+Who is my audience?
+What does my audience already know about the subject?
+What does my audience need to know?
+What questions will my audience have?
+What’s the best outcome for my agency? What do I need to say to get this outcome?
+What’s the best outcome for our audience? What do I need to say to get this outcome?
+Make it easy to follow
+Organization is key. Start by stating your purpose and the bottom line. Lay things out in a logical order.
+Put the most important information at the beginning.
+Include background information (when necessary) toward the end.
+People read government websites and documents to get answers quickly. They want to know how to do something or what happens if they don’t do something. Organize your writing so it’s easy to follow along.
+For lengthy and complex documents, create a comprehensive table of contents or links to subheads. Your list should be a reliable roadmap that users can follow to quickly find what they need.
+Process order
+Writing information in the order in which things happen is best for process information. This is often common for regulations.
+For example, the process of applying for a government benefit program might look like this:
+You fill out an application to get a benefit.
+You submit the application.
+The agency reviews the application.
+The agency makes a decision on the application.
+Present the steps in chronological order, in the order your user and your agency will follow them. The table of contents below is organized in a logical sequence for a grant program.
+Part 791: Gifted and Talented Students
+Subpart A: How the Grant Program Works
+791.1 What is the Gifted and Talented Students Education Program?
+791.2 Am I eligible for a grant?
+791.3 What activities are appropriate for grant funding?
+Subpart B: How to Apply for an Award
+791.10 Where do I write to obtain a grant application?
+791.11 What materials do I need to submit to be considered for a grant?
+791.12 Where do I send my application?
+791.13 When is my application due?
+Subpart C: How the Secretary Makes an Award
+791.20 How will the Secretary evaluate my application?
+791.21 What selection criteria does the Secretary use?
+Subpart D: Grantees’ Rights and Responsibilities
+791.30 Under what conditions may I use my grant award?
+791.31 What are my responsibilities for serving students and teachers in private schools?
+General first. Exceptions, conditions, and specialized information later.
+Another useful approach puts general information first in a document or website. That way, the material that addresses most readers in most situations comes first. Later, you can address specialized information. This can be combined with other principles, like chronological organization, or be the primary organizing principle.
+See the approach in the following example:
+Part 725: Claims For Benefits Under The Federal Mine Safety And Health Act
+General
+725.1 What does this program cover?
+725.2 What special terms do I need to know to understand this part?
+Who is Covered
+725.201 Who is entitled to benefits under this program?
+725.202 How long can my benefits last?
+725.203 Are my dependents entitled to benefits?
+725.204 How long will their benefits last?
+725.205 Am I still eligible if I am convicted of a felony?
+How to Apply for Benefits
+725.301 How do I file a claim?
+725.302 Can other people give evidence on my behalf?
+725.303 Are there any time limits for filing my claim?
+725.304 Can I modify or withdraw my claim?
+How to Appeal Agency Decisions
+725.401 Can I appeal a decision if I don’t agree with it?
+725.402 How do I file an appeal?
+725.403 How long do I have to file an appeal?
+725.404 What types of evidence must I submit?
+725.405 What happens if I won’t get a medical examination?
+Audience
+Short and simple
+Header image credit: Magnific
+Was this page helpful?
+Return to top
+Learn
+Join communities
+Browse resources
+Explore guides
+Read blogs
+Grow
+Contribute to Digital.gov
+Submit a GitHub issue
+Connect
+About us
+Contact us
+Site policies
+Digital.gov
+Powered by the
+U.S. General Services Administration
+About GSA
+Accessibility statement
+FOIA requests
+No FEAR Act data
+Office of the Inspector General
+Performance reports
+Privacy policy
+Looking for U.S. government information and services?
+Visit USA.gov

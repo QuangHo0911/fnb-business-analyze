@@ -1,8 +1,20 @@
 {
   "contractVersion": "1.0.0",
-  "structure": "4-Act / 10-Step The Pudding Scrollytelling (Base Case Only)",
-  "headline": "Quán cà phê đông giờ trưa chưa chắc lời dày: tính ngược chi phí Every Half mPlaza",
+  "docType": "visual_essay",
+  "structure": "4-Act / 9-Scrollytelling-Step The Pudding Scrollytelling (Base Case Only)",
+  "headline": "Every Half mPlaza đông giờ trưa vẫn phải bán 119 hóa đơn mỗi ngày để hòa vốn và 155 hóa đơn mới đạt biên 15%",
   "outlineSource": "/share-your-thought 3-2-1 Message (Option 1: 3-step reverse costing)",
+  "tldrDerivedLast": true,
+  "rubricVersion": "1.1",
+  "rubricWeightedScore": 3.2,
+  "structureGatesPassed": {
+    "C1": 4,
+    "C2": 3,
+    "C3": 3,
+    "C4": 3,
+    "C5": 3,
+    "C6": 3
+  },
   "forbiddenTermsExcluded": true,
   "baseCaseOnlyEnforced": true,
   "allFiveDetailedTablesIncluded": true,

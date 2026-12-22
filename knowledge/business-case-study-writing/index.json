@@ -2,7 +2,7 @@
   {
     "id": "argument-and-transition-cohesion",
     "path": "argument-and-transition-cohesion.md",
-    "sha256": "481f9d6f64db3baa384bfb9336fd8568e0f08573d03b4ceab561a5f02b2f91d3",
+    "sha256": "b9bb80d5c70aa4203214e90ca7fe863ae545fd6d4e22d5c4ed4d192c183f5af1",
     "ontology_sha256": "9640c1d05b85012b8bc9672a5efd35cdd0f0f8ee1e23fd224a82b17ec23135f1",
     "object_type": "guide",
     "superseded_by": null,
@@ -42,6 +42,18 @@
       {
         "link_type": "depends-on",
         "target_id": "why-long-form-cases-fail"
+      },
+      {
+        "link_type": "cites",
+        "target_id": "toulmin-qualifier-and-rebuttal-strengthen-claims"
+      },
+      {
+        "link_type": "cites",
+        "target_id": "web-chunking-and-layer-cake-scanning"
+      },
+      {
+        "link_type": "cites",
+        "target_id": "midpoint-summaries-prevent-long-form-fatigue"
       }
     ],
     "links_in": [
@@ -50,7 +62,7 @@
         "source_id": "long-form-case-study-selection-matrix"
       }
     ],
-    "source_count": 3,
+    "source_count": 5,
     "evidence_age_days": 0,
     "links_in_count": 1
   },
@@ -175,6 +187,38 @@
       }
     ],
     "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  },
+  {
+    "id": "appendix-separates-narrative-from-raw-data",
+    "path": "claims/appendix-separates-narrative-from-raw-data.md",
+    "sha256": "ec68b2f81030d2d9e9e1b73ad3a4859f19fde96af30759c8578eef87da2f6932",
+    "ontology_sha256": "9640c1d05b85012b8bc9672a5efd35cdd0f0f8ee1e23fd224a82b17ec23135f1",
+    "object_type": "claim",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [
+      {
+        "link_type": "supported-by",
+        "target_id": "libguides-usc-edu-writingguide-appendices"
+      },
+      {
+        "link_type": "supported-by",
+        "target_id": "www-nngroup-com-articles-progressive-disclosure"
+      }
+    ],
+    "links_in": [
+      {
+        "link_type": "cites",
+        "source_id": "long-form-case-study-selection-matrix"
+      }
+    ],
+    "source_count": 2,
     "evidence_age_days": 0,
     "links_in_count": 1
   },
@@ -337,7 +381,7 @@
   {
     "id": "exec-summary-written-last-from-full-body",
     "path": "claims/exec-summary-written-last-from-full-body.md",
-    "sha256": "abf97848dce11bc0c947e6c84b4d3adfefec3f6bca9a24003f8057a4ba29d65a",
+    "sha256": "a6772a0218c37a19fdb8ab03961a692c037fccdc3693900b31535abd60bccc5e",
     "ontology_sha256": "9640c1d05b85012b8bc9672a5efd35cdd0f0f8ee1e23fd224a82b17ec23135f1",
     "object_type": "claim",
     "superseded_by": null,
@@ -363,6 +407,34 @@
       }
     ],
     "source_count": 2,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  },
+  {
+    "id": "fm-appendix-dumping-ground",
+    "path": "claims/fm-appendix-dumping-ground.md",
+    "sha256": "eb72d9fcd6bd69c6a02d73785cbbf0a2dd1f8683c78f4b3ef6d26f4247da74d0",
+    "ontology_sha256": "9640c1d05b85012b8bc9672a5efd35cdd0f0f8ee1e23fd224a82b17ec23135f1",
+    "object_type": "claim",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [
+      {
+        "link_type": "supported-by",
+        "target_id": "libguides-usc-edu-writingguide-appendices"
+      }
+    ],
+    "links_in": [
+      {
+        "link_type": "cites",
+        "source_id": "long-form-case-study-selection-matrix"
+      }
+    ],
+    "source_count": 1,
     "evidence_age_days": 0,
     "links_in_count": 1
   },
@@ -563,6 +635,70 @@
     "links_in_count": 1
   },
   {
+    "id": "headlines-must-stand-alone-as-microcontent",
+    "path": "claims/headlines-must-stand-alone-as-microcontent.md",
+    "sha256": "5e2ef91cc66206ea8e96c4743a3ad68bba1c22bfa2641ed6e1d460f8f090636c",
+    "ontology_sha256": "9640c1d05b85012b8bc9672a5efd35cdd0f0f8ee1e23fd224a82b17ec23135f1",
+    "object_type": "claim",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [
+      {
+        "link_type": "supported-by",
+        "target_id": "www-nngroup-com-articles-headings-pickup-lines"
+      },
+      {
+        "link_type": "supported-by",
+        "target_id": "digital-gov-guides-plain-language-design-headings"
+      }
+    ],
+    "links_in": [
+      {
+        "link_type": "cites",
+        "source_id": "consulting-storyline-frameworks"
+      },
+      {
+        "link_type": "cites",
+        "source_id": "long-form-case-study-selection-matrix"
+      }
+    ],
+    "source_count": 2,
+    "evidence_age_days": 0,
+    "links_in_count": 2
+  },
+  {
+    "id": "midpoint-summaries-prevent-long-form-fatigue",
+    "path": "claims/midpoint-summaries-prevent-long-form-fatigue.md",
+    "sha256": "61e8d0a38caeadb40f58fe57aaa8bfd422e70691fddea860693db4ffb7737383",
+    "ontology_sha256": "9640c1d05b85012b8bc9672a5efd35cdd0f0f8ee1e23fd224a82b17ec23135f1",
+    "object_type": "claim",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [
+      {
+        "link_type": "supported-by",
+        "target_id": "www-nngroup-com-articles-formatting-long-form-content"
+      }
+    ],
+    "links_in": [
+      {
+        "link_type": "cites",
+        "source_id": "argument-and-transition-cohesion"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  },
+  {
     "id": "minto-pyramid-governing-thought",
     "path": "claims/minto-pyramid-governing-thought.md",
     "sha256": "6a4a86ab969c1fa080752b9c749532ffd5b08ad9ee989d241c20c91bbb8965e1",
@@ -628,6 +764,62 @@
       {
         "link_type": "cites",
         "source_id": "consulting-storyline-frameworks"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  },
+  {
+    "id": "nng-readers-abandon-long-winded-sites",
+    "path": "claims/nng-readers-abandon-long-winded-sites.md",
+    "sha256": "eca67f5ff48e8558c95404ae7c6f2dcc758e85ecb54a014a30aded398a7111c5",
+    "ontology_sha256": "9640c1d05b85012b8bc9672a5efd35cdd0f0f8ee1e23fd224a82b17ec23135f1",
+    "object_type": "claim",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [
+      {
+        "link_type": "supported-by",
+        "target_id": "www-nngroup-com-articles-content-strategy-long-vs-short"
+      }
+    ],
+    "links_in": [
+      {
+        "link_type": "cites",
+        "source_id": "long-form-case-study-selection-matrix"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  },
+  {
+    "id": "nng-short-vs-long-abandonment-tradeoff",
+    "path": "claims/nng-short-vs-long-abandonment-tradeoff.md",
+    "sha256": "ab6ef47376edb81f28ffb0c5bd084a596a5b72cb67a1bbc6a43b5e6fda0a3c5b",
+    "ontology_sha256": "9640c1d05b85012b8bc9672a5efd35cdd0f0f8ee1e23fd224a82b17ec23135f1",
+    "object_type": "claim",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [
+      {
+        "link_type": "supported-by",
+        "target_id": "www-nngroup-com-articles-content-strategy-long-vs-short"
+      }
+    ],
+    "links_in": [
+      {
+        "link_type": "cites",
+        "source_id": "long-form-case-study-selection-matrix"
       }
     ],
     "source_count": 1,
@@ -775,6 +967,42 @@
     "links_in_count": 1
   },
   {
+    "id": "reference-docs-layer-general-before-specialized",
+    "path": "claims/reference-docs-layer-general-before-specialized.md",
+    "sha256": "f9e5808e5d280595f8a9cd22975075bfd3e49fff86319f2d9123753d3acb6e9f",
+    "ontology_sha256": "9640c1d05b85012b8bc9672a5efd35cdd0f0f8ee1e23fd224a82b17ec23135f1",
+    "object_type": "claim",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [
+      {
+        "link_type": "supported-by",
+        "target_id": "digital-gov-guides-plain-language-principles-organize"
+      },
+      {
+        "link_type": "supported-by",
+        "target_id": "digital-gov-guides-plain-language-design-tables"
+      }
+    ],
+    "links_in": [
+      {
+        "link_type": "cites",
+        "source_id": "corporate-and-academic-case-models"
+      },
+      {
+        "link_type": "cites",
+        "source_id": "long-form-case-study-selection-matrix"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 2
+  },
+  {
     "id": "swd-storyboard-and-reverse-test",
     "path": "claims/swd-storyboard-and-reverse-test.md",
     "sha256": "88c598b7dded00357f3da31ad2eb74e878a7f8ccbaa5e30ae7e049a3d6cb905d",
@@ -811,9 +1039,37 @@
     "links_in_count": 2
   },
   {
+    "id": "toulmin-qualifier-and-rebuttal-strengthen-claims",
+    "path": "claims/toulmin-qualifier-and-rebuttal-strengthen-claims.md",
+    "sha256": "7e74efcc3e54aa3b7748df0fc0b17ebdc7acedbd4509d2fbcd8dbbacd4e59269",
+    "ontology_sha256": "9640c1d05b85012b8bc9672a5efd35cdd0f0f8ee1e23fd224a82b17ec23135f1",
+    "object_type": "claim",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [
+      {
+        "link_type": "supported-by",
+        "target_id": "owl-excelsior-edu-argument-and-critical-thinking-organizing"
+      }
+    ],
+    "links_in": [
+      {
+        "link_type": "cites",
+        "source_id": "argument-and-transition-cohesion"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  },
+  {
     "id": "toulmin-warrant-connects-data-claim",
     "path": "claims/toulmin-warrant-connects-data-claim.md",
-    "sha256": "66f3c482de05dc0a79ef1ab5fe439691fac1685a86f4026a3fb4066d907b1f62",
+    "sha256": "0b51cf67ad8f0c5fbaf448641eccee3ec6f99a6cd1a7caded84cc458e9ff075f",
     "ontology_sha256": "9640c1d05b85012b8bc9672a5efd35cdd0f0f8ee1e23fd224a82b17ec23135f1",
     "object_type": "claim",
     "superseded_by": null,
@@ -826,6 +1082,10 @@
       {
         "link_type": "supported-by",
         "target_id": "en-wikipedia-org-wiki-toulmin-method"
+      },
+      {
+        "link_type": "supported-by",
+        "target_id": "owl-excelsior-edu-argument-and-critical-thinking-organizing"
       }
     ],
     "links_in": [
@@ -838,9 +1098,41 @@
         "source_id": "long-form-case-study-selection-matrix"
       }
     ],
-    "source_count": 1,
+    "source_count": 2,
     "evidence_age_days": 0,
     "links_in_count": 2
+  },
+  {
+    "id": "web-chunking-and-layer-cake-scanning",
+    "path": "claims/web-chunking-and-layer-cake-scanning.md",
+    "sha256": "8031349d2593f0edc82fe8955b582c142b5f0b9b476e20fbc65b84539e3b8e24",
+    "ontology_sha256": "9640c1d05b85012b8bc9672a5efd35cdd0f0f8ee1e23fd224a82b17ec23135f1",
+    "object_type": "claim",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [
+      {
+        "link_type": "supported-by",
+        "target_id": "www-nngroup-com-articles-chunking"
+      },
+      {
+        "link_type": "supported-by",
+        "target_id": "www-nngroup-com-articles-layer-cake-pattern-scanning"
+      }
+    ],
+    "links_in": [
+      {
+        "link_type": "cites",
+        "source_id": "argument-and-transition-cohesion"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 1
   },
   {
     "id": "working-backwards-prfaq-customer",
@@ -873,7 +1165,7 @@
   {
     "id": "consulting-storyline-frameworks",
     "path": "consulting-storyline-frameworks.md",
-    "sha256": "c91e1b58869b35e72abaddffa493a908032d6f704bfea025b2656fd9930a1204",
+    "sha256": "69f471f50d95805ea26d35d8a8401c694d480c995f6ffc9d74c75da47f064e1a",
     "ontology_sha256": "9640c1d05b85012b8bc9672a5efd35cdd0f0f8ee1e23fd224a82b17ec23135f1",
     "object_type": "guide",
     "superseded_by": null,
@@ -925,6 +1217,10 @@
       {
         "link_type": "depends-on",
         "target_id": "why-long-form-cases-fail"
+      },
+      {
+        "link_type": "cites",
+        "target_id": "headlines-must-stand-alone-as-microcontent"
       }
     ],
     "links_in": [
@@ -937,14 +1233,14 @@
         "source_id": "long-form-case-study-selection-matrix"
       }
     ],
-    "source_count": 5,
+    "source_count": 7,
     "evidence_age_days": 0,
     "links_in_count": 2
   },
   {
     "id": "corporate-and-academic-case-models",
     "path": "corporate-and-academic-case-models.md",
-    "sha256": "99a65b635e9041ba9f8af580e0471f54b57cfa15c5975d637326f4d0a6c955ea",
+    "sha256": "695839d9011f82bc1c354a327502b13796a3bff5eea6e01fbbb8745c075ef892",
     "ontology_sha256": "9640c1d05b85012b8bc9672a5efd35cdd0f0f8ee1e23fd224a82b17ec23135f1",
     "object_type": "comparison",
     "superseded_by": null,
@@ -1008,6 +1304,10 @@
       {
         "link_type": "depends-on",
         "target_id": "consulting-storyline-frameworks"
+      },
+      {
+        "link_type": "cites",
+        "target_id": "reference-docs-layer-general-before-specialized"
       }
     ],
     "links_in": [
@@ -1016,7 +1316,7 @@
         "source_id": "long-form-case-study-selection-matrix"
       }
     ],
-    "source_count": 5,
+    "source_count": 6,
     "evidence_age_days": 0,
     "links_in_count": 1
   },
@@ -1240,7 +1540,7 @@
   {
     "id": "long-form-case-study-selection-matrix",
     "path": "long-form-case-study-selection-matrix.md",
-    "sha256": "99db1c93e472f3acf40c20897901f3972b018db2d3eca14afb7bb2cfd5905f29",
+    "sha256": "52535966e67e668a3d20bfad9da87c9b19da59abb7c775b27676d3a39c4d6e86",
     "ontology_sha256": "9640c1d05b85012b8bc9672a5efd35cdd0f0f8ee1e23fd224a82b17ec23135f1",
     "object_type": "decision-record",
     "superseded_by": null,
@@ -1336,10 +1636,34 @@
       {
         "link_type": "depends-on",
         "target_id": "argument-and-transition-cohesion"
+      },
+      {
+        "link_type": "cites",
+        "target_id": "reference-docs-layer-general-before-specialized"
+      },
+      {
+        "link_type": "cites",
+        "target_id": "appendix-separates-narrative-from-raw-data"
+      },
+      {
+        "link_type": "cites",
+        "target_id": "nng-short-vs-long-abandonment-tradeoff"
+      },
+      {
+        "link_type": "cites",
+        "target_id": "headlines-must-stand-alone-as-microcontent"
+      },
+      {
+        "link_type": "cites",
+        "target_id": "fm-appendix-dumping-ground"
+      },
+      {
+        "link_type": "cites",
+        "target_id": "nng-readers-abandon-long-winded-sites"
       }
     ],
     "links_in": [],
-    "source_count": 8,
+    "source_count": 11,
     "evidence_age_days": 0,
     "links_in_count": 0
   },
@@ -1428,6 +1752,75 @@
     "source_count": 1,
     "evidence_age_days": 0,
     "links_in_count": 2
+  },
+  {
+    "id": "digital-gov-guides-plain-language-design-headings",
+    "path": "sources/digital-gov-guides-plain-language-design-headings.md",
+    "sha256": "3f1e111cc8e00f92e2547a2864d5ab938c3530e8584c3c2d7c7c705b9446ad1b",
+    "ontology_sha256": "9640c1d05b85012b8bc9672a5efd35cdd0f0f8ee1e23fd224a82b17ec23135f1",
+    "object_type": "source",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "experimental",
+    "links_out": [],
+    "links_in": [
+      {
+        "link_type": "supported-by",
+        "source_id": "headlines-must-stand-alone-as-microcontent"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  },
+  {
+    "id": "digital-gov-guides-plain-language-design-tables",
+    "path": "sources/digital-gov-guides-plain-language-design-tables.md",
+    "sha256": "b086a2ce36fb1a311b39397f137db46f414cbebab77a23cc8453ca09484692d2",
+    "ontology_sha256": "9640c1d05b85012b8bc9672a5efd35cdd0f0f8ee1e23fd224a82b17ec23135f1",
+    "object_type": "source",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "experimental",
+    "links_out": [],
+    "links_in": [
+      {
+        "link_type": "supported-by",
+        "source_id": "reference-docs-layer-general-before-specialized"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  },
+  {
+    "id": "digital-gov-guides-plain-language-principles-organize",
+    "path": "sources/digital-gov-guides-plain-language-principles-organize.md",
+    "sha256": "358d837ac3a4c9e1cbd8ea0b8caf6a17cfb190337cf1b7a3b5f92c0168d89935",
+    "ontology_sha256": "9640c1d05b85012b8bc9672a5efd35cdd0f0f8ee1e23fd224a82b17ec23135f1",
+    "object_type": "source",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "experimental",
+    "links_out": [],
+    "links_in": [
+      {
+        "link_type": "supported-by",
+        "source_id": "reference-docs-layer-general-before-specialized"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 1
   },
   {
     "id": "en-wikipedia-org-wiki-barbara-minto",
@@ -1553,6 +1946,33 @@
     "links_in_count": 1
   },
   {
+    "id": "libguides-usc-edu-writingguide-appendices",
+    "path": "sources/libguides-usc-edu-writingguide-appendices.md",
+    "sha256": "f285a7a685b9e1a8048e203a728f1521e4f46e8f26528d919069afc31ea57ad2",
+    "ontology_sha256": "9640c1d05b85012b8bc9672a5efd35cdd0f0f8ee1e23fd224a82b17ec23135f1",
+    "object_type": "source",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "experimental",
+    "links_out": [],
+    "links_in": [
+      {
+        "link_type": "supported-by",
+        "source_id": "appendix-separates-narrative-from-raw-data"
+      },
+      {
+        "link_type": "supported-by",
+        "source_id": "fm-appendix-dumping-ground"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 2
+  },
+  {
     "id": "libguides-usc-edu-writingguide-executivesummary",
     "path": "sources/libguides-usc-edu-writingguide-executivesummary.md",
     "sha256": "58c77c99213d0f6dada9e76fec02373fe796ab15d1cb236172787508a3d4187a",
@@ -1573,6 +1993,33 @@
       {
         "link_type": "supported-by",
         "source_id": "exec-summary-written-last-from-full-body"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 2
+  },
+  {
+    "id": "owl-excelsior-edu-argument-and-critical-thinking-organizing",
+    "path": "sources/owl-excelsior-edu-argument-and-critical-thinking-organizing.md",
+    "sha256": "c2b188e7c85fd2d37b1d12497389f0de6ff88cbc235e0fec00873438d3a1fd24",
+    "ontology_sha256": "9640c1d05b85012b8bc9672a5efd35cdd0f0f8ee1e23fd224a82b17ec23135f1",
+    "object_type": "source",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "experimental",
+    "links_out": [],
+    "links_in": [
+      {
+        "link_type": "supported-by",
+        "source_id": "toulmin-qualifier-and-rebuttal-strengthen-claims"
+      },
+      {
+        "link_type": "supported-by",
+        "source_id": "toulmin-warrant-connects-data-claim"
       }
     ],
     "source_count": 1,
@@ -1838,6 +2285,102 @@
     "links_in_count": 1
   },
   {
+    "id": "www-nngroup-com-articles-chunking",
+    "path": "sources/www-nngroup-com-articles-chunking.md",
+    "sha256": "ab48844ba7a9b3c95b73a6c02d12ade35d66ccc1e055d415a35720d3de69a33f",
+    "ontology_sha256": "9640c1d05b85012b8bc9672a5efd35cdd0f0f8ee1e23fd224a82b17ec23135f1",
+    "object_type": "source",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "experimental",
+    "links_out": [],
+    "links_in": [
+      {
+        "link_type": "supported-by",
+        "source_id": "web-chunking-and-layer-cake-scanning"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  },
+  {
+    "id": "www-nngroup-com-articles-content-strategy-long-vs-short",
+    "path": "sources/www-nngroup-com-articles-content-strategy-long-vs-short.md",
+    "sha256": "427f09e3f20b37f6bd7baf136f37371aa555dfd414c31bdae55683ccc11d1a1e",
+    "ontology_sha256": "9640c1d05b85012b8bc9672a5efd35cdd0f0f8ee1e23fd224a82b17ec23135f1",
+    "object_type": "source",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "experimental",
+    "links_out": [],
+    "links_in": [
+      {
+        "link_type": "supported-by",
+        "source_id": "nng-readers-abandon-long-winded-sites"
+      },
+      {
+        "link_type": "supported-by",
+        "source_id": "nng-short-vs-long-abandonment-tradeoff"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 2
+  },
+  {
+    "id": "www-nngroup-com-articles-formatting-long-form-content",
+    "path": "sources/www-nngroup-com-articles-formatting-long-form-content.md",
+    "sha256": "419d5a86a87ce8f575116a2df22fbd398991e09a17cecde1c41f3c4917275438",
+    "ontology_sha256": "9640c1d05b85012b8bc9672a5efd35cdd0f0f8ee1e23fd224a82b17ec23135f1",
+    "object_type": "source",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "experimental",
+    "links_out": [],
+    "links_in": [
+      {
+        "link_type": "supported-by",
+        "source_id": "midpoint-summaries-prevent-long-form-fatigue"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  },
+  {
+    "id": "www-nngroup-com-articles-headings-pickup-lines",
+    "path": "sources/www-nngroup-com-articles-headings-pickup-lines.md",
+    "sha256": "d0ac313543257e31cee18feee1ab7851e024a3738cb98fe02911e97afa0a3798",
+    "ontology_sha256": "9640c1d05b85012b8bc9672a5efd35cdd0f0f8ee1e23fd224a82b17ec23135f1",
+    "object_type": "source",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "experimental",
+    "links_out": [],
+    "links_in": [
+      {
+        "link_type": "supported-by",
+        "source_id": "headlines-must-stand-alone-as-microcontent"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  },
+  {
     "id": "www-nngroup-com-articles-how-users-read-on-the-web",
     "path": "sources/www-nngroup-com-articles-how-users-read-on-the-web.md",
     "sha256": "f64b58652b8269c238628f01517b933602231e283f3f1e6ef236d7d8c5528e9c",
@@ -1854,6 +2397,52 @@
       {
         "link_type": "supported-by",
         "source_id": "nng-users-scan-79-percent"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  },
+  {
+    "id": "www-nngroup-com-articles-layer-cake-pattern-scanning",
+    "path": "sources/www-nngroup-com-articles-layer-cake-pattern-scanning.md",
+    "sha256": "68a45aa83ae6477c07484d280e76ec48052f6a5482764a1bcaabb2412214ce75",
+    "ontology_sha256": "9640c1d05b85012b8bc9672a5efd35cdd0f0f8ee1e23fd224a82b17ec23135f1",
+    "object_type": "source",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "experimental",
+    "links_out": [],
+    "links_in": [
+      {
+        "link_type": "supported-by",
+        "source_id": "web-chunking-and-layer-cake-scanning"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  },
+  {
+    "id": "www-nngroup-com-articles-progressive-disclosure",
+    "path": "sources/www-nngroup-com-articles-progressive-disclosure.md",
+    "sha256": "65c90abd900d4394b41aad1a7cd0f7d36e20588ccb3b46baee9e96e7ab69b0cd",
+    "ontology_sha256": "9640c1d05b85012b8bc9672a5efd35cdd0f0f8ee1e23fd224a82b17ec23135f1",
+    "object_type": "source",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "experimental",
+    "links_out": [],
+    "links_in": [
+      {
+        "link_type": "supported-by",
+        "source_id": "appendix-separates-narrative-from-raw-data"
       }
     ],
     "source_count": 1,
@@ -1978,7 +2567,7 @@
   {
     "id": "why-long-form-cases-fail",
     "path": "why-long-form-cases-fail.md",
-    "sha256": "aebe2cf869ae9acf87ef36994b3d70d5fb0cdc20add63011e82e5c0d9e0d8ad0",
+    "sha256": "9c8670a077fc1de9e25eb1e0867b5a8d9de5903c7421809bc176e91379cad411",
     "ontology_sha256": "9640c1d05b85012b8bc9672a5efd35cdd0f0f8ee1e23fd224a82b17ec23135f1",
     "object_type": "concept",
     "superseded_by": null,

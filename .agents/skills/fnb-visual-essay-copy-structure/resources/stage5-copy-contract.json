@@ -13,8 +13,13 @@
   ],
   "properties": {
     "contractVersion": { "const": "1.0.0" },
+    "docType": { "enum": ["visual_essay", "working_dossier"] },
     "headline": { "type": "string", "minLength": 20 },
-    "stepCount": { "type": "integer", "minimum": 8, "maximum": 14 },
+    "stepCount": { "type": "integer", "minimum": 8, "maximum": 18 },
+    "tldrDerivedLast": { "type": "boolean" },
+    "rubricVersion": { "type": "string" },
+    "rubricWeightedScore": { "type": "number", "minimum": 1, "maximum": 4 },
+    "structureGatesPassed": { "type": "object" },
     "aiArtworkDisclosureIncluded": { "const": true },
     "linterResults": {
       "type": "object",

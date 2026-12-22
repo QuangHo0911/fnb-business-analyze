@@ -558,41 +558,39 @@
       });
     } else if (stepNum === 2) {
       currentDonutProfile = 'consolidated';
-      currentDonutFocus = null;
-      if (madlibSelect) madlibSelect.value = 'consolidated';
-      renderDonut('consolidated', null);
-    } else if (stepNum === 3) {
-      currentDonutProfile = 'consolidated';
       currentDonutFocus = ['cogs'];
       if (madlibSelect) madlibSelect.value = 'consolidated';
       renderDonut('consolidated', ['cogs']);
-    } else if (stepNum === 4) {
+    } else if (stepNum === 3) {
       currentDonutProfile = 'consolidated';
       currentDonutFocus = ['labor', 'rent'];
       if (madlibSelect) madlibSelect.value = 'consolidated';
       renderDonut('consolidated', ['labor', 'rent']);
-    } else if (stepNum === 5) {
+    } else if (stepNum === 4) {
       currentDonutProfile = 'consolidated';
       currentDonutFocus = ['ebit'];
       if (madlibSelect) madlibSelect.value = 'consolidated';
       renderDonut('consolidated', ['ebit']);
+    } else if (stepNum === 5) {
+      currentDonutProfile = 'consolidated';
+      currentDonutFocus = ['hq'];
+      if (madlibSelect) madlibSelect.value = 'consolidated';
+      renderDonut('consolidated', ['hq']);
     } else if (stepNum === 6) {
-      currentDonutFocus = null;
-      renderDonut(currentDonutProfile, null);
-    } else if (stepNum === 7) {
       if (unitFilterEl) unitFilterEl.value = 'all';
       filterUnitGrid('all');
-    } else if (stepNum === 8) {
-      if (unitFilterEl) unitFilterEl.value = 'owned';
-      filterUnitGrid('owned');
-    } else if (stepNum === 9) {
-      if (scaleRangeEl) scaleRangeEl.value = '-15';
-      updateSimulator(-15);
-    } else if (stepNum === 10) {
       if (scaleRangeEl) scaleRangeEl.value = '0';
       updateSimulator(0);
+    } else if (stepNum === 7) {
+      if (unitFilterEl) unitFilterEl.value = 'owned';
+      filterUnitGrid('owned');
+      if (scaleRangeEl) scaleRangeEl.value = '-15';
+      updateSimulator(-15);
+    } else if (stepNum === 8) {
       if (unitFilterEl) unitFilterEl.value = 'all';
       filterUnitGrid('all');
+      if (scaleRangeEl) scaleRangeEl.value = '0';
+      updateSimulator(0);
     }
 
     if (window.DSUI) {

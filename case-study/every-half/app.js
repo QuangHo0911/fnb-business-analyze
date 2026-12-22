@@ -586,11 +586,11 @@
       sunburstSub.style.display = isMadlib ? 'none' : 'block';
 
       if (stepIdx === 2) {
-        sunburstTitle.textContent = 'Một đồng doanh thu tại cửa hàng Every Half đi về đâu?';
+        sunburstTitle.textContent = 'Mỗi 100 đồng doanh thu quán giữ lại 15,25 đồng lãi sau khấu hao';
         sunburstSub.textContent = 'Bình quân 47 cửa hàng cuối 2026 · Biên lãi sau khấu hao (Store EBIT) đạt 15,25%';
         renderSunburst({ variantKey: 'avg', cogsDelta: 0, focus: 'ebit' });
       } else if (stepIdx === 3) {
-        sunburstTitle.textContent = 'Tự rang hạt Việt Nam giữ giá vốn (COGS) ở mức 30,5%';
+        sunburstTitle.textContent = 'Tự rang hạt Việt Nam kéo giá vốn xuống 3.300–4.300 đồng mỗi shot';
         sunburstSub.textContent = 'Hạt Fine Robusta tự rang chỉ tốn khoảng 3.300 ₫/ly thay vì 9.000–13.000 ₫ khi mua ngoài';
         renderSunburst({ variantKey: 'avg', cogsDelta: 0, focus: 'cogs' });
       } else if (stepIdx === 4) {
@@ -616,7 +616,7 @@
       const unitSub = document.getElementById('unit-sub');
 
       if (stepIdx === 7) {
-        unitTitle.textContent = 'Toàn bộ 47 cửa hàng Every Half cuối năm 2026';
+        unitTitle.textContent = '47 cửa hàng tập trung 72% tại TP.HCM để nén chi phí giao nhận';
         unitSub.textContent = 'Mỗi ô vuông là một điểm bán thực tế · Chạm vào từng ô để xem hồ sơ';
         unitGroup.value = 'all';
         unitCity.value = 'all';
@@ -883,10 +883,10 @@
      ACT 5: STICKY SERVICE BLUEPRINT 4-SLICE ENGINE
      ------------------------------------------------------------------------ */
   const BP_TITLES = {
-    s2: 'Lát cắt S2 · Quầy mở Modbar và miễn phí Oat Milk nâng chuyển đổi & AOV',
-    s3: 'Lát cắt S3 · iPOS + M-Invoice giữ đơn B2B, Zalo Mini App giải ma sát bỏ thẻ giấy',
-    s5: 'Lát cắt S5 · Không gian 2 nhịp giữ dòng tiền 7 ngày, Cupping nâng mức sẵn lòng trả',
-    s67: 'Lát cắt S6–S7 · Loyalty kép kéo tần suất tuần, Drip Bag mở rộng doanh thu ngoài quán'
+    s2: 'S2 · Quầy mở Modbar hỗ trợ bán chéo món biên cao ngay điểm chạm đầu',
+    s3: 'S3 · iPOS và M-Invoice giữ đơn nhóm, Zalo Mini App đổi tốc độ lấy dữ liệu',
+    s5: 'S5 · Không gian hai nhịp giữ doanh thu cuối tuần, Cupping giảm độ nhạy giá',
+    s67: 'S6–S7 · Loyalty kép và kệ Drip Bag thay thế khuyến mãi giảm sâu 50%'
   };
 
   const bpTabs = document.querySelectorAll('#act-cx .receipt-tab');

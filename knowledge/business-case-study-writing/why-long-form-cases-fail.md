@@ -24,6 +24,8 @@ source_attribution:
     sha256: "1c97af0bae9dc5625879fa7517d2bea29d0a8b24ce1bc070fd28cebbe310b03e"
   - uri: "_evidence/bcs-writing-261221/sources/barbaraminto-home.txt"
     sha256: "8252932654d83a91719e8823d96800fd008ba1eb8a44b97551067becd671e53f"
+  - uri: "_evidence/bcs-writing-261221/sources/wiki-barbara-minto.txt"
+    sha256: "6b001f40bca9722677bbadbeeb4e514eab96c2ee7b199ae0c5be77bcdd0a8b6d"
 link_types:
   - link_type: "cites"
     target_id: "nng-users-scan-79-percent"

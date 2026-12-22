@@ -20,6 +20,10 @@ source_attribution:
     sha256: "f02cd0b6f4fdba544ae85d8e49539cab0edb572d1567918ab0279fdfa9d716bf"
   - uri: "_evidence/bcs-writing-261221/sources/strategyu-action-titles.txt"
     sha256: "f57d878843597f4ddb981dd012d97ca238afc60819f783ec7c1c00aecdf1fcee"
+  - uri: "_evidence/bcs-writing-261221/sources/nng-headings-pickup.txt"
+    sha256: "02004ab83a155259f0bfd4ee8900a33d99016ecd5b6e1fb573413724f6eef640"
+  - uri: "_evidence/bcs-writing-261221/sources/digitalgov-headings.txt"
+    sha256: "f6143113307b902e2a816e748575931a103ea465188543bea3207591ef7981ef"
 link_types:
   - link_type: "cites"
     target_id: "minto-pyramid-governing-thought"
@@ -41,6 +45,8 @@ link_types:
     target_id: "pyramid-action-titles"
   - link_type: "depends-on"
     target_id: "why-long-form-cases-fail"
+  - link_type: "cites"
+    target_id: "headlines-must-stand-alone-as-microcontent"
 ---
 
 ## Purpose
@@ -82,6 +88,9 @@ Trước khi tốn công thiết kế giao diện web, biểu đồ chi tiết h
 
 Mỗi mục hoặc mỗi trang phải mang một tiêu đề hành động (Action Title, tại McKinsey gọi là "lead" hoặc "so what"). Phép thử thực chiến là gom toàn bộ tiêu đề vào một trang duy nhất và đọc nối tiếp như một bản memo: nếu chỉ đọc tiêu đề mà người đọc đã hiểu trọn khuyến nghị và các lý do đỡ sau nó, mạch liên kết ngang đã đạt chuẩn.
 <!-- ease:claim id=action-titles-horizontal-storyline -->
+
+Trên web và thiết bị di động, tiêu đề còn thường xuất hiện tách rời ngữ cảnh (như trong mục lục, kết quả tìm kiếm hoặc bản tin mạng xã hội), nên mỗi tiêu đề phải rõ nghĩa và mô tả cụ thể ngay cả khi đứng một mình. Hướng dẫn Plain Language của Digital.gov khuyến nghị bắt đầu viết từ dàn tiêu đề bám sát mối quan tâm của độc giả để phát hiện sớm cấu trúc nhóm ý.
+<!-- ease:claim id=headlines-must-stand-alone-as-microcontent -->
 
 Derived: Khi áp dụng cho bài viết dài kiểu Visual Essay, mỗi Heading hồi (Act) chính là một Dot cấp một và mỗi Step Card là một Dot/Dash cấp hai; khi ghép riêng toàn bộ tiêu đề Hồi và Step, chúng phải tự tạo thành bản khung cho phần TL;DR sau khi hoàn thiện thân bài.
 

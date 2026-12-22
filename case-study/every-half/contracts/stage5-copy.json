@@ -1,8 +1,21 @@
 {
   "contractVersion": "1.0.0",
+  "docType": "visual_essay",
   "voiceRegister": "linkedin_public_editorial",
+  "headline": "Every Half giữ giá 50.000–85.000 đồng và lãi quán 15,25% nhờ ba đòn bẩy chi phí, còn quy mô 47 quán đưa tập đoàn qua hòa vốn",
   "targetWordCount": 4700,
-  "scriptPath": "index.html",
+  "scriptPath": "04-essay-script.md",
+  "tldrDerivedLast": true,
+  "rubricVersion": "1.1",
+  "rubricWeightedScore": 3.85,
+  "structureGatesPassed": {
+    "C1": 4,
+    "C2": 4,
+    "C3": 4,
+    "C4": 3,
+    "C5": 4,
+    "C6": 4
+  },
   "aiArtworkDisclosureIncluded": true,
   "mediumGatesPassed": {
     "MG-08": true,

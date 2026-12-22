@@ -1,51 +1,88 @@
-# 04. Kịch Bản Visual Essay (4 Hồi · 10 Steps) — Every Half mPlaza (`Unit 10C`)
+# 04. Kịch Bản Visual Essay (4 Hồi · 9 Scrollytelling Steps) — Every Half mPlaza (`Unit 10C`)
 
-> **Tiêu đề chính:** Quán cà phê đông giờ trưa chưa chắc lời dày: tính ngược chi phí Every Half mPlaza
-> **Deck:** Bằng ba bước quan sát hiện trường, tra đơn giá thị trường và chia biên đóng góp, mô hình cơ sở ước tính Every Half mPlaza tốn 226,2 triệu định phí mỗi tháng và cần 119 hóa đơn mỗi ngày để hòa vốn.
-> **Sườn khóa chuẩn:** Giữ nguyên mạch mở bài tò mò và 3 bước tính ngược từ `/share-your-thought`; áp dụng `design-os-vietnamese` (`long-form-and-voice-over.md`), câu chủ động ngắn rõ, không phóng đại, không dấu gạch ngang giữa câu (`PLAIN006 = 0`), tối đa 2 ngoặc đơn mỗi câu (`PLAIN007 = 0`), và không nêu tên nền tảng giao hàng bị loại trừ.
-
----
-
-## Hồi 1 · Sự tò mò quen thuộc mỗi lần ghé quán
-
-### Step 1 · Mở màn: Câu hỏi từ ly cà phê giờ trưa
-Mỗi lần ghé một quán cà phê mới, mình hay tự hỏi thực chất mỗi tháng quán tốn bao nhiêu tiền và phải bán tới mức nào mới hòa vốn rồi có lời. Nếu chỉ nhìn hàng khách xếp dài giờ trưa, người ngoài rất dễ đoán quán đang lời dày mà quên mất phần tiền mặt bằng và máy móc nằm sau quầy. Bài viết này dùng chi nhánh Every Half mPlaza tại tòa nhà mPlaza Saigon ở Quận 1 làm ví dụ thực tế cho một khung nhẩm áp dụng được ở mọi quán cà phê. Toàn bộ số liệu dưới đây thuộc kịch bản cơ sở, được dựng ngược từ dữ liệu công khai và ảnh chụp tại quán chứ không phải báo cáo nội bộ của công ty.
-
-### Step 2 · Ba bước tính ngược chi phí cho bất kỳ quán cà phê nào
-Muốn ước lượng điểm hòa vốn khi không có sổ sách nội bộ, cách gọn nhất là đi ngược từ chi phí qua ba bước rõ ràng. Bước một là quan sát hiện trường hoặc ảnh chụp để ước diện tích, số chỗ ngồi, dàn máy móc và số nhân viên theo ca. Bước hai là tra đơn giá thị trường cho từng khoản lớn gồm tiền thuê, lương đầy đủ có bảo hiểm xã hội và lương tháng 13, đầu tư ban đầu và chi phí vận hành hằng tháng. Bước ba là lấy tổng định phí chia cho biên đóng góp, tức phần tiền còn lại sau giá vốn và biến phí bán hàng, để ra số hóa đơn hòa vốn mỗi ngày.
+> **H1 (Answer-First):** Every Half mPlaza đông giờ trưa vẫn phải bán 119 hóa đơn mỗi ngày để hòa vốn và 155 hóa đơn mới đạt biên 15%
+> **Deck:** Từ sự tò mò mỗi lần ghé quán, khung tính ngược ba bước cho thấy chi nhánh 70 m² này tốn 226,2 triệu đồng định phí mỗi tháng và chỉ lãi 4,7% nếu bán 370 triệu. Giữa ba chuỗi lớn ngay sảnh trệt và Saigon Tower cách 150 mét, biên an toàn thực tế hẹp hơn nhiều cảm giác đông khách.
+> **Chuẩn áp dụng:** Analytic Rubric v1.1 (`C1–C6`) · `design-os-vietnamese` (`0` lỗi, `0 PLAIN006`, `0 PLAIN007`) · Đồng bộ 1-1 với [index.html](./index.html).
 
 ---
 
-## Hồi 2 · Bước 1: Quan sát hiện trường `Unit 10C` mPlaza
+## Hồi 1 · Câu hỏi giờ trưa và khung ba bước tính ngược
 
-### Step 3 · Bốn khu vực nhìn thấy từ bảy ảnh thực tế
-Chi nhánh Every Half mPlaza nằm ở phòng 10C tầng trệt bên trong hành lang sảnh tòa nhà hạng A trên đường Lê Duẩn, phường Sài Gòn (trước đây thuộc phường Bến Nghé, Quận 1). Bảy ảnh chụp thực tế từ Google Maps cho thấy không gian có dạng chữ nhật dài hẹp với bốn cụm vận hành rõ ràng. Quầy bar mở chạy dọc một bên tường, phía đối diện là dãy bàn tròn nhỏ và ghế băng dài với sức chứa khoảng 24 chỗ ngồi. Cuối quầy có phòng phụ đóng rèm dành cho nhân viên, nơi đặt máy làm đá công nghiệp và tủ đồ.
+Mỗi lần ghé một quán cà phê mới, mình hay tự hỏi thực chất mỗi tháng quán tốn bao nhiêu tiền và phải bán tới mức nào mới hòa vốn rồi có lời. Nếu chỉ nhìn hàng khách xếp dài giờ trưa, người ngoài rất dễ đoán quán đang lời dày mà quên mất phần tiền mặt bằng và máy móc nằm sau quầy.
 
-### Step 4 · Diện tích khoảng 70 m² và nhịp ca ngày văn phòng
-Từ bố cục quầy đảo, lối đi nhân viên, dãy 24 chỗ ngồi và phòng kho phụ, diện tích cơ sở của mặt bằng ước khoảng 70 m². Đây là con số lớn hơn nhiều so với một quầy cà phê mang đi nhỏ kiểu kiosk. Về giờ hoạt động, Google Maps hiển thị quán mở từ 7 giờ sáng đến 6 giờ chiều cả tuần, còn website chính thức lại ghi mở tới 9 giờ 30 tối nên chi nhánh cần một cuộc gọi xác minh giờ thật. Mô hình cơ sở tạm tính theo khung từ 7 giờ sáng đến 6 giờ chiều trong 30 ngày mỗi tháng, với 2 đến 3 người mỗi ca thường và 5 đến 6 người lúc giao ca cao điểm trưa.
+Bài viết này lấy chi nhánh Every Half mPlaza ở Quận 1 làm ví dụ thực tế cho một khung nhẩm áp dụng được ở mọi quán cà phê. Toàn bộ con số trong bài là ước tính cơ sở từ dữ liệu công khai và ảnh chụp tại quán chứ không phải báo cáo nội bộ của công ty.
 
----
+- **Bước 1 · Quan sát hiện trường và ảnh chụp:** Ước diện tích sàn, số chỗ ngồi, dàn thiết bị quầy bar, giờ mở cửa và số nhân viên đứng ca lúc thường lẫn giờ cao điểm.
+- **Bước 2 · Tra đơn giá thị trường từng khoản:** Ghép giá thuê mặt bằng, lương đầy đủ gồm bảo hiểm xã hội và lương tháng 13, CapEx, điện nước và giá vốn theo menu đồng giá.
+- **Bước 3 · Chia biên đóng góp ra số bill ngày:** Lấy tổng định phí chia cho phần tiền giữ lại sau giá vốn và biến phí để ra ngưỡng hòa vốn EBIT và mục tiêu lợi nhuận 15%.
 
-## Hồi 3 · Bước 2: Tra đơn giá thị trường cho kịch bản cơ sở
-
-### Step 5 · Tiền đầu tư ban đầu lên tới 1,43 tỷ đồng
-Trên quầy mở của mPlaza không chỉ có một máy pha cơ bản mà là cả bộ thiết bị pha chế chuyên dụng. Ảnh chụp ghi nhận một máy pha La Marzocco hai họng đen nhám, hai máy xay Anfim Milano, một máy xay đơn liều nằm ngang, hệ bốn vòi lạnh có màn hình điện tử, tủ trưng bày bánh và máy làm đá công nghiệp. Cộng toàn bộ 30 dòng thiết bị với 13 dòng thiết kế, thi công tòa nhà hạng A, nội thất rời và 5 phần trăm dự phòng, tổng đầu tư ban đầu ở mức cơ sở đạt 1.431,0 triệu đồng. Khi chia khấu hao theo kỳ hạn thuê 48 tháng, riêng khoản khấu hao đã là 29,8 triệu đồng mỗi tháng, chưa kể khoản đặt cọc 330,7 triệu đồng ghi ở tài sản dài hạn.
-
-### Step 6 · Tiền thuê, lương đầy đủ và vận hành chiếm 196,4 triệu tiền mặt
-Với mặt bằng khối đế hạng A tại mPlaza, mức thuê cơ sở 55 USD cộng phí quản lý 7 USD trên mỗi mét vuông chưa VAT tương đương 110,24 triệu đồng mỗi tháng cho 70 m². Vì doanh nghiệp kê khai khấu trừ thuế giá trị gia tăng, phần thuế 10 phần trăm được tách khỏi chi phí lợi nhuận và chỉ tính ở dòng tiền trả theo quý khoảng 121,26 triệu đồng. Quỹ lương cho bảy vị trí gồm một quản lý, một giám sát ca, hai pha chế toàn thời gian và 400 giờ bán thời gian đạt 66,92 triệu đồng sau khi cộng đủ bảo hiểm xã hội và trích trước lương tháng 13. Cộng thêm 19,25 triệu đồng định phí điện, nước, bảo trì, diệt côn trùng và gửi xe nhân viên, tổng định phí tiền mặt lên tới 196,37 triệu đồng mỗi tháng.
-
-### Step 7 · Nghịch lý sữa yến mạch và điểm né giờ điện cao điểm
-Hai chi tiết vận hành trong số liệu mPlaza cho thấy cách chuỗi kiểm soát chi phí rất sát. Thứ nhất, biểu giá điện kinh doanh hạ áp của EVN áp dụng từ ngày 1 tháng 11 năm 2026 tính khung cao điểm từ 17 giờ 30 đến 22 giờ 30 với giá cao hơn 72 phần trăm so với giờ bình thường. Nhờ đóng cửa lúc 18 giờ, chi nhánh né gần hết khung giờ đắt nhất này. Thứ hai, đối chiếu menu đồng giá tại bốn chi nhánh cho thấy mPlaza bán cùng mức giá 50.000 đến 85.000 đồng cho đồ uống và 60.000 đến 70.000 đồng cho bánh ngọt. Chính sách miễn phí đổi sữa yến mạch giúp tiết kiệm khoảng 3.500 đồng mỗi ly so với sữa tươi Meiji, kéo giá vốn lý thuyết 30 món xuống 24,72 phần trăm và giá vốn thực tế sau hao hụt còn 28,66 phần trăm.
+**Chốt Hồi 1:** Ba bước tính ngược biến câu hỏi cảm tính lúc xếp hàng thành phép chia kiểm chứng được. Hồi 2 bắt đầu ngay bằng Bước 1: dựng lại không gian Unit 10C từ bảy ảnh chụp thực tế.
 
 ---
 
-## Hồi 4 · Bước 3: Chia biên đóng góp ra số hóa đơn hòa vốn
+## Hồi 2 · Quan sát bảy ảnh thực tế để dựng lại mặt bằng 70 m² và nhịp ca của Unit 10C
 
-### Step 8 · Điểm hòa vốn nằm ở 119 hóa đơn mỗi ngày
-Tổng định phí bao gồm cả khấu hao của chi nhánh ở mức cơ sở là 226,17 triệu đồng mỗi tháng. Ở phía biến phí, giá vốn thực tế chiếm 28,66 phần trăm, cộng thêm 5,56 phần trăm cho hoa hồng ứng dụng giao hàng, phí thanh toán thẻ và hóa đơn điện tử. Vì vậy biên đóng góp của mỗi đồng doanh thu thuần còn lại là 65,78 phần trăm. Chia tổng định phí cho 65,78 phần trăm, chi nhánh cần đạt 343,8 triệu đồng doanh thu thuần mỗi tháng để chạm điểm hòa vốn EBIT bằng không. Với giá trị đơn hàng trung bình thuần khoảng 96.000 đồng và mở 30 ngày mỗi tháng, con số này tương đương 119 hóa đơn mỗi ngày.
+*Biểu đồ tương tác:* **Bốn khu vực quầy mở, vòi lạnh, kho phụ và 24 chỗ định hình diện tích 70 m²**.
 
-### Step 9 · Vì sao bán 370 triệu vẫn chưa đạt biên 15 phần trăm
-Con số 119 hóa đơn mỗi ngày giúp hiểu ngay khoảng cách giữa cảm giác đông khách và lợi nhuận thực tế. Nếu một tháng chi nhánh bán được 370 triệu đồng doanh thu thuần, tức khoảng 128 hóa đơn mỗi ngày, cửa hàng mới lãi khoảng 17,2 triệu đồng hay 4,7 phần trăm doanh thu. Lý do nằm ở riêng khoản thuê và phí quản lý đã ngốn gần 30 phần trăm doanh thu ở mức này. Muốn chạm biên lợi nhuận hoạt động 15 phần trăm như mức công bố cho cửa hàng trưởng thành của chuỗi, chi nhánh phải bán tới 445,4 triệu đồng mỗi tháng, tương đương 155 hóa đơn mỗi ngày và hoàn vốn đầu tư sau 14,7 tháng.
+### Step 2 · Quầy mở inox lắp bộ máy chuyên dụng vượt xa kiểu kiosk nhỏ
+Bên trong hành lang sảnh tầng trệt mPlaza, phía sau quầy inox xước là một máy pha La Marzocco hai họng đen nhám, hai máy xay Anfim Milano, một máy xay đơn liều nằm ngang và tủ kính trưng bày bánh ngọt 1,2 mét. Chính bộ máy này báo hiệu vốn đầu tư ban đầu phải cao hơn nhiều so với một quầy cà phê mang đi giản lược.
 
-### Step 10 · Phương pháp, giới hạn dữ liệu và việc cần kiểm chứng
-Toàn bộ con số trong bài là mô hình ước tính ngược ở mức cơ sở, chưa phải báo cáo tài chính nội bộ của Every Half. Giá menu đồng giá, hồ sơ chi nhánh, đánh giá Google Maps và bảy ảnh thực tế được xác minh trực tiếp, trong khi đơn giá máy móc, thuê mặt bằng, điện nước và phí sàn dựa trên nguồn thị trường công khai giai đoạn 2025 đến 2026. Hiện chưa có hóa đơn công khai riêng của mPlaza trên mạng, nên lần tới ghé quán chỉ cần làm ba việc nhỏ là kiểm chứng được gần hết: gọi số điện thoại cửa hàng chốt giờ đóng cửa thật, lấy một hóa đơn cuối ngày đọc bốn số cuối mã đơn, và đếm gạch sàn để khóa diện tích chính xác. Các hình minh họa màu nước trong bài được tạo bằng AI thông qua công cụ `image-generator` theo phong cách mực bút và màu nước ấm, chỉ mang tính minh họa trực quan cho bối cảnh câu chuyện và không đại diện cho bản vẽ kỹ thuật hay chứng từ thực tế.
+### Step 3 · Bốn vòi lạnh có màn hình và phòng STAFF ONLY giữ máy làm đá
+Dọc phần cuối quầy bar đặt bốn vòi rót Cold Brew và Nitro kèm màn hình xanh hiển thị từng dòng hạt, phía sau rèm là phòng kho phụ đặt máy làm đá công nghiệp và tủ đồ nhân viên. Hệ thống lạnh âm quầy và đường nước thoát kèm bẫy mỡ inox là các hạng mục bắt buộc làm đội chi phí thi công trong tòa nhà hạng A.
+
+### Step 4 · Dãy bàn tròn và ghế băng dài tạo khoảng 24 chỗ ngồi
+Dọc bức tường ốp gỗ đối diện quầy bar là các bàn tròn nhỏ đi cùng ghế cong khung kim loại và ghế băng cuối phòng, khớp với nhận xét khoảng 24 chỗ ngồi của khách quen. Vì vừa cần đủ lối đi phục vụ vừa cần kho phụ phía sau, diện tích cơ sở của phòng 10C rơi vào khoảng 70 m².
+
+### Step 5 · Lúc giao ca cao điểm trưa có 5 đến 6 người, ca thường giữ 2 đến 3 người
+Cùng với 24 chỗ ngồi vừa đo, nhịp nhân sự đứng quầy phản ánh khung giờ mở cửa thật. Trong ảnh giờ đông khi khách xếp hàng, có năm đến sáu nhân sự mặc áo trắng tạp dề navy và áo đen thương hiệu cùng làm việc, còn các ảnh giờ thường chỉ còn từ một đến ba người đứng quầy. Google Maps ghi giờ mở từ 7 giờ sáng đến 6 giờ chiều cả tuần, còn website chính thức ghi tới 9 giờ 30 tối nên chi nhánh cần một cuộc gọi xác minh giờ thật.
+
+**Chốt Hồi 2:** Sau khi khóa quy mô 70 m², bộ máy chuyên dụng và nhịp ca ngày từ 7 ảnh thực tế, Hồi 3 gắn đơn giá thị trường cho từng hạng mục để ra tổng định phí và biến phí.
+
+---
+
+## Hồi 3 · Ghép đơn giá thị trường thành 226,2 triệu định phí mỗi tháng và 34,2% biến phí
+
+*Biểu đồ tương tác:* **Mặt bằng và lương chiếm phần lớn doanh thu ở ba mốc bán hàng**.
+
+### Step 6 · CapEx 1,43 tỷ đồng tạo ra 29,8 triệu khấu hao mỗi tháng
+Từ bộ máy chuyên dụng nhìn thấy ở Hồi 2, khoản chi đầu tiên cần định giá là vốn đầu tư ban đầu. Toàn bộ 30 dòng thiết bị hết 714,9 triệu đồng, còn 13 dòng thiết kế, thi công tòa hạng A và nội thất rời hết 648,0 triệu đồng. Cộng thêm 5 phần trăm dự phòng thi công đêm và phòng cháy chữa cháy, tổng CapEx đạt 1.431,0 triệu đồng. Chia theo kỳ hạn thuê 48 tháng, chi nhánh gánh 29,8 triệu khấu hao mỗi tháng. Khoản đặt cọc 3 tháng là 330,7 triệu đồng được hạch toán riêng vào tài sản dài hạn.
+
+### Step 7 · Thuê 110,2 triệu, lương 66,9 triệu và OpEx cố định 19,3 triệu
+Ngoài 29,8 triệu khấu hao từ CapEx trên, quán còn gánh ba khoản định phí tiền mặt hằng tháng. Tại khối đế mPlaza Saigon, đơn giá thuê cơ sở 55 USD và phí quản lý 7 USD mỗi mét vuông chưa VAT tạo thành 110,24 triệu đồng mỗi tháng. Doanh nghiệp khấu trừ thuế giá trị gia tăng nên khoản thuế 10 phần trăm chỉ nằm ở dòng tiền trả theo quý. Lương đầy đủ cho bảy vị trí gồm bảo hiểm xã hội và trích trước lương tháng 13 hết 66,92 triệu đồng. Khi đóng cửa lúc 18 giờ, chi nhánh né gần hết khung điện cao điểm mới từ 17 giờ 30 của EVN.
+
+### Step 8 · Giá vốn thực tế còn 28,66%, nhưng hoa hồng giao hàng bào mòn biên
+Sau khối định phí 196,4 triệu tiền mặt, biên đóng góp phụ thuộc trực tiếp vào giá bán, giá vốn và phí ứng dụng. Kiểm chứng bảng giá niêm yết đồng giá tại bốn chi nhánh Thành phố Hồ Chí Minh cho thấy mPlaza không bán đắt hơn nơi khác. Đồ uống cốt lõi nằm trong khoảng 50.000 đến 85.000 đồng, bánh ngọt từ 60.000 đến 70.000 đồng. Chính sách miễn phí đổi sữa yến mạch Oatside tiết kiệm khoảng 3.500 đồng mỗi ly so với sữa tươi Meiji. Tuy vậy, ở mức hòa vốn 343,8 triệu, riêng hoa hồng ứng dụng giao hàng 24 phần trăm đã lấy đi 16,5 triệu đồng.
+
+**Chốt Hồi 3:** Ghép đủ 1,43 tỷ CapEx, 196,4 triệu định phí tiền mặt và 34,22% biến phí, bài toán giờ quy về một con số tại Hồi 4: phải bán bao nhiêu hóa đơn mỗi ngày để qua điểm hòa vốn.
+
+---
+
+## Hồi 4 · Điểm hòa vốn nằm ở 119 hóa đơn mỗi ngày, còn biên 15% đòi hỏi 155 hóa đơn
+
+*Biểu đồ tương tác:* **Store EBIT và thời gian hoàn vốn đổi nhanh theo số hóa đơn mỗi ngày**.
+
+### Step 9 · 119 hóa đơn mỗi ngày mới đủ chạm điểm hòa vốn EBIT
+Lấy tổng định phí 226,17 triệu chia cho biên đóng góp 65,78 phần trăm, chi nhánh phải đạt 343,8 triệu doanh thu thuần mỗi tháng mới không bị lỗ kế toán. Với giá trị đơn hàng trung bình thuần 96.000 đồng và mở đủ 30 ngày, mỗi ngày quán cần bán 119 hóa đơn. Nếu thực tế nghỉ Chủ nhật chỉ mở 26 ngày, ngưỡng hòa vốn tăng lên 138 hóa đơn mỗi ngày. Lưu ý rằng diện tích 70 m² là ước lượng thị giác tầng 3 nên chỉ cần lệch 10 m², ngưỡng hòa vốn dịch rất mạnh từ 82 hóa đơn ở mức 60 m² lên 191 hóa đơn ở mức 80 m².
+
+### Step 10 · Bán 370 triệu mới lãi 4,7%, muốn đạt 15% phải chạm 155 hóa đơn
+Nếu một tháng quán đạt 370 triệu doanh thu thuần, lợi nhuận hoạt động mới ở mức 17,2 triệu đồng hay 4,7 phần trăm doanh thu, thấp hơn rất nhiều cảm giác quán đông giờ trưa. Để đạt biên 15 phần trăm như mức công bố cho cửa hàng trưởng thành của Every Half, chi nhánh cần bán khoảng 445,4 triệu đồng mỗi tháng, tức 155 hóa đơn mỗi ngày, khi đó thời gian hoàn vốn CapEx rút còn 14,7 tháng.
+
+**Phản biện & Kết luận:** Tòa nhà mPlaza Saigon có khoảng 2.100 đến 3.800 người đi làm thực tế mỗi ngày. Nếu không có khách ngoài đường, đạt 119 đến 155 hóa đơn đồng nghĩa phải thu hút 3,1% đến 7,4% dân văn phòng nội khu dù chi nhánh Saigon Tower nằm cách 150 đến 200 mét cùng Starbucks, Phúc Long và Coffee Bean ngay sảnh trệt. Do đó cảm giác đông giờ trưa chưa đủ kết luận biên lãi, mà cần chốt giờ đóng cửa thật và một hóa đơn cuối ngày. Toàn bộ số liệu chi tiết tách riêng ở hai phụ lục dưới đây.
+
+---
+
+## Phụ lục 1. Năm bảng tính chi tiết kịch bản cơ sở tách từng dòng để đối chiếu
+
+Đồng bộ với năm bảng tương tác và các file CSV gốc trong [index.html](./index.html).
+
+## Phụ lục 2. Về dữ liệu, phương pháp và minh bạch hình minh họa
+
+Ba việc kiểm chứng nhanh khi ghé quán: gọi số `0838 999 057` chốt giờ đóng cửa thật giữa 18 giờ và 21 giờ 30, mua một ly cuối ngày đọc bốn số cuối mã đơn trên bill nhiệt iPOS, và đếm gạch sàn để khóa diện tích thật của phòng 10C. Ba tranh minh họa màu nước trong bài được tạo bằng `image-generator` trên Antigravity theo house style `japanese-ink-warm-watercolor`.
+
+---
+
+## Bản tóm tắt độc lập rút từ toàn bài (TL;DR — chưng cất sau cùng)
+
+- **Vốn đầu tư & định phí thực tế:** Quan sát 7 ảnh thực tế mặt bằng 70 m² cho CapEx cơ sở 1,43 tỷ đồng (thêm cọc 330,7 triệu) và tổng định phí 226,2 triệu đồng mỗi tháng gồm thuê và CAM 110,2 tr, lương đầy đủ 66,9 tr, OpEx cố định 19,3 tr và D&A 29,8 tr.
+- **Ngưỡng hòa vốn vs. cảm giác đông khách:** Giá vốn thực tế còn 28,66% nhờ sữa yến mạch rẻ hơn sữa tươi 3.500 đồng mỗi ly, nhưng hoa hồng giao hàng 4,80% kéo biên đóng góp xuống 65,78%. Chi nhánh cần 119 hóa đơn mỗi ngày để hòa vốn EBIT (138 nếu nghỉ Chủ nhật) và 155 hóa đơn mới chạm biên 15%, còn mốc 370 triệu mới lãi 4,7%.
+- **Phản biện cạnh tranh & điều kiện xác minh:** Mốc 119 đến 155 bill đòi hỏi thắng 3,1% đến 7,4% dân văn phòng nội khu mPlaza dù Saigon Tower cách 150 đến 200 mét cùng ba đối thủ ngay sảnh trệt. Biến quyết định cần chốt trước tiên là giờ đóng cửa thật 18 giờ hay 21 giờ 30 qua số `0838 999 057`, sau đó đọc mã đơn cuối ngày.

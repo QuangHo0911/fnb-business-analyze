@@ -1,14 +1,26 @@
 {
   "contractVersion": "1.0.0",
+  "docType": "visual_essay",
   "slug": "highlands-coffee",
-  "headline": "Highlands Coffee giữ ly cà phê 29 nghìn suốt nhiều năm nhưng vẫn tạo hơn một nghìn tỷ EBITDA mỗi năm nhờ bốn bánh răng kinh tế",
+  "headline": "Highlands Coffee giữ ly 29 nghìn để kéo khách vào quán, nhưng kiếm 1.351 tỷ đồng EBITDA quy năm nhờ bốn bánh răng hậu trường",
   "stepCount": 11,
+  "tldrDerivedLast": true,
+  "rubricVersion": "1.1",
+  "rubricWeightedScore": 3.7,
+  "structureGatesPassed": {
+    "C1": 4,
+    "C2": 4,
+    "C3": 4,
+    "C4": 3,
+    "C5": 3,
+    "C6": 4
+  },
   "aiArtworkDisclosureIncluded": true,
   "linterResults": {
     "errors": 0,
     "plain006": 0,
     "plain007": 0,
-    "plain001": 57
+    "plain001": 62
   },
   "mediumGatesPassed": {
     "MG-08": true,
