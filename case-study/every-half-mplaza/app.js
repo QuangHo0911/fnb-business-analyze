@@ -1696,9 +1696,12 @@ function renderAllTables() {
 
   mount.innerHTML = `
     <article class="data-table-card" id="tbl-capex">
-      <div class="data-table-card__head">
-        <h3>Bảng 1: Dự toán CapEx 43 hạng mục và khấu hao tháng (chỉ mức Cơ sở 70 m²)</h3>
-        <span class="data-table-card__meta">Tổng CapEx: 1.431,0 tr · D&amp;A: 29,8 tr/tháng (48 tháng)</span>
+      <div class="data-table-card__sticky">
+        <div class="data-table-card__head">
+          <h3>Bảng 1: Dự toán CapEx 43 hạng mục và khấu hao tháng (chỉ mức Cơ sở 70 m²)</h3>
+          <span class="data-table-card__meta">Tổng CapEx: 1.431,0 tr · D&amp;A: 29,8 tr/tháng (48 tháng)</span>
+        </div>
+        <div class="fin-head-mirror" aria-hidden="true"></div>
       </div>
       <div class="table-scroll">
         <table class="fin-table">
@@ -1709,9 +1712,12 @@ function renderAllTables() {
     </article>
 
     <article class="data-table-card" id="tbl-rent">
-      <div class="data-table-card__head">
-        <h3>Bảng 2: Chi phí mặt bằng khối đế mPlaza Saigon (Rent và CAM cho 70 m²)</h3>
-        <span class="data-table-card__meta">P&amp;L chưa VAT: 110,24 tr · Dòng tiền gồm VAT: 121,26 tr</span>
+      <div class="data-table-card__sticky">
+        <div class="data-table-card__head">
+          <h3>Bảng 2: Chi phí mặt bằng khối đế mPlaza Saigon (Rent và CAM cho 70 m²)</h3>
+          <span class="data-table-card__meta">P&amp;L chưa VAT: 110,24 tr · Dòng tiền gồm VAT: 121,26 tr</span>
+        </div>
+        <div class="fin-head-mirror" aria-hidden="true"></div>
       </div>
       <div class="table-scroll">
         <table class="fin-table">
@@ -1722,9 +1728,12 @@ function renderAllTables() {
     </article>
 
     <article class="data-table-card" id="tbl-labor">
-      <div class="data-table-card__head">
-        <h3>Bảng 3: Quỹ lương đầy đủ Total Loaded Labor (7 vị trí, khung 07:00 đến 18:00)</h3>
-        <span class="data-table-card__meta">1.232 giờ/tháng · Tổng Loaded: 66,92 tr/tháng</span>
+      <div class="data-table-card__sticky">
+        <div class="data-table-card__head">
+          <h3>Bảng 3: Quỹ lương đầy đủ Total Loaded Labor (7 vị trí, khung 07:00 đến 18:00)</h3>
+          <span class="data-table-card__meta">1.232 giờ/tháng · Tổng Loaded: 66,92 tr/tháng</span>
+        </div>
+        <div class="fin-head-mirror" aria-hidden="true"></div>
       </div>
       <div class="table-scroll">
         <table class="fin-table">
@@ -1735,9 +1744,12 @@ function renderAllTables() {
     </article>
 
     <article class="data-table-card" id="tbl-opex">
-      <div class="data-table-card__head">
-        <h3>Bảng 4: Điện năng thiết bị, Định phí OpEx và Biến phí OpEx (chưa VAT)</h3>
-        <span class="data-table-card__meta">Định phí: 19,25 tr/tháng · Biến phí: 5,56% DT thuần</span>
+      <div class="data-table-card__sticky">
+        <div class="data-table-card__head">
+          <h3>Bảng 4: Điện năng thiết bị, Định phí OpEx và Biến phí OpEx (chưa VAT)</h3>
+          <span class="data-table-card__meta">Định phí: 19,25 tr/tháng · Biến phí: 5,56% DT thuần</span>
+        </div>
+        <div class="fin-head-mirror" aria-hidden="true"></div>
       </div>
       <div class="table-scroll">
         <table class="fin-table">
@@ -1748,9 +1760,12 @@ function renderAllTables() {
     </article>
 
     <article class="data-table-card" id="tbl-cogs">
-      <div class="data-table-card__head">
-        <h3>Bảng 5: Giá vốn COGS của 30 món theo menu niêm yết đồng giá hiện hành</h3>
-        <span class="data-table-card__meta">Lý thuyết: 24,72% + Hao hụt 3,94% = Thực tế 28,66%</span>
+      <div class="data-table-card__sticky">
+        <div class="data-table-card__head">
+          <h3>Bảng 5: Giá vốn COGS của 30 món theo menu niêm yết đồng giá hiện hành</h3>
+          <span class="data-table-card__meta">Lý thuyết: 24,72% + Hao hụt 3,94% = Thực tế 28,66%</span>
+        </div>
+        <div class="fin-head-mirror" aria-hidden="true"></div>
       </div>
       <div class="table-scroll">
         <table class="fin-table">
@@ -1812,13 +1827,127 @@ document.addEventListener('DOMContentLoaded', () => {
     }
   });
 
-  document.querySelectorAll('#tables .receipt-tab').forEach(btn => {
-    btn.addEventListener('click', () => {
-      document.querySelectorAll('#tables .receipt-tab').forEach(b => b.classList.remove('is-active'));
-      btn.classList.add('is-active');
-      const target = document.getElementById(btn.dataset.target);
-      if (target) target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+  // Sticky metrics, table-tab offset scrolling, scroll-spy, and synced mobile column header mirrors
+  const mastheadEl = document.querySelector('header.masthead');
+  const tblNavEl = document.querySelector('#tables .tbl-nav');
+  const tblBtns = Array.from(document.querySelectorAll('#tables .tbl-nav .receipt-tab'));
+  const tblCards = Array.from(document.querySelectorAll('#tables .data-table-card'));
+
+  const measureStickyOffsets = () => {
+    const mH = mastheadEl ? Math.ceil(mastheadEl.getBoundingClientRect().height) : 56;
+    const tH = tblNavEl ? Math.ceil(tblNavEl.getBoundingClientRect().height) : 54;
+    document.documentElement.style.setProperty('--sticky-masthead-h', `${mH}px`);
+    document.documentElement.style.setProperty('--sticky-tblnav-h', `${tH}px`);
+    tblCards.forEach((card) => {
+      const head = card.querySelector('.data-table-card__head');
+      if (head) card.style.setProperty('--card-head-h', `${Math.ceil(head.getBoundingClientRect().height)}px`);
     });
+    return { mH, tH };
+  };
+
+  // Build mobile-only mirrored column headers so horizontal scroll keeps headers locked
+  const mirrorPairs = tblCards.map((card) => {
+    const stickyBar = card.querySelector('.data-table-card__sticky');
+    const headEl = card.querySelector('.data-table-card__head');
+    const mirror = card.querySelector('.fin-head-mirror');
+    const scroller = card.querySelector('.table-scroll');
+    const table = card.querySelector('table.fin-table');
+    const thead = table ? table.querySelector('thead') : null;
+    if (mirror && thead && scroller) {
+      mirror.innerHTML = `<table class="fin-table">${thead.outerHTML}</table>`;
+      scroller.addEventListener('scroll', () => {
+        mirror.scrollLeft = scroller.scrollLeft;
+      }, { passive: true });
+    }
+    return { card, stickyBar, headEl, mirror, scroller, table, thead };
+  });
+
+  const syncMirrorWidths = () => {
+    if (desktopMQ.matches) {
+      mirrorPairs.forEach((p) => { if (p.mirror) p.mirror.classList.remove('is-visible'); });
+      return;
+    }
+    mirrorPairs.forEach((p) => {
+      if (!p.mirror || !p.table || !p.thead) return;
+      const mTable = p.mirror.querySelector('table.fin-table');
+      const realThs = Array.from(p.thead.querySelectorAll('th'));
+      const mThs = mTable ? Array.from(mTable.querySelectorAll('th')) : [];
+      const tableW = Math.ceil(p.table.getBoundingClientRect().width);
+      if (mTable && tableW > 0) mTable.style.width = `${tableW}px`;
+      realThs.forEach((th, i) => {
+        if (mThs[i]) mThs[i].style.width = `${th.getBoundingClientRect().width.toFixed(2)}px`;
+      });
+      if (p.scroller) p.mirror.scrollLeft = p.scroller.scrollLeft;
+    });
+  };
+
+  let currentTblId = tblCards[0] ? tblCards[0].id : '';
+  const setActiveTblTab = (id) => {
+    if (!id || id === currentTblId) return;
+    currentTblId = id;
+    tblBtns.forEach((btn) => {
+      const isActive = btn.dataset.target === id;
+      btn.classList.toggle('is-active', isActive);
+      btn.setAttribute('aria-current', isActive ? 'true' : 'false');
+      if (isActive && tblNavEl && tblNavEl.scrollWidth > tblNavEl.clientWidth) {
+        const left = btn.offsetLeft - (tblNavEl.clientWidth - btn.offsetWidth) / 2;
+        tblNavEl.scrollTo({ left: Math.max(0, left), behavior: 'smooth' });
+      }
+    });
+  };
+
+  const updateStickyTables = () => {
+    const mH = mastheadEl ? mastheadEl.getBoundingClientRect().height : 56;
+    const tH = tblNavEl ? tblNavEl.getBoundingClientRect().height : 54;
+    const pinTop = mH + tH;
+    let activeId = tblCards[0] ? tblCards[0].id : '';
+    const isDesktop = desktopMQ.matches;
+
+    mirrorPairs.forEach((p) => {
+      const rect = p.card.getBoundingClientRect();
+      const headH = p.headEl ? p.headEl.getBoundingClientRect().height : 54;
+      const isStuck = rect.top <= pinTop + 1 && rect.bottom > pinTop + headH;
+      if (p.stickyBar) p.stickyBar.classList.toggle('is-stuck', isStuck);
+      if (p.mirror && p.thead) {
+        if (isDesktop) {
+          p.mirror.classList.remove('is-visible');
+        } else {
+          const theadRect = p.thead.getBoundingClientRect();
+          const showMirror = theadRect.top < pinTop + headH && rect.bottom > pinTop + headH + theadRect.height + 8;
+          p.mirror.classList.toggle('is-visible', showMirror);
+          if (showMirror && p.scroller) p.mirror.scrollLeft = p.scroller.scrollLeft;
+        }
+      }
+      if (rect.top <= pinTop + 28) activeId = p.card.id;
+    });
+    if (activeId) setActiveTblTab(activeId);
+  };
+
+  tblBtns.forEach((btn) => {
+    btn.addEventListener('click', () => {
+      const target = document.getElementById(btn.dataset.target);
+      if (!target) return;
+      const { mH, tH } = measureStickyOffsets();
+      setActiveTblTab(target.id);
+      const y = target.getBoundingClientRect().top + window.scrollY - mH - tH - 8;
+      window.scrollTo({ top: Math.max(0, y), behavior: 'smooth' });
+    });
+  });
+
+  measureStickyOffsets();
+  syncMirrorWidths();
+  updateStickyTables();
+  if (tblBtns[0]) tblBtns[0].setAttribute('aria-current', 'true');
+  window.addEventListener('scroll', updateStickyTables, { passive: true });
+  window.addEventListener('resize', () => {
+    measureStickyOffsets();
+    syncMirrorWidths();
+    updateStickyTables();
+  }, { passive: true });
+  desktopMQ.addEventListener('change', () => {
+    measureStickyOffsets();
+    syncMirrorWidths();
+    updateStickyTables();
   });
 
   // Scroll-spy for nav.chapter-nav links

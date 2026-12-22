@@ -389,36 +389,97 @@
 }
 
 .tbl-nav {
+  position: sticky;
+  top: var(--sticky-masthead-h, var(--header-height));
+  z-index: calc(var(--z-header) - 10);
   display: flex;
-  flex-wrap: wrap;
+  flex-wrap: nowrap;
   gap: var(--sp-2);
-  margin-bottom: var(--sp-5);
+  margin: 0 calc(var(--sp-4) * -1) var(--sp-5);
+  padding: var(--sp-2) var(--sp-4);
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+  scrollbar-width: none;
+  background-color: var(--header-bg);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  border-bottom: 1px solid var(--border-subtle);
+}
+
+.tbl-nav::-webkit-scrollbar {
+  display: none;
+}
+
+.tbl-nav .receipt-tab {
+  flex: 0 0 auto;
+  white-space: nowrap;
+  font-size: var(--fs-xs);
+  line-height: var(--lh-ui);
+  padding: var(--sp-2) var(--sp-3);
+  min-height: var(--tap-min);
+}
+
+@media (min-width: 64em) {
+  .tbl-nav {
+    margin: 0 0 var(--sp-5);
+    padding: var(--sp-2) 0;
+  }
+
+  .tbl-nav .receipt-tab {
+    min-height: 36px;
+  }
 }
 
 .data-table-card {
+  position: relative;
   background-color: var(--surface);
   border: 1px solid var(--border-subtle);
   border-radius: var(--r-lg);
   margin-bottom: var(--sp-6);
   box-shadow: var(--shadow-xs);
-  overflow: hidden;
+  scroll-margin-top: calc(var(--sticky-masthead-h, var(--header-height)) + var(--sticky-tblnav-h, 54px) + var(--sp-2));
+}
+
+.data-table-card__sticky {
+  position: sticky;
+  top: calc(var(--sticky-masthead-h, var(--header-height)) + var(--sticky-tblnav-h, 54px));
+  z-index: calc(var(--z-header) - 20);
+  border-radius: var(--r-lg) var(--r-lg) 0 0;
+  background-color: var(--surface);
+}
+
+.data-table-card__sticky.is-stuck {
+  border-radius: 0;
+  box-shadow: var(--shadow-xs);
 }
 
 .data-table-card__head {
-  padding: var(--sp-4);
+  padding: var(--sp-3) var(--sp-4);
   border-bottom: 1px solid var(--border-subtle);
   display: flex;
   flex-wrap: wrap;
   align-items: baseline;
   justify-content: space-between;
-  gap: var(--sp-2) var(--sp-4);
+  gap: var(--sp-1) var(--sp-4);
+  background-color: var(--surface);
+  border-radius: var(--r-lg) var(--r-lg) 0 0;
+}
+
+.data-table-card__sticky.is-stuck .data-table-card__head {
+  border-radius: 0;
 }
 
 .data-table-card__head h3 {
   margin: 0;
-  font-size: var(--fs-lead);
+  font-size: var(--fs-base);
   font-weight: var(--fw-semibold);
   line-height: var(--lh-h3);
+}
+
+@media (min-width: 64em) {
+  .data-table-card__head h3 {
+    font-size: var(--fs-lead);
+  }
 }
 
 .data-table-card__meta {
@@ -427,11 +488,52 @@
   font-variant-numeric: tabular-nums;
 }
 
+/* Mobile-only synced sticky column header mirror (overlay via absolute top:100% for zero CLS) */
+.fin-head-mirror {
+  display: none;
+  position: absolute;
+  top: 100%;
+  left: 0;
+  right: 0;
+  overflow-x: hidden;
+  background-color: var(--surface-tint);
+  border-bottom: 1px solid var(--border-strong);
+  box-shadow: var(--shadow-xs);
+  pointer-events: none;
+}
+
+.fin-head-mirror.is-visible {
+  display: block;
+}
+
+.fin-head-mirror table.fin-table {
+  margin: 0;
+  table-layout: fixed;
+}
+
+.fin-head-mirror table.fin-table th {
+  border-bottom: none;
+}
+
+@media (min-width: 64em) {
+  .fin-head-mirror,
+  .fin-head-mirror.is-visible {
+    display: none;
+  }
+}
+
 .table-scroll {
   width: 100%;
   max-width: 100%;
   overflow-x: auto;
   -webkit-overflow-scrolling: touch;
+  border-radius: 0 0 var(--r-lg) var(--r-lg);
+}
+
+@media (min-width: 64em) {
+  .table-scroll {
+    overflow: visible;
+  }
 }
 
 table.fin-table {
@@ -452,6 +554,29 @@ table.fin-table th {
   padding: var(--sp-2) var(--sp-3);
   border-bottom: 1px solid var(--border-strong);
   white-space: nowrap;
+}
+
+@media (min-width: 64em) {
+  .table-scroll table.fin-table thead th {
+    position: sticky;
+    top: calc(var(--sticky-masthead-h, var(--header-height)) + var(--sticky-tblnav-h, 54px) + var(--card-head-h, 54px));
+    z-index: calc(var(--z-header) - 21);
+    background-color: var(--surface-tint);
+    border-bottom: none;
+    box-shadow: inset 0 -1px 0 var(--border-strong);
+  }
+}
+
+table.fin-table tr:last-child td {
+  border-bottom: none;
+}
+
+table.fin-table tr:last-child td:first-child {
+  border-bottom-left-radius: var(--r-lg);
+}
+
+table.fin-table tr:last-child td:last-child {
+  border-bottom-right-radius: var(--r-lg);
 }
 
 table.fin-table th.num,
