@@ -1,0 +1,103 @@
+page,section,item_name,serving_or_notes,price_vnd_k,status,source_file
+1,SOUNDLAB Signature Cocktails,"HONEY, I'M OFFLINE","Bold · Spiced · Warm | Monkey Shoulder Whisky / Ginger Honey shrub / Cinnamon Blood Orange Syrup / Dried Chilli / Lemon Bitter / Lime Juice",250,active,menu-page-01.png
+1,SOUNDLAB Signature Cocktails,"LEAVE ME ALONE","Smoky · Floral · Citrus | Lapsang souchong-infused Lunazul blanco Tequila / Mandarin Jasmine Cordial / Apple juice / Salted Kumquat Foam / Cherry bitter / Lime Juice",230,strikethrough_on_menu,menu-page-01.png
+1,SOUNDLAB Signature Cocktails,"STONE FREE","Fruity · Bright · Freshing | Hendrick's Another Gin / Mancino bianco vermouth / Giffard Apricot Liqueur / Rambutan Juice / Peach Sakura Shurb [sic] / Kaffir lime / Lime Juice / Soda Water",250,active,menu-page-01.png
+1,SOUNDLAB Signature Cocktails,"JAZZ AFTER DARK","Bitter · Nutty · Floral | Campari / coffee-infused Mancino rosso vermouth / Amaretto / Carbonated Coconut Jasmine",230,active,menu-page-01.png
+2,Classic Cocktails,"Old Fashioned","Classic (note: After something else? Ask our crew!)",220,active,menu-page-02.png
+2,Classic Cocktails,"Espresso Martini","Classic",220,active,menu-page-02.png
+2,Classic Cocktails,"Caipirinha","Classic",220,active,menu-page-02.png
+2,Classic Cocktails,"Margarita","Classic",220,active,menu-page-02.png
+2,Classic Cocktails,"Whiskey Sour","Classic",220,active,menu-page-02.png
+2,Classic Cocktails,"Mojito","Classic",220,active,menu-page-02.png
+2,Classic Cocktails,"Negroni","Classic",220,active,menu-page-02.png
+2,Classic Cocktails,"Aperol Spritz","Classic",250,active,menu-page-02.png
+2,Mocktails,"Soft Signal","mango / pineapple / mint / vanilla / lime",180,active,menu-page-02.png
+2,Mocktails,"Rhythm Chaos","hibiscus / lemongrass / sakura",180,active,menu-page-02.png
+2,Mocktails,"Naughty Melody","lychee / kumquat / thyme / lime / egg white",180,active,menu-page-02.png
+2,Refreshing,"Still Water","Bottle/glass (also listed on page 7)",40,active,menu-page-02.png
+2,Refreshing,"Coke | Sprite | Tonic | Ginger Ale","Soft drink / mixer (also listed on page 7)",50,active,menu-page-02.png
+2,Refreshing,"Singha Soda | Redbull","Soft drink / mixer (also listed on page 7)",70,active,menu-page-02.png
+2,Refreshing,"Saigon Special Beer","Beer (also listed on page 7)",80,active,menu-page-02.png
+2,Refreshing,"Junbucha: Champagne of Kombucha","Salted Apricots / Kumquat Jasmine / Lychee Osmanthus (also listed on page 7)",120,active,menu-page-02.png
+2,Straight Pours - Vodka,"Stoli Premium","Single pour",170,active,menu-page-02.png
+2,Straight Pours - Vodka,"Reyka","Single pour",190,active,menu-page-02.png
+2,Straight Pours - Tequila,"Lunazul Blanco","Single pour",220,active,menu-page-02.png
+2,Straight Pours - Tequila,"Patron Reposado","Single pour",365,active,menu-page-02.png
+2,Straight Pours - Gin,"Greenall's","Single pour",170,active,menu-page-02.png
+2,Straight Pours - Gin,"Hendrick's / Another Hendrick's","Single pour",270,active,menu-page-02.png
+2,Straight Pours - Gin,"Monkey 47","Single pour",300,active,menu-page-02.png
+2,Straight Pours - Whisky,"Grant's Triple Wood","Single pour",190,active,menu-page-02.png
+2,Straight Pours - Whisky,"Evan Williams Bourbon","Single pour",200,active,menu-page-02.png
+2,Straight Pours - Whisky,"Monkey Shoulder","Single pour",260,active,menu-page-02.png
+2,Straight Pours - Whisky,"Glenfiddich 12 YO","Single pour",300,active,menu-page-02.png
+2,Straight Pours - Whisky,"The Balvenie 12 YO","Single pour",370,active,menu-page-02.png
+2,Straight Pours - Rum,"Flor de Cana 4 YO","Single pour",170,active,menu-page-02.png
+2,Straight Pours - Rum,"Sailor Jerry Spiced","Single pour",200,active,menu-page-02.png
+2,Straight Pours - Rum,"Flor de Cana 7 YO","Single pour",240,active,menu-page-02.png
+3,Get Bottles - Vodka,"Stoli Premium","Bottle + 4 mixers included",1750,active,menu-page-03.png
+3,Get Bottles - Vodka,"Reyka","Bottle + 4 mixers included",2310,active,menu-page-03.png
+3,Get Bottles - Gin,"Greenall's","Bottle + 4 mixers included",1750,active,menu-page-03.png
+3,Get Bottles - Gin,"Hendrick's / Another Hendrick's","Bottle + 4 mixers included",3700,active,menu-page-03.png
+3,Get Bottles - Gin,"Monkey 47","Bottle + 4 mixers included",5350,active,menu-page-03.png
+3,Get Bottles - Rum,"Flor de Cana 4 YO","Bottle + 4 mixers included",1750,active,menu-page-03.png
+3,Get Bottles - Rum,"Sailor Jerry Spiced","Bottle + 4 mixers included",1950,active,menu-page-03.png
+3,Get Bottles - Rum,"Flor de Cana 7 YO","Bottle + 4 mixers included",2150,active,menu-page-03.png
+3,Get Bottles - Whisky,"Grant's Triple Wood","Bottle + 4 mixers included",1750,active,menu-page-03.png
+3,Get Bottles - Whisky,"Evan Williams Bourbon","Bottle + 4 mixers included",1850,active,menu-page-03.png
+3,Get Bottles - Whisky,"Naked Malt","Bottle + 4 mixers included (not listed in Straight Pours)",2640,active,menu-page-03.png
+3,Get Bottles - Whisky,"Monkey Shoulder","Bottle + 4 mixers included",2860,active,menu-page-03.png
+3,Get Bottles - Whisky,"Glenfiddich 12YO","Bottle + 4 mixers included",3960,active,menu-page-03.png
+3,Get Bottles - Whisky,"The Balvenie 12YO","Bottle + 4 mixers included",5550,active,menu-page-03.png
+3,Get Bottles - Tequila,"Lunazul Blanco","Bottle + 4 mixers included",2150,active,menu-page-03.png
+3,Get Bottles - Tequila,"Patron Reposado","Bottle + 4 mixers included",5940,active,menu-page-03.png
+4,Wine List - White,"Torre Oria, Sauvignon Blanc No. 02, Valencia, Spain","GLS",170,active,menu-page-04.png
+4,Wine List - White,"Torre Oria, Sauvignon Blanc No. 02, Valencia, Spain","BTL",1010,active,menu-page-04.png
+4,Wine List - White,"De Bortoli, DB Family Selection, Chardonnay, Riverina, Australia","BTL",1500,active,menu-page-04.png
+4,Wine List - White,"Gunderloch, Fritz's, Riesling Fruity, Rheinhessen, Germany","BTL",2010,active,menu-page-04.png
+4,Wine List - Red,"Torre Oria, Cabernet Sauvignon No. 05, Valencia, Spain","GLS",170,active,menu-page-04.png
+4,Wine List - Red,"Torre Oria, Cabernet Sauvignon No. 05, Valencia, Spain","BTL",1010,active,menu-page-04.png
+4,Wine List - Red,"Casillero del Diablo Reserva, Merlot, Central Valley, Chile","BTL",1670,active,menu-page-04.png
+4,Wine List - Red,"L de Laroche, Pinot Noir, IGP Pays d'Oc, France","BTL",1750,active,menu-page-04.png
+4,Wine List - Bubbles,"Veuve Guillot, Brut, Chardonnay, Bourgogne, France","GLS",170,active,menu-page-04.png
+4,Wine List - Bubbles,"Veuve Guillot, Brut, Chardonnay, Bourgogne, France","BTL",1010,active,menu-page-04.png
+4,Wine List - Bubbles,"Botter, Spumante Brut, Veneto, Italy","BTL",1140,active,menu-page-04.png
+4,Wine List - Bubbles,"Les Jamelles, Chardonnay, Pinot Noir, Limoux, France","BTL",2520,active,menu-page-04.png
+4,Wine List - Bubbles,"Villa Conchi, Brut Rose, Trepat, Catalonia, Spain","BTL",2400,active,menu-page-04.png
+5,CUR8-ED FROM APERO (MICHELIN 2026) - Pasta,"Bolognese","beef, tomato sauce | with vegetarian option",195,active,menu-page-05.png
+5,CUR8-ED FROM APERO (MICHELIN 2026) - Pasta,"Spicy Vodka","penne, vodka sauce | with vegetarian option",205,active,menu-page-05.png
+5,CUR8-ED FROM APERO (MICHELIN 2026) - Pasta,"Truffle Pici","handmade pici, cream truffle sauce | with vegetarian option",205,active,menu-page-05.png
+5,CUR8-ED FROM APERO (MICHELIN 2026) - Pasta,"Pici Pesto","handmade pici, pasta sauce | with vegetarian option",205,active,menu-page-05.png
+5,CUR8-ED FROM APERO (MICHELIN 2026) - Pizzetta,"Bo Kho","beef stew, mushroom",295,active,menu-page-05.png
+5,CUR8-ED FROM APERO (MICHELIN 2026) - Pizzetta,"Margherita","tomato, basil, mozzarella",235,active,menu-page-05.png
+5,CUR8-ED FROM APERO (MICHELIN 2026) - Pizzetta,"Spicy Sausage","tomato, vodka, basil, sausages, chilli",260,active,menu-page-05.png
+6,Bar Bites,"Pop Chicken","Snack / sharing bite",95,active,menu-page-06.png
+6,Bar Bites,"Sausage Bites","Snack / sharing bite",95,active,menu-page-06.png
+6,Bar Bites,"Gyoza","Snack / sharing bite",95,active,menu-page-06.png
+6,Bar Bites,"Potato Fries","Snack / sharing bite",95,active,menu-page-06.png
+6,Bar Bites,"Edamame","Snack / sharing bite",95,active,menu-page-06.png
+6,Bar Bites,"Nachos with corn dip","Sharing bite",185,active,menu-page-06.png
+6,Bar Bites,"Baked Camembert & Cracker","Sharing bite",250,active,menu-page-06.png
+6,Fresh,"Mixed Fruit Platter","Fresh sharing plate",185,active,menu-page-06.png
+7,Sweet & Savoury,"Chocolate Cookie","Bakery / snack",50,active,menu-page-07.png
+7,Sweet & Savoury,"Miso Cookie","Bakery / snack",50,active,menu-page-07.png
+7,Sweet & Savoury,"Croissant","Bakery / snack",65,active,menu-page-07.png
+7,Sweet & Savoury,"Mushroom Pie","Savoury bakery",120,active,menu-page-07.png
+7,Juices,"Orange / Apple / Cranberry / Pineapple / Lemonade","Flat price per juice",65,active,menu-page-07.png
+7,Soft Drinks - Junbucha,"Salted Apricots","Champagne of Kombucha",120,active,menu-page-07.png
+7,Soft Drinks - Junbucha,"Kumquat Jasmine","Champagne of Kombucha",120,active,menu-page-07.png
+7,Soft Drinks - Junbucha,"Lychee Osmanthus","Champagne of Kombucha",120,active,menu-page-07.png
+7,Coffee & Tea,"Espresso","HOT",55,active,menu-page-07.png
+7,Coffee & Tea,"Espresso Tonic","COLD",85,active,menu-page-07.png
+7,Coffee & Tea,"Long Black","HOT / COLD",55,active,menu-page-07.png
+7,Coffee & Tea,"Ca Phe Sua","HOT / COLD",65,active,menu-page-07.png
+7,Coffee & Tea,"Bac Xiu","HOT / COLD",70,active,menu-page-07.png
+7,Coffee & Tea,"Latte","HOT / COLD",75,active,menu-page-07.png
+7,Coffee & Tea,"Mocha","HOT / COLD",85,active,menu-page-07.png
+7,Coffee & Tea,"Chocolate","HOT / COLD",75,active,menu-page-07.png
+7,Coffee & Tea,"Coconut Coffee","COLD",85,active,menu-page-07.png
+7,Coffee & Tea,"Coconut Chocolate","COLD",85,active,menu-page-07.png
+7,Coffee & Tea,"Salted Coffee","COLD",85,active,menu-page-07.png
+7,Coffee & Tea,"Earl Grey / Jasmine","HOT",85,active,menu-page-07.png
+7,Always Extra,"+ Meiji Milk","Add-on",25,active,menu-page-07.png
+7,Always Extra,"+ Chocolate / Caramel Syrup","Add-on",15,active,menu-page-07.png
+7,Always Extra,"+ Flavour Syrup","Add-on",25,active,menu-page-07.png
