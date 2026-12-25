@@ -19,6 +19,8 @@
   },
   "storeFootprint": {
     "totalStores": 47,
+    "companyOwnedStores": 47,
+    "franchisedStores": 0,
     "asOfDate": "2026-12-21",
     "sourceUrl": "https://www.everyhalf.vn/en/location",
     "regions": {
@@ -29,11 +31,36 @@
     }
   },
   "storeVariants": [
-    { "variantId": "V1", "name": "Office Lobby & Takeaway (Target: mPlaza Unit 10C)", "estimatedStoreCount": 10 },
-    { "variantId": "V2A", "name": "Shophouse Tier A 2-Floor", "estimatedStoreCount": 4 },
-    { "variantId": "V2B", "name": "Shophouse Standard", "estimatedStoreCount": 10 },
-    { "variantId": "V3", "name": "Townhouse Core & Flagship", "estimatedStoreCount": 11 },
-    { "variantId": "V4", "name": "Hospitality & New Kiosks", "estimatedStoreCount": 12 }
+    {
+      "id": "V1",
+      "name": "Office Lobby & Takeaway (Target: mPlaza Unit 10C)",
+      "estimatedStoreCount": 10,
+      "cashFlowRole": "High weekday morning/lunch office throughput closing at 18:00 to avoid peak EVN tariff and evening shift."
+    },
+    {
+      "id": "V2A",
+      "name": "Shophouse Tier A 2-Floor",
+      "estimatedStoreCount": 4,
+      "cashFlowRole": "High-ticket neighborhood anchor stores inside premium residential compounds."
+    },
+    {
+      "id": "V2B",
+      "name": "Shophouse Standard",
+      "estimatedStoreCount": 10,
+      "cashFlowRole": "Repeatable residential compound format balancing moderate rent and daily traffic."
+    },
+    {
+      "id": "V3",
+      "name": "Townhouse Core & Flagship",
+      "estimatedStoreCount": 11,
+      "cashFlowRole": "Brand equity and all-day traffic hubs carrying higher fit-out CapEx and prime lease exposure."
+    },
+    {
+      "id": "V4",
+      "name": "Hospitality & New Kiosks",
+      "estimatedStoreCount": 12,
+      "cashFlowRole": "Low-CapEx partner/kiosk placements leveraging shared hotel infrastructure or compact takeaway footprints."
+    }
   ],
   "coreThesis": "Applying a 3-step reverse-costing framework (observe site/photos -> benchmark market rates -> divide fixed costs by contribution margin) to Every Half mPlaza (Unit 10C, ~70 m2 Base Case) shows that Grade A rent/CAM and specialty CapEx lift Store EBIT break-even to 343.8M VND/month (~119 bills/day), leaving only 4.7% margin at 370M VND and requiring 445.4M VND (~155 bills/day) to hit DSG's 15% mature store EBIT benchmark.",
   "publicAnchors": [
@@ -51,6 +78,18 @@
       "metric": "mPlaza Branch Storefront Profile",
       "value": "STORE #31, Unit 10C, 4.9 stars / 73 reviews, ~24 seats, La Marzocco bar",
       "source": "https://www.everyhalf.vn/page/store & Google Maps (12/2026)"
+    }
+  ],
+  "correctionsLog": [
+    {
+      "topic": "mPlaza operating hours conflict",
+      "conflict": "everyhalf.vn lists 07:00-21:30 while Google Maps lists 07:00-18:00 daily.",
+      "resolution": "Modeled Base Case on Google Maps 07:00-18:00 operational window pending field verification."
+    },
+    {
+      "topic": "Schema normalization re-audit (Issue #1 Section 1)",
+      "conflict": "Original stage1-profile.json omitted correctionsLog, id, and cashFlowRole.",
+      "resolution": "Normalized to canonical stage1-profile-contract.json v1.0.0."
     }
   ],
   "mediumGateMG01Passed": true

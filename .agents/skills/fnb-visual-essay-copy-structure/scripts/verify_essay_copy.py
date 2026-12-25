@@ -1,31 +1,58 @@
 #!/usr/bin/env python3
 """
 Stage 5 Hard Gate Validator (HG-06) + Analytic Rubric v1.1 Structure Advisory:
-Runs design-os-vietnamese validate_copy.py --strict on either 04-essay-script.md
-or extracted prose from index.html, enforcing 0 errors, 0 PLAIN006, 0 PLAIN007.
-Also prints non-blocking structural advisories grounded in
-knowledge/business-case-study-writing/ and essay-structure-analytic-rubric.md (v1.1).
+- Validates contracts/stage5-copy.json against resources/stage5-copy-contract.json.
+- Resolves design-os-vietnamese validate_copy.py portably (env var or ~/.gemini/...).
+- Extracts prose across body, h1-h4, li, figcaption, table prose cells, footer,
+  and direct text nodes inside div/span blocks (skipping pure numeric cells).
+- Lints BOTH 04-essay-script.md AND index.html whenever both exist.
 """
 import argparse
 from collections import Counter
 from html.parser import HTMLParser
 import json
+import os
 import pathlib
 import re
 import subprocess
 import sys
 import tempfile
 
-VALIDATOR = "/Users/apple/.gemini/config/plugins/design-os-vietnamese/shared/scripts/validate_copy.py"
+SCRIPT_DIR = pathlib.Path(__file__).resolve().parent
+SCHEMA_PATH = SCRIPT_DIR.parent / "resources" / "stage5-copy-contract.json"
+LIB_DIR = SCRIPT_DIR.parents[1] / "fnb-case-study-orchestrator" / "scripts" / "lib"
+sys.path.insert(0, str(LIB_DIR))
+from schema_check import validate_schema  # noqa: E402
+
+PURE_DATA_CELL_RE = re.compile(r"^[\s0-9.,+\-–—%×x₫đVNDUSDtr tỷ/()<>≈~≤≥:|·]+$", re.IGNORECASE)
+HAS_ALPHA_WORD_RE = re.compile(r"[^\W\d_]{2,}", re.UNICODE)
+
+
+def resolve_validator(explicit: str = "") -> pathlib.Path | None:
+    candidates = []
+    if explicit:
+        candidates.append(pathlib.Path(explicit))
+    env_val = os.environ.get("DESIGN_OS_VN_VALIDATOR")
+    if env_val:
+        candidates.append(pathlib.Path(env_val))
+    home = pathlib.Path.home()
+    candidates.extend([
+        home / ".gemini/config/plugins/design-os-vietnamese/shared/scripts/validate_copy.py",
+        home / ".claude/plugins/design-os-vietnamese/shared/scripts/validate_copy.py",
+    ])
+    for c in candidates:
+        if c.exists() and c.is_file():
+            return c.resolve()
+    return None
 
 
 class ProseExtractor(HTMLParser):
     def __init__(self):
         super().__init__()
-        self.skip_tags = {"script", "style", "svg", "select", "table", "nav", "footer"}
+        self.skip_tags = {"script", "style", "svg", "select", "nav"}
+        self.block_tags = {"p", "h1", "h2", "h3", "h4", "li", "figcaption", "th", "td", "caption", "blockquote"}
         self.skip_depth = 0
-        self.in_block = False
-        self.cur = []
+        self.block_stack = []
         self.blocks = []
         self.h1_text = ""
         self.in_h1 = False
@@ -36,9 +63,8 @@ class ProseExtractor(HTMLParser):
         if self.skip_depth == 0 and tag == "h1":
             self.in_h1 = True
             self.h1_text = ""
-        if self.skip_depth == 0 and tag in ("p", "h1", "h2", "h3", "li", "figcaption"):
-            self.in_block = True
-            self.cur = []
+        if self.skip_depth == 0 and tag in self.block_tags:
+            self.block_stack.append([tag, []])
 
     def handle_endtag(self, tag):
         if tag in self.skip_tags and self.skip_depth > 0:
@@ -46,18 +72,24 @@ class ProseExtractor(HTMLParser):
         if self.skip_depth == 0 and tag == "h1":
             self.in_h1 = False
             self.h1_text = re.sub(r"\s+", " ", self.h1_text).strip()
-        if self.skip_depth == 0 and tag in ("p", "h1", "h2", "h3", "li", "figcaption") and self.in_block:
-            line = re.sub(r"\s+", " ", "".join(self.cur)).strip()
-            if line:
+        if self.skip_depth == 0 and self.block_stack and self.block_stack[-1][0] == tag:
+            cur_tag, parts = self.block_stack.pop()
+            line = re.sub(r"\s+", " ", "".join(parts)).strip()
+            if line and not (cur_tag in ("th", "td") and PURE_DATA_CELL_RE.match(line)):
                 self.blocks.append(line)
-            self.in_block = False
-            self.cur = []
 
     def handle_data(self, data):
-        if self.skip_depth == 0 and self.in_h1:
+        if self.skip_depth != 0:
+            return
+        if self.in_h1:
             self.h1_text += data
-        if self.skip_depth == 0 and self.in_block:
-            self.cur.append(data)
+        if self.block_stack:
+            self.block_stack[-1][1].append(data)
+        else:
+            # Capture standalone prose placed directly inside div/span outside block tags
+            txt = re.sub(r"\s+", " ", data).strip()
+            if txt and len(txt.split()) >= 3 and HAS_ALPHA_WORD_RE.search(txt) and not PURE_DATA_CELL_RE.match(txt):
+                self.blocks.append(txt)
 
 
 def run_structure_advisory(pdir: pathlib.Path, contract: dict, h1_text: str, prose: str):
@@ -77,19 +109,32 @@ def run_structure_advisory(pdir: pathlib.Path, contract: dict, h1_text: str, pro
     elif score < 3.0:
         advisories.append(f"Rubric v1.1: rubricWeightedScore={score} < 3.00 publish threshold")
 
-    status = (
+    print(
         f"Structure advisory (non-blocking): handoffs={handoffs}, "
         f"script_md={(pdir / '04-essay-script.md').exists()}, "
         f"rubric_score={score if score is not None else 'unset'}"
     )
-    print(status)
     for a in advisories:
         print(f"  - [ADV] {a}")
+
+
+def lint_file(validator: pathlib.Path, target_file: pathlib.Path, label: str):
+    res = subprocess.run(["python3", str(validator), str(target_file), "--strict"], capture_output=True, text=True)
+    out = res.stdout or ""
+    err_match = re.search(r"(\d+)\s+error\(s\)", out)
+    err_count = int(err_match.group(1)) if err_match else (0 if res.returncode == 0 else 1)
+    rule_counts = Counter(re.findall(r"\b([A-Z]+[0-9]{3})\b", out))
+    p6 = rule_counts.get("PLAIN006", 0)
+    p7 = rule_counts.get("PLAIN007", 0)
+    p1 = rule_counts.get("PLAIN001", 0)
+    print(f"Linter [{label}]: errors={err_count}, PLAIN006={p6}, PLAIN007={p7}, PLAIN001(advisory)={p1}")
+    return err_count, p6, p7, out
 
 
 def main():
     parser = argparse.ArgumentParser()
     parser.add_argument("--project-dir", required=True)
+    parser.add_argument("--validator-path", default="")
     args = parser.parse_args()
 
     pdir = pathlib.Path(args.project_dir).resolve()
@@ -109,54 +154,63 @@ def main():
     c = {}
     if contract_path.exists():
         c = json.loads(contract_path.read_text(encoding="utf-8"))
-        check(c.get("contractVersion") == "1.0.0", "contractVersion must be 1.0.0.")
-        check(c.get("aiArtworkDisclosureIncluded") is True, "aiArtworkDisclosureIncluded must be true.")
-        mg = c.get("mediumGatesPassed", {})
-        check(mg.get("MG-08") is True and mg.get("MG-09") is True, "Medium Gates MG-08 and MG-09 must be true.")
+        schema = json.loads(SCHEMA_PATH.read_text(encoding="utf-8"))
+        for s_err in validate_schema(c, schema):
+            check(False, f"Schema: {s_err}")
 
-    # Choose source to lint (prefer index.html prose if already rendered, else 04-essay-script.md)
-    target_file = None
-    tmp_file = None
-    h1_text = c.get("headline", "")
-    prose_text = ""
-    if index_html.exists():
-        ex = ProseExtractor()
-        ex.feed(index_html.read_text(encoding="utf-8"))
-        prose_text = "\n\n".join(ex.blocks)
-        if ex.h1_text:
-            h1_text = ex.h1_text
-        tf = tempfile.NamedTemporaryFile("w", suffix=".md", delete=False, encoding="utf-8")
-        tf.write(prose_text)
-        tf.close()
-        target_file = pathlib.Path(tf.name)
-        tmp_file = target_file
-    elif script_md.exists():
-        target_file = script_md
-        prose_text = script_md.read_text(encoding="utf-8")
+    validator = resolve_validator(args.validator_path)
+    if validator is None:
+        check(
+            False,
+            "design-os-vietnamese validate_copy.py not found. Install https://github.com/jangtrinh/design-os-vietnamese "
+            "or set DESIGN_OS_VN_VALIDATOR.",
+        )
+    else:
+        targets = []
+        tmp_files = []
+        h1_text = c.get("headline", "")
+        advisory_prose = ""
 
-    if target_file and pathlib.Path(VALIDATOR).exists():
-        res = subprocess.run(["python3", VALIDATOR, str(target_file), "--strict"], capture_output=True, text=True)
-        out = res.stdout or ""
-        err_match = re.search(r"(\d+)\s+error\(s\)", out)
-        err_count = int(err_match.group(1)) if err_match else (0 if res.returncode == 0 else 1)
-        rule_counts = Counter(re.findall(r"\b([A-Z]+[0-9]{3})\b", out))
-        check(err_count == 0, f"validate_copy.py reported {err_count} error(s).")
-        check(rule_counts.get("PLAIN006", 0) == 0, f"Found {rule_counts.get('PLAIN006', 0)} PLAIN006 (dash aside) warnings.")
-        check(rule_counts.get("PLAIN007", 0) == 0, f"Found {rule_counts.get('PLAIN007', 0)} PLAIN007 (>2 parentheses/sentence) warnings.")
-        plain001 = rule_counts.get("PLAIN001", 0)
-        print(f"Linter summary: errors={err_count}, PLAIN006={rule_counts.get('PLAIN006', 0)}, PLAIN007={rule_counts.get('PLAIN007', 0)}, PLAIN001(Medium Gate advisory)={plain001}")
-        run_structure_advisory(pdir, c, h1_text, prose_text)
-    elif not pathlib.Path(VALIDATOR).exists():
-        check(False, f"design-os-vietnamese validator not found at {VALIDATOR}")
+        if script_md.exists():
+            txt = script_md.read_text(encoding="utf-8").strip()
+            check(len(txt) >= 200, f"04-essay-script.md is too short or empty ({len(txt)} chars < 200 min).")
+            if len(txt) >= 200:
+                targets.append(("04-essay-script.md", script_md))
+                advisory_prose = txt
 
-    if tmp_file and tmp_file.exists():
-        tmp_file.unlink()
+        if index_html.exists():
+            ex = ProseExtractor()
+            ex.feed(index_html.read_text(encoding="utf-8"))
+            prose_text = "\n\n".join(ex.blocks)
+            if ex.h1_text:
+                h1_text = ex.h1_text
+            if prose_text.strip():
+                tf = tempfile.NamedTemporaryFile("w", suffix=".md", delete=False, encoding="utf-8")
+                tf.write(prose_text)
+                tf.close()
+                tp = pathlib.Path(tf.name)
+                tmp_files.append(tp)
+                targets.append(("index.html", tp))
+                advisory_prose = prose_text
+
+        try:
+            for label, tfp in targets:
+                err_count, p6, p7, _out = lint_file(validator, tfp, label)
+                check(err_count == 0, f"[{label}] validate_copy.py reported {err_count} error(s).")
+                check(p6 == 0, f"[{label}] Found {p6} PLAIN006 (dash aside) warnings.")
+                check(p7 == 0, f"[{label}] Found {p7} PLAIN007 (>2 parentheses/sentence) warnings.")
+            if targets:
+                run_structure_advisory(pdir, c, h1_text, advisory_prose)
+        finally:
+            for tp in tmp_files:
+                if tp.exists():
+                    tp.unlink()
 
     if errors:
         print("STAGE 5 HARD GATE FAILED:\n" + "\n".join("  - " + e for e in errors), file=sys.stderr)
         sys.exit(1)
 
-    print("STAGE 5 HARD GATE PASS (HG-06 Vietnamese Copy Linter · MG-08 & MG-09 verified).")
+    print("STAGE 5 HARD GATE PASS (HG-06 Vietnamese Copy Linter · dual-file & schema verified).")
 
 
 if __name__ == "__main__":

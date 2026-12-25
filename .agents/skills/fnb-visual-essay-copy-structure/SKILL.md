@@ -15,9 +15,9 @@ description: >-
 Skill chuyển hóa bộ báo cáo tài chính & chứng từ từ Stage 1–3 thành **kịch bản Visual Essay chuẩn The Pudding** *(hoặc Working Dossier theo Step 0)* viết bằng tiếng Việt tự nhiên, mạch lạc, gắn chặt một luận điểm trung tâm duy nhất cho cộng đồng LinkedIn và độc giả đại chúng.
 
 * Nguồn chuẩn bắt buộc đọc & tuân thủ trực tiếp:
-  * **Ngôn ngữ & giọng văn:**
-    * `/Users/apple/.gemini/config/plugins/design-os-vietnamese/shared/references/long-form-and-voice-over.md`
-    * `/Users/apple/.gemini/config/plugins/design-os-vietnamese/skills/vn-design-system-ux/SKILL.md`
+  * **Ngôn ngữ & giọng văn** (`https://github.com/jangtrinh/design-os-vietnamese`, cài tại `~/.gemini/config/plugins/design-os-vietnamese/`):
+    * `shared/references/long-form-and-voice-over.md`
+    * `skills/vn-design-system-ux/SKILL.md`
   * **Lý thuyết cấu trúc bài dài & Rubric hiệu chuẩn:**
     * `knowledge/business-case-study-writing/` *(stack 4 tầng, quy tắc chưng cất TL;DR sau cùng, tách Main Narrative khỏi Appendix)*
     * `case-study/_standards/essay-structure-analytic-rubric.md` *(v1.1: Step 0 routing + Analytic Rubric 6×4 `C1–C6` + Dossier Checklist `D1–D6`)*

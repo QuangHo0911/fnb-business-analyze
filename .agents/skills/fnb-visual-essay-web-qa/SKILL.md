@@ -9,8 +9,8 @@ Turns the approved Stage 1–5 data, brand watercolor artwork, and Vietnamese es
 
 ## Mandatory Composed Skills (DO NOT Duplicate Their Rules)
 
-1. **`/product-designer`** (`/Users/apple/.gemini/config/skills/product-designer/SKILL.md`): Read before building UI, charts, scrollytelling cards, and micro-interactions.
-2. **`vn-design-system-ux`** (`/Users/apple/.gemini/config/plugins/design-os-vietnamese/skills/vn-design-system-ux/SKILL.md`): Follow stacked-diacritic line-height gates and microcopy character caps.
+1. **`/product-designer`** (`~/.gemini/config/skills/product-designer/SKILL.md`): Read before building UI, charts, scrollytelling cards, and micro-interactions.
+2. **`vn-design-system-ux`** (`~/.gemini/config/plugins/design-os-vietnamese/skills/vn-design-system-ux/SKILL.md`): Follow stacked-diacritic line-height gates and microcopy character caps.
 3. **Shared Design System & Ontology (Mandatory — `R-001..R-010`):**
    - Link directly to `../_design-system/tokens.css` and `../_design-system/essay.css` (do **not** copy `styles.base.css`).
    - Query `python3 case-study/_design-system/scripts/query_design_system.py "<keyword>"` before coding components.

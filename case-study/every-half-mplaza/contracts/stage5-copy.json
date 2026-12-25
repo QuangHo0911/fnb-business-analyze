@@ -2,7 +2,8 @@
   "contractVersion": "1.0.0",
   "docType": "visual_essay",
   "structure": "4-Act / 9-Scrollytelling-Step The Pudding Scrollytelling (Base Case Only)",
-  "headline": "Every Half mPlaza đông giờ trưa vẫn phải bán 119 hóa đơn mỗi ngày để hòa vốn và 155 hóa đơn mới đạt biên 15%",
+  "stepCount": 9,
+  "headline": "Every Half mPlaza đông giờ trưa vẫn phải bán 121 hóa đơn mỗi ngày để hòa vốn và 156 hóa đơn mới đạt biên 15%",
   "outlineSource": "/share-your-thought 3-2-1 Message (Option 1: 3-step reverse costing)",
   "tldrDerivedLast": true,
   "rubricVersion": "1.1",
@@ -19,6 +20,11 @@
   "baseCaseOnlyEnforced": true,
   "allFiveDetailedTablesIncluded": true,
   "aiArtworkDisclosureIncluded": true,
+  "linterResults": {
+    "errors": 0,
+    "plain006": 0,
+    "plain007": 0
+  },
   "mediumGatesPassed": {
     "MG-08": true,
     "MG-09": true

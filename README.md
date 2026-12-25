@@ -1,15 +1,16 @@
 # F&B Business Analyze
 
-Kho nghiên cứu tài chính và mô hình kinh doanh F&B tại Việt Nam theo phương pháp **Bottom-up** (từ hóa đơn công khai và dữ liệu thực địa). Repo kết hợp **Visual Essay tương tác** chuẩn The Pudding (mobile-first), **Knowledge Packs chuẩn ontology** và **pipeline 6 chặng** cho Agent.
+Kho nghiên cứu tài chính và mô hình kinh doanh F&B tại Việt Nam theo phương pháp **Bottom-up** (từ hóa đơn công khai và dữ liệu thực địa). Repo kết hợp **Visual Essay tương tác** chuẩn The Pudding (mobile-first, dùng chung Design System v1.0), **5 Knowledge Packs chuẩn ontology** và **pipeline 6 chặng** cho Agent.
 
 ---
 
 ## 1. Case Study Hiện Có
 
-| Thương hiệu | Quy mô mô hình hóa | Tiêu điểm tài chính *(ước tính)* | Tài liệu & Sản phẩm |
+| Thương hiệu | Quy mô mô hình hóa | Tiêu điểm tài chính *(ước tính, sau luật lao động `01/07/2025`)* | Tài liệu & Sản phẩm |
 | :--- | :--- | :--- | :--- |
-| **[Every Half Coffee Roasters](./case-study/every-half/README.md)** | 47 cửa hàng + 2 xưởng rang + B2B/CPG *(cuối 2026)* | Doanh thu thuần ~22,0 tỷ VNĐ/tháng · Store EBIT ~15,25% · Company EBIT +5,2% | [Tóm tắt](./case-study/every-half/README.md) · [Visual Essay (Live)](https://quangho0911.github.io/fnb-business-analyze/case-study/every-half/) · [BCTC 3 bảng](./case-study/every-half/01-monthly-financial-statements.md) · [CX Service Blueprint](./case-study/every-half/service-blueprint/every-half-cx-blueprint.html) · [CSV Data](./case-study/every-half/data/) |
-| **[Highlands Coffee](./case-study/highlands-coffee/README.md)** | 1.117 cửa hàng (983 tự vận hành + 134 nhượng quyền) + Nhà máy Cái Mép + CPG *(Q3/2026)* | Doanh thu thuần ~506,0 tỷ VNĐ/tháng · Company EBITDA 112,6 tỷ (22,3%) · FCF +35,0 tỷ/tháng | [Tóm tắt](./case-study/highlands-coffee/README.md) · [Visual Essay (Live)](https://quangho0911.github.io/fnb-business-analyze/case-study/highlands-coffee/) · [BCTC 3 bảng](./case-study/highlands-coffee/01-monthly-financial-statements.md) · [Source Register](./case-study/highlands-coffee/03-source-register-and-evidence-audit.md) · [CSV Data](./case-study/highlands-coffee/data/) |
+| **[Every Half Coffee Roasters](./case-study/every-half/README.md)** | 47 cửa hàng + 2 xưởng rang + B2B/CPG *(run-rate quán trưởng thành)* | Doanh thu thuần ~22,0 tỷ/tháng · Store EBIT **14,75%** · Company EBIT **+0,93 tỷ (4,2%)** · Current Ratio **`5,09×`** | [Tóm tắt](./case-study/every-half/README.md) · [Visual Essay (Live)](https://quangho0911.github.io/fnb-business-analyze/case-study/every-half/) · [BCTC 3 bảng](./case-study/every-half/01-monthly-financial-statements.md) · [CX Service Blueprint](./case-study/every-half/service-blueprint/every-half-cx-blueprint.html) · [CSV Data](./case-study/every-half/data/) |
+| **[Highlands Coffee](./case-study/highlands-coffee/README.md)** | 1.117 cửa hàng (983 tự vận hành + 134 nhượng quyền) + Nhà máy Cái Mép *(Q3/2026)* | Doanh thu thuần ~506,0 tỷ/tháng · Company EBITDA **109,6 tỷ (21,7%)** · FCF **+32,6 tỷ/tháng** *(pre-CFF)* | [Tóm tắt](./case-study/highlands-coffee/README.md) · [Visual Essay (Live)](https://quangho0911.github.io/fnb-business-analyze/case-study/highlands-coffee/) · [BCTC 3 bảng](./case-study/highlands-coffee/01-monthly-financial-statements.md) · [Source Register](./case-study/highlands-coffee/03-source-register-and-evidence-audit.md) · [CSV Data](./case-study/highlands-coffee/data/) |
+| **[Every Half mPlaza](./case-study/every-half-mplaza/README.md)** | 1 cửa hàng đơn lẻ (Unit 10C, ~70 m², Q.1 TP.HCM) | Hòa vốn EBIT=0 tại **347,3 tr/tháng (121 hóa đơn/ngày)** · Biên 15% tại **449,9 tr (156 hóa đơn/ngày)** | [Tóm tắt](./case-study/every-half-mplaza/README.md) · [Visual Essay (Live)](https://quangho0911.github.io/fnb-business-analyze/case-study/every-half-mplaza/) · [BCTC 3 bảng](./case-study/every-half-mplaza/01-monthly-financial-statements.md) · [CSV Data](./case-study/every-half-mplaza/data/) |
 
 ---
 
@@ -17,117 +18,82 @@ Kho nghiên cứu tài chính và mô hình kinh doanh F&B tại Việt Nam theo
 
 ```text
 fnb-business-analyze/
+├── .github/workflows/verify-gates.yml       # CI Linux: test phá thử + HG-01..12 + DS-R01..16
 ├── case-study/
+│   ├── _design-system/                      # Thư viện Visual Essay DS v1.0 (tokens, essay, components, ontology)
 │   ├── _standards/
 │   │   └── illustration-style-guide.md      # Chuẩn minh họa Japanese Ink & Warm Watercolor + Rule 0
-│   └── every-half/                          # Case study hoàn chỉnh đầu tiên (Every Half Coffee Roasters)
-│       ├── 01-monthly-financial-statements.md
-│       ├── 02-bottom-up-workings-and-assumptions.md
-│       ├── 03-source-register-and-evidence-audit.md
-│       ├── 04-roastery-sourcing-and-cx-revenue-model.md
-│       ├── brand-visual-dna.md              # Hồ sơ nhận diện thương hiệu reverse-engineered từ thực tế
-│       ├── contracts/                       # JSON contracts đã kiểm định cho từng chặng (Stage 1..6)
-│       ├── data/                            # 3 bảng CSV (Consolidated P&L, Unit Economics, BS & Cash Flow)
-│       ├── assets/                          # Tranh minh họa 16:9 tối ưu web
-│       ├── service-blueprint/               # CX Service Blueprint song ngữ VI | EN (JSON + HTML)
-│       ├── index.html · styles.css · app.js # Visual Essay tương tác, sẵn sàng deploy GitHub Pages
-│       └── every-half.pipeline-run.json     # Manifest điều phối & trạng thái 6 Human Gates
+│   ├── every-half/                          # Case study chuỗi Every Half (47 quán, có service-blueprint/)
+│   ├── highlands-coffee/                    # Case study chuỗi Highlands Coffee (1.117 quán)
+│   └── every-half-mplaza/                   # Case study chi nhánh đơn lẻ (reverse-costing 3 bước)
 │
-├── knowledge/                               # Các Knowledge Packs kiến trúc ontology-first
-│   ├── fnb-business-finance/                # Chuẩn BCTC F&B (USAR, Starbucks US GAAP, TT 99/2025/TT-BTC)
-│   └── disclaimers/                         # Khung pháp lý, ngôn ngữ & UX cho tuyên bố miễn trừ trách nhiệm
+├── knowledge/                               # 5 Knowledge Packs ontology-first (trạng thái hiện tại: draft/RUNNING)
+│   ├── fnb-business-finance/                # Chuẩn BCTC F&B (USAR, Starbucks FY24 10-K, TT 99/2025/TT-BTC)
+│   ├── disclaimers/                         # Khung pháp lý, giới hạn phạm vi US/EU & UX miễn trừ trách nhiệm
+│   ├── tldr-fnb-case-study/                 # Khung viết TL;DR cho case study F&B
+│   ├── web-ui-ux-mobile-first/              # Chuẩn UX mobile-first, WCAG 2.2, CWV & visual essay
+│   └── business-case-study-writing/         # Stack 4 tầng viết case study (Answer-First, ABT, Toulmin)
 │
-└── .agents/
-    └── skills/                              # Bộ 7 workspace skills điều phối pipeline phân tích F&B
-        ├── fnb-case-study-orchestrator/     # Điều phối tổng, khởi tạo dự án & kiểm định liên hoàn
-        ├── fnb-business-intelligence/       # Stage 1: Pháp nhân, gọi vốn, định vị & biến thể cửa hàng
-        ├── fnb-forensic-demand-pricing/     # Stage 2: Giải mã bill POS, HĐĐT (MCCQT) & Google Maps
-        ├── fnb-bottom-up-financial-model/   # Stage 3: Mô hình tài chính 3 bảng + Source Register 3 tầng
-        ├── fnb-brand-visual-dna-art/        # Stage 4: Brand Visual DNA Gate (Rule 0) & 3 tranh màu nước
-        ├── fnb-visual-essay-copy-structure/ # Stage 5: Kịch bản Visual Essay 4 hồi – 10 nhịp chuẩn tiếng Việt
-        └── fnb-visual-essay-web-qa/         # Stage 6: Build web mobile-first & QA Playwright đa màn hình
+└── .agents/skills/                          # Bộ 7 workspace skills điều phối pipeline phân tích F&B
+    ├── fnb-case-study-orchestrator/         # Điều phối tổng, schema/image/hash helpers & test_gates_negative.py
+    ├── fnb-business-intelligence/           # Stage 1 (HG-02a): Pháp nhân, gọi vốn, định vị & biến thể
+    ├── fnb-forensic-demand-pricing/         # Stage 2 (HG-02b): POS, HĐĐT (TT 78/2021 MCCQT), Maps & Net AOV
+    ├── fnb-bottom-up-financial-model/       # Stage 3 (HG-03/04): BCTC 3 bảng + Source Register 3 tầng
+    ├── fnb-brand-visual-dna-art/            # Stage 4 (HG-05): Brand Visual DNA Gate (Rule 0) & 3 tranh 16:9
+    ├── fnb-visual-essay-copy-structure/     # Stage 5 (HG-06): Kịch bản Visual Essay & dual-file copy lint
+    └── fnb-visual-essay-web-qa/             # Stage 6 (HG-07..11): Web mobile-first & QA Playwright
 ```
 
 ---
 
-## 3. Quy Trình Phân Tích & Xuất Bản 6 Chặng
+## 3. Quy Trình Phân Tích & Kiểm Định 6 Chặng
 
-Pipeline được điều phối bởi [`fnb-case-study-orchestrator`](./.agents/skills/fnb-case-study-orchestrator/SKILL.md). Cơ chế kiểm soát gồm **3 tầng Gate**: *6 Human Soft Gates `HUM-01..06`*, *10 Agent Medium Gates `MG-01..10`* và *12 Hard Gate validators tự động `HG-01..12`*.
+Pipeline được điều phối bởi [`fnb-case-study-orchestrator`](./.agents/skills/fnb-case-study-orchestrator/SKILL.md) với **3 tầng Gate**: *6 Human Soft Gates `HUM-01..06` (Mức chặt: bắt buộc `approvedBy` + SHA-256 `artifactHashes`, cấm `auto_approved` lên `readyToPublish: true`)*, *10 Agent Medium Gates `MG-01..10`* và *12 Hard Gate validators tự động `HG-01..12`*.
 
 | Chặng | Skill | Đầu ra cốt lõi | Hard Gate Validator |
 | :---: | :--- | :--- | :--- |
-| **1** | [`fnb-business-intelligence`](./.agents/skills/fnb-business-intelligence/SKILL.md) | Hồ sơ pháp nhân, lịch sử gọi vốn, danh mục biến thể mặt bằng | `verify_stage1_profile.mjs` |
-| **2** | [`fnb-forensic-demand-pricing`](./.agents/skills/fnb-forensic-demand-pricing/SKILL.md) | Kiểm chứng POS/HĐĐT máy tính tiền, giờ mở cửa, sản lượng & Net AOV | `verify_stage2_demand.mjs` |
-| **3** | [`fnb-bottom-up-financial-model`](./.agents/skills/fnb-bottom-up-financial-model/SKILL.md) | P&L hợp nhất, Unit Economics theo variant, Bảng cân đối, Cash Flow, 3 CSV & Source Register | `verify_financial_model.py` |
-| **4** | [`fnb-brand-visual-dna-art`](./.agents/skills/fnb-brand-visual-dna-art/SKILL.md) | `brand-visual-dna.md` + bộ tranh minh họa theo [Illustration Style Guide](./case-study/_standards/illustration-style-guide.md) | `verify_brand_art.mjs` |
-| **5** | [`fnb-visual-essay-copy-structure`](./.agents/skills/fnb-visual-essay-copy-structure/SKILL.md) | Kịch bản 4 hồi – 10 nhịp tối ưu đọc trên mobile | `verify_essay_copy.py` |
-| **6** | [`fnb-visual-essay-web-qa`](./.agents/skills/fnb-visual-essay-web-qa/SKILL.md) | Trang web tĩnh `index.html` + QA Playwright (`1440px`, `390px`, `360px`) | `verify_web_qa.py` |
-
-Pipeline hỗ trợ 3 chế độ chạy:
-- `full_staged`: chế độ mặc định, dừng duyệt ở từng chặng từ Stage 1 đến Stage 6.
-- `analysis_only`: dừng sau Stage 3 khi chỉ cần bộ BCTC và bảng CSV.
-- `resume_stage`: cập nhật cục bộ từ bất kỳ chặng nào.
+| **1** | [`fnb-business-intelligence`](./.agents/skills/fnb-business-intelligence/SKILL.md) | Hồ sơ pháp nhân, gọi vốn, danh mục biến thể | `verify_stage1_profile.mjs` (`HG-02a`) |
+| **2** | [`fnb-forensic-demand-pricing`](./.agents/skills/fnb-forensic-demand-pricing/SKILL.md) | Chứng từ POS/HĐĐT, lưu ý TT 78/2021 MCCQT, Net AOV | `verify_stage2_demand.mjs` (`HG-02b`) |
+| **3** | [`fnb-bottom-up-financial-model`](./.agents/skills/fnb-bottom-up-financial-model/SKILL.md) | P&L, Unit Economics, `B01-DN`, Cash Flow, 3 CSV | `verify_financial_model.py` (`HG-03/04`) |
+| **4** | [`fnb-brand-visual-dna-art`](./.agents/skills/fnb-brand-visual-dna-art/SKILL.md) | `brand-visual-dna.md` + tranh 16:9 kiểm tra đa nền tảng | `verify_brand_art.mjs` (`HG-05`) |
+| **5** | [`fnb-visual-essay-copy-structure`](./.agents/skills/fnb-visual-essay-copy-structure/SKILL.md) | Kịch bản Visual Essay + lint song song `.md` & `index.html` | `verify_essay_copy.py` (`HG-06`) |
+| **6** | [`fnb-visual-essay-web-qa`](./.agents/skills/fnb-visual-essay-web-qa/SKILL.md) | Trang web tĩnh + QA Playwright (`1440px`, `390px`, `360px`) | `verify_web_qa.py` (`HG-07..11`) |
 
 ---
 
 ## 4. Knowledge Packs (`knowledge/`)
 
-Toàn bộ chuẩn kế toán và nguyên tắc công bố thông tin được tổ chức thành các gói tri thức có nguồn trích dẫn (`sources/`, `claims/`, `entities/`, `ontology.yaml`):
+Toàn bộ chuẩn kế toán và nguyên tắc công bố được lưu dưới dạng gói tri thức ontology-first (`sources/`, `claims/`, `entities/`, `ontology.yaml`). *(Trạng thái hiện tại: `draft` / `RUNNING` — các claim chưa đủ 2 nguồn độc lập vẫn giữ nhãn `draft`, không nâng khống lên `reviewed`.)*
 
-- **`knowledge/fnb-business-finance/`**:
-  - [Khung mô hình kinh doanh F&B](./knowledge/fnb-business-finance/fnb-business-model-frameworks.md)
-  - [Cấu trúc P&L tháng chuẩn USAR & Starbucks US GAAP](./knowledge/fnb-business-finance/fnb-monthly-pnl-structure.md)
-  - [BCTC năm & chuẩn Thông tư 99/2025/TT-BTC](./knowledge/fnb-business-finance/fnb-annual-financial-statements.md)
-  - [Hướng dẫn đọc BCTC ngành F&B](./knowledge/fnb-business-finance/how-to-read-fnb-financials.md)
-- **`knowledge/disclaimers/`**:
-  - [Khái niệm & phân loại Disclaimer](./knowledge/disclaimers/what-is-a-disclaimer.md)
-  - [Phân biệt Disclaimer, Waiver và Terms](./knowledge/disclaimers/disclaimer-vs-waiver-vs-terms.md)
-  - [Khung pháp lý & thiết kế UX cho tuyên bố miễn trừ](./knowledge/disclaimers/writing-and-ux-disclaimer-frameworks.md)
+- **`knowledge/fnb-business-finance/`**: [Mô hình kinh doanh F&B](./knowledge/fnb-business-finance/fnb-business-model-frameworks.md) · [P&L tháng USAR & đối chiếu Starbucks 10-K / TT 99/2025](./knowledge/fnb-business-finance/fnb-monthly-pnl-structure.md) · [BCTC năm & TT 99/2025/TT-BTC](./knowledge/fnb-business-finance/fnb-annual-financial-statements.md) · [Hướng dẫn đọc BCTC F&B](./knowledge/fnb-business-finance/how-to-read-fnb-financials.md)
+- **`knowledge/disclaimers/`**: [Khái niệm & phân loại](./knowledge/disclaimers/what-is-a-disclaimer.md) · [Disclaimer vs Waiver vs Terms](./knowledge/disclaimers/disclaimer-vs-waiver-vs-terms.md) · [Khung pháp lý (kèm giới hạn phạm vi US/EU & nguồn VN)](./knowledge/disclaimers/regulatory-and-disclosure-frameworks.md) · [UX Disclaimer](./knowledge/disclaimers/writing-and-ux-disclaimer-frameworks.md)
+- **`knowledge/tldr-fnb-case-study/`** — khung chưng cất TL;DR cho case study F&B.
+- **`knowledge/web-ui-ux-mobile-first/`** — chuẩn UX mobile-first, WCAG 2.2, Core Web Vitals & visual essay.
+- **`knowledge/business-case-study-writing/`** — stack 4 tầng viết phân tích kinh doanh.
 
 ---
 
-## 5. Hướng Dẫn Chạy Local & Kiểm Định
+## 5. Chạy Local & Kiểm Định
 
-### Yêu cầu môi trường
-- **Node.js** (chạy các script khởi tạo và validator `.mjs`)
-- **Python 3** (chạy local HTTP server và các validator `.py`; cần thêm Playwright nếu chạy bộ kiểm định giao diện Stage 6)
-
-### Xem Visual Essay & Service Blueprint trên máy
-Chạy máy chủ tĩnh tại thư mục gốc của repo:
-
-```bash
+```sh
+# Xem trực tiếp trên máy
 python3 -m http.server 8000
-```
 
-Sau đó mở trình duyệt tại:
-- Visual Essay Every Half: `http://localhost:8000/case-study/every-half/`
-- Visual Essay Highlands Coffee: `http://localhost:8000/case-study/highlands-coffee/`
-- CX Service Blueprint: `http://localhost:8000/case-study/every-half/service-blueprint/every-half-cx-blueprint.html`
+# Bộ kiểm thử ngược (chặn dữ liệu rác — 22/22 test)
+python3 .agents/skills/fnb-case-study-orchestrator/scripts/test_gates_negative.py
 
-### Khởi tạo một Case Study mới
-
-```bash
-node .agents/skills/fnb-case-study-orchestrator/scripts/init_fnb_case_study.mjs \
-  --dir "case-study/<brand-slug>" \
-  --slug "<brand-slug>" \
-  --brand "<Tên Thương Hiệu>"
-```
-
-### Chạy bộ kiểm định liên hoàn (Hard Gates)
-
-```bash
-node .agents/skills/fnb-case-study-orchestrator/scripts/verify_fnb_case_study_run.mjs \
-  --run-manifest "case-study/every-half/every-half.pipeline-run.json" \
-  --verify-downstream
+# Kiểm định liên hoàn (chạy mặc định đủ Stage 1..6) + Design System (DS-R01..16)
+for slug in every-half highlands-coffee every-half-mplaza; do
+  node .agents/skills/fnb-case-study-orchestrator/scripts/verify_fnb_case_study_run.mjs \
+    --run-manifest "case-study/${slug}/${slug}.pipeline-run.json"
+  python3 case-study/_design-system/scripts/verify_design_system.py --slug "${slug}"
+done
 ```
 
 ---
 
 ## 6. Nguyên Tắc Bằng Chứng & Miễn Trừ Trách Nhiệm
 
-- **Hệ thống nhãn bằng chứng 3 tầng:** Mọi con số trong các bộ phân tích đều được gắn nhãn tường minh:
-  - `[T1: Fact]` — Dữ liệu sơ cấp có thể kiểm chứng từ chứng từ, hóa đơn công khai, công bố nhà đầu tư và website chính thức.
-  - `[T2: Proxy]` — Mức giá và chuẩn thị trường thực địa dùng thay cho hợp đồng nội bộ không công bố.
-  - `[T3: Assumption]` — Giả định mô hình hóa cần kiểm chứng bổ sung qua khảo sát thực địa (Channel Check).
-- **Minh bạch hình ảnh:** Tranh minh họa theo chuẩn *Japanese Ink & Warm Watercolor* được tạo bằng AI để trực quan hóa câu chuyện. Phần này tách biệt hoàn toàn với số liệu và chứng từ thực tế.
-- **Miễn trừ trách nhiệm:** Toàn bộ tài liệu chỉ phục vụ mục đích nghiên cứu và phân tích mô hình kinh doanh. Nội dung không phải báo cáo tài chính đã kiểm toán và không cấu thành khuyến nghị đầu tư hay tư vấn pháp lý.
+- **Hệ thống nhãn bằng chứng 3 tầng:** `[T1: Fact]` (chứng từ/công bố sơ cấp), `[T2: Proxy]` (tham chiếu thị trường), `[T3: Assumption]` (giả định mô hình cần kiểm chứng thực địa).
+- **Minh bạch hình ảnh:** Tranh minh họa *Japanese Ink & Warm Watercolor* được tạo bằng AI và tách biệt hoàn toàn với số liệu thực tế.
+- **Miễn trừ trách nhiệm:** Nghiên cứu độc lập không nhận tài trợ; không phải báo cáo tài chính đã kiểm toán, không cấu thành tư vấn đầu tư hay tư vấn pháp lý, và không loại trừ các quyền theo luật định tại Việt Nam.

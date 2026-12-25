@@ -73,7 +73,7 @@ Trong vận hành F&B, khoảng cách giữa lãi trên P&L và tiền trong ng�
 
 | Chỉ tiêu thanh khoản F&B | Ngưỡng khỏe mạnh | Ngưỡng cảnh báo / Nguy hiểm |
 | --- | --- | --- |
-| **Working Capital Ratio (`Current Assets ÷ Current Liabilities`)** | **1,5 – 2,0** | `1,0 – 1,5`: vừa đủ trả nợ nhưng không có đệm; **< 1,0**: mất khả năng thanh toán ngắn hạn về mặt kỹ thuật, chỉ cần 1 giai đoạn bán chậm là rơi vào khủng hoảng |
+| **Working Capital Ratio (`Current Assets ÷ Current Liabilities`)** | **1,5 – 2,0** *(nhà hàng truyền thống / bán chậm)* | `1,0 – 1,5`: đệm mỏng; **< 1,0**: *tùy mô hình!* Là **cảnh báo mất khả năng thanh toán kỹ thuật** nếu dòng tiền kinh doanh yếu hoặc tồn kho chậm luân chuyển; **nhưng** với **chuỗi cà phê/QSR thu tiền mặt ngay (Negative Working Capital)** như Starbucks/Highlands/Every Half, **`Operating Current Ratio < 1,0` (ví dụ `0,77×`) có thể là trạng thái chiếm dụng vốn lành mạnh** khi `OCF` dương bền vững và công nợ được trả đúng hạn |
 | **Dự phòng thanh khoản (Liquid Operating Reserve)** | **30 – 60 ngày chi phí vận hành** | < 15–30 ngày: rủi ro gián đoạn chuỗi cung ứng hoặc trễ lương khi có sự cố thiết bị/mùa vụ |
 
 <!-- ease:claim id=working-capital-liquidity-benchmarks -->

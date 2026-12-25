@@ -1,0 +1,50 @@
+name: Verify F&B Case Study Gates
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  verify-gates:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js 22
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+
+      - name: Setup Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Checkout pinned design-os-vietnamese (v5.2.0)
+        uses: actions/checkout@v4
+        with:
+          repository: jangtrinh/design-os-vietnamese
+          ref: 7964c9347e162c74b26c952f8eb9ca73ff7d3d46
+          path: .ci-deps/design-os-vietnamese
+
+      - name: Install Playwright Chromium for Stage 6 QA
+        run: |
+          python3 -m pip install playwright
+          python3 -m playwright install chromium --with-deps
+
+      - name: Run negative & positive gate regression tests
+        run: python3 .agents/skills/fnb-case-study-orchestrator/scripts/test_gates_negative.py
+
+      - name: Validate all case studies (HG-01..HG-12 & Design System)
+        env:
+          DESIGN_OS_VN_VALIDATOR: ${{ github.workspace }}/.ci-deps/design-os-vietnamese/shared/scripts/validate_copy.py
+        run: |
+          for slug in every-half highlands-coffee every-half-mplaza; do
+            echo "=== ${slug} ==="
+            node .agents/skills/fnb-case-study-orchestrator/scripts/verify_fnb_case_study_run.mjs \
+              --run-manifest "case-study/${slug}/${slug}.pipeline-run.json"
+            python3 case-study/_design-system/scripts/verify_design_system.py --slug "${slug}"
+          done

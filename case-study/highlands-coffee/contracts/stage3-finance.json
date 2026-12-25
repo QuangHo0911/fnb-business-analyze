@@ -1,9 +1,12 @@
 {
   "contractVersion": "1.0.0",
+  "modelScope": "chain",
+  "unitEconomicsMode": "store_variants",
   "slug": "highlands-coffee",
-  "accountingStandard": "VAS TT99/2025 + USAR Store Economics + Starbucks Form 10-K Benchmark",
+  "accountingStandard": "VAS TT99/2025 (pre-IFRS 16) + USAR Store Economics + Starbucks Form 10-K Benchmark",
   "currency": "VND_BILLION",
-  "loadedLaborMultiplier": 1.30,
+  "baseLaborMonthlyB": 62.455,
+  "loadedLaborMultiplier": 1.32,
   "csvFiles": {
     "consolidatedPnl": "data/highlands-coffee-consolidated-pnl.csv",
     "unitEconomics": "data/highlands-coffee-unit-economics-by-variant.csv",
@@ -13,21 +16,24 @@
     "monthlyNetRevenueB": 506.00,
     "retailNetRevenueB": 464.42,
     "grossMarginPct": 71.6,
-    "storeEbitdaMarginPct": 26.8,
-    "storeEbitMarginPct": 19.2,
-    "companyEbitB": 71.71,
-    "companyEbitdaB": 112.59,
-    "companyEbitdaMarginPct": 22.3,
-    "monthlyNetIncomeB": 54.57,
-    "monthlyOcfB": 100.00,
-    "monthlyFcfB": 35.00,
-    "impliedEvToEbitdaAt800MUsd": 15.5
+    "storeEbitdaMarginPct": 26.2,
+    "storeEbitMarginPct": 18.5,
+    "companyEbitB": 68.71,
+    "companyEbitdaB": 109.59,
+    "companyEbitdaMarginPct": 21.7,
+    "monthlyNetIncomeB": 52.17,
+    "monthlyOcfB": 97.60,
+    "monthlyFcfB": 32.60,
+    "impliedEquityToEbitdaAt800MUsd": 15.90,
+    "impliedEvToEbitdaAt800MUsd": 16.20,
+    "simplePaybackMonths": 26.5,
+    "fullCashPaybackMonthsRange": "38-48"
   },
   "nonObviousLevers": [
     "29k Phin Sua Da loss-leader psychology paired with 80.5% Gross Margin Tra Sen Vang and steep S->M (+34.5%) size laddering lifts blended retail Gross Margin to 73.0% (beating Starbucks 69.1%).",
-    "Self-service buzzer workflow + 65%-70% flexible student part-time scheduling compresses Store Loaded Labor to 16.5% (even with 1.30x BHXH + 13th-month loading on full-time staff), fully funding prime 18.7% street-corner & mall rent.",
-    "Mature fleet depreciation shield (~40% of 983 company-owned stores past 5-year fit-out depreciation) + Negative Working Capital generates +100B VND/month OCF, self-funding ~14 new stores/month while producing +35B VND/month positive FCF.",
-    "Vertical integration via the 500B VND Cai Mep Roastery (Probat tech) locks Robusta-base COGS at 27.0% while 1,117-store scale compresses HQ G&A to 5.4% of revenue (nearly half of sub-50-store chains)."
+    "Self-service buzzer workflow + flexible part-time scheduling (~42.4% of total hours) keeps Store Loaded Labor at 17.1% even after 2% KPCĐ (Law 50/2024/QH15) and 50% part-time BHXH coverage (Law 41/2024/QH15), absorbing prime 18.7% rent.",
+    "Mature fleet depreciation shield (~40% of 983 company-owned stores past 5-year fit-out depreciation) + Negative Working Capital generates +97.6B VND/month OCF, self-funding ~14 new stores/month while producing +32.6B VND/month positive FCF (before CFF).",
+    "Vertical integration via the 500B VND Cai Mep Roastery (~9.2% retail utilization of Phase 1 10,000-ton capacity, leaving headroom for CPG/exports) + 1,117-store scale compresses HQ G&A to 5.4% of revenue."
   ],
   "mediumGatesPassed": {
     "MG-03": true,

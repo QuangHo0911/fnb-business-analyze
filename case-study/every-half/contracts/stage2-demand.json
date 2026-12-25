@@ -1,36 +1,54 @@
 {
   "contractVersion": "1.0.0",
-  "posSystem": "iPOS.vn + M-INVOICE",
+  "posSystem": "iPOS.vn",
+  "eInvoiceSystem": "M-INVOICE",
   "vatRate": 0.08,
-  "avgDiscountRate": 0.04,
+  "estimatedDiscountRate": 0.04,
   "verifiedReceipts": [
     {
+      "id": "R1",
+      "type": "e_invoice",
       "branch": "Ngô Văn Năm (Q1, TP.HCM)",
       "date": "2025-02-11",
       "sourceUrl": "https://www.scribd.com/document/832430577/10049-EveryHalf",
       "evidenceTier": "T1",
-      "note": "E-invoice 1C25MVN #10049, MCCQT M1-25-LY0RV-00000044285, VAT 8%"
+      "note": "E-invoice 1C25MVN #10049, MCCQT M1-25-LY0RV-00000044285, VAT 8% (note: period 01/01-11/02/2025 includes Tet At Ty 29/01/2025 — do not compare raw YoY vs pre-Tet 2026)."
     },
     {
+      "id": "R2",
+      "type": "e_invoice",
       "branch": "Ngọc Hà (Ba Đình, Hà Nội)",
       "date": "2026-01-30",
       "sourceUrl": "https://www.scribd.com/document/1037360883/0316718291-1C26MAR-2399-0107087606-30-01-2026",
       "evidenceTier": "T1",
-      "note": "E-invoice 1C26MAR #2399, MCCQT M1-26-LY0RV-00000108665, ~80 bills/day"
+      "note": "E-invoice 1C26MAR #2399, MCCQT M1-26-LY0RV-00000108665, ~80 bills/day (pre-Tet Binh Ngo 17/02/2026)."
     },
     {
+      "id": "R3",
+      "type": "pos_receipt_reference",
       "branch": "Sala Sarina (Thủ Đức, TP.HCM)",
-      "date": "2026-02-01",
+      "date": "2026-09-12",
       "sourceUrl": "https://maps.google.com/?q=Every+Half+Coffee+Roasters+Sala",
-      "evidenceTier": "T1",
-      "note": "POS receipt #120244 at 18:25 Saturday (~244 bills by early evening)"
+      "evidenceTier": "T2",
+      "note": "Aligned date/weekday to 12/09/2026 (Saturday) matching 02-bottom-up & index.html; POS receipt #120244 at 18:25. Downgraded T1->T2 (generic Google Maps query URL)."
     },
     {
+      "id": "R4",
+      "type": "pos_receipt_reference",
       "branch": "Ngô Văn Năm (Q1, TP.HCM)",
-      "date": "2026-01-20",
+      "date": "2026-09-20",
       "sourceUrl": "https://www.tiktok.com/search?q=every%20half%20ngo%20van%20nam",
-      "evidenceTier": "T1",
-      "note": "POS receipt #200245 verifying high-volume weekday townhouse traffic"
+      "evidenceTier": "T2",
+      "note": "Aligned date/weekday to 20/09/2026 (Sunday) matching 02-bottom-up & index.html; POS receipt #200245 at 20:14. Downgraded T1->T2 (generic TikTok search URL)."
+    },
+    {
+      "id": "R5",
+      "type": "pos_receipt_reference",
+      "branch": "Hai Bà Trưng (Centec, Q3, TP.HCM)",
+      "date": "2026-09-21",
+      "sourceUrl": "https://maps.google.com/?q=Every+Half+Coffee+Roasters+Hai+Ba+Trung",
+      "evidenceTier": "T2",
+      "note": "POS receipt #210231 (day 21 visible; month/year cropped on photo). Added for 5-receipt parity; T2 pending direct permalink."
     }
   ],
   "variantDemand": [

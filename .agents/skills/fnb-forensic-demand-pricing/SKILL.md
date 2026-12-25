@@ -5,7 +5,7 @@ description: >-
   identifies the POS & e-invoice stack, collects public POS thermal bills (Receipt Hack) and
   cash-register VAT e-invoices (MCCQT 23-char sequential counters), audits Google Maps actual
   opening hours, review velocity, Popular Times, and counter menu boards across store variants,
-  then derives Net AOV and monthly order volume per variant. Enforces MG-02, HG-02, and HUM-02.
+  then derives Net AOV and monthly order volume per variant. Enforces MG-02, HG-02b, and HUM-02.
 ---
 
 # Stage 2: Forensic Demand & Pricing (`fnb-forensic-demand-pricing`)
@@ -13,7 +13,7 @@ description: >-
 Skill săn chứng từ bán hàng thật và giải mã sản lượng + giá bán thuần (Net Sales) theo từng biến thể mặt bằng.
 
 * Hợp đồng đầu ra JSON (`v1.0.0`): [resources/stage2-demand-contract.json](./resources/stage2-demand-contract.json)
-* Hard Gate Validator (`HG-02`): [scripts/verify_stage2_demand.mjs](./scripts/verify_stage2_demand.mjs)
+* Hard Gate Validator (`HG-02b`): [scripts/verify_stage2_demand.mjs](./scripts/verify_stage2_demand.mjs)
 
 ---
 
@@ -21,7 +21,7 @@ Skill săn chứng từ bán hàng thật và giải mã sản lượng + giá b
 
 1. **Xác định hạ tầng POS & Hóa đơn Điện tử (`[T1: Fact]`):** Tìm xem chuỗi dùng POS nào (`iPOS.vn / FABi`, `KiotViet`, `CukCuk`, `Sapo`, `Ocha`...) và phần mềm HĐĐT nào (`M-Invoice`, `MISA`, `VNPT`, `Viettel`...).
 2. **Săn chứng từ bán hàng công khai (Browser + Web Search):**
-   - **Hóa đơn GTGT khởi tạo từ máy tính tiền (`M`-series):** Tìm trên Scribd/cổng công khai theo tên pháp nhân hoặc MST (`"CÔNG TY ..." "031..."`). Đọc `Ký hiệu`, `Số hóa đơn` (lũy kế năm của chi nhánh), `Ngày lập`, `Thuế suất VAT`, dòng `Chiết khấu`, và đặc biệt **`Mã của cơ quan thuế` (23 ký tự `M1-YY-XXXXX-NNNNNNNNNNN`)** để đọc sản lượng toàn hệ thống.
+   - **Hóa đơn GTGT khởi tạo từ máy tính tiền (`M`-series):** Tìm trên Scribd/cổng công khai theo tên pháp nhân hoặc MST (`"CÔNG TY ..." "031..."`). Đọc `Ký hiệu`, `Số hóa đơn`, `Ngày lập`, `Thuế suất VAT`, và dòng `Chiết khấu`. **Lưu ý chuẩn pháp lý (Thông tư 78/2021/TT-BTC):** Trong mã cơ quan thuế 23 ký tự `M1-YY-XXXXX-NNNNNNNNNNN`, 5 ký tự `XXXXX` là mã do cơ quan thuế cấp đảm bảo duy nhất theo cơ sở kinh doanh/MST, còn 11 chữ số cuối do **phần mềm bán hàng tự sinh** để chống trùng hóa đơn — **không** đảm bảo chỉ đếm đơn bán lẻ tại quán hoặc tách riêng từng thương hiệu/kênh (có thể lẫn hóa đơn B2B, CPG, hủy hoặc điều chỉnh). Nếu dùng dãy số này để ước lượng độ lớn hệ thống, bắt buộc gắn nhãn `[T3: Assumption]` (hoặc tối đa `[T2: Proxy]` nếu đã đối soát chéo nguồn độc lập) và nêu rõ giới hạn.
    - **Bill nhiệt tại quầy (Receipt Hack):** Tìm ảnh bill thật trên Google Maps reviews, Google Images, TikTok, Foody. Giải mã định dạng số thứ tự đơn trong ngày (ví dụ iPOS `DDxxxx`) kết hợp giờ in bill và giờ đóng cửa.
 3. **Khảo sát Thực địa Số (Google Maps cho >= 2 biến thể mặt bằng trọng yếu):**
    - Đối chiếu **giờ mở cửa thực tế trên Google Maps** vs website (phát hiện điểm cắt ca tối/nghỉ Chủ Nhật).
@@ -49,4 +49,4 @@ Skill săn chứng từ bán hàng thật và giải mã sản lượng + giá b
 
 ### DON'T
 - Không lấy AOV của hóa đơn VAT doanh nghiệp (5–10 ly) để nhân cho toàn bộ đơn bán lẻ.
-- Không vượt tường đăng nhập, paywall hay giải CAPTCHA để lấy hóa đơn.
+- Không dùng link trang chủ, trang tìm kiếm (`?q=...`), hoặc trang danh mục cửa hàng làm chứng từ `T1` trong `verifiedReceipts` (chỉ gán `T1` cho URL chứng từ cụ thể; các link ngữ cảnh chung gán `T2`/`T3`).

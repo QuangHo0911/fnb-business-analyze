@@ -21,9 +21,9 @@
       "type": "object",
       "required": ["companyName", "taxCode", "foundedYear"],
       "properties": {
-        "companyName": { "type": "string" },
-        "taxCode": { "type": "string" },
-        "foundedYear": { "type": "integer" }
+        "companyName": { "type": "string", "minLength": 2 },
+        "taxCode": { "type": "string", "minLength": 5 },
+        "foundedYear": { "type": "integer", "minimum": 1900, "maximum": 2100 }
       }
     },
     "storeFootprint": {
@@ -31,8 +31,10 @@
       "required": ["totalStores", "asOfDate", "sourceUrl"],
       "properties": {
         "totalStores": { "type": "integer", "minimum": 1 },
-        "asOfDate": { "type": "string" },
-        "sourceUrl": { "type": "string" }
+        "companyOwnedStores": { "type": "integer", "minimum": 0 },
+        "franchisedStores": { "type": "integer", "minimum": 0 },
+        "asOfDate": { "type": "string", "minLength": 4 },
+        "sourceUrl": { "type": "string", "pattern": "^https?://" }
       }
     },
     "storeVariants": {
@@ -40,12 +42,30 @@
       "minItems": 2,
       "items": {
         "type": "object",
-        "required": ["id", "name", "estimatedStoreCount", "cashFlowRole"]
+        "required": ["id", "name", "estimatedStoreCount", "cashFlowRole"],
+        "properties": {
+          "id": { "type": "string", "minLength": 1 },
+          "name": { "type": "string", "minLength": 2 },
+          "estimatedStoreCount": { "type": "integer", "minimum": 1 },
+          "cashFlowRole": { "type": "string", "minLength": 5 }
+        }
       }
     },
     "coreThesis": { "type": "string", "minLength": 20 },
-    "publicAnchors": { "type": "array", "minItems": 2 },
+    "publicAnchors": {
+      "type": "array",
+      "minItems": 2,
+      "items": {
+        "type": "object",
+        "required": ["metric", "value", "source"],
+        "properties": {
+          "metric": { "type": "string", "minLength": 2 },
+          "value": { "type": "string", "minLength": 1 },
+          "source": { "type": "string", "minLength": 2 }
+        }
+      }
+    },
     "correctionsLog": { "type": "array" },
-    "mediumGateMG01Passed": { "type": "boolean" }
+    "mediumGateMG01Passed": { "const": true }
   }
 }

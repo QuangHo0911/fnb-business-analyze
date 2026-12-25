@@ -46,8 +46,8 @@ Standard per-case-study files inside `case-study/<slug>/`:
 - **Python 3** — runs local HTTP preview server and `.py` validators (Stages 3, 5, 6).
 - **Playwright (Python)** — required for Stage 6 QA (`verify_web_qa.py`) and visual screenshot capture.
 - **Composed external skills/scripts** referenced by the workspace skills (do not duplicate their rules):
-  - `design-os-vietnamese` (`long-form-and-voice-over.md`, `vn-design-system-ux`, and `validate_copy.py`, which `verify_essay_copy.py` invokes from `/Users/apple/.gemini/config/plugins/design-os-vietnamese/shared/scripts/validate_copy.py`).
-  - `product-designer` (`/Users/apple/.gemini/config/skills/product-designer/SKILL.md`).
+  - `design-os-vietnamese` (`https://github.com/jangtrinh/design-os-vietnamese`, installed at `~/.gemini/config/plugins/design-os-vietnamese/` or pointed via `DESIGN_OS_VN_VALIDATOR`; `verify_essay_copy.py` resolves `validate_copy.py` dynamically).
+  - `product-designer` (`~/.gemini/config/skills/product-designer/SKILL.md`).
 
 ## 6-Stage Case Study Pipeline
 
@@ -61,8 +61,8 @@ Every stage is governed by 3 gate tiers:
 
 | Stage | Skill | Core Outputs | Hard Gate Validator | Human Gate |
 | :---: | :--- | :--- | :--- | :---: |
-| **1** | `fnb-business-intelligence` | `00-business-profile.md`, `contracts/stage1-profile.json` | `verify_stage1_profile.mjs` (`HG-02`) | `HUM-01` |
-| **2** | `fnb-forensic-demand-pricing` | `01-demand-receipt-forensics.md`, `contracts/stage2-demand.json` | `verify_stage2_demand.mjs` (`HG-02`) | `HUM-02` |
+| **1** | `fnb-business-intelligence` | `00-business-profile.md`, `contracts/stage1-profile.json` | `verify_stage1_profile.mjs` (`HG-02a`) | `HUM-01` |
+| **2** | `fnb-forensic-demand-pricing` | `01-demand-receipt-forensics.md`, `contracts/stage2-demand.json` | `verify_stage2_demand.mjs` (`HG-02b`) | `HUM-02` |
 | **3** | `fnb-bottom-up-financial-model` | Financial statements, workings, source register, 3 `data/*.csv`, `contracts/stage3-finance.json` | `verify_financial_model.py` (`HG-03`, `HG-04`) | `HUM-03` |
 | **4** | `fnb-brand-visual-dna-art` | `brand-visual-dna.md`, 3× 16:9 `assets/*.jpg`, `contracts/stage4-art.json` | `verify_brand_art.mjs --check-files` (`HG-05`) | `HUM-04` |
 | **5** | `fnb-visual-essay-copy-structure` | `04-essay-script.md`, `contracts/stage5-copy.json` | `verify_essay_copy.py` (`HG-06`) | `HUM-05` |
@@ -101,13 +101,13 @@ python3 case-study/_design-system/scripts/query_design_system.py "<keyword>"
 ```
 To capture `MG-10` QA screenshots before writing `contracts/stage6-web-qa.json`, pass `--capture-screenshots <scratch-dir> --skip-contract` to `verify_web_qa.py`. Keep scratch screenshots outside the repo.
 
-### Run chained orchestrator gate (`HG-12`)
+### Run chained orchestrator gate (`HG-12`) & negative test suite
 ```sh
 node .agents/skills/fnb-case-study-orchestrator/scripts/verify_fnb_case_study_run.mjs \
-  --run-manifest "case-study/<slug>/<slug>.pipeline-run.json" \
-  --verify-downstream
+  --run-manifest "case-study/<slug>/<slug>.pipeline-run.json"
+python3 .agents/skills/fnb-case-study-orchestrator/scripts/test_gates_negative.py
 ```
-Requires `contractVersion: "1.0.0"`, `illustrationStyle: "japanese-ink-warm-watercolor"`, required `HUM-*` gates set to `approved` or `auto_approved`, all downstream stage validators exiting `0`, `handoffReadiness.readyToPublish: true`, and empty `blockingReasons`.
+Requires `contractVersion: "1.0.0"`, relative `projectDir` (no `/Users/...`), `illustrationStyle: "japanese-ink-warm-watercolor"`, all required stages `"completed"`, all downstream validators exiting `0` (run by default), `handoffReadiness.readyToPublish: true`, empty `blockingReasons`, and strict `HUM-*` provenance (`approvalMode: "human_gate"`, strictly `"approved"` with `approvedBy`, valid DAG timestamps allowing Stage 4 & 5 in parallel after Stage 3, and matching SHA-256 `artifactHashes`). `auto_approved` is draft-only (`readyToPublish: false`).
 
 ## Non-Negotiable Rules
 

@@ -42,7 +42,7 @@ if (!fs.existsSync(manifestPath)) {
     contractVersion: '1.0.0',
     slug: args.slug,
     brandName: args.brand,
-    projectDir,
+    projectDir: '.',
     createdAt: new Date().toISOString(),
     pipelineConfig: {
       mode: args.mode,

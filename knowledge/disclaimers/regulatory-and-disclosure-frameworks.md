@@ -83,9 +83,9 @@ Về điều kiện kích hoạt (**Material Connection Trigger**), theo 16 CFR 
 Trong mua bán hàng hóa, phần mềm thương mại và SaaS chịu ảnh hưởng của thông luật Mỹ, **UCC § 2-316 và § 1-201(10)** thiết lập ba điều kiện cứng: (1) loại trừ bảo hành ngầm định về khả năng thương mại (*merchantability*) bắt buộc nhắc đích danh từ **"merchantability"** và trình bày hiển nhiên nếu lập thành văn bản; (2) loại trừ bảo hành về sự phù hợp cho mục đích cụ thể (*fitness for a particular purpose*) bắt buộc lập thành văn bản và hiển nhiên (hoặc dùng cụm từ phổ thông minh bạch như **"as is"**, **"with all faults"** theo § 2-316(3)(a)); và (3) tính hiển nhiên (*conspicuous*) do tòa án phán quyết dựa trên khả năng một người bình thường đáng lẽ phải nhận thấy (tiêu đề chữ in hoa, phông/cỡ chữ/màu tương phản hoặc đóng khung tách biệt).
 <!-- ease:claim id=claim-ucc-conspicuous-warranty-disclaimer -->
 
-### Framework 3: SEC / PSLRA Safe Harbor (15 U.S.C. § 78u-5) — Khung cho dự báo & phân tích tài chính
+### Framework 3: SEC / PSLRA Safe Harbor (15 U.S.C. § 78u-5) — Khung tham khảo cho dự báo tài chính *(Giới hạn phạm vi)*
 
-Với các báo cáo tài chính, mô hình dự phóng kinh doanh hoặc tuyên bố hướng tới tương lai (*forward-looking statements*), khung **Safe Harbor theo 15 U.S.C. § 78u-5 (PSLRA)** chỉ cung cấp vùng an toàn pháp lý cho chủ thể thiện chí khi hội đủ hai điều kiện: (1) **định danh rõ ràng** tuyên bố đó là tuyên bố dự phóng tương lai, và (2) đi kèm **các tuyên bố cảnh báo có ý nghĩa (*meaningful cautionary statements*)** chỉ đích danh những yếu tố rủi ro quan trọng cụ thể có thể khiến kết quả thực tế khác biệt đáng kể so với dự báo — cảnh báo mẫu sẵn chung chung không đạt chuẩn này.
+> **Lưu ý phạm vi pháp lý bắt buộc:** Safe Harbor theo **15 U.S.C. § 78u-5 (PSLRA)** **chỉ áp dụng cho tổ chức phát hành chứng khoán báo cáo theo luật Mỹ** (và **loại trừ** hồ sơ IPO cũng như **nhà phân tích/nghiên cứu độc lập**). Do đó, với các bài nghiên cứu F&B độc lập tại Việt Nam, khung này **không tạo vùng bảo vệ pháp lý**; dự án chỉ mượn **nguyên tắc biên tập** gồm hai điểm: (1) **định danh rõ ràng** tuyên bố dự phóng/ước tính, và (2) đi kèm **cảnh báo rủi ro cụ thể** chỉ đích danh biến số nhạy cảm có thể làm lệch kết quả — tránh câu cảnh báo mẫu chung chung.
 <!-- ease:claim id=claim-sec-pslra-safe-harbor-meaningful-caution -->
 
 ### Framework 4: Khung ranh giới pháp lý tại Việt Nam (Luật BVQLNTD 2023 & BLDS 2015)
@@ -95,6 +95,8 @@ Bước 1 của bộ lọc Việt Nam là **minh bạch ngôn ngữ và công kh
 
 Bước 2 là **kiểm tra "vùng cấm" loại trừ trách nhiệm**: rà soát toàn bộ câu chữ theo Điều 25 khoản 1 Luật Bảo vệ quyền lợi người tiêu dùng 2023 và Điều 405 khoản 3 Bộ luật Dân sự 2015 — tuyệt đối không chèn điều khoản hạn chế hay loại trừ trách nhiệm luật định của bên kinh doanh đối với người tiêu dùng, cũng không cắt bỏ quyền lợi chính đáng của bên yếu thế trong hợp đồng theo mẫu.
 <!-- ease:claim id=claim-vn-consumer-law-unfair-terms-void -->
+
+> **Giới hạn nguồn lưu trữ (`trust_tier: draft`):** Bản chụp tự động từ `vanban.chinhphu.vn` trước đây chỉ lấy được vỏ giao diện (chưa chứa toàn văn Luật 19/2023/QH15); hai nguồn eCFR/FTC cũng bị chặn anti-bot. Các claim luật Việt Nam hiện tạm đối chiếu qua `vi.wikisource.org` và cần bổ sung toàn văn chính thống từ `vbpl.vn` / `thuvienphapluat.vn` trước khi nâng `trust_tier` lên `reviewed`.
 
 ## Failure Modes (Mandatory)
 

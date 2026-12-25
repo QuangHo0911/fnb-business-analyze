@@ -19,12 +19,11 @@ Skill điều phối trọn gói **từ tên thương hiệu F&B đến bộ Bá
 * Hợp đồng đầu ra JSON (`v1.0.0`): [resources/fnb-pipeline-run-contract.json](./resources/fnb-pipeline-run-contract.json)
 * Checklist Soft Gate & Medium Gate tổng thể: [references/soft-gate-checklist.md](./references/soft-gate-checklist.md)
 * Script khởi tạo thư mục dự án mới: [scripts/init_fnb_case_study.mjs](./scripts/init_fnb_case_study.mjs)
-* Chained Hard Gate Validator (`HG-01` + `HG-12` + `--verify-downstream`): [scripts/verify_fnb_case_study_run.mjs](./scripts/verify_fnb_case_study_run.mjs)
-* Skill có sẵn được compose trực tiếp (0 trùng lặp):
-  * `/Users/apple/.gemini/config/plugins/design-os-vietnamese/shared/references/long-form-and-voice-over.md`
-  * `/Users/apple/.gemini/config/plugins/design-os-vietnamese/skills/vn-design-system-ux/SKILL.md`
-  * `/Users/apple/.gemini/config/plugins/design-os-vietnamese/shared/scripts/validate_copy.py`
-  * `/Users/apple/.gemini/config/skills/product-designer/SKILL.md`
+* Chained Hard Gate Validator (`HG-01` + `HG-12`, chạy mặc định toàn bộ validator con): [scripts/verify_fnb_case_study_run.mjs](./scripts/verify_fnb_case_study_run.mjs)
+* Negative Regression Test Suite (chặn dữ liệu rác): [scripts/test_gates_negative.py](./scripts/test_gates_negative.py)
+* Skill có sẵn được compose trực tiếp (0 trùng lặp, không hardcode đường dẫn máy cá nhân):
+  * `design-os-vietnamese` (`https://github.com/jangtrinh/design-os-vietnamese`, cài ở `~/.gemini/config/plugins/design-os-vietnamese/` hoặc trỏ qua biến môi trường `DESIGN_OS_VN_VALIDATOR`): `long-form-and-voice-over.md`, `vn-design-system-ux/SKILL.md`, `shared/scripts/validate_copy.py`
+  * `product-designer` (`~/.gemini/config/skills/product-designer/SKILL.md`)
 * 6 Stage Skills được điều phối:
   1. `.agents/skills/fnb-business-intelligence/SKILL.md`
   2. `.agents/skills/fnb-forensic-demand-pricing/SKILL.md`
@@ -49,9 +48,9 @@ Skill điều phối trọn gói **từ tên thương hiệu F&B đến bộ Bá
 
 | Tầng Gate | Cơ chế thực thi | Yêu cầu bắt buộc |
 | :--- | :--- | :--- |
-| **Soft Gate (Human duyệt từng step)** | Dừng ở `HUM-01` → `HUM-06`, trình bày tóm tắt 1 màn hình + link file/ảnh xem trực tiếp | User xác nhận duyệt (hoặc yêu cầu sửa ngay tại chặng đó) trước khi sang chặng kế tiếp. Chỉ bỏ qua dừng khi user yêu cầu tường minh `--auto-approve`. |
+| **Soft Gate (Human duyệt từng step — Mức chặt)** | Dừng ở `HUM-01` → `HUM-06`, trình bày tóm tắt 1 màn hình + link file/ảnh xem trực tiếp | Khi `readyToPublish: true`, bắt buộc `approvalMode: "human_gate"`, mọi `HUM-*` là `"approved"` kèm `approvedBy`, `approvedAt >= createdAt` (cho phép **Stage 4 & Stage 5 song song** sau Stage 3), và `artifactHashes` (SHA-256). Chế độ `auto_approved` chỉ dùng cho bản nháp (`readyToPublish: false`). |
 | **Medium Gate (`MG-01` → `MG-10`)** | Agent tự kiểm phản biện, đối chiếu chéo & soi mắt ảnh bằng `read_file` | Ghi kết quả đạt/chưa đạt vào JSON contract của từng stage trước khi trình Human duyệt (xem [references/soft-gate-checklist.md](./references/soft-gate-checklist.md)). |
-| **Hard Gate (`HG-01` → `HG-12`)** | Script validator tự động trả `exit 0` | Chạy từng validator ở mỗi stage và chạy nối chuỗi ở cuối bằng `verify_fnb_case_study_run.mjs --run-manifest <slug>.pipeline-run.json --verify-downstream`. |
+| **Hard Gate (`HG-01` → `HG-12`)** | Script validator tự động trả `exit 0` | Chạy từng validator ở mỗi stage và chạy nối chuỗi ở cuối bằng `verify_fnb_case_study_run.mjs --run-manifest <slug>.pipeline-run.json` (tự động gọi toàn bộ validator con). |
 
 ---
 

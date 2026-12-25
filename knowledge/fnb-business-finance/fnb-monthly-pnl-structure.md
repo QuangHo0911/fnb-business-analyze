@@ -95,6 +95,14 @@ Tổng chi phí nhân sự trên P&L tháng không chỉ là lương giờ (gros
 Mức tối thiểu bắt buộc của mọi cơ sở F&B là chốt đầy đủ báo cáo tài chính **hàng tháng** sau khi khóa sổ hoàn chỉnh. Tuy nhiên, vì tiền thuê mặt bằng và định phí không thay đổi trong tháng, các nhà vận hành hiệu quả đều theo dõi **Doanh thu, COGS ước tính và Nhân sự (Prime Cost) hàng tuần** để có đủ thời gian điều chỉnh lịch ca hoặc kiểm kho trước khi lỗ dồn sang cuối tháng, sau đó đối chiếu (reconcile) lại với P&L tháng chính thức.
 <!-- ease:claim id=weekly-prime-cost-tracking -->
 
+### 6. Đối chiếu nhanh: `USAR` ↔ `Starbucks FY2024 Form 10-K` (US GAAP) ↔ `TT 99/2025/TT-BTC`
+
+| Khía cạnh | USAR (cấp cửa hàng) | Starbucks FY2024 Form 10-K (US GAAP) | Thông tư 99/2025/TT-BTC (`B01-DN` VN) |
+| :--- | :--- | :--- | :--- |
+| **Thuê mặt bằng** | Chi phí `Occupancy` trên P&L | Ghi nhận `ROU Asset` & `Lease Liability` (ASC 842) | **Chưa bắt buộc** ROU/IFRS 16 (hạch toán chi phí thuê hoạt động pre-IFRS 16) |
+| **Phân tách DT/COGS** | Tách Food vs Beverage & contra-revenue | Gộp `Company-operated`, `Licensed`, `Other`; trình bày `Product & distribution costs` | Tách Doanh thu bán hàng, giảm trừ doanh thu (`TK 521`), giá vốn (`TK 632`) |
+| **Dòng lợi nhuận giữa** | `Prime Cost`, `Store EBITDA`, `Store EBIT` | `Operating Income` (15,0% FY24 GAAP gồm ~`+0,6 pp` thu nhập công ty liên kết; trừ dọc các dòng chi phí ra `14,4%`) | `Lợi nhuận gộp`, `Lợi nhuận thuần từ HĐKD` |
+
 ## Failure Modes (Mandatory)
 
 1. **Tính thiếu thuế lương và phúc lợi trong Labor Cost (Understating Loaded Labor):** Nhiều chủ quán chỉ lấy tổng lương gộp (gross wages) chia doanh thu mà bỏ quên bảo hiểm, thuế lương và phúc lợi. Sai sót này làm thấp giả tạo tỷ lệ nhân sự và Prime Cost (ví dụ thực tế tốn $33.000 nhưng sổ chỉ hiện $28.000 lương gộp), khiến quán tưởng đang đạt chuẩn nhưng thực chất bị ăn mòn biên lợi nhuận.

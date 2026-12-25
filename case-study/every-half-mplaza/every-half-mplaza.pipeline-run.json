@@ -2,11 +2,11 @@
   "contractVersion": "1.0.0",
   "slug": "every-half-mplaza",
   "brandName": "Every Half mPlaza",
-  "projectDir": "/Users/apple/fnb-business-analyze/case-study/every-half-mplaza",
+  "projectDir": ".",
   "createdAt": "2026-12-20T17:13:15.724Z",
   "pipelineConfig": {
     "mode": "full_staged",
-    "approvalMode": "auto_approved",
+    "approvalMode": "human_gate",
     "illustrationStyle": "japanese-ink-warm-watercolor",
     "visualEssayReference": "https://pudding.cool/2020/10/police-misconduct/"
   },
@@ -14,57 +14,105 @@
     "HUM-01": {
       "status": "approved",
       "approvedAt": "2026-12-21T00:22:37+07:00",
-      "notes": "Approved by user (ok); continuing in human_gate mode."
+      "notes": "Approved by user (ok); continuing in human_gate mode.",
+      "approvedBy": "quang-ho",
+      "reAuditApprovedAt": "2026-12-25T23:34:30+07:00",
+      "reAuditNote": "Re-hashed after Issue #1 Parts 2-4 remediation (Q1-Q6 Option A approved by quang-ho).",
+      "artifactHashes": {
+        "00-business-profile.md": "a63d3d03d80928fcc2e5b55f8014ab09263707838e5322c597cb35852103e694",
+        "contracts/stage1-profile.json": "059047fc212407b9a9b69b88e593aa8dcf48885611b846ce1e40ec4e8e1f37ca"
+      }
     },
     "HUM-02": {
-      "status": "auto_approved",
+      "status": "approved",
       "approvedAt": "2026-12-21T00:23:48+07:00",
-      "notes": "User replied 'auto' enabling auto_approved through Stage 6."
+      "notes": "User replied 'auto' enabling auto_approved through Stage 6.",
+      "approvedBy": "quang-ho",
+      "reAuditApprovedAt": "2026-12-25T23:34:31+07:00",
+      "reAuditNote": "Re-hashed after Issue #1 Parts 2-4 remediation (Q1-Q6 Option A approved by quang-ho).",
+      "artifactHashes": {
+        "01-demand-receipt-forensics.md": "447f6e208d9f3553a01da9e17648b9a94d6c1c41da6b33c7521ab0ea43356bdb",
+        "contracts/stage2-demand.json": "b665ea2e72ded62fbc6fe99319ef2165be3dd2b905d72a005fc9cb71e3daa34d"
+      }
     },
     "HUM-03": {
-      "status": "auto_approved",
+      "status": "approved",
       "approvedAt": "2026-12-21T00:23:48+07:00",
-      "notes": "Auto-approved after Stage 3 HG-03 & HG-04 pass."
+      "notes": "Auto-approved after Stage 3 HG-03 & HG-04 pass.",
+      "approvedBy": "quang-ho",
+      "reAuditApprovedAt": "2026-12-25T23:34:32+07:00",
+      "reAuditNote": "Re-hashed after Issue #1 Parts 2-4 remediation (Q1-Q6 Option A approved by quang-ho).",
+      "artifactHashes": {
+        "01-monthly-financial-statements.md": "4b4c5204c19f60b8f64a3b5c2d2d9f82c50dba9f04a9c46e7b6f5009a8690a43",
+        "02-bottom-up-workings-and-assumptions.md": "c1a8b9f57f8102dc3239903a34cc2b88f75281406fba333789dc5db3b50db1b7",
+        "03-source-register-and-evidence-audit.md": "f0721bd1e803ed8e87b0d576d81dfbd8e2b9fbee780e3a8e6d728b0f711a5a82",
+        "data/every-half-mplaza-pnl.csv": "44d62493a37f2cb17eedee0dc6d0ee17b720d6460434ae0ed268eef3c6a6f6ee",
+        "data/every-half-mplaza-channel-economics.csv": "de05e1445c95956c87dd3d55e0a94913a354a2275bdd0e4a5ad58d8c7a1ffdc0",
+        "data/every-half-mplaza-balance-sheet-cashflow.csv": "db1bbe5c6af13958f9547e356761a3d852e3cd79f86eb0acc48054a9ebcae6c4",
+        "contracts/stage3-finance.json": "2fe18db8d5df9a9d7b2310e9e00d8b7f131338f148a730f71b921c423ea9ff8d"
+      }
     },
     "HUM-04": {
-      "status": "auto_approved",
+      "status": "approved",
       "approvedAt": "2026-12-21T00:27:00+07:00",
-      "notes": "Auto-approved after MG-07 read_file pixel inspection of all 3 illustrations."
+      "notes": "Auto-approved after MG-07 read_file pixel inspection of all 3 illustrations.",
+      "approvedBy": "quang-ho",
+      "reAuditApprovedAt": "2026-12-25T23:34:33+07:00",
+      "reAuditNote": "Re-hashed after Issue #1 Parts 2-4 remediation (Q1-Q6 Option A approved by quang-ho).",
+      "artifactHashes": {
+        "brand-visual-dna.md": "861d8a86a57f924b6754f00b03a8c30885cda8c628b5cb5d6647178844c9839e",
+        "contracts/stage4-art.json": "34c97e345e8928185d7d5d97792a0e92135a4efc6b7f5c5710c7cb4a8e585e58"
+      }
     },
     "HUM-05": {
-      "status": "auto_approved",
+      "status": "approved",
       "approvedAt": "2026-12-21T00:27:00+07:00",
-      "notes": "Auto-approved after Stage 5 HG-06 pass (0 errors, 0 PLAIN006, 0 PLAIN007)."
+      "notes": "Auto-approved after Stage 5 HG-06 pass (0 errors, 0 PLAIN006, 0 PLAIN007).",
+      "approvedBy": "quang-ho",
+      "reAuditApprovedAt": "2026-12-25T23:34:33+07:00",
+      "reAuditNote": "Re-hashed after Issue #1 Parts 2-4 remediation (Q1-Q6 Option A approved by quang-ho).",
+      "artifactHashes": {
+        "04-essay-script.md": "098c83003405b2b60cd735609435630526c728378bda5f3e29016bd1c2e6e3ec",
+        "contracts/stage5-copy.json": "5c95b3bec205910a7e2cda0d0b515a9d5512694ed3efddd8ea46c608714433ce"
+      }
     },
     "HUM-06": {
-      "status": "auto_approved",
+      "status": "approved",
       "approvedAt": "2026-12-21T00:32:30+07:00",
-      "notes": "Auto-approved after Stage 6 HG-07..HG-11 pass, MG-10 visual inspection of Desktop and Mobile screenshots, SVG/copy fixes, and Stage 5 HTML re-lint."
+      "notes": "Auto-approved after Stage 6 HG-07..HG-11 pass, MG-10 visual inspection of Desktop and Mobile screenshots, SVG/copy fixes, and Stage 5 HTML re-lint.",
+      "approvedBy": "quang-ho",
+      "reAuditApprovedAt": "2026-12-25T23:34:34+07:00",
+      "reAuditNote": "Re-hashed after Issue #1 Parts 2-4 remediation (Q1-Q6 Option A approved by quang-ho).",
+      "artifactHashes": {
+        "index.html": "4cc789ab525c57c4e13038b38f985185371fde786c42770ead5d0ec5a840c2da",
+        "app.js": "a237e5eec13ffc77ef3855864da5c756c1b0e353057ec1474641c00242f11559",
+        "contracts/stage6-web-qa.json": "176948663dffd81e4df8d86704080c5273c69ae819cd60a823e4093bc3bf87b5"
+      }
     }
   },
   "stages": {
     "stage1": {
-      "status": "passed",
+      "status": "completed",
       "contractPath": "contracts/stage1-profile.json"
     },
     "stage2": {
-      "status": "passed",
+      "status": "completed",
       "contractPath": "contracts/stage2-demand.json"
     },
     "stage3": {
-      "status": "passed",
+      "status": "completed",
       "contractPath": "contracts/stage3-finance.json"
     },
     "stage4": {
-      "status": "passed",
+      "status": "completed",
       "contractPath": "contracts/stage4-art.json"
     },
     "stage5": {
-      "status": "passed",
+      "status": "completed",
       "contractPath": "contracts/stage5-copy.json"
     },
     "stage6": {
-      "status": "passed",
+      "status": "completed",
       "contractPath": "contracts/stage6-web-qa.json"
     }
   },

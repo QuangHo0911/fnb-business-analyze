@@ -14,8 +14,8 @@
       "branch": "System-wide (Công ty CP Dịch vụ Cà phê Cao Nguyên — MST 0309965814)",
       "date": "2026-12-18",
       "sourceUrl": "https://www.dcorp.com.vn",
-      "evidenceTier": "T1",
-      "note": "Verified Dcorp R-Keeper POS + Microsoft Dynamics 365 ERP deployment and Bkav eHoadon cash-register e-invoice integration; 8% statutory VAT for non-alcoholic F&B through 2026-12-31."
+      "evidenceTier": "T2",
+      "note": "Downgraded T1->T2 during Issue #1 Section 1 audit (generic vendor homepage URL, no specific receipt/case-study permalink)."
     },
     {
       "id": "R2",
@@ -23,8 +23,8 @@
       "branch": "Standard Vietnam Stores (Tier 1/2 Urban)",
       "date": "2026-12-18",
       "sourceUrl": "https://www.highlandscoffee.com.vn",
-      "evidenceTier": "T1",
-      "note": "Phin Sua Da 29k/39k/45k (S/M/L, holding 29k entry anchor since pre-2022), Tra Sen Vang 45k/55k/65k, Freeze Tra Xanh 55k/65k/69k, Banh Mi Que 19k (14k condensed milk dip)."
+      "evidenceTier": "T2",
+      "note": "Downgraded T1->T2 during Issue #1 Section 1 audit (generic brand homepage URL; primary thermal bill/MCCQT pending field channel check)."
     },
     {
       "id": "R3",

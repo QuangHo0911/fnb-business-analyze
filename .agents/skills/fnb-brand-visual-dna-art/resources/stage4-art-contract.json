@@ -16,21 +16,39 @@
   "properties": {
     "contractVersion": { "const": "1.0.0" },
     "houseStyle": { "const": "japanese-ink-warm-watercolor" },
-    "brandDnaPath": { "type": "string" },
-    "auditedUrls": { "type": "array", "minItems": 1 },
-    "brandHexColors": { "type": "array", "minItems": 3 },
+    "brandDnaPath": { "type": "string", "minLength": 1 },
+    "auditedUrls": {
+      "type": "array",
+      "minItems": 1,
+      "items": { "type": "string", "pattern": "^https?://" }
+    },
+    "brandHexColors": {
+      "type": "array",
+      "minItems": 3,
+      "items": { "type": "string", "pattern": "^#[0-9A-Fa-f]{6}$" }
+    },
     "illustrations": {
       "type": "array",
       "minItems": 3,
       "items": {
         "type": "object",
-        "required": ["role", "relativePath", "inspectedViaReadFile", "zeroTextVerified"]
+        "required": ["role", "relativePath", "inspectedViaReadFile", "zeroTextVerified"],
+        "properties": {
+          "role": { "enum": ["hero", "mid", "outro", "cx", "supporting"] },
+          "relativePath": { "type": "string", "minLength": 5 },
+          "inspectedViaReadFile": { "const": true },
+          "zeroTextVerified": { "const": true }
+        }
       }
     },
     "generatorDisclosure": { "type": "string", "minLength": 10 },
     "mediumGatesPassed": {
       "type": "object",
-      "required": ["MG-06", "MG-07"]
+      "required": ["MG-06", "MG-07"],
+      "properties": {
+        "MG-06": { "const": true },
+        "MG-07": { "const": true }
+      }
     }
   }
 }

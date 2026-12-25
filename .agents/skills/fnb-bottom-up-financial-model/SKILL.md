@@ -14,7 +14,7 @@ description: >-
 
 Skill dựng **Báo cáo Tài chính Hằng tháng hợp nhất 3 bảng + Unit Economics từng Variant + 3 file CSV + Source Register 3 tầng** từ dữ liệu thực địa và giá thị trường địa phương.
 
-* Chuẩn kế toán tham chiếu bắt buộc: `/Users/apple/fnb-business-analyze/knowledge/fnb-business-finance/fnb-monthly-pnl-structure.md`
+* Chuẩn kế toán tham chiếu bắt buộc: `knowledge/fnb-business-finance/fnb-monthly-pnl-structure.md`
 * Hợp đồng đầu ra JSON (`v1.0.0`): [resources/stage3-finance-contract.json](./resources/stage3-finance-contract.json)
 * Hard Gate Accounting Validator (`HG-03`, `HG-04`): [scripts/verify_financial_model.py](./scripts/verify_financial_model.py)
 

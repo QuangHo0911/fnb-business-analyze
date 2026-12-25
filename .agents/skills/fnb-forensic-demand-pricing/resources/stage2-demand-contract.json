@@ -15,8 +15,8 @@
   ],
   "properties": {
     "contractVersion": { "const": "1.0.0" },
-    "posSystem": { "type": "string" },
-    "eInvoiceSystem": { "type": "string" },
+    "posSystem": { "type": "string", "minLength": 2 },
+    "eInvoiceSystem": { "type": "string", "minLength": 2 },
     "vatRate": { "type": "number", "minimum": 0, "maximum": 0.2 },
     "estimatedDiscountRate": { "type": "number", "minimum": 0, "maximum": 0.5 },
     "verifiedReceipts": {
@@ -24,7 +24,14 @@
       "minItems": 1,
       "items": {
         "type": "object",
-        "required": ["id", "type", "branch", "sourceUrl", "evidenceTier"]
+        "required": ["id", "type", "branch", "sourceUrl", "evidenceTier"],
+        "properties": {
+          "id": { "type": "string", "minLength": 1 },
+          "type": { "type": "string", "minLength": 2 },
+          "branch": { "type": "string", "minLength": 2 },
+          "sourceUrl": { "type": "string", "pattern": "^https?://" },
+          "evidenceTier": { "enum": ["T1", "T2", "T3"] }
+        }
       }
     },
     "variantDemand": {
@@ -32,9 +39,16 @@
       "minItems": 2,
       "items": {
         "type": "object",
-        "required": ["variantId", "netAovVnd", "ordersPerActiveDay", "activeDaysPerMonth", "monthlyNetSalesMVnd"]
+        "required": ["variantId", "netAovVnd", "ordersPerActiveDay", "activeDaysPerMonth", "monthlyNetSalesMVnd"],
+        "properties": {
+          "variantId": { "type": "string", "minLength": 1 },
+          "netAovVnd": { "type": "number", "minimum": 1 },
+          "ordersPerActiveDay": { "type": "number", "minimum": 0.01 },
+          "activeDaysPerMonth": { "type": "number", "minimum": 1, "maximum": 31 },
+          "monthlyNetSalesMVnd": { "type": "number", "minimum": 0.0001 }
+        }
       }
     },
-    "mediumGateMG02Passed": { "type": "boolean" }
+    "mediumGateMG02Passed": { "const": true }
   }
 }

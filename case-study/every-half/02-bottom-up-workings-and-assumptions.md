@@ -12,16 +12,14 @@ Tài liệu này trình bày toàn bộ phép tính ngược (Bottom-up), giải
 | :---: | :--- | :--- | :--- | :--- | :--- |
 | **1** | **HĐ GTGT MTT** *(M-Invoice)* | Ngô Văn Năm (`11A Lê Thánh Tôn, Q.1`) | `11/02/2025` *(Ngày 42/2025)* | Ký hiệu: `1C25MVN`<br>Số HĐ: **`10.049`**<br>MCCQT: `M1-25-LY0RV-00000044285` | • Chi nhánh: `10.049 / 42 ≈ 239 đơn/ngày` *(~250–260 ngày thường sau Tết)*<br>• Toàn chuỗi (10–12 quán): `44.285 / 42 ≈ 1.054 đơn/ngày`<br>• Đơn B2B: 5 ly = `333.333 đ` + VAT 8% = `360.000 đ` |
 | **2** | **HĐ GTGT MTT** *(M-Invoice)* | Ngọc Hà (`Kiosk 01, 19 Ngọc Hà, HN`) | `30/01/2026` *(Ngày 30/2026)* | Ký hiệu: `1C26MAR`<br>Số HĐ: **`2.399`**<br>MCCQT: `M1-26-LY0RV-00000108665` | • Chi nhánh mới HN: `2.399 / 30 ≈ 80 đơn/ngày`<br>• Toàn chuỗi (~27 quán): `108.665 / 30 ≈ 3.622 đơn/ngày` (~134 đơn/quán/ngày)<br>• Đơn B2B: 8 ly − **Chiết khấu 10%** (`50.926 đ`) = `458.333 đ` + VAT 8% = `495.000 đ` |
-| **3** | **Bill nhiệt POS** *(iPOS.vn)* | Ngô Văn Năm (`19A Ngô Văn Năm, Q.1`) | `20/09/2026` *(CN)* `20:14` | **`Số HĐ: 200245`**<br>Thanh toán: Momo QR | • Định dạng iPOS `DDxxxx`: `20` (ngày 20) + **`0245` (đơn thứ 245 trong ngày lúc 20:14)** → cả ngày ~`255–265 đơn`<br>• 2 ly (`Pumpkin Milk 60k` + `Oolong 50k`) = **`110.000 đ`** |
-| **4** | **Bill nhiệt POS** *(iPOS.vn)* | SALA (`C1 Sarica/Sarina, Thủ Đức`) | `12/09/2026` *(T7)* `18:25` | **`Số HĐ: 120244`**<br>Mã HĐ: `#VUNP7` | • `12` (ngày 12) + **`0244` (đơn thứ 244 lúc 18:25, còn 3 tiếng tới 21:30)** → T7 ước `275–290 đơn`, TB tuần ~`220–250 đơn/ngày`<br>• `2× Oat Milk nóng` @ `45k` = **`90.000 đ`** |
-| **5** | **Bill nhiệt POS** *(iPOS.vn)* | Hai Bà Trưng (Centec, Q.3) | Ngày `21` *(bị cắt dưới)* | **`Số HĐ: 210231`**<br>Ghi rõ `Powered by iPOS.vn` | • Sàn tối thiểu **`≥ 231 đơn/ngày`** tại cụm văn phòng Centec |
+| **3** | **Bill nhiệt POS** *(iPOS.vn)* | Ngô Văn Năm (`19A Ngô Văn Năm, Q.1`) | **`20/09/2026` *(CN)* `20:14`** | **`Số HĐ: 200245`**<br>Thanh toán: Momo QR | • Định dạng iPOS `DDxxxx`: `20` (ngày 20) + **`0245` (đơn thứ 245 lúc 20:14)** → cả ngày ~`255–265 đơn`<br>• 2 ly = **`110.000 đ`** *(đã đồng bộ ngày/thứ với `stage2-demand.json`)* |
+| **4** | **Bill nhiệt POS** *(iPOS.vn)* | SALA (`C1 Sarica/Sarina, Thủ Đức`) | **`12/09/2026` *(T7)* `18:25`** | **`Số HĐ: 120244`**<br>Mã HĐ: `#VUNP7` | • `12` (ngày 12) + **`0244` (đơn thứ 244 lúc 18:25)** → T7 ước `275–290 đơn`<br>• `2× Oat Milk nóng` = **`90.000 đ`** *(đã đồng bộ ngày/thứ với `stage2-demand.json`)* |
+| **5** | **Bill nhiệt POS** *(iPOS.vn)* | Hai Bà Trưng (Centec, Q.3) | Ngày `21` *(tháng/năm bị cắt dưới)* | **`Số HĐ: 210231`**<br>`Powered by iPOS.vn` | • Sàn tối thiểu **`≥ 231 đơn/ngày`** tại cụm Centec *(đã bổ sung `R5 [T2]` vào `stage2-demand.json`)* |
 
-### 1.2. Cơ chế xác thực 3 chiều của Sản lượng toàn chuỗi
-1. **Khớp 1-1 giữa POS và Hóa đơn Máy tính tiền (MTT):** Tại cùng chi nhánh Ngô Văn Năm, hóa đơn MTT `1C25MVN` (`239–260 đơn/ngày`) khớp sát bill nhiệt POS `200245` (`245+ đơn/ngày`), chứng minh hệ thống iPOS tích hợp M-Invoice xuất hóa đơn cho từng giao dịch bán lẻ.
-2. **Khớp tăng trưởng YoY với công bố Series A:** Bộ đếm 11 chữ số tự tăng trên `MCCQT` của mã người nộp thuế `LY0RV` (CTCP Every Half Bean) tăng từ **`1.054 đơn/ngày`** (2/2025) → **`3.622 đơn/ngày`** (1/2026) = **gấp `3,44 lần` YoY**, khớp chính xác với tuyên bố *"doanh thu tăng hơn 3 lần YoY"* của DSG Consumer Partners & Openspace (7/2026).
-3. **Ngoại suy lên 47 cửa hàng cuối 2026:**
-   - Công thức quy đổi: `Net Sales / quán / tháng = (Đơn / ngày hoạt động) × (Số ngày hoạt động / tháng) × (Gross AOV / 1,08) × (1 − 4% chiết khấu)`.
-   - Bình quân gia quyền 47 cửa hàng = **`425,5 triệu/quán/tháng`** → **`20,00 tỷ/tháng`** bán lẻ.
+### 1.2. Cơ chế xác thực & Giới hạn dữ liệu (đã gỡ tuyên bố `3,44× YoY`)
+1. **Khớp 1-1 cục bộ giữa POS và Hóa đơn MTT:** Tại Ngô Văn Năm, hóa đơn MTT `1C25MVN` (`239–260 đơn/ngày`) tương đồng với bill nhiệt POS `200245` (`245+ đơn/ngày`).
+2. **Giới hạn so sánh YoY qua `MCCQT LY0RV` (`[T3]` — đã gỡ khỏi tiêu đề/luận điểm chính):** Trước đây bài viết so `01/01–11/02/2025` (**ôm trọn dịp Tết Ất Tỵ**, mùng 1 là `29/01/2025`) với `01/01–30/01/2026` (**hoàn toàn trước Tết Bính Ngọ**, mùng 1 là `17/02/2026`), và giả định 11 số cuối `MCCQT` theo TT 78/2021 chỉ đếm đơn bán lẻ và reset từ 1. **Hai yếu tố này làm méo mó phép so sánh YoY** nên không được dùng làm bằng chứng tăng trưởng độc lập.
+3. **Ngoại suy lên 47 cửa hàng cuối 2026 (run-rate quán trưởng thành):** `Net Sales / quán / tháng = (Đơn / ngày) × (Số ngày) × (Gross AOV / 1,08) × (1 − 4% CK)` → bình quân **`425,5 triệu/quán/tháng` (`20,00 tỷ/tháng`)**. *(Với **20 quán mới mở 2026**, xem Maturity Bridge tại File 01.)*
 
 ### 1.3. Biến động bảng giá Menu 2025 → Cuối 2026 `[T1: Fact]`
 
@@ -92,11 +90,12 @@ Tuân thủ quy tắc kế toán F&B trong [fnb-monthly-pnl-structure.md](../../
 - **Thiết bị đã xác minh Every Half sử dụng `[T1]`:**
   - *Xưởng rang:* **Loring S15** (`~2,5–3,3 tỷ`), **Giesen W6A** (`~1,0–1,3 tỷ`), **Giesen W1A** (`~350–450tr`).
   - *Quầy Bar:* **La Marzocco** (*Strada MP* / *Linea PB*), **Modbar Espresso System**, máy xay **Mahlkönig E80 Supreme / Ditting**.
-- **Tổng CapEx & Khấu hao toàn hệ thống (47 quán + 2 xưởng rang + HQ):**
-  - Tổng CapEx 47 quán (theo cơ cấu 5 variants ở Phần 2 File 01):
-    `10×0,80 + 4×1,95 + 10×1,20 + 11×1,53 + 12×0,66` = `8,00 + 7,80 + 12,00 + 16,83 + 7,92` = **`52,55 tỷ`** *(nếu tính thêm chi phí cải tạo lại quán cũ, biển hiệu, thiết bị dự phòng & quán flagship Thảo Điền quy mô lớn: nguyên giá TSCĐ 47 quán ~`65–70 tỷ`)*; Khấu hao cửa hàng = **`1,15 tỷ/tháng`**.
-  - Tổng CapEx 2 xưởng rang + hệ thống văn phòng/IT/R&D: **`~30 tỷ`**; Khấu hao = **`0,20 tỷ/tháng`**.
-  - **Tổng nguyên giá TSCĐ hữu hình hợp nhất:** **`~100 tỷ VNĐ`** (`~3,9 triệu USD`) — khấu hao lũy kế ước `~20 tỷ` → Net PP&E **`~80 tỷ`**.
+- **Tổng CapEx & Khấu hao toàn hệ thống (47 quán + 2 xưởng rang + HQ — đã đồng bộ `PP&E` & `D&A`):**
+  - Tổng CapEx 47 quán (cơ cấu 5 variants ở File 01):
+    `10×0,80 + 4×1,95 + 10×1,20 + 11×1,53 + 12×0,66` = **`52,55 tỷ`**; Khấu hao cửa hàng (`6a`) = **`1,15 tỷ/tháng`** *(tuổi thọ ~`45,7 tháng`)*.
+  - PP&E 2 xưởng rang & HQ chịu khấu hao: máy rang xác minh (**`Loring S15` ~2,9B + `Giesen W6A` ~1,15B + `Giesen W1A` ~0,40B = `~4,45 tỷ`**) + xây dựng/phụ trợ/bar mẫu/IT hữu hình **`~18,55 tỷ`** = **`23,0 tỷ`**, khấu hao **`72 tháng`** → **`6b = 0,32 tỷ/tháng`** *(đã sửa từ `0,20 tỷ/tháng` = 150 tháng)*.
+  - **Tổng nguyên giá TSCĐ hữu hình (`PP&E`):** **`75,55 tỷ VNĐ`** − KH lũy kế `15,55 tỷ` = **Net PP&E `60,0 tỷ`**. Phần chi đầu tư cải tạo quán cũ, hạ tầng vùng trồng `18→50 ha`, R&D và ERP (**`35,0 tỷ`**) được phân loại minh bạch vào **Trả trước dài hạn** trên `B01-DN` (Tổng tài sản vẫn cân đối `285,0 tỷ`).
+- **Luật lao động VN từ `01/07/2025` (`Q1-A`):** FT áp **`1,32×`** (`21,5% BHXH + 2% KPCĐ` Luật `50/2024/QH15` + `8,33% T13`) + giả định thận trọng **`50%` giờ part-time** đóng `23,5% BHXH/KPCĐ` (Luật `41/2024/QH15`, `[T3]`) → tổng quỹ lương 47 quán = **`3,80 tỷ/tháng`** (`19,0%` DT bán lẻ; `baseGross = 2,98 tỷ/tháng`, blended **`1,275×`**). *Lưu ý phí sàn app giao hàng được tính trên **doanh thu Gross có VAT**, không tính trên Net.*
 
 ---
 
@@ -119,7 +118,7 @@ Tuân thủ quy tắc kế toán F&B trong [fnb-monthly-pnl-structure.md](../../
   - Kiểm toán tài chính (VC-backed), pháp lý, công tác vùng trồng & chi nhánh: `130tr`.
 
 ### 4.2. Cân đối Nhu cầu Hạt Nhân Xanh & Tồn kho Mùa vụ (`18 ha` thực tế → `50 ha` mục tiêu)
-- **Nhu cầu tiêu thụ 47 cửa hàng:** `~6.700 đơn/ngày` × `1,3 ly cà phê/đơn` × `20g hạt rang/ly` ≈ `174 kg rang/ngày` ≈ **`63,5 tấn hạt rang/năm`** ÷ `0,83` ≈ **`~76,5 tấn hạt nhân xanh/năm`**.
-- **Cộng nhu cầu B2B & CPG:** `~10–18 tấn nhân xanh/năm` → **Tổng nhu cầu ~`85–95 tấn nhân xanh/năm`**.
-- **Nguồn cung:** `18 ha` vùng trồng hợp tác trực tiếp (2026) cho ra ~`30–45 tấn/năm`; phần còn lại thu mua *Direct Trade* từ nông hộ Đắk Lắk/Lâm Đồng/Điện Biên.
-- **Tác động lên Balance Sheet:** Mua gom mùa vụ (tháng 11 – tháng 2) cho ~6–9 tháng sản xuất (~`65–75 tấn` × `~130tr/tấn`) khóa **`~8,5 – 10 tỷ VNĐ`** vào **Tồn kho Hạt nhân xanh** (`~65%` tổng tồn kho `14 tỷ`).
+- **Nhu cầu tiêu thụ 47 cửa hàng (khớp Sales Mix cà phê `58%`):** `~7.087 ly cà phê/ngày` *(đã sửa từ `8.710 ly/ngày` bị lệch `+22,9%`)* × `20g hạt rang/ly` ≈ `141,7 kg rang/ngày` ≈ **`51,7 tấn hạt rang/năm`** ÷ `0,83` ≈ **`~62,3 tấn hạt nhân xanh/năm`**.
+- **Cộng nhu cầu B2B & CPG (`24 tỷ/năm` `[T3: Assumption]`):** Tại mức giá bán sỉ/MT/TMĐT thuần thực tế **`450.000–650.000 đ/kg` rang** (sau VAT 8% và chiết khấu kênh), doanh thu `24 tỷ/năm` tương ứng **`~37–53 tấn hạt rang/năm`** ÷ `0,83` ≈ **`~45–64 tấn hạt nhân xanh/năm`** *(đã sửa từ mức `10–18 tấn` cũ gây nghịch lý giá `1,61–2,89 tr/kg`)*.
+- **Tổng nhu cầu hạt nhân xanh:** **`~107–126 tấn nhân xanh/năm`**. Nguồn cung `18 ha` hợp tác trực tiếp (2026) đáp ứng ~`30–45 tấn/năm`; phần còn lại thu mua *Direct Trade* từ nông hộ Đắk Lắk/Lâm Đồng/Điện Biên.
+- **Tác động lên Balance Sheet:** Mua gom mùa vụ (tháng 11 – tháng 2) khóa **`~8,5 – 10 tỷ VNĐ`** vào **Tồn kho Hạt nhân xanh** (`~65%` tổng tồn kho `14 tỷ`).

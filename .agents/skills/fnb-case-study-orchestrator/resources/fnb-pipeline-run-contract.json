@@ -8,7 +8,7 @@
     "contractVersion",
     "slug",
     "brandName",
-    "projectDir",
+    "createdAt",
     "pipelineConfig",
     "humanGates",
     "stages",
@@ -18,7 +18,12 @@
     "contractVersion": { "const": "1.0.0" },
     "slug": { "type": "string", "pattern": "^[a-z0-9-]+$" },
     "brandName": { "type": "string", "minLength": 1 },
-    "projectDir": { "type": "string", "minLength": 1 },
+    "projectDir": {
+      "type": "string",
+      "minLength": 1,
+      "pattern": "^(?!/Users/|/home/|[A-Za-z]:\\\\).+"
+    },
+    "createdAt": { "type": "string", "minLength": 10 },
     "pipelineConfig": {
       "type": "object",
       "required": ["mode", "approvalMode", "illustrationStyle"],
@@ -37,14 +42,30 @@
         "required": ["status"],
         "properties": {
           "status": { "enum": ["pending", "approved", "skipped_by_mode", "auto_approved"] },
-          "approvedAt": { "type": "string" },
-          "notes": { "type": "string" }
+          "approvedBy": { "type": "string", "minLength": 2 },
+          "approvedAt": { "type": "string", "minLength": 10 },
+          "reAuditApprovedAt": { "type": "string", "minLength": 10 },
+          "reAuditNote": { "type": "string" },
+          "approvalRef": { "type": "string" },
+          "notes": { "type": "string" },
+          "artifactHashes": {
+            "type": "object",
+            "additionalProperties": { "type": "string", "pattern": "^[a-f0-9]{64}$" }
+          }
         }
       }
     },
     "stages": {
       "type": "object",
-      "required": ["stage1", "stage2", "stage3", "stage4", "stage5", "stage6"]
+      "required": ["stage1", "stage2", "stage3", "stage4", "stage5", "stage6"],
+      "additionalProperties": {
+        "type": "object",
+        "required": ["status", "contractPath"],
+        "properties": {
+          "status": { "enum": ["pending", "in_progress", "completed", "skipped_by_mode"] },
+          "contractPath": { "type": "string", "minLength": 1 }
+        }
+      }
     },
     "handoffReadiness": {
       "type": "object",

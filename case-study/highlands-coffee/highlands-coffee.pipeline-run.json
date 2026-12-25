@@ -2,7 +2,7 @@
   "contractVersion": "1.0.0",
   "slug": "highlands-coffee",
   "brandName": "Highlands Coffee",
-  "projectDir": "/Users/apple/fnb-business-analyze/case-study/highlands-coffee",
+  "projectDir": ".",
   "createdAt": "2026-12-18T16:33:50.466Z",
   "pipelineConfig": {
     "mode": "full_staged",
@@ -14,32 +14,80 @@
     "HUM-01": {
       "status": "approved",
       "approvedAt": "2026-12-18T16:47:02.000Z",
-      "notes": "Approved core thesis and 5-variant store portfolio (1,117 stores)."
+      "notes": "Approved core thesis and 5-variant store portfolio (1,117 stores).",
+      "approvedBy": "quang-ho",
+      "reAuditApprovedAt": "2026-12-25T23:34:30+07:00",
+      "reAuditNote": "Re-hashed after Issue #1 Parts 2-4 remediation (Q1-Q6 Option A approved by quang-ho).",
+      "artifactHashes": {
+        "00-business-profile.md": "9b44c4dff128f757d1c33f8bf4eca87824b826593b02ca0796280f78c6d9229c",
+        "contracts/stage1-profile.json": "992e150b28a92bcb7499e0717c6ddb342ae66e25f627340a365635fd68a9e50c"
+      }
     },
     "HUM-02": {
       "status": "approved",
       "approvedAt": "2026-12-18T16:57:46.000Z",
-      "notes": "Approved POS/Menu forensics and 5-variant demand & Net AOV framework."
+      "notes": "Approved POS/Menu forensics and 5-variant demand & Net AOV framework.",
+      "approvedBy": "quang-ho",
+      "reAuditApprovedAt": "2026-12-25T23:34:31+07:00",
+      "reAuditNote": "Re-hashed after Issue #1 Parts 2-4 remediation (Q1-Q6 Option A approved by quang-ho).",
+      "artifactHashes": {
+        "01-demand-receipt-forensics.md": "e2d23d7c2b3311aa2c0b0413ad1fdfa842180843f451ee187e4676da633b8c43",
+        "contracts/stage2-demand.json": "99894a39fa6b3d1df38fde3754a4ecec77e26499c4ce0d9083bb71ffc3d6dd71"
+      }
     },
     "HUM-03": {
       "status": "approved",
       "approvedAt": "2026-12-18T17:18:38.000Z",
-      "notes": "Approved 3-statement financial model and Source Register alongside demo essay content."
+      "notes": "Approved 3-statement financial model and Source Register alongside demo essay content.",
+      "approvedBy": "quang-ho",
+      "reAuditApprovedAt": "2026-12-25T23:34:32+07:00",
+      "reAuditNote": "Re-hashed after Issue #1 Parts 2-4 remediation (Q1-Q6 Option A approved by quang-ho).",
+      "artifactHashes": {
+        "01-monthly-financial-statements.md": "5e4178da8b551733bf93ca1fb5ff5eaa5b3435ea909fe836f1043b266ddf96ed",
+        "02-bottom-up-workings-and-assumptions.md": "b688547548d1d928c666e099afcbaf388b34268ac319be9968ec0078831f52b4",
+        "03-source-register-and-evidence-audit.md": "d69eb10b356c8953a3da76116c7d049475ea5867357b499d094545691a837111",
+        "data/highlands-coffee-consolidated-pnl.csv": "c8a2b1ec9b7ea9f73a0bdfee7a1b4ccbadd3e71eea6605b3ec05bfc72dd855ff",
+        "data/highlands-coffee-unit-economics-by-variant.csv": "ba611008e7a943a1d33eaafecb1afe0e08f5c34d3d12bd1fd19478819d4e74c9",
+        "data/highlands-coffee-balance-sheet-cashflow.csv": "50d103e7d542a5ec5929b5e24a300b9da9596351cae4815ba51eb74f9e3e5c10",
+        "contracts/stage3-finance.json": "64cdcb0965f225af31e31a859a61f115a123bf9abb26ff325c999767a28dafbe"
+      }
     },
     "HUM-04": {
       "status": "approved",
       "approvedAt": "2026-12-18T17:22:28.000Z",
-      "notes": "Approved Brand Visual DNA and 3x 16:9 Japanese Ink & Warm Watercolor illustrations."
+      "notes": "Approved Brand Visual DNA and 3x 16:9 Japanese Ink & Warm Watercolor illustrations.",
+      "approvedBy": "quang-ho",
+      "reAuditApprovedAt": "2026-12-25T23:34:33+07:00",
+      "reAuditNote": "Re-hashed after Issue #1 Parts 2-4 remediation (Q1-Q6 Option A approved by quang-ho).",
+      "artifactHashes": {
+        "brand-visual-dna.md": "56bd767398c0496d421dc0ba1ce4c476374eeeb320fdc0485f3de3a35b11dfea",
+        "contracts/stage4-art.json": "eb45dbd2ef7b13cc0abbf44c8721a921a3836286f44fbea3a9167e34f13f8cd6"
+      }
     },
     "HUM-05": {
       "status": "approved",
       "approvedAt": "2026-12-18T17:18:38.000Z",
-      "notes": "Approved Stage 5 demo case study narrative (04-essay-script.md) ahead of artwork generation."
+      "notes": "Approved Stage 5 demo case study narrative (04-essay-script.md) ahead of artwork generation.",
+      "approvedBy": "quang-ho",
+      "reAuditApprovedAt": "2026-12-25T23:34:33+07:00",
+      "reAuditNote": "Re-hashed after Issue #1 Parts 2-4 remediation (Q1-Q6 Option A approved by quang-ho).",
+      "artifactHashes": {
+        "04-essay-script.md": "f0e331ed6043edb05948e3fb9ae9d80043038742e8554137d14e2c8febffcfbf",
+        "contracts/stage5-copy.json": "4bdf587938a62f89d6932253c29d17540b37f96d11095a955b5cb1f41d471ddd"
+      }
     },
     "HUM-06": {
       "status": "approved",
       "approvedAt": "2026-12-18T17:31:55.000Z",
-      "notes": "Approved Desktop/Mobile Visual Essay QA and requested commit, push, and GitHub Pages deploy."
+      "notes": "Approved Desktop/Mobile Visual Essay QA and requested commit, push, and GitHub Pages deploy.",
+      "approvedBy": "quang-ho",
+      "reAuditApprovedAt": "2026-12-25T23:34:34+07:00",
+      "reAuditNote": "Re-hashed after Issue #1 Parts 2-4 remediation (Q1-Q6 Option A approved by quang-ho).",
+      "artifactHashes": {
+        "index.html": "7507e45d6af70690da45e84b383678dd82d59b4ffb6c49f559d5d6a162bd3df6",
+        "app.js": "9fdc1d3e61d2541657772d1d489e721f12152089dd2c431910306cb9bfaafe13",
+        "contracts/stage6-web-qa.json": "088af54526c0d5880c44f9b6821691bd9fc0b8317a579f485cf8995fa9783258"
+      }
     }
   },
   "stages": {

@@ -4,7 +4,7 @@ description: >-
   Stage 1 of the F&B Case Study pipeline. Investigates any F&B brand's legal entity (tax code,
   charter capital, founding shareholders), funding history & investor thesis, customer segments,
   positioning white space, real-estate store variants, and public financial anchors. Enforces
-  MG-01 (multi-source reconciliation & corrections log), HG-02 (scripts/verify_stage1_profile.mjs),
+  MG-01 (multi-source reconciliation & corrections log), HG-02a (scripts/verify_stage1_profile.mjs),
   and Soft Gate HUM-01.
 ---
 
@@ -13,7 +13,7 @@ description: >-
 Skill điều tra nền tảng doanh nghiệp F&B — biến một cái tên thương hiệu thành **hồ sơ chiến lược + danh mục mặt bằng (Variants) + các mỏ neo tài chính sơ cấp** trước khi đi sâu vào hóa đơn và mô hình P&L.
 
 * Hợp đồng đầu ra JSON (`v1.0.0`): [resources/stage1-profile-contract.json](./resources/stage1-profile-contract.json)
-* Hard Gate Validator (`HG-02`): [scripts/verify_stage1_profile.mjs](./scripts/verify_stage1_profile.mjs)
+* Hard Gate Validator (`HG-02a`): [scripts/verify_stage1_profile.mjs](./scripts/verify_stage1_profile.mjs)
 
 ---
 

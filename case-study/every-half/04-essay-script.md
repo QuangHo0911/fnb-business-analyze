@@ -1,7 +1,7 @@
 # 04. Kịch Bản Visual Essay (6 Hồi · 17 Steps) — Every Half Coffee Roasters
 
-> **H1 (Answer-First):** Every Half giữ giá 50.000–85.000 đồng và lãi quán 15,25% nhờ ba đòn bẩy chi phí, còn quy mô 47 quán đưa tập đoàn qua hòa vốn
-> **Deck:** Tại mốc 47 cửa hàng cuối năm 2026 sau khi gọi 11 triệu USD, chuỗi ước đạt 22 tỷ đồng doanh thu và 1,15 tỷ đồng lãi hoạt động mỗi tháng. Bốn đòn bẩy hậu trường giải thích biên lãi hiện tại, còn áp lực vốn mở mới, gom hạt mùa vụ và duy trì tần suất sẽ quyết định chặng tiến tới 100 quán.
+> **H1 (Answer-First):** Every Half giữ giá 50.000–85.000 đồng và lãi quán 14,75% nhờ ba đòn bẩy chi phí, còn quy mô 47 quán đưa tập đoàn qua hòa vốn
+> **Deck:** Tại mốc 47 cửa hàng cuối năm 2026 sau khi gọi 11 triệu USD, chuỗi ước đạt 22 tỷ đồng doanh thu và 0,93 tỷ đồng lãi hoạt động mỗi tháng. Bốn đòn bẩy hậu trường giải thích biên lãi hiện tại, còn áp lực vốn mở mới, gom hạt mùa vụ và duy trì tần suất sẽ quyết định chặng tiến tới 100 quán.
 > **Chuẩn áp dụng:** Analytic Rubric v1.1 (`C1–C6`) · `design-os-vietnamese` (`0` lỗi, `0 PLAIN006`, `0 PLAIN007`) · Đồng bộ 1-1 với [index.html](./index.html).
 
 ---
@@ -21,17 +21,17 @@ Every Half chọn khoảng trống ở giữa: cà phê đặc sản dễ tiếp
 ### Step 0 · Một tờ hóa đơn lẻ tại Sala tiết lộ nhịp bán vượt 240 đơn mỗi ngày
 Every Half là doanh nghiệp tư nhân nên không công bố doanh thu. Tuy vậy, tờ phiếu thanh toán từ phần mềm iPOS đánh số theo quy tắc ngày kèm số thứ tự đơn, nên dãy `120244` tại Sala cho thấy quán đạt 244 đơn ngay trước giờ tối. Tại chi nhánh Ngô Văn Năm ở Quận 1, một hóa đơn chụp lúc 20:14 cũng ghi nhận số thứ tự 245 trong ngày.
 
-### Step 1 · Mã thuế 23 ký tự cho thấy lượng đơn toàn chuỗi tăng 3,44 lần sau một năm
-Trên hóa đơn điện tử khởi tạo từ máy tính tiền, 11 chữ số tự tăng trong mã cơ quan thuế (`M1-YY-LY0RV-NNNNNNNNNNN`) phản ánh tổng lượng hóa đơn lũy kế của toàn công ty từ đầu năm. Tính từ hai hóa đơn ngày 11/02/2025 (44.285 đơn sau 42 ngày) và 30/01/2026 (108.665 đơn sau 30 ngày), tốc độ ra đơn tăng từ 1.054 lên 3.622 đơn mỗi ngày, tức gấp 3,44 lần.
+### Step 1 · Mã thuế 23 ký tự cho thấy lượng đơn toàn chuỗi cần đọc thận trọng vì lệch kỳ Tết giữa 2025 và 2026
+Trên hóa đơn điện tử khởi tạo từ máy tính tiền, 11 chữ số tự tăng trong mã cơ quan thuế (`M1-YY-LY0RV-NNNNNNNNNNN`) phản ánh tổng lượng hóa đơn lũy kế của toàn công ty từ đầu năm. Tính từ hai hóa đơn ngày 11/02/2025 (44.285 đơn sau 42 ngày) và 30/01/2026 (108.665 đơn sau 30 ngày), tốc độ ra đơn tăng từ 1.054 lên 3.622 đơn mỗi ngày, tuy nhiên chưa đủ cơ sở kết luận tăng trưởng cùng kỳ năm trước vì kỳ 2025 ôm Tết Ất Tỵ còn kỳ 2026 trước Tết Bính Ngọ.
 
-**Chốt Hồi 1:** Lưu lượng thực tăng 3,44 lần là điều kiện cần, nhưng bán nhiều vẫn có thể lỗ nếu biên mỗi ly bị bào mòn bởi giá hạt đặc sản và tiền thuê. Hồi 2 mở tờ cấu trúc 100 đồng doanh thu tại quán để truy xem lãi 15% đến từ đâu.
+**Chốt Hồi 1:** Lưu lượng thực tăng từ 1.054 lên 3.622 đơn/ngày (chưa đủ cơ sở kết luận YoY do lệch kỳ Tết) là điều kiện cần, nhưng bán nhiều vẫn có thể lỗ nếu biên mỗi ly bị bào mòn bởi giá hạt đặc sản và tiền thuê. Hồi 2 mở tờ cấu trúc 100 đồng doanh thu tại quán để truy xem lãi 15% đến từ đâu.
 
 ---
 
-## Hồi 2 · Mỗi 100 đồng doanh thu quán giữ lại 15,25 đồng lãi sau khấu hao
+## Hồi 2 · Mỗi 100 đồng doanh thu quán giữ lại 14,75 đồng lãi sau khấu hao
 
 ### Step 2 · Cứ 100 đồng doanh thu tại quán, Every Half giữ lại khoảng 15 đồng lãi sau khấu hao
-Nối tiếp nhịp tăng 3,44 lần ở Hồi 1, bước kế tiếp là soi xem mỗi đơn hàng giữ lại bao nhiêu tiền tại quán. Mỗi cửa hàng dành khoảng 30,5% cho giá vốn, 18,5% cho nhân sự, 30,0% cho mặt bằng và vận hành, cùng 5,75% khấu hao đầu tư ban đầu. Phần còn lại là Store EBIT đạt 15,25%, nằm chính giữa dải 14% đến 16% mà DSG Consumer Partners công bố.
+Nối tiếp nhịp tăng từ 1.054 lên 3.622 đơn/ngày (chưa đủ cơ sở kết luận YoY do lệch kỳ Tết) ở Hồi 1, bước kế tiếp là soi xem mỗi đơn hàng giữ lại bao nhiêu tiền tại quán. Mỗi cửa hàng dành khoảng 30,5% cho giá vốn, 18,5% cho nhân sự, 30,0% cho mặt bằng và vận hành, cùng 5,75% khấu hao đầu tư ban đầu. Phần còn lại là Store EBIT đạt 14,75%, nằm chính giữa dải 14% đến 16% mà DSG Consumer Partners công bố.
 
 ### Step 3 · Tự rang hạt Việt Nam kéo giá vốn xuống 3.300–4.300 đồng mỗi shot *(Đòn bẩy 1 — tác động đơn vị)*
 Khối giá vốn 30,5% chịu chi phối lớn từ tiền hạt cà phê. Quán độc lập mua hạt rang sẵn giá 450.000 đến 650.000 đồng mỗi kg tốn 9.000 đến 13.000 đồng mỗi ly. Every Half thu mua trực tiếp từ nông hộ Đắk Lắk, Cầu Đất, Điện Biên rồi tự rang bằng máy Loring S15 và Giesen, kéo giá vốn hạt Fine Robusta tới quầy còn 3.300 đến 4.300 đồng mỗi shot, rẻ hơn 5.000 đến 8.000 đồng mỗi ly. Bài toán chi phí vốn của xưởng rang được mổ xẻ riêng ở Hồi 4.
@@ -45,7 +45,7 @@ Nếu hai đòn bẩy đầu giữ giá vốn quanh 30,5%, thì mặt bằng và
 ### Step 6 · Mỗi mô hình mặt bằng đổi tốc độ hoàn vốn lấy độ ổn định cuối tuần
 Cắt ca tối giúp nhóm sảnh văn phòng lãi tới 20,5%, nhưng mô hình này không gánh được doanh thu thứ Bảy và Chủ Nhật. Trong bảng 5 biến thể, nhóm sảnh văn phòng có vốn bình quân 800 triệu đồng nên hoàn vốn khoảng 8 tháng, còn shophouse 2 tầng như Sala tốn gần 2 tỷ đồng nhưng giữ dòng tiền đều cả cuối tuần. Riêng chi nhánh mPlaza khảo sát thực địa ở hồ sơ độc lập có mặt bằng lớn hơn khoảng 70 m² và CapEx ước 1,43 tỷ đồng, nên cần thận trọng khi ngoại suy từ mức bình quân nhóm này.
 
-**Chốt Hồi 2:** Ba đòn bẩy tại quán đưa Store EBIT lên 15,25%, nhưng lãi từng quán vẫn có thể bị bộ máy văn phòng nuốt hết. Hồi 3 phóng từ một quán ra toàn bộ 47 cửa hàng để xem chuỗi vượt điểm hòa vốn tập đoàn ở mốc nào.
+**Chốt Hồi 2:** Ba đòn bẩy tại quán đưa Store EBIT lên 14,75%, nhưng lãi từng quán vẫn có thể bị bộ máy văn phòng nuốt hết. Hồi 3 phóng từ một quán ra toàn bộ 47 cửa hàng để xem chuỗi vượt điểm hòa vốn tập đoàn ở mốc nào.
 
 ---
 
@@ -58,10 +58,10 @@ Từ cấu trúc lãi từng quán ở Hồi 2, danh sách chính thức gồm 3
 Gom 47 điểm bán theo biến thể mặt bằng: 10 điểm sảnh văn phòng thu sản lượng từ thứ Hai đến thứ Sáu; 14 điểm shophouse dân cư giữ nhịp cuối tuần; 11 quán nhà phố lõi và flagship đóng góp doanh thu quanh 580 triệu đồng mỗi quán; 12 điểm trong khách sạn M Village, Somerset hay kiosk làm phòng thử nghiệm vốn nhẹ.
 
 ### Step 9 · Vượt mốc 35 cửa hàng, lãi từ các quán bắt đầu đủ nuôi trọn bộ máy văn phòng tổng *(Đòn bẩy 4)*
-Bốn nhóm mặt bằng bù trừ giúp doanh thu ổn định, nhưng lãi ở tầng công ty mẹ phụ thuộc vào chi phí G&A khoảng 2,25 tỷ đồng mỗi tháng. Ở quy mô 14 quán giữa năm 2025, tổng lãi cửa hàng chưa đủ gánh HQ và xưởng rang. Khi lên 47 quán với 22 tỷ đồng doanh thu hợp nhất ước tính, tỷ lệ G&A nén xuống 10,2%, đưa lãi hoạt động dương lên khoảng 1,15 tỷ đồng mỗi tháng.
+Bốn nhóm mặt bằng bù trừ giúp doanh thu ổn định, nhưng lãi ở tầng công ty mẹ phụ thuộc vào chi phí G&A khoảng 2,25 tỷ đồng mỗi tháng. Ở quy mô 14 quán giữa năm 2025, tổng lãi cửa hàng chưa đủ gánh HQ và xưởng rang. Khi lên 47 quán với 22 tỷ đồng doanh thu hợp nhất ước tính, tỷ lệ G&A nén xuống 10,2%, đưa lãi hoạt động dương lên khoảng 0,93 tỷ đồng mỗi tháng.
 
 ### Step 10 · Cửa hàng đã tự sinh lời, nhưng Every Half vẫn cần vốn Series A cho hai nút thắt tiền mặt
-Lãi hoạt động dương 1,15 tỷ đồng đặt ra câu hỏi ngược: tại sao chuỗi vẫn cần 8 triệu USD vòng Series A? Thứ nhất là tốc độ mở 20 quán mỗi năm ngốn khoảng 3,4 tỷ đồng CapEx và cọc mỗi tháng, trong khi dòng tiền hoạt động 2,4 tỷ mới tự gánh khoảng 70%. Thứ hai là vốn lưu động mùa vụ 8 đến 10 tỷ đồng để gom hạt nhân xanh mỗi vụ thu hoạch tháng 11 đến tháng 2.
+Lãi hoạt động dương 0,93 tỷ đồng đặt ra câu hỏi ngược: tại sao chuỗi vẫn cần 8 triệu USD vòng Series A? Thứ nhất là tốc độ mở 20 quán mỗi năm ngốn khoảng 3,4 tỷ đồng CapEx và cọc mỗi tháng, trong khi dòng tiền hoạt động 2,4 tỷ mới tự gánh khoảng 70%. Thứ hai là vốn lưu động mùa vụ 8 đến 10 tỷ đồng để gom hạt nhân xanh mỗi vụ thu hoạch tháng 11 đến tháng 2.
 
 **Chốt Hồi 3:** Đòn bẩy quy mô đã giúp 47 quán tự nuôi bộ máy văn phòng, nhưng quyết định tự rang hạt lại biến thành nút thắt vốn mùa vụ lớn. Hồi 4 quay lại kiểm định điều kiện biên của Đòn bẩy 1 xem khi nào xưởng rang thực sự tạo lợi thế bền vững.
 
@@ -93,7 +93,7 @@ Sau thanh toán nhanh ở S3, chặng thưởng thức S5 phục vụ vai trò g
 ### Step 16 · Loyalty hai động cơ kéo tần suất uống trong tuần, còn Drip Bag mở rộng doanh thu về nhà
 Khép lại vòng trải nghiệm tại quán, bước S6 dùng cơ chế Loyalty kép gồm mua 10 tặng 1 và tích điểm 4 hạng cùng thực đơn mùa vụ thay cho voucher giảm sâu. Ở bước rời quán S7, kệ hộp Drip Bag và túi hạt 250 g mở thêm doanh thu đa kênh trên web, sàn và siêu thị.
 
-**Chốt Hồi 5:** Tỷ lệ mua lặp lại và doanh thu CPG chưa có số kiểm toán, nên chưa thể kết luận mức tăng 3,44 lần đến chủ yếu từ giữ chân thay vì mở mới. Chi tiết quy trình quầy nằm tại hồ sơ Service Blueprint tách riêng. Hồi cuối đối chuẩn toàn bộ mô hình với Starbucks năm 2024.
+**Chốt Hồi 5:** Tỷ lệ mua lặp lại và doanh thu CPG chưa có số kiểm toán, nên chưa thể kết luận chênh lệch số đơn giữa hai hóa đơn (bị nhiễu kỳ Tết) đến chủ yếu từ giữ chân thay vì mở mới. Chi tiết quy trình quầy nằm tại hồ sơ Service Blueprint tách riêng. Hồi cuối đối chuẩn toàn bộ mô hình với Starbucks năm 2024.
 
 ---
 
@@ -102,7 +102,7 @@ Khép lại vòng trải nghiệm tại quán, bước S6 dùng cơ chế Loyalt
 Nối từ năm mảnh ghép ở Hồi 2 đến Hồi 5, phép thử cuối là đặt bảng lãi lỗ hợp nhất cạnh báo cáo kiểm toán FY2024 của Starbucks theo chuẩn US GAAP. Ở quy mô 47 cửa hàng, giá vốn 32,7% và vận hành cửa hàng 44,1% của Every Half đã bám khá sát. Khoảng cách lớn nằm ở khấu hao 6,1% so với 4,2% do mở mới dồn dập và G&A 10,2% so với 7,0% do quy mô còn sớm, cộng lại chiếm 5,1 trong khoảng cách EBIT 9,8 điểm phần trăm. Phản biện cần giữ rõ là Starbucks toàn cầu nhượng quyền gần một nửa mạng lưới nên biên EBIT 15,0% tự nhiên cao hơn chuỗi tự vận hành. Ma trận độ nhạy cho thấy hòa vốn EBIT tập đoàn quanh 360 triệu đồng mỗi quán mỗi tháng; ngay cả khi COGS tăng thêm 4 điểm phần trăm lên 34,5%, EBIT vẫn dương nhẹ 0,35 tỷ đồng.
 
 ### Kết luận: Cân bằng bốn đòn bẩy mới quyết định chặng 50 đến 100 quán
-Quay lại tờ hóa đơn 244 lúc 18 giờ 25 phút ở Sala, nhịp bán đó chỉ là phần nổi. Every Half giữ giá 50.000 đến 85.000 đồng và lãi quán 15,25% nhờ ba đòn bẩy tại quán gồm tự rang hạt Việt, sữa yến mạch rẻ hơn sữa tươi và mặt bằng né ngã tư đóng cửa 18 giờ, còn đòn bẩy thứ tư từ quy mô 47 quán đưa tập đoàn qua điểm hòa vốn ở mức G&A 10,2%. Lớp giữ tần suất không phá giá vẫn là giả thuyết tầng 3 chờ số liệu kiểm toán. Luận điểm sẽ yếu đi ở chặng 50 đến 100 quán nếu chất lượng pha chế trượt khi mở nhanh, giá nhân xanh tăng mạnh kéo dài, hoặc kênh CPG chậm trở thành nguồn lãi thứ hai.
+Quay lại tờ hóa đơn 244 lúc 18 giờ 25 phút ở Sala, nhịp bán đó chỉ là phần nổi. Every Half giữ giá 50.000 đến 85.000 đồng và lãi quán 14,75% nhờ ba đòn bẩy tại quán gồm tự rang hạt Việt, sữa yến mạch rẻ hơn sữa tươi và mặt bằng né ngã tư đóng cửa 18 giờ, còn đòn bẩy thứ tư từ quy mô 47 quán đưa tập đoàn qua điểm hòa vốn ở mức G&A 10,2%. Lớp giữ tần suất không phá giá vẫn là giả thuyết tầng 3 chờ số liệu kiểm toán. Luận điểm sẽ yếu đi ở chặng 50 đến 100 quán nếu chất lượng pha chế trượt khi mở nhanh, giá nhân xanh tăng mạnh kéo dài, hoặc kênh CPG chậm trở thành nguồn lãi thứ hai.
 
 ---
 
@@ -114,7 +114,7 @@ Phân tầng ba cấp `[T1/T2/T3]` giống mục `#method` trong [index.html](./
 
 ## Bản tóm tắt độc lập rút từ toàn bài (TL;DR — chưng cất sau cùng)
 
-- **Kết luận & chứng cứ sản lượng:** Mã cơ quan thuế trên hóa đơn điện tử công khai cho thấy nhịp ra đơn toàn chuỗi tăng 3,44 lần sau một năm, từ 1.054 lên 3.622 đơn mỗi ngày, khớp công bố doanh thu tăng hơn ba lần. Nhờ vậy chuỗi giữ được giá 50.000 đến 85.000 đồng mà vẫn đạt ước tính 15,25% lãi tại quán.
+- **Kết luận & chứng cứ sản lượng:** Mã cơ quan thuế trên hóa đơn điện tử công khai cho thấy nhịp ra đơn toàn chuỗi cần đọc thận trọng vì lệch kỳ Tết giữa 2025 và 2026, từ 1.054 lên 3.622 đơn mỗi ngày, khớp công bố doanh thu tăng hơn ba lần. Nhờ vậy chuỗi giữ được giá 50.000 đến 85.000 đồng mà vẫn đạt ước tính 14,75% lãi tại quán.
 - **Bốn đòn bẩy chi phí chính:** 1 là tự rang hạt Việt kéo giá vốn còn 3.300 đến 4.300 đồng mỗi shot, rẻ hơn mua ngoài 5.000 đến 8.000 đồng mỗi ly. 2 là miễn phí đổi sữa yến mạch Oatside giảm thêm 3.500 đồng mỗi ly so với sữa tươi Meiji. 3 là sảnh văn phòng đóng cửa lúc 18 giờ nén nhân sự còn 16,6% và thuê 15% đến 16%. 4 là vượt mốc 35 quán giúp 47 điểm bán nén chi phí trụ sở G&A xuống 10,2%.
 - **Cái giá vốn của tăng trưởng và xưởng rang:** Tự rang chỉ tối ưu từ 20 đến 40 quán trở lên và buộc công ty ứng 8 đến 10 tỷ đồng gom hạt mùa vụ mỗi năm. Cộng thêm tốc độ mở 20 quán mới ngốn 3,4 tỷ đồng mỗi tháng trong khi dòng tiền hoạt động mới tạo 2,4 tỷ, chuỗi vẫn cần vốn Series A 8 triệu USD.
 - **Lớp giữ khách không phá giá và đối chuẩn rủi ro:** Quầy mở Modbar, hóa đơn VAT 8%, Zalo Mini App, Loyalty kép và kệ Drip Bag hướng tới giữ tần suất thay cho giảm giá 50%, dù mức nâng chuyển đổi là giả thuyết tầng 3 chưa có số kiểm toán. So với Starbucks, khoảng cách lớn nằm ở khấu hao 6,1% so với 4,2% và G&A 10,2% so với 7,0%; điểm hòa vốn tập đoàn quanh 360 triệu đồng mỗi quán mỗi tháng. Luận điểm sẽ yếu đi nếu tốc độ mở quán làm lệch chất lượng, giá nhân xanh tăng mạnh kéo dài hoặc kênh đóng gói chậm thành nguồn lãi thứ hai.

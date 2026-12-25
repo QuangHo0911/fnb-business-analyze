@@ -77,9 +77,9 @@ $$\text{Net AOV} = \frac{\text{Gross Retail AOV}}{1 + \text{VAT\%}} \times (1 - 
 1. **Khớp lượt khách toàn hệ thống (`>100 triệu lượt khách/năm` `[T1: Fact]`):**
    * Tổng số hóa đơn toàn hệ thống (1.117 quán) từ bảng trên = **6,65 triệu hóa đơn/tháng** ≈ **79,85 triệu hóa đơn/năm**.
    * Với hệ số bình quân **1,45 lượt khách/hóa đơn** (đơn đi lẻ 1 người + đơn đi cặp/nhóm 2–3 người) → **~115,8 triệu lượt khách/năm** — khớp tuyệt đối mốc công bố chính thức *"trên 100 triệu lượt khách/năm"* ở quy mô 985–1.000 quán và tăng tương ứng lên 1.117 quán cuối Q3/2026.
-2. **Khớp tốc độ tăng trưởng doanh thu SuperFoods (`4.946 tỷ VND` năm 2025 `[T1: Fact]`):**
-   * Doanh thu thuần quy năm ở mốc vận hành Q3/2026: **5.573 tỷ VND** (983 quán tự vận hành) + **~192,5 tỷ VND** (phí nhượng quyền & cung ứng cho 134 quán `V5`) + **~288 tỷ VND** (CPG cà phê đóng gói & RTD ~24 tỷ/tháng) = **~6.053 tỷ VND/năm** (~504,5 tỷ VND/tháng).
-   * Mức tăng **+22,4%** so với doanh thu SuperFoods FY 2025 (~4.946 tỷ VND) hoàn toàn đồng pha với tốc độ tăng trưởng số cửa hàng bình quân (~+22%) và đà tăng **EBITDA 9T/2026 (+25,2% YoY)** do JFC công bố!
+2. **Khớp tốc độ tăng trưởng doanh thu SuperFoods (`>11,9 tỷ PHP` năm 2025 `[T1: Fact]`):**
+   * Doanh thu thuần quy năm ở mốc vận hành Q3/2026: **5.573,04 tỷ VND** (983 quán tự vận hành) + **~192,48 tỷ VND** (phí nhượng quyền & cung ứng cho 134 quán `V5`) + **~306,48 tỷ VND** (CPG cà phê đóng gói & RTD ~25,54 tỷ/tháng) = **6.072,00 tỷ VND/năm** (**506,00 tỷ VND/tháng**, đồng bộ 1-1 với Stage 3).
+   * *Lưu ý phạm vi & tỷ giá:* Số SuperFoods FY2025 là `>11,9 tỷ PHP` (quy đổi tham chiếu tại tỷ giá 2025 ~415,63 VND/PHP ≈ 4.946 tỷ VND) bao gồm phạm vi hợp nhất rộng hơn riêng chuỗi Highlands; mức tăng ~`+22,8%` là đối chiếu định hướng, không thay thế đối soát nguyên tệ PHP trong BCTC JFC gốc.
 3. **Khớp năng lực vận hành thực tế tại quầy:**
    * Với 195–215 đơn/ngày trải trên 12,5–16 giờ mở cửa, bình quân mỗi cửa hàng xử lý **13–17 đơn/giờ** (cao điểm 30–40 đơn/giờ) — hoàn toàn nằm trong vùng công suất tối ưu của dây chuyền **R-Keeper POS + máy pha cà phê/pha trà định lượng chuẩn hóa** của Highlands Coffee.
 

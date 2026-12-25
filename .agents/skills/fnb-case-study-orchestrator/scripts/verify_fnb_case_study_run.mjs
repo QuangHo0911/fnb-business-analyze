@@ -1,25 +1,29 @@
 #!/usr/bin/env node
 /**
- * Orchestrator Hard Gate Validator (HG-01 & HG-12 + --verify-downstream).
+ * Orchestrator Hard Gate Validator (HG-01 & HG-12 — Strict Publish Mode).
  *
  * Modes:
  *   1. Input Gate:
  *      node verify_fnb_case_study_run.mjs --check-input --slug <slug> --brand "<Brand>" --mode <full_staged|analysis_only|resume_stage> --approval <human_gate|auto_approved>
- *   2. Run Manifest & Chained Downstream Gate:
- *      node verify_fnb_case_study_run.mjs --run-manifest <path/to/slug.pipeline-run.json> [--verify-downstream]
+ *   2. Run Manifest & Chained Downstream Gate (downstream ON by default):
+ *      node verify_fnb_case_study_run.mjs --run-manifest <path/to/slug.pipeline-run.json> [--verify-downstream] [--skip-downstream] [--allow-draft]
  */
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { spawnSync } from 'node:child_process';
+import { validateSchema } from './lib/schema_check.mjs';
+import { verifyArtifactHashes } from './lib/hash_utils.mjs';
 
-const SKILLS_ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '../..');
+const SCRIPT_DIR = path.dirname(fileURLToPath(import.meta.url));
+const SKILLS_ROOT = path.resolve(SCRIPT_DIR, '../..');
+const SCHEMA_PATH = path.resolve(SCRIPT_DIR, '../resources/fnb-pipeline-run-contract.json');
 
 function parseArgs(argv) {
   const out = {};
   for (let i = 2; i < argv.length; i++) {
     const tok = argv[i];
-    if (tok === '--check-input' || tok === '--verify-downstream') {
+    if (['--check-input', '--verify-downstream', '--skip-downstream', '--allow-draft'].includes(tok)) {
       out[tok.slice(2)] = true;
     } else if (tok.startsWith('--') && i + 1 < argv.length) {
       out[tok.slice(2)] = argv[++i];
@@ -28,12 +32,14 @@ function parseArgs(argv) {
   return out;
 }
 
+function parseIsoMs(ts) {
+  if (typeof ts !== 'string' || !ts.trim()) return NaN;
+  return Date.parse(ts);
+}
+
 const args = parseArgs(process.argv);
 const errors = [];
-
-function check(cond, code, msg) {
-  if (!cond) errors.push(`[${code}] ${msg}`);
-}
+const check = (cond, code, msg) => { if (!cond) errors.push(`[${code}] ${msg}`); };
 
 if (args['check-input']) {
   check(Boolean(args.slug) && /^[a-z0-9-]+$/.test(args.slug), 'HG-01', `Invalid or missing --slug ("${args.slug || ''}").`);
@@ -49,7 +55,7 @@ if (args['check-input']) {
 }
 
 if (!args['run-manifest']) {
-  console.error('Usage: --check-input ... OR --run-manifest <manifest.json> [--verify-downstream]');
+  console.error('Usage: --check-input ... OR --run-manifest <manifest.json> [--skip-downstream] [--allow-draft]');
   process.exit(1);
 }
 
@@ -60,23 +66,107 @@ if (!fs.existsSync(manifestPath)) {
 }
 
 const manifest = JSON.parse(fs.readFileSync(manifestPath, 'utf8'));
-const projectDir = path.resolve(manifest.projectDir || path.dirname(manifestPath));
+const schema = JSON.parse(fs.readFileSync(SCHEMA_PATH, 'utf8'));
+for (const sErr of validateSchema(manifest, schema)) {
+  check(false, 'HG-01', `Schema: ${sErr}`);
+}
+
+const manifestDir = path.dirname(manifestPath);
+const rawProjectDir = manifest.projectDir || '.';
+if (path.isAbsolute(rawProjectDir)) {
+  check(false, 'HG-01', `projectDir must be relative (got absolute path "${rawProjectDir}").`);
+}
+const projectDir = path.resolve(manifestDir, path.isAbsolute(rawProjectDir) ? '.' : rawProjectDir);
+
 const mode = manifest.pipelineConfig?.mode || 'full_staged';
-
-// Basic manifest checks
-check(manifest.contractVersion === '1.0.0', 'HG-01', 'contractVersion must be "1.0.0".');
-check(manifest.pipelineConfig?.illustrationStyle === 'japanese-ink-warm-watercolor', 'HG-01', 'illustrationStyle must be locked to "japanese-ink-warm-watercolor".');
-
-const requiredGates = mode === 'analysis_only'
+const approvalMode = manifest.pipelineConfig?.approvalMode;
+const readyToPublish = manifest.handoffReadiness?.readyToPublish === true;
+const isAnalysisOnly = mode === 'analysis_only';
+const requiredStages = isAnalysisOnly
+  ? ['stage1', 'stage2', 'stage3']
+  : ['stage1', 'stage2', 'stage3', 'stage4', 'stage5', 'stage6'];
+const requiredGates = isAnalysisOnly
   ? ['HUM-01', 'HUM-02', 'HUM-03']
   : ['HUM-01', 'HUM-02', 'HUM-03', 'HUM-04', 'HUM-05', 'HUM-06'];
 
-for (const g of requiredGates) {
-  const st = manifest.humanGates?.[g]?.status;
-  check(st === 'approved' || st === 'auto_approved', 'HG-12', `Human Soft Gate ${g} is "${st || 'missing'}" (must be approved or auto_approved).`);
+// 1. All required stages must be completed
+for (const sk of requiredStages) {
+  const st = manifest.stages?.[sk]?.status;
+  check(st === 'completed', 'HG-12', `Stage ${sk} status is "${st || 'missing'}" (must be "completed").`);
 }
 
-if (args['verify-downstream']) {
+// 2. Strict Human Gate provenance (Mức chặt)
+const createdMs = parseIsoMs(manifest.createdAt);
+check(!Number.isNaN(createdMs), 'HG-01', `Invalid createdAt timestamp: ${manifest.createdAt}`);
+
+const effectiveGateTime = {};
+for (const g of requiredGates) {
+  const entry = manifest.humanGates?.[g] || {};
+  const st = entry.status;
+
+  if (readyToPublish) {
+    check(
+      st === 'approved',
+      'HG-12',
+      `Strict publish gate: ${g} status is "${st || 'missing'}" (must be strictly "approved"; "auto_approved" is draft-only).`
+    );
+    check(
+      typeof entry.approvedBy === 'string' && entry.approvedBy.trim().length >= 2,
+      'HG-12',
+      `Strict publish gate: ${g} requires non-empty approvedBy.`
+    );
+    for (const hErr of verifyArtifactHashes(projectDir, entry.artifactHashes)) {
+      check(false, 'HG-12', `${g} ${hErr}`);
+    }
+  } else if (args['allow-draft']) {
+    check(st === 'approved' || st === 'auto_approved', 'HG-12', `Draft gate ${g} is "${st || 'missing'}".`);
+  } else {
+    check(false, 'HG-12', `handoffReadiness.readyToPublish is false (pass --allow-draft for draft-only validation).`);
+  }
+
+  const tsStr = entry.reAuditApprovedAt || entry.approvedAt;
+  const tsMs = parseIsoMs(tsStr);
+  if (st === 'approved' || st === 'auto_approved') {
+    check(!Number.isNaN(tsMs), 'HG-12', `${g} missing valid ISO approvedAt/reAuditApprovedAt timestamp.`);
+    if (!Number.isNaN(tsMs) && !Number.isNaN(createdMs)) {
+      check(tsMs >= createdMs, 'HG-12', `${g} approval time (${tsStr}) is earlier than createdAt (${manifest.createdAt}).`);
+      effectiveGateTime[g] = tsMs;
+    }
+  }
+}
+
+// DAG timestamp ordering (allows Stage 4 Art & Stage 5 Copy in parallel after Stage 3)
+const edges = isAnalysisOnly
+  ? [['HUM-01', 'HUM-02'], ['HUM-02', 'HUM-03']]
+  : [
+      ['HUM-01', 'HUM-02'],
+      ['HUM-02', 'HUM-03'],
+      ['HUM-03', 'HUM-04'],
+      ['HUM-03', 'HUM-05'],
+      ['HUM-04', 'HUM-06'],
+      ['HUM-05', 'HUM-06'],
+    ];
+for (const [prevG, nextG] of edges) {
+  if (prevG in effectiveGateTime && nextG in effectiveGateTime) {
+    check(
+      effectiveGateTime[prevG] <= effectiveGateTime[nextG],
+      'HG-12',
+      `Gate order violation: ${prevG} (${new Date(effectiveGateTime[prevG]).toISOString()}) is later than ${nextG} (${new Date(effectiveGateTime[nextG]).toISOString()}).`
+    );
+  }
+}
+
+if (readyToPublish) {
+  check(
+    approvalMode === 'human_gate',
+    'HG-12',
+    `Strict publish gate: pipelineConfig.approvalMode must be "human_gate" (got "${approvalMode}").`
+  );
+  check(!args['skip-downstream'], 'HG-12', 'Cannot pass --skip-downstream when readyToPublish is true.');
+}
+
+// 3. Downstream validators run ON BY DEFAULT
+if (!args['skip-downstream']) {
   const downstream = [
     {
       stage: 'stage1',
@@ -95,7 +185,7 @@ if (args['verify-downstream']) {
     }
   ];
 
-  if (mode !== 'analysis_only') {
+  if (!isAnalysisOnly) {
     downstream.push(
       {
         stage: 'stage4',
@@ -124,12 +214,15 @@ if (args['verify-downstream']) {
   }
 }
 
-check(manifest.handoffReadiness?.readyToPublish === true, 'HG-12', 'handoffReadiness.readyToPublish must be true.');
-check(Array.isArray(manifest.handoffReadiness?.blockingReasons) && manifest.handoffReadiness.blockingReasons.length === 0, 'HG-12', 'handoffReadiness.blockingReasons must be empty.');
+check(
+  Array.isArray(manifest.handoffReadiness?.blockingReasons) && manifest.handoffReadiness.blockingReasons.length === 0,
+  'HG-12',
+  'handoffReadiness.blockingReasons must be empty.'
+);
 
 if (errors.length) {
   console.error(`\nORCHESTRATOR HARD GATE FAILED (${errors.length} error(s)):\n` + errors.map(e => '  - ' + e).join('\n'));
   process.exit(1);
 }
 
-console.log(`\nHG-12 CHAINED ORCHESTRATOR GATE PASS: ${manifest.brandName} (${manifest.slug}) · Errors: 0 · readyToPublish: true`);
+console.log(`\nHG-12 CHAINED ORCHESTRATOR GATE PASS: ${manifest.brandName} (${manifest.slug}) · Errors: 0 · readyToPublish: ${readyToPublish}`);

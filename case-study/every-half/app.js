@@ -37,7 +37,7 @@
   const VARIANT_META = {
     avg: {
       name: 'Bình quân 47 cửa hàng',
-      cogs: 30.5, labor: 18.5, rent: 15.5, opex: 14.5, da: 5.75,
+      cogs: 30.5, labor: 19.0, rent: 15.5, opex: 14.5, da: 5.75,
       rev: 425.5, payback: '12,5 tháng', token: '--c-data-opex'
     },
     office: {
@@ -57,7 +57,7 @@
     },
     townhouse: {
       name: 'Nhà phố lõi & Flagship (Ngô Văn Năm, Thảo Điền...)',
-      cogs: 31.0, labor: 18.5, rent: 16.0, opex: 15.0, da: 5.5,
+      cogs: 31.0, labor: 19.0, rent: 16.0, opex: 15.0, da: 5.5,
       rev: 580.0, payback: '13,5 tháng', token: '--c-data-hq'
     },
     kiosk: {
@@ -540,7 +540,7 @@
       ? 0.20 + 1.80 * Math.pow(Math.max(0, (n - 10) / 37.0), 2.8)
       : 2.00 + (n - 47) * 0.055;
     const totalRev = retailRev + cpgRev;
-    // Store EBIT = 15.25% of retail + CPG net contrib (~27.5% of cpg) - Roastery D&A (0.20)
+    // Store EBIT = 14.75% of retail + CPG net contrib (~27.5% of cpg) - Roastery D&A (0.32)
     const storeEbit = retailRev * 0.1525;
     const cpgContrib = cpgRev * 0.275;
     // Pre-built HQ G&A core (~2.15B at 10 -> 2.25B at 47 = 10.2%), scaling with area managers above 47
@@ -548,7 +548,7 @@
       ? 2.15 + ((n - 10) / 37.0) * 0.10
       : 2.25 + (n - 47) * 0.016;
     const gaPct = (ga / totalRev) * 100;
-    const companyEbit = storeEbit + cpgContrib - 0.20 - ga;
+    const companyEbit = storeEbit + cpgContrib - 0.32 - ga;
 
     document.getElementById('scale-count-label').textContent = `${n} cửa hàng`;
     document.getElementById('sc-rev').textContent = `${totalRev.toFixed(1).replace('.', ',')} tỷ/th`;
@@ -586,8 +586,8 @@
       sunburstSub.style.display = isMadlib ? 'none' : 'block';
 
       if (stepIdx === 2) {
-        sunburstTitle.textContent = 'Mỗi 100 đồng doanh thu quán giữ lại 15,25 đồng lãi sau khấu hao';
-        sunburstSub.textContent = 'Bình quân 47 cửa hàng cuối 2026 · Biên lãi sau khấu hao (Store EBIT) đạt 15,25%';
+        sunburstTitle.textContent = 'Mỗi 100 đồng doanh thu quán trưởng thành giữ 14,75 đồng lãi sau khấu hao';
+        sunburstSub.textContent = 'Run-rate 47 quán trưởng thành · Biên lãi sau khấu hao đạt 14,75% (sau luật lao động 01/07/2025)';
         renderSunburst({ variantKey: 'avg', cogsDelta: 0, focus: 'ebit' });
       } else if (stepIdx === 3) {
         sunburstTitle.textContent = 'Tự rang hạt Việt Nam kéo giá vốn xuống 3.300–4.300 đồng mỗi shot';
@@ -639,7 +639,7 @@
         renderUnitChart();
       } else if (stepIdx === 10) {
         unitTitle.textContent = 'Tự khám phá 47 cửa hàng theo khu vực và mô hình mặt bằng';
-        unitSub.textContent = 'Dòng tiền hoạt động (+2,4 tỷ/th) đã tự gánh ~70% chi phí mở mới (-3,4 tỷ/th)';
+        unitSub.textContent = 'Dòng tiền hoạt động (+2,34 tỷ/th) tự gánh 90% Expansion CapEx (-2,60 tỷ/th); tổng CFI là -3,40 tỷ';
         unitGroup.value = 'city';
         unitCity.value = 'all';
         updateStoreTip(STORES.find(s => s.name === 'Ngọc Hà Kiosk'));

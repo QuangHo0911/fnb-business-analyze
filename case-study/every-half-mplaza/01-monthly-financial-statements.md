@@ -10,7 +10,7 @@
 
 | Dòng P&L (`mPlaza Unit 10C`) | Tỷ VNĐ/tháng | Quy đổi Năm (Tỷ) | **`%` DT thuần** | Starbucks FY2024 | Tầng bằng chứng |
 | :--- | :---: | :---: | :---: | :---: | :--- |
-| **1. Tổng Doanh thu thuần (Total Net Revenues)** | **`0,3438`** | `4,1256` | **`100,0%`** | `100,0%` | `Derived` · `119 bill/ngày × 30 × 96k` |
+| **1. Tổng Doanh thu thuần (Total Net Revenues)** | **`0,3438`** | `4,1256` | **`100,0%`** | `100,0%` | `Derived` · `121 bill/ngày × 30 × 96k` |
 | ↳ *1a. Bán lẻ tại mPlaza Unit 10C* | *`0,3438`* | *`4,1256`* | *`100,0%`* | *`82,0%`* | `Derived` · Sau VAT `8%` & CK `4%` |
 | ↳ *1b. B2B & CPG phân bổ riêng* | *`0,0000`* | *`0,0000`* | *`0,0%`* | *`18,0%`* | `[T3]` · Standalone store P&L |
 | **2. Giá vốn hàng bán (Actual COGS)** | **`(0,0985)`** | `(1,1820)` | **`28,7%`** | `30,9%` | `[T2+T3]` · `24,72%` lý thuyết + `3,94%` hao hụt |
@@ -18,7 +18,7 @@
 | ↳ *2b. COGS B2B & CPG* | *`0,0000`* | *`0,0000`* | *`0,0%`* | — | `[T3]` |
 | **3. Lợi nhuận gộp (Gross Profit)** | **`0,2453`** | `2,9436` | **`71,3%`** | `69,1%` | `Derived` |
 | **4. Chi phí vận hành cửa hàng (Store OpEx)** | **`(0,2155)`** | `(2,5860)` | **`62,7%`** | `42,0%` | `[T1+T2+T3]` · Nặng vì tiền thuê hạng A |
-| ↳ *4a. Nhân sự đầy đủ (`Total Loaded Labor`)* | *`(0,0669)`* | *`(0,8028)`* | *`19,5%`* | — | `[T1+T2+T3]` · `7` vị trí (`1,30×` FT) |
+| ↳ *4a. Nhân sự đầy đủ (`Total Loaded Labor`)* | *`(0,0669)`* | *`(0,8028)`* | *`19,5%`* | — | `[T1+T2+T3]` · `7` vị trí (`1,32×` FT) |
 | ↳ *4b. Tiền thuê mặt bằng & CAM (chưa VAT)* | *`(0,1102)`* | *`(1,3224)`* | *`32,1%`* | — | `[T2+T3]` · `70 m² × 62 USD/m²` |
 | ↳ *4c. OpEx kiểm soát được (`Định + Biến`)* | *`(0,0384)`* | *`(0,4608)`* | *`11,2%`* | — | `[T2+T3]` · `19,25` định + `19,12` biến |
 | **5. Chi phí vận hành khác** | `0,0000` | `0,0000` | `0,0%` | `1,5%` | `[T3]` |
@@ -119,7 +119,7 @@
 | 5 | Barista Part-time #1 *(`07:30–11:30`)* | `130` | `3,90` | `0,00` | `0,00` | **`3,90`** | `[T1]` đơn giá · `[T3]` giờ |
 | 6 | Barista Part-time #2 *(`10:30–14:30`)* | `130` | `3,90` | `0,00` | `0,00` | **`3,90`** | `[T1]` đơn giá · `[T3]` giờ |
 | 7 | Barista Part-time #3 *(giao ca / bù nghỉ FT)* | `140` | `4,20` | `0,00` | `0,00` | **`4,20`** | `[T1]` đơn giá · `[T3]` giờ |
-| **↳** | **TỔNG LƯƠNG CƠ SỞ** *(chưa gồm KPCĐ `2%`)* | **`1.232`** | **`54,30`** | **`9,09`** | **`3,52`** | **`66,92`** | *`41,1 giờ/ngày`; +KPCĐ `0,85` = `67,77 tr`* |
+| **↳** | **TỔNG LƯƠNG CƠ SỞ** *(chưa gồm KPCĐ `2%`)* | **`1.232`** | **`54,30`** | **`9,09`** | **`3,52`** | **`69,19`** | *`41,1 giờ/ngày`; +KPCĐ `0,85` = `67,77 tr`* |
 
 ### 2.4. Bảng `OpEx` — Điện thiết bị (`8` dòng) + Định phí (`19` dòng) + Biến phí (`3` dòng)
 *Dữ liệu CSV: [data/mplaza-opex.csv](./data/mplaza-opex.csv) | Đơn vị: **Triệu VNĐ/tháng** (chưa VAT).*
@@ -213,13 +213,13 @@
 
 ---
 
-## PHẦN 3: PHÂN BỔ THEO KÊNH TẠI ĐIỂM HÒA VỐN (`UNIT 10C`, `343,80 tr`)
+## PHẦN 3: PHÂN BỔ THEO KÊNH TẠI ĐIỂM HÒA VỐN (`UNIT 10C`, `347,30 tr`)
 
 *Dữ liệu CSV: [data/every-half-mplaza-channel-economics.csv](./data/every-half-mplaza-channel-economics.csv) | Đơn vị: **Triệu VNĐ/tháng**.*
 
 | Chỉ tiêu | Kênh tại quầy (`80%` DT) | Kênh ứng dụng giao hàng (`20%` DT) | **Tổng chi nhánh `Unit 10C`** |
 | :--- | :---: | :---: | :---: |
-| Doanh thu thuần (Net Sales) | `275,04` | `68,76` | **`343,80`** |
+| Doanh thu thuần (Net Sales) | `275,04` | `68,76` | **`347,30`** |
 | Giá vốn (`28,7%`) | `(78,80)` | `(19,70)` | **`(98,50)`** |
 | Lợi nhuận gộp | `196,24` | `49,06` | **`245,30`** |
 | Nhân sự đầy đủ (`19,5%`) | `(53,52)` | `(13,38)` | **`(66,90)`** |

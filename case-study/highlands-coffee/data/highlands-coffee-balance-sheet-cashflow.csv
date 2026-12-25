@@ -3,24 +3,25 @@ Balance Sheet (TT99/2025),Current Assets,Tiền và Tiền gửi ngắn hạn,Ca
 Balance Sheet (TT99/2025),Current Assets,Phải thu ngắn hạn (AR),Accounts Receivable,145.0,3.5%,T3,Đối soát sàn ShopeeFood/GrabFood/QR (T+1..T+3) và công nợ CPG/134 quán nhượng quyền
 Balance Sheet (TT99/2025),Current Assets,Hàng tồn kho (Inventory),Inventory,260.0,6.2%,T2+T3,Cà phê nhân xanh tại Nhà máy Cái Mép (~1.800 tấn) + nguyên liệu tại 983 quán & kho vùng
 Balance Sheet (TT99/2025),Current Assets,Chi phí trả trước NH & VAT khấu trừ,Prepaid Expenses & VAT Deductible,65.0,1.5%,T3,Bảo hiểm tài sản và chi phí vận hành trả trước ngắn hạn
-Balance Sheet (TT99/2025),Non-Current Assets,Tài sản cố định hữu hình ròng (Net PP&E),Net Property Plant & Equipment,2120.0,50.5%,T1+T2,Nguyên giá ~3.850 tỷ (983 quán + Nhà máy Cái Mép 500 tỷ PROBAT + HQ/IT) - KH lũy kế ~1.730 tỷ
+Balance Sheet (TT99/2025),Non-Current Assets,Tài sản cố định hữu hình ròng (Net PP&E),Net Property Plant & Equipment,2120.0,50.5%,T1+T2,"Nguyên giá ~3.850 tỷ - KH lũy kế ~1.730 tỷ (TT 99/2025 pre-IFRS 16: không ghi nhận ROU Asset)"
 Balance Sheet (TT99/2025),Non-Current Assets,Tiền đặt cọc thuê mặt bằng dài hạn,Long-term Security Deposits,310.0,7.4%,T2,983 quán x ~3.5 tháng tiền thuê bình quân (~88.5 tr) + cọc văn phòng/kho
 Balance Sheet (TT99/2025),Non-Current Assets,Cải tạo mặt bằng trả trước DH & Hạ tầng IT/Đất KCN,Long-term Prepayments & Industrial Land/ERP,650.0,15.5%,T1+T3,Tiền thuê đất KCN Phú Mỹ II (24.000 m2) + chi phí cải tạo phân bổ DH + R-Keeper/Dynamics 365
-Balance Sheet (TT99/2025),TOTAL ASSETS,TỔNG CỘNG TÀI SẢN,TOTAL ASSETS,4200.0,100.0%,Balanced,Hợp nhất hệ thống SF Vũng Tàu / Cà phê Cao Nguyên (mốc Q3/2026)
-Balance Sheet (TT99/2025),Liabilities,Phải trả người bán (AP),Accounts Payable,390.0,9.3%,T2+T3,Công nợ 30-45 ngày với nhà cung cấp sữa/trà/bao bì/thi công (Negative Working Capital)
-Balance Sheet (TT99/2025),Liabilities,Phải trả người lao động,Accrued Payroll & Benefits,185.0,4.4%,T1+T2,Lương tháng cuối + trích trước lương tháng 13 & BHXH 21.5% cho ~12.000+ nhân sự
+Balance Sheet (TT99/2025),TOTAL ASSETS,TỔNG CỘNG TÀI SẢN,TOTAL ASSETS,4200.0,100.0%,Balanced,Hợp nhất hệ thống SF Vũng Tàu / Cà phê Cao Nguyên (Q3/2026 — pre-IFRS 16)
+Balance Sheet (TT99/2025),Liabilities,Phải trả người bán (AP),Accounts Payable,390.0,9.3%,T2+T3,"~81 ngày tổng COGS (gồm công nợ nhà thầu thi công/fit-out, không chỉ nguyên liệu 30-45 ngày)"
+Balance Sheet (TT99/2025),Liabilities,Phải trả người lao động,Accrued Payroll & Benefits,185.0,4.4%,T1+T2,Lương tháng cuối + T13 + BHXH 21.5% + KPCĐ 2% + dự phòng BHXH part-time
 Balance Sheet (TT99/2025),Liabilities,Thuế và các khoản phải nộp NN,Taxes Payable (VAT 8% & CIT),125.0,3.0%,T1+T3,Thuế GTGT 8% + thuế TNDN quý (CIT 20%) + thuế TNCN
 Balance Sheet (TT99/2025),Liabilities,Doanh thu chưa thực hiện & Cọc nhượng quyền,Deferred Revenue & Franchise Deposits,110.0,2.6%,T3,E-voucher trả trước/HighlandsĐI loyalty + ký quỹ 134 đối tác nhượng quyền
-Balance Sheet (TT99/2025),Liabilities,Vay tài chính ngắn và dài hạn,Financial Debt,1040.0,24.8%,T2+T3,Tài trợ Nhà máy Cái Mép 500 tỷ & mở rộng chuỗi (Debt/EBITDA ~0.77x - rất an toàn)
-Balance Sheet (TT99/2025),Equity,Vốn góp chủ sở hữu & Thặng dư vốn,Paid-in Capital & Share Premium,950.0,22.6%,T1+T3,Vốn góp SF Vũng Tàu / VTI (51%) & Jollibee (49% theo thỏa thuận 09/2026)
-Balance Sheet (TT99/2025),Equity,Lợi nhuận sau thuế chưa phân phối lũy kế,Retained Earnings,1400.0,33.3%,T2+T3,Lợi nhuận tích lũy qua 27 năm vận hành sau cổ tức chi trả cho cổ đông
+Balance Sheet (TT99/2025),Liabilities,Vay tài chính ngắn hạn (B01-DN),Short-term Financial Debt,240.0,5.7%,T2+T3,Hạn mức vốn lưu động & phần nợ dài hạn đến hạn trả trong 12 tháng (tách rõ theo B01-DN)
+Balance Sheet (TT99/2025),Liabilities,Vay tài chính dài hạn (B01-DN),Long-term Financial Debt,800.0,19.0%,T2+T3,"Tài trợ Nhà máy Cái Mép & mở rộng chuỗi (Tổng vay 1.040 tỷ; Debt/EBITDA ~0.79x; không gồm Lease Liability IFRS 16)"
+Balance Sheet (TT99/2025),Equity,Vốn góp chủ sở hữu & Thặng dư vốn,Paid-in Capital & Share Premium,950.0,22.6%,T1+T3,"Thỏa thuận 09/2026: 51% VTI / 49% JFC (chờ hoàn tất pháp lý; tách riêng NCI khi hợp nhất)"
+Balance Sheet (TT99/2025),Equity,Lợi nhuận sau thuế chưa phân phối lũy kế,Retained Earnings,1400.0,33.3%,T2+T3,"Lợi nhuận tích lũy hợp nhất (chưa tách lợi ích cổ đông không kiểm soát NCI 49% JFC)"
 Balance Sheet (TT99/2025),TOTAL L&E,TỔNG CỘNG NGUỒN VỐN,TOTAL LIABILITIES & EQUITY,4200.0,100.0%,Balanced,Assets (4200.0) = Liabilities (1850.0) + Equity (2350.0)
-Monthly Cash Flow,Operating (OCF),Company EBITDA hợp nhất,Consolidated Company EBITDA,112.59,Monthly,Derived,EBIT (71.71) + D&A (40.88) — khớp sát JFC 9T/2026 EBITDA quy năm (~110.2 tỷ/tháng)
+Monthly Cash Flow,Operating (OCF),Company EBITDA hợp nhất,Consolidated Company EBITDA,109.59,Monthly,Derived,EBIT (68.71) + D&A (40.88) — sau điều chỉnh luật lao động 01/07/2025
 Monthly Cash Flow,Operating (OCF),Chi phí lãi vay ròng thực chi,Net Interest Paid,-3.50,Monthly,T2+T3,Lãi vay tài trợ nhà máy/mở rộng trừ lãi tiền gửi ngắn hạn
-Monthly Cash Flow,Operating (OCF),Thuế TNDN thực nộp & Vốn lưu động ròng,Cash Tax & Working Capital Benefit,-9.09,Monthly,T2+T3,Thuế TNDN (-13.64 tỷ) được bù một phần (+4.55 tỷ) nhờ Negative Working Capital
-Monthly Cash Flow,Operating (OCF),TỔNG DÒNG TIỀN HOẠT ĐỘNG (OCF),Total Operating Cash Flow,100.00,Monthly,Derived,Tỷ lệ chuyển đổi tiền mặt OCF/EBITDA đạt 88.8% (~1.200 tỷ VND/năm)
+Monthly Cash Flow,Operating (OCF),Thuế TNDN thực nộp & Vốn lưu động ròng,Cash Tax & Working Capital Benefit,-8.49,Monthly,T2+T3,Thuế TNDN (-13.04 tỷ) được bù một phần (+4.55 tỷ) nhờ Negative Working Capital
+Monthly Cash Flow,Operating (OCF),TỔNG DÒNG TIỀN HOẠT ĐỘNG (OCF),Total Operating Cash Flow,97.60,Monthly,Derived,Tỷ lệ chuyển đổi tiền mặt OCF/EBITDA đạt 89.1% (~1.171 tỷ VND/năm; CFF chưa tách giải ngân/trả gốc vay & cổ tức)
 Monthly Cash Flow,Investing (CFI),Expansion CapEx & Cọc mở quán mới (~14 quán/tháng),New Store Expansion CapEx & Deposits,-50.40,Monthly,T1+T2,Khớp tốc độ mở ròng 132 quán/9T 2026 (~14 quán/tháng x ~3.60 tỷ gồm CapEx + cọc)
 Monthly Cash Flow,Investing (CFI),Maintenance & Refurbishment CapEx (983 quán cũ),Maintenance CapEx,-8.35,Monthly,T2,~1.8% doanh thu bán lẻ cho cải tạo định kỳ và thay thế máy móc
 Monthly Cash Flow,Investing (CFI),Đầu tư Nhà máy Cái Mép (GĐ tiếp theo) & ERP/CPG,Roastery Expansion & IT/CPG CapEx,-6.25,Monthly,T1+T3,Đầu tư dây chuyền CPG và hạ tầng chuyển đổi số chuẩn bị IPO Q1/2027
 Monthly Cash Flow,Investing (CFI),TỔNG DÒNG TIỀN ĐẦU TƯ (CFI),Total Investing Cash Flow,-65.00,Monthly,Derived,Tổng nhu cầu đầu tư mở rộng & duy tu ~780 tỷ VND/năm
-Monthly Cash Flow,Free Cash Flow,DÒNG TIỀN TỰ DO (FCF / Cash Surplus),Free Cash Flow (OCF + CFI),35.00,Monthly (~1.35M USD),Derived,Tự tài trợ 100% mở mới 168 quán/năm và vẫn dư +420 tỷ VND/năm tiền mặt ròng
+Monthly Cash Flow,Free Cash Flow,DÒNG TIỀN TỰ DO (FCF / Cash Surplus),Free Cash Flow (OCF + CFI),32.60,Monthly (~1.26M USD),Derived,Tự tài trợ 100% mở mới ~168 quán/năm và vẫn dư +391.2 tỷ VND/năm tiền mặt ròng (chưa trừ CFF trả gốc vay/cổ tức)

@@ -561,7 +561,7 @@ const MPLAZA_DATA = {
       "Gross_M_VND": "54.30",
       "Employer_SI_21_5pct_M_VND": "9.09",
       "Accrual_13th_8_33pct_M_VND": "3.52",
-      "Loaded_Total_M_VND": "66.92",
+      "Loaded_Total_M_VND": "69.19",
       "Evidence_Tier": "Derived",
       "Notes": "~41,1 giờ công/ngày; cộng KPCĐ 2% FT (+0,85 tr) = 67,77 tr"
     }
@@ -1332,9 +1332,9 @@ const MPLAZA_DATA = {
 };
 
 const MODEL = {
-  fixedCash: 196.37,     // Rent 110.24 + Labor 66.92 + Fixed OpEx 19.25 (ex-VAT, ~196.4 tr)
+  fixedCash: 196.37,     // Rent 110.24 + Labor 69.19 + Fixed OpEx 19.25 (ex-VAT, ~196.4 tr)
   da: 29.8,              // 1,431.0 / 48 months
-  fixedTotal: 226.17,    // fixedCash + da
+  fixedTotal: 228.47,    // fixedCash + da
   capexTotal: 1431.0,
   cogsPct: 0.2866,
   varOpexPct: 0.0556,
@@ -1379,7 +1379,7 @@ const ZONES = {
   },
   staff: {
     title: 'Nhịp ca 07:00 đến 18:00',
-    body: 'Ảnh giờ đông ghi nhận <strong>5 đến 6 nhân sự</strong> cùng làm (giao ca + cao điểm trưa), còn ảnh giờ thường chỉ <strong>1 đến 3 người</strong>. Định biên Cơ sở: 1 SM + 1 Sup + 2 FT + 400h PT = <strong>66,92 tr/tháng</strong> (1.232 giờ).'
+    body: 'Ảnh giờ đông ghi nhận <strong>5 đến 6 nhân sự</strong> cùng làm (giao ca + cao điểm trưa), còn ảnh giờ thường chỉ <strong>1 đến 3 người</strong>. Định biên Cơ sở: 1 SM + 1 Sup + 2 FT + 400h PT = <strong>69,19 tr/tháng</strong> (1.232 giờ).'
   }
 };
 
@@ -1473,7 +1473,7 @@ function renderFloorPlan(activeZone = 'espresso') {
 const LEVERS = {
   oat: '<strong>Nghịch lý Oat Milk miễn phí:</strong> Sữa yến mạch Oatside (~6.200đ/180 ml) rẻ hơn sữa tươi Meiji (~9.700đ/180 ml) khoảng <strong>3.500đ/ly</strong>. Nhờ vậy Latte đổi Oat Milk có COGS chỉ <strong>22,0%</strong> thay vì 27,6%, Matcha Latte còn <strong>20,7%</strong> thay vì 25,6%.',
   evn: '<strong>Đóng cửa 18:00 né giờ điện cao điểm:</strong> Theo biểu EVN từ 01/11/2026, giờ cao điểm 17:30 đến 22:30 giá <strong>5.313đ/kWh</strong> (cao hơn 72% so với 3.089đ giờ bình thường). Quán chỉ tốn trung bình ~3.177đ/kWh ban ngày.',
-  app: '<strong>Sức ép phí ứng dụng giao hàng:</strong> Tại điểm hòa vốn 343,8 tr (80% quầy / 20% ứng dụng), hoa hồng 24% tốn <strong>16,5 tr/tháng</strong>. Sau khi phân bổ đủ định phí, kênh tại quầy lãi +13,22 tr còn kênh giao hàng lỗ -13,22 tr.'
+  app: '<strong>Sức ép phí ứng dụng giao hàng:</strong> Tại điểm hòa vốn 347,3 tr (80% quầy / 20% ứng dụng), hoa hồng 24% tốn <strong>16,5 tr/tháng</strong>. Sau khi phân bổ đủ định phí, kênh tại quầy lãi +13,22 tr còn kênh giao hàng lỗ -13,22 tr.'
 };
 
 function renderCostStack(activeLever = 'oat') {
@@ -1482,9 +1482,9 @@ function renderCostStack(activeLever = 'oat') {
   if (!wrap || !box) return;
 
   const scenarios = [
-    { label: 'Hòa vốn (119 bill)', ns: 343.8 },
+    { label: 'Hòa vốn (121 bill)', ns: 347.3 },
     { label: 'Mốc cũ (128 bill)', ns: 370.0 },
-    { label: 'Đạt 15% (155 bill)', ns: 445.4 }
+    { label: 'Đạt 15% (156 bill)', ns: 449.9 }
   ];
   const maxVal = 460;
   const barW = 420;
@@ -1494,7 +1494,7 @@ function renderCostStack(activeLever = 'oat') {
     const cogs = ns * MODEL.cogsPct;
     const varOp = ns * MODEL.varOpexPct;
     const fixedOp = 19.25;
-    const labor = 66.92;
+    const labor = 69.19;
     const rent = 110.24;
     const da = 29.8;
     const ebit = Math.max(0, ns - cogs - varOp - fixedOp - labor - rent - da);
@@ -1731,7 +1731,7 @@ function renderAllTables() {
       <div class="data-table-card__sticky">
         <div class="data-table-card__head">
           <h3>Bảng 3: Quỹ lương đầy đủ Total Loaded Labor (7 vị trí, khung 07:00 đến 18:00)</h3>
-          <span class="data-table-card__meta">1.232 giờ/tháng · Tổng Loaded: 66,92 tr/tháng</span>
+          <span class="data-table-card__meta">1.232 giờ/tháng · Tổng Loaded: 69,19 tr/tháng</span>
         </div>
         <div class="fin-head-mirror" aria-hidden="true"></div>
       </div>

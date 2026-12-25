@@ -12,19 +12,33 @@
   ],
   "properties": {
     "contractVersion": { "const": "1.0.0" },
+    "modelScope": { "enum": ["chain", "single_store"] },
+    "unitEconomicsMode": { "enum": ["store_variants", "channel_split"] },
+    "parentBrandStores": { "type": "integer", "minimum": 1 },
+    "baseLaborMonthlyB": { "type": "number", "minimum": 0.001 },
     "loadedLaborMultiplier": { "type": "number", "minimum": 1.25 },
     "csvFiles": {
       "type": "object",
-      "required": ["consolidatedPnl", "unitEconomics", "balanceSheetCashFlow"]
+      "required": ["consolidatedPnl", "unitEconomics", "balanceSheetCashFlow"],
+      "properties": {
+        "consolidatedPnl": { "type": "string", "minLength": 1 },
+        "unitEconomics": { "type": "string", "minLength": 1 },
+        "balanceSheetCashFlow": { "type": "string", "minLength": 1 }
+      }
     },
     "nonObviousLevers": {
       "type": "array",
       "minItems": 2,
-      "items": { "type": "string" }
+      "items": { "type": "string", "minLength": 10 }
     },
     "mediumGatesPassed": {
       "type": "object",
-      "required": ["MG-03", "MG-04", "MG-05"]
+      "required": ["MG-03", "MG-04", "MG-05"],
+      "properties": {
+        "MG-03": { "const": true },
+        "MG-04": { "const": true },
+        "MG-05": { "const": true }
+      }
     }
   }
 }

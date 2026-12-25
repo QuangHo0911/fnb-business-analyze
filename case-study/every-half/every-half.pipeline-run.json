@@ -2,7 +2,7 @@
   "contractVersion": "1.0.0",
   "slug": "every-half",
   "brandName": "Every Half Coffee Roasters",
-  "projectDir": "/Users/apple/fnb-business-analyze/case-study/every-half",
+  "projectDir": ".",
   "createdAt": "2026-12-17T09:30:00Z",
   "pipelineConfig": {
     "mode": "full_staged",
@@ -11,20 +11,109 @@
     "webArchitecture": "the-pudding-mobile-first"
   },
   "humanGates": {
-    "HUM-01": { "status": "approved", "approvedAt": "2026-12-17T07:00:00Z", "notes": "Approved Every Half 47-store profile & 5 variants" },
-    "HUM-02": { "status": "approved", "approvedAt": "2026-12-17T07:30:00Z", "notes": "Approved 5 public receipts & bottom-up demand model" },
-    "HUM-03": { "status": "approved", "approvedAt": "2026-12-17T08:00:00Z", "notes": "Approved 3-statement model (22.0B/mo, 15.25% Store EBIT)" },
-    "HUM-04": { "status": "approved", "approvedAt": "2026-12-17T09:15:00Z", "notes": "Approved Brand Visual DNA & v2 watercolor artwork" },
-    "HUM-05": { "status": "approved", "approvedAt": "2026-12-17T09:16:00Z", "notes": "Approved Pudding-style Vietnamese visual essay narrative" },
-    "HUM-06": { "status": "approved", "approvedAt": "2026-12-17T09:20:00Z", "notes": "Approved Desktop + Mobile QA visual essay bundle" }
+    "HUM-01": {
+      "status": "approved",
+      "approvedAt": "2026-12-17T07:00:00Z",
+      "notes": "Approved Every Half 47-store profile & 5 variants",
+      "approvedBy": "quang-ho",
+      "reAuditApprovedAt": "2026-12-25T23:34:30+07:00",
+      "reAuditNote": "Re-hashed after Issue #1 Parts 2-4 remediation (Q1-Q6 Option A approved by quang-ho).",
+      "artifactHashes": {
+        "README.md": "a59c240de269108fefb54b37f928e3841e078dfd7a72d540bcc652af68a56e28",
+        "contracts/stage1-profile.json": "8d2522a5de2b3680965429903e12fcf4d98dc04dfea8da0375e5632caa9259c7"
+      }
+    },
+    "HUM-02": {
+      "status": "approved",
+      "approvedAt": "2026-12-17T07:30:00Z",
+      "notes": "Approved 5 public receipts & bottom-up demand model",
+      "approvedBy": "quang-ho",
+      "reAuditApprovedAt": "2026-12-25T23:34:31+07:00",
+      "reAuditNote": "Re-hashed after Issue #1 Parts 2-4 remediation (Q1-Q6 Option A approved by quang-ho).",
+      "artifactHashes": {
+        "02-bottom-up-workings-and-assumptions.md": "6afbe261057d71daff363f85879fabda39b2989c4581cbb718a32a03e8b0b42d",
+        "contracts/stage2-demand.json": "490133bca4183a5a1748b8c366af97397fcdd0ad447add88cba2a75868c71624"
+      }
+    },
+    "HUM-03": {
+      "status": "approved",
+      "approvedAt": "2026-12-17T08:00:00Z",
+      "notes": "Approved 3-statement model (22.0B/mo, 15.25% Store EBIT)",
+      "approvedBy": "quang-ho",
+      "reAuditApprovedAt": "2026-12-25T23:34:32+07:00",
+      "reAuditNote": "Re-hashed after Issue #1 Parts 2-4 remediation (Q1-Q6 Option A approved by quang-ho).",
+      "artifactHashes": {
+        "01-monthly-financial-statements.md": "17f2e97675c70e494eef8a009fb08ff113ee8e528748d72e2bbd9fdd5525ce65",
+        "03-source-register-and-evidence-audit.md": "18720ed0fa23592a26edf10785d31ab650c8485a48691dd5547928259fefc97d",
+        "data/every-half-consolidated-pnl.csv": "74ceeefd6ec29016dea5099fe015c9b2f6c1a63b23f2c53db0b51417d2edb604",
+        "data/every-half-unit-economics-by-variant.csv": "57576fca5c8adbd8176e0bb968c1c90d5d7a76459ef6672b4663e1c3c4f173f0",
+        "data/every-half-balance-sheet-cashflow.csv": "2a30287c5de645fe29cb2c7b405eb8cfea0e13711c49ad868206e315daef00f4",
+        "contracts/stage3-finance.json": "a4e721e27e83ece5466c21eddbd24f1e3e6e7a34acfe2841751972fee4df6ba4"
+      }
+    },
+    "HUM-04": {
+      "status": "approved",
+      "approvedAt": "2026-12-17T09:15:00Z",
+      "notes": "Approved Brand Visual DNA & v2 watercolor artwork",
+      "approvedBy": "quang-ho",
+      "reAuditApprovedAt": "2026-12-25T23:34:33+07:00",
+      "reAuditNote": "Re-hashed after Issue #1 Parts 2-4 remediation (Q1-Q6 Option A approved by quang-ho).",
+      "artifactHashes": {
+        "brand-visual-dna.md": "9faeb215c31022c850ec09e26403729efe5b44ed21d908dc80c024553f1d953e",
+        "contracts/stage4-art.json": "4936b5b690c7fa4fcb475f429a564bb06322d3378247ec3cae44a6dea653debe"
+      }
+    },
+    "HUM-05": {
+      "status": "approved",
+      "approvedAt": "2026-12-17T09:16:00Z",
+      "notes": "Approved Pudding-style Vietnamese visual essay narrative",
+      "approvedBy": "quang-ho",
+      "reAuditApprovedAt": "2026-12-25T23:34:33+07:00",
+      "reAuditNote": "Re-hashed after Issue #1 Parts 2-4 remediation (Q1-Q6 Option A approved by quang-ho).",
+      "artifactHashes": {
+        "04-essay-script.md": "f663ff9a32d85a25854379a3a07ccd8a8220e107fb71dd05fd8b6a7afb8f976b",
+        "contracts/stage5-copy.json": "9529ce7a9360a13b85497480783ce44c89712dd5451fe13927b59c56f4ab83c1"
+      }
+    },
+    "HUM-06": {
+      "status": "approved",
+      "approvedAt": "2026-12-17T09:20:00Z",
+      "notes": "Approved Desktop + Mobile QA visual essay bundle",
+      "approvedBy": "quang-ho",
+      "reAuditApprovedAt": "2026-12-25T23:34:34+07:00",
+      "reAuditNote": "Re-hashed after Issue #1 Parts 2-4 remediation (Q1-Q6 Option A approved by quang-ho).",
+      "artifactHashes": {
+        "index.html": "fc0b4755af1019e1ddb7f32af83d95942aaf6183f1a20418447ca863b5f48e99",
+        "app.js": "acbbecc356c18acaea3be8724155fa40f7057b76b0194d801a7a666542c89fc0",
+        "contracts/stage6-web-qa.json": "8b1c6dbf2333da24645fbe269f3deb909b8adb12d7a1f44976f49ae132f98a72"
+      }
+    }
   },
   "stages": {
-    "stage1": { "status": "completed", "contractPath": "contracts/stage1-profile.json" },
-    "stage2": { "status": "completed", "contractPath": "contracts/stage2-demand.json" },
-    "stage3": { "status": "completed", "contractPath": "contracts/stage3-finance.json" },
-    "stage4": { "status": "completed", "contractPath": "contracts/stage4-art.json" },
-    "stage5": { "status": "completed", "contractPath": "contracts/stage5-copy.json" },
-    "stage6": { "status": "completed", "contractPath": "contracts/stage6-web-qa.json" }
+    "stage1": {
+      "status": "completed",
+      "contractPath": "contracts/stage1-profile.json"
+    },
+    "stage2": {
+      "status": "completed",
+      "contractPath": "contracts/stage2-demand.json"
+    },
+    "stage3": {
+      "status": "completed",
+      "contractPath": "contracts/stage3-finance.json"
+    },
+    "stage4": {
+      "status": "completed",
+      "contractPath": "contracts/stage4-art.json"
+    },
+    "stage5": {
+      "status": "completed",
+      "contractPath": "contracts/stage5-copy.json"
+    },
+    "stage6": {
+      "status": "completed",
+      "contractPath": "contracts/stage6-web-qa.json"
+    }
   },
   "handoffReadiness": {
     "readyToPublish": true,

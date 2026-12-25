@@ -21,6 +21,12 @@ import re
 import sys
 import threading
 
+SCRIPT_DIR = pathlib.Path(__file__).resolve().parent
+SCHEMA_PATH = SCRIPT_DIR.parent / "resources" / "stage6-web-qa-contract.json"
+LIB_DIR = SCRIPT_DIR.parents[1] / "fnb-case-study-orchestrator" / "scripts" / "lib"
+sys.path.insert(0, str(LIB_DIR))
+from schema_check import validate_schema  # noqa: E402
+
 EMOJI_RE = re.compile(
     "["
     "\U0001F300-\U0001FAFF"  # Misc Symbols, Pictographs, Emoticons, Transport, Extended-A
@@ -85,10 +91,9 @@ def main():
         check(contract_path.exists(), "HG-11", f"Missing {contract_path}")
         if contract_path.exists():
             c = json.loads(contract_path.read_text(encoding="utf-8"))
-            check(c.get("contractVersion") == "1.0.0", "HG-11", "contractVersion must be 1.0.0.")
-            check(c.get("mediumGateMG10Passed") is True, "HG-11", "Medium Gate MG-10 (Playwright screenshot read_file inspection) must be true.")
-            check(c.get("aiDisclosurePresent") is True, "HG-08", "Contract aiDisclosurePresent must be true.")
-            check(isinstance(c.get("screenshotsInspected"), list) and len(c["screenshotsInspected"]) >= 2, "HG-11", "Contract screenshotsInspected must list >= 2 screenshots (Desktop + Mobile).")
+            schema = json.loads(SCHEMA_PATH.read_text(encoding="utf-8"))
+            for s_err in validate_schema(c, schema):
+                check(False, "HG-11", f"Schema: {s_err}")
 
     # HG-07: Zero raw Unicode emojis
     for fp in (index_path, pdir / "local.css", pdir / "styles.css", app_path):

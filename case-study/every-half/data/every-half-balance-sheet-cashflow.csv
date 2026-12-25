@@ -3,24 +3,24 @@ Balance Sheet (TT99/2025),Current Assets,Tiền và Tiền gửi ngắn hạn,Ca
 Balance Sheet (TT99/2025),Current Assets,Phải thu ngắn hạn (AR),Accounts Receivable,7.0,2.5%,T3,Tiền đối soát app giao hàng/ví QR (T+1..T+3) và công nợ B2B
 Balance Sheet (TT99/2025),Current Assets,Hàng tồn kho (Inventory),Inventory,14.0,4.9%,T2+T3,Hạt nhân xanh mùa vụ (~9 tỷ) + kho nguyên liệu 47 quán & CPG (~5 tỷ)
 Balance Sheet (TT99/2025),Current Assets,Chi phí trả trước NH & VAT khấu trừ,Prepaid Expenses & VAT Deductible,2.0,0.7%,T3,
-Balance Sheet (TT99/2025),Non-Current Assets,Tài sản cố định hữu hình ròng (Net PP&E),Net Property Plant & Equipment,80.0,28.1%,T1+T2,Nguyên giá ~100 tỷ (47 quán + 2 xưởng rang Loring/Giesen + HQ) - KH lũy kế 20 tỷ
+Balance Sheet (TT99/2025),Non-Current Assets,Tài sản cố định hữu hình ròng (Net PP&E),Net Property Plant & Equipment,60.0,21.1%,T1+T2,"Nguyên giá PP&E 75.55 tỷ (52.55B 47 quán + 23.0B 2 xưởng rang/HQ) - KH lũy kế 15.55 tỷ (TT 99/2025 pre-IFRS 16)"
 Balance Sheet (TT99/2025),Non-Current Assets,Tiền đặt cọc mặt bằng dài hạn,Long-term Security Deposits,12.0,4.2%,T2,47 quán x ~3 tháng thuê + cọc xưởng rang/văn phòng
-Balance Sheet (TT99/2025),Non-Current Assets,Trả trước dài hạn / Hạ tầng vùng trồng & IT,Long-term Prepayments & Farm/IT,15.0,5.3%,T3,Cải tạo mặt bằng phân bổ dài hạn và đầu tư vùng trồng 18->50ha
-Balance Sheet (TT99/2025),TOTAL ASSETS,TỔNG CỘNG TÀI SẢN,TOTAL ASSETS,285.0,100.0%,Balanced,
+Balance Sheet (TT99/2025),Non-Current Assets,Trả trước dài hạn / Cải tạo / Vùng trồng & ERP,Long-term Prepayments & Remodel/Farm/IT,35.0,12.3%,T3,"Phân loại rõ cải tạo quán cũ, hạ tầng vùng trồng 18->50ha, R&D & ERP (tách khỏi PP&E máy móc để đồng bộ D&A)"
+Balance Sheet (TT99/2025),TOTAL ASSETS,TỔNG CỘNG TÀI SẢN,TOTAL ASSETS,285.0,100.0%,Balanced,Assets (285.0) pre-IFRS 16 (chưa vốn hóa ROU Asset)
 Balance Sheet (TT99/2025),Liabilities,Phải trả người bán (AP),Accounts Payable,15.0,5.3%,T3,Công nợ 15-30 ngày nhà cung cấp sữa/bao bì/bánh/nhà thầu
-Balance Sheet (TT99/2025),Liabilities,Phải trả người lao động,Accrued Payroll & Benefits,8.5,3.0%,T2+T3,Lương tháng cuối + trích trước lương tháng 13 & BHXH
+Balance Sheet (TT99/2025),Liabilities,Phải trả người lao động,Accrued Payroll & Benefits,8.5,3.0%,T2+T3,"Lương tháng cuối + T13 + BHXH 21.5% + KPCĐ 2% + dự phòng BHXH PT"
 Balance Sheet (TT99/2025),Liabilities,Thuế và các khoản phải nộp NN,Taxes Payable (VAT 8%),3.0,1.1%,T1+T3,Thuế GTGT 8% và thuế TNCN/TNDN phát sinh
 Balance Sheet (TT99/2025),Liabilities,Doanh thu chưa thực hiện & Khác,Deferred Revenue & Loyalty,3.5,1.2%,T3,Điểm thành viên/voucher trả trước
-Balance Sheet (TT99/2025),Liabilities,Vay tài chính ngắn/dài hạn,Financial Debt,5.0,1.8%,T3,Hạn mức tài trợ vốn lưu động mùa vụ (ước mức thấp)
+Balance Sheet (TT99/2025),Liabilities,Vay tài chính ngắn hạn (B01-DN),Short-term Financial Debt,5.0,1.8%,T3,"Hạn mức vốn lưu động mùa vụ (<12 tháng) -> Current Ratio = 178/35 = 5.09x"
 Balance Sheet (TT99/2025),Equity,Vốn góp & Thặng dư vốn cổ phần,Paid-in Capital & Share Premium,295.0,103.5%,T1+T3,Tổng vốn góp từ nhà sáng lập + M Village + Seed + $3M + $8M
 Balance Sheet (TT99/2025),Equity,Lỗ lũy kế giai đoạn xây dựng (2021-2025),Accumulated Deficit,-45.0,-15.8%,T3,Lỗ kế hoạch giai đoạn xây xưởng rang/HQ trước mốc 35 quán
 Balance Sheet (TT99/2025),TOTAL L&E,TỔNG CỘNG NGUỒN VỐN,TOTAL LIABILITIES & EQUITY,285.0,100.0%,Balanced,Assets = Liabilities (35.0) + Equity (250.0) = 285.0
-Monthly Cash Flow,Operating (OCF),Company EBITDA hợp nhất,Consolidated Company EBITDA,2.50,Monthly,Derived,EBIT (1.15) + D&A (1.35)
+Monthly Cash Flow,Operating (OCF),Company EBITDA hợp nhất,Consolidated Company EBITDA,2.40,Monthly,Derived,EBIT (0.93) + D&A (1.47) sau điều chỉnh Q1-A và Q4-A
 Monthly Cash Flow,Operating (OCF),Lãi tiền gửi thực nhận,Interest Received,0.55,Monthly,T2/T3,Từ tiền mặt dư sau Series A
-Monthly Cash Flow,Operating (OCF),Biến động vốn lưu động mùa vụ & thuế,Working Capital & Cash Tax,-0.65,Monthly,T3,Dự phòng mùa vụ thu mua hạt xanh tháng 11-2 và thuế
-Monthly Cash Flow,Operating (OCF),TỔNG DÒNG TIỀN HOẠT ĐỘNG (OCF),Total Operating Cash Flow,2.40,Monthly,Derived,Dương bền vững ở quy mô 47 quán
+Monthly Cash Flow,Operating (OCF),Biến động vốn lưu động mùa vụ & thuế,Working Capital & Cash Tax,-0.61,Monthly,T3,Dự phòng mùa vụ thu mua hạt xanh tháng 11-2 và thuế (-0.30)
+Monthly Cash Flow,Operating (OCF),TỔNG DÒNG TIỀN HOẠT ĐỘNG (OCF),Total Operating Cash Flow,2.34,Monthly,Derived,Dương bền vững ở quy mô 47 quán (phủ 90.0% Expansion CapEx 2.60 tỷ)
 Monthly Cash Flow,Investing (CFI),Expansion CapEx & Cọc mở quán mới,New Store Expansion CapEx & Deposits,-2.60,Monthly,T1+T2,~1.67 quán mới/tháng x ~1.56 tỷ (CapEx + cọc)
 Monthly Cash Flow,Investing (CFI),Maintenance CapEx (47 quán cũ),Maintenance CapEx,-0.20,Monthly,T2,~1% doanh thu bán lẻ
 Monthly Cash Flow,Investing (CFI),Đầu tư Xưởng rang / CPG / Vùng trồng,Roastery / CPG / Farm CapEx,-0.60,Monthly,T1+T3,Giải ngân vốn Series A cho CPG xuất khẩu & vùng trồng 18->50ha
 Monthly Cash Flow,Investing (CFI),TỔNG DÒNG TIỀN ĐẦU TƯ (CFI),Total Investing Cash Flow,-3.40,Monthly,Derived,
-Monthly Cash Flow,Free Cash Flow,DÒNG TIỀN TỰ DO (FCF / Net Burn),Free Cash Flow (OCF + CFI),-1.00,Monthly (~40k USD),Derived,OCF tự tài trợ ~70% CapEx mở rộng; Runway > 5 năm
+Monthly Cash Flow,Free Cash Flow,DÒNG TIỀN TỰ DO (FCF / Net Burn),Free Cash Flow (OCF + CFI),-1.06,Monthly (~42k USD),Derived,"OCF tự tài trợ 90.0% Expansion CapEx (2.60 tỷ); tổng CFI gồm duy tu & CPG là 3.40 tỷ"

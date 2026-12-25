@@ -108,8 +108,9 @@
         { name: 'Giá niêm yết trên app (cao hơn quầy 15% đến 25%)', val: '108.000 đ', highlight: false },
         { name: 'Mã giảm giá đồng tài trợ và mua hai tặng một', val: '-18.000 đ', highlight: false },
         { name: 'Thuế GTGT 8% trên phần khách thanh toán', val: '-6.667 đ', highlight: false },
-        { name: 'Doanh thu thuần giữ lại trước phí sàn', val: '83.333 đ', highlight: true },
-        { name: 'Bảo vệ biên ròng không bị thủng như chuỗi nhỏ', val: 'Ổn định', highlight: false }
+        { name: 'Doanh thu thuần giữ lại trước phí sàn', val: '83.333 đ', highlight: false },
+        { name: 'Phí hoa hồng sàn (22,5% trên 90.000đ khách trả; dải 20–25%)', val: '-20.250 đ', highlight: false },
+        { name: 'Thực thu sau phí sàn (thấp hơn quầy 16,6% đến 22,3%)', val: '63.083 đ', highlight: true }
       ],
       kpis: [
         { num: '+15–25%', cap: 'Mức nâng giá menu trên app' },
@@ -197,16 +198,16 @@
     consolidated: {
       title: 'Phân rã 100 đồng doanh thu thuần hợp nhất (506,0 tỷ/tháng)',
       sub: 'Q3/2026 Run-Rate · 1.117 quán + CPG',
-      centerTop: '22,3%',
+      centerTop: '21,0%',
       centerSub: 'Company EBITDA',
       stats: [
         { val: '506,0 tỷ', lbl: 'Tổng DT thuần/tháng' },
-        { val: '112,6 tỷ', lbl: 'Company EBITDA/tháng' },
-        { val: '54,6 tỷ', lbl: 'Lãi ròng/tháng (10,8%)' }
+        { val: '109,6 tỷ', lbl: 'Company EBITDA/tháng' },
+        { val: '52,2 tỷ', lbl: 'Lãi ròng/tháng (10,3%)' }
       ],
       slices: [
         { id: 'cogs', label: 'Giá vốn và phân phối (COGS)', pct: 28.4, token: '--c-data-cogs' },
-        { id: 'labor', label: 'Nhân sự cửa hàng (Loaded Labor)', pct: 15.1, token: '--c-data-labor' },
+        { id: 'labor', label: 'Nhân sự cửa hàng (Loaded Labor)', pct: 15.7, token: '--c-data-labor' },
         { id: 'rent', label: 'Tiền thuê mặt bằng và CAM', pct: 17.2, token: '--c-data-rent' },
         { id: 'opex', label: 'OpEx cửa hàng và CPG khác', pct: 11.5, token: '--c-data-opex' },
         { id: 'da', label: 'Khấu hao cửa hàng và nhà máy', pct: 8.1, token: '--c-data-da' },
@@ -217,12 +218,12 @@
     v1: {
       title: 'Cấu trúc 100 đồng tại 1 quán Mặt phố và góc ngã tư (V1)',
       sub: '410 quán tự vận hành · 496,7 tr/tháng',
-      centerTop: '18,5%',
+      centerTop: '17,9%',
       centerSub: 'Store EBIT (V1)',
       stats: [
         { val: '496,7 tr', lbl: 'DT thuần/quán/tháng' },
         { val: '92,0 tr', lbl: 'Store EBIT/tháng' },
-        { val: '29,2 th', lbl: 'Hoàn vốn (3,80 tỷ)' }
+        { val: '30,0 th', lbl: 'Hoàn vốn giản đơn (3,80 tỷ)' }
       ],
       slices: [
         { id: 'cogs', label: 'Giá vốn bán lẻ (COGS)', pct: 27.0, token: '--c-data-cogs' },
@@ -230,64 +231,64 @@
         { id: 'rent', label: 'Tiền thuê ngã tư (95 tr)', pct: 19.1, token: '--c-data-rent' },
         { id: 'opex', label: 'OpEx kiểm soát được tại quán', pct: 11.2, token: '--c-data-opex' },
         { id: 'da', label: 'Khấu hao cửa hàng (38 tr)', pct: 7.7, token: '--c-data-da' },
-        { id: 'ebit', label: 'Store EBIT giữ lại tại quán', pct: 18.5, token: '--c-data-ebit' }
+        { id: 'ebit', label: 'Store EBIT giữ lại tại quán', pct: 17.9, token: '--c-data-ebit' }
       ]
     },
     v2: {
       title: 'Cấu trúc 100 đồng tại 1 quán Trung tâm thương mại (V2)',
       sub: '245 quán tự vận hành · 528,9 tr/tháng',
-      centerTop: '18,8%',
+      centerTop: '18,2%',
       centerSub: 'Store EBIT (V2)',
       stats: [
         { val: '528,9 tr', lbl: 'DT thuần/quán/tháng' },
         { val: '99,6 tr', lbl: 'Store EBIT/tháng' },
-        { val: '24,3 th', lbl: 'Hoàn vốn (3,40 tỷ)' }
+        { val: '24,9 th', lbl: 'Hoàn vốn giản đơn (3,40 tỷ)' }
       ],
       slices: [
         { id: 'cogs', label: 'Giá vốn bán lẻ (nhiều Trà và Freeze)', pct: 26.2, token: '--c-data-cogs' },
-        { id: 'labor', label: 'Nhân sự đầy đủ (giờ TTTM)', pct: 15.8, token: '--c-data-labor' },
+        { id: 'labor', label: 'Nhân sự đầy đủ (giờ TTTM)', pct: 16.4, token: '--c-data-labor' },
         { id: 'rent', label: 'Thuê TTTM và chia sẻ DT (110 tr)', pct: 20.8, token: '--c-data-rent' },
         { id: 'opex', label: 'OpEx kiểm soát được tại quán', pct: 10.8, token: '--c-data-opex' },
         { id: 'da', label: 'Khấu hao cửa hàng (40 tr)', pct: 7.6, token: '--c-data-da' },
-        { id: 'ebit', label: 'Store EBIT giữ lại tại quán', pct: 18.8, token: '--c-data-ebit' }
+        { id: 'ebit', label: 'Store EBIT giữ lại tại quán', pct: 18.2, token: '--c-data-ebit' }
       ]
     },
     v3: {
       title: 'Cấu trúc 100 đồng tại Chân đế văn phòng và khu đô thị (V3)',
       sub: '230 quán tự vận hành · 393,1 tr/tháng',
-      centerTop: '20,1%',
+      centerTop: '19,4%',
       centerSub: 'Store EBIT (V3)',
       stats: [
         { val: '393,1 tr', lbl: 'DT thuần/quán/tháng' },
         { val: '79,0 tr', lbl: 'Store EBIT/tháng' },
-        { val: '22,9 th', lbl: 'Hoàn vốn (2,50 tỷ)' }
+        { val: '23,5 th', lbl: 'Hoàn vốn giản đơn (2,50 tỷ)' }
       ],
       slices: [
         { id: 'cogs', label: 'Giá vốn bán lẻ (nhiều Phin và bánh)', pct: 27.8, token: '--c-data-cogs' },
-        { id: 'labor', label: 'Nhân sự đầy đủ (ca sáng dày)', pct: 17.2, token: '--c-data-labor' },
+        { id: 'labor', label: 'Nhân sự đầy đủ (ca sáng dày)', pct: 17.9, token: '--c-data-labor' },
         { id: 'rent', label: 'Thuê chân đế mềm hơn (64 tr)', pct: 16.3, token: '--c-data-rent' },
         { id: 'opex', label: 'OpEx kiểm soát được tại quán', pct: 11.0, token: '--c-data-opex' },
         { id: 'da', label: 'Khấu hao cửa hàng (30 tr)', pct: 7.6, token: '--c-data-da' },
-        { id: 'ebit', label: 'Store EBIT giữ lại tại quán', pct: 20.1, token: '--c-data-ebit' }
+        { id: 'ebit', label: 'Store EBIT giữ lại tại quán', pct: 19.4, token: '--c-data-ebit' }
       ]
     },
     v4: {
       title: 'Cấu trúc 100 đồng tại Flagship và Ki-ốt, Drive-Thru (V4)',
       sub: '98 quán tự vận hành · 416,3 tr/tháng',
-      centerTop: '21,7%',
+      centerTop: '21,0%',
       centerSub: 'Store EBIT (V4)',
       stats: [
         { val: '416,3 tr', lbl: 'DT thuần/quán/tháng' },
         { val: '90,2 tr', lbl: 'Store EBIT/tháng' },
-        { val: '21,7 th', lbl: 'Hoàn vốn (2,65 tỷ)' }
+        { val: '22,3 th', lbl: 'Hoàn vốn giản đơn (2,65 tỷ)' }
       ],
       slices: [
         { id: 'cogs', label: 'Giá vốn bán lẻ (COGS)', pct: 27.3, token: '--c-data-cogs' },
-        { id: 'labor', label: 'Nhân sự tinh gọn (ki-ốt 1–2 người)', pct: 17.2, token: '--c-data-labor' },
+        { id: 'labor', label: 'Nhân sự tinh gọn (ki-ốt 1–2 người)', pct: 17.9, token: '--c-data-labor' },
         { id: 'rent', label: 'Thuê bình quân Flagship và ki-ốt', pct: 15.6, token: '--c-data-rent' },
         { id: 'opex', label: 'OpEx kiểm soát được tại quán', pct: 10.6, token: '--c-data-opex' },
         { id: 'da', label: 'Khấu hao cửa hàng (31,7 tr)', pct: 7.6, token: '--c-data-da' },
-        { id: 'ebit', label: 'Store EBIT giữ lại tại quán', pct: 21.7, token: '--c-data-ebit' }
+        { id: 'ebit', label: 'Store EBIT giữ lại tại quán', pct: 21.0, token: '--c-data-ebit' }
       ]
     }
   };
@@ -408,25 +409,25 @@
       name: 'V1 Mặt phố và góc ngã tư',
       count: 410,
       tiles: 41,
-      desc: '410 quán tự vận hành (36,7%). Doanh thu 496,7 tr/tháng, tiền thuê 19,1%, Store EBIT 18,5%, hoàn vốn 29,2 tháng.'
+      desc: '410 quán tự vận hành (36,7%). Doanh thu 496,7 tr/tháng, tiền thuê 19,1%, Store EBIT 17,9%, hoàn vốn giản đơn 30,0 tháng (tiền mặt ~38–48 tháng).'
     },
     v2: {
       name: 'V2 Trung tâm thương mại',
       count: 245,
       tiles: 25,
-      desc: '245 quán tự vận hành (21,9%). Doanh thu cao nhất 528,9 tr/tháng nhờ Freeze và Trà, Store EBIT 18,8%, hoàn vốn 24,3 tháng.'
+      desc: '245 quán tự vận hành (21,9%). Doanh thu cao nhất 528,9 tr/tháng nhờ Freeze và Trà, Store EBIT 18,2%, hoàn vốn giản đơn 24,9 tháng.'
     },
     v3: {
       name: 'V3 Chân đế văn phòng và khu đô thị',
       count: 230,
       tiles: 23,
-      desc: '230 quán tự vận hành (20,6%). Giá thuê mềm 16,3%, Store EBIT đạt 20,1%, hoàn vốn 22,9 tháng.'
+      desc: '230 quán tự vận hành (20,6%). Giá thuê mềm 16,3%, Store EBIT đạt 19,4%, hoàn vốn giản đơn 23,5 tháng.'
     },
     v4: {
       name: 'V4 Flagship di sản và ki-ốt, Drive-Thru',
       count: 98,
       tiles: 10,
-      desc: '98 quán tự vận hành (8,8%). Gồm quán thứ 1.000 tại 28 Thanh Niên và ki-ốt PVOil, Drive-Thru, Store EBIT 21,7%, hoàn vốn 21,7 tháng.'
+      desc: '98 quán tự vận hành (8,8%). Gồm quán thứ 1.000 tại 28 Thanh Niên và ki-ốt PVOil, Drive-Thru, Store EBIT 21,0%, hoàn vốn giản đơn 22,3 tháng.'
     },
     v5: {
       name: 'V5 Nhượng quyền chọn lọc VN và Philippines',
@@ -477,10 +478,10 @@
     if (unitInspectorEl) {
       if (filterVal === 'all') {
         unitInspectorEl.innerHTML =
-          '<strong>Toàn hệ thống 1.117 cửa hàng (Q3/2026):</strong> 983 quán tự vận hành (88,0%) tạo 464,4 tỷ/tháng và 134 quán nhượng quyền (12,0%). Bấm vào từng ô để xem thông số.';
+          '<strong>Toàn hệ thống 1.117 cửa hàng (Q3/2026; 112 ô làm tròn bậc 10 = 1.120 vị trí hiển thị):</strong> 983 quán tự vận hành (88,0%) tạo 464,4 tỷ/tháng và 134 quán nhượng quyền (12,0%). Bấm vào từng ô để xem thông số.';
       } else if (filterVal === 'owned') {
         unitInspectorEl.innerHTML =
-          '<strong>983 cửa hàng tự vận hành (88,0%):</strong> Doanh thu bình quân 472,5 tr/quán/tháng, Store EBITDA 26,8%, Store EBIT 19,2%.';
+          '<strong>983 cửa hàng tự vận hành (88,0%):</strong> Doanh thu bình quân 472,5 tr/quán/tháng, Store EBITDA 26,2%, Store EBIT 18,5%.';
       } else if (filterVal === 'franchise') {
         unitInspectorEl.innerHTML = '<strong>' + VARIANT_META.v5.name + ':</strong> ' + VARIANT_META.v5.desc;
       } else if (VARIANT_META[filterVal]) {
@@ -506,15 +507,15 @@
 
   function updateSimulator(revDeltaPct) {
     // Base Q3/2026 monthly model: Retail Rev = 464.42B, Non-retail = 41.58B, Total = 506.00B
-    // Variable margin on retail revenue delta ~ 57.3% (100% - 27% COGS - 9% var labor - 6.7% var opex)
+    // Variable margin on retail revenue delta = 56.7% (100% - 27.0% COGS - 9.6% var labor - 6.7% var opex)
     const d = Number(revDeltaPct) || 0;
     const newRetail = 464.42 * (1 + d / 100);
     const newTotalRev = newRetail + 41.58;
-    const deltaEbitda = (newRetail - 464.42) * 0.55;
-    const newEbitda = 112.59 + deltaEbitda;
-    const newEbit = 71.71 + deltaEbitda;
+    const deltaEbitda = (newRetail - 464.42) * 0.567;
+    const newEbitda = 109.59 + deltaEbitda;
+    const newEbit = 68.71 + deltaEbitda;
     const newEbitPct = (newEbit / newTotalRev) * 100;
-    const newFcf = 35.0 + deltaEbitda * 0.8; // after 20% tax impact on OCF
+    const newFcf = 32.6 + deltaEbitda * 0.8; // after 20% tax impact on OCF
 
     if (scaleRangeValEl) {
       scaleRangeValEl.textContent = (d > 0 ? '+' : '') + d + '% DT/quán (' + (472.45 * (1 + d / 100)).toFixed(0) + ' tr/th)';

@@ -9,6 +9,8 @@
   },
   "storeFootprint": {
     "totalStores": 47,
+    "companyOwnedStores": 47,
+    "franchisedStores": 0,
     "asOfDate": "2026-12-17",
     "sourceUrl": "https://everyhalf.vn",
     "regions": {
@@ -19,11 +21,36 @@
     }
   },
   "storeVariants": [
-    { "variantId": "V1", "name": "Office Lobby & Takeaway", "estimatedStoreCount": 10 },
-    { "variantId": "V2A", "name": "Shophouse Tier A 2-Floor", "estimatedStoreCount": 4 },
-    { "variantId": "V2B", "name": "Shophouse Standard", "estimatedStoreCount": 10 },
-    { "variantId": "V3", "name": "Townhouse Core & Flagship", "estimatedStoreCount": 11 },
-    { "variantId": "V4", "name": "Hospitality & New Kiosks", "estimatedStoreCount": 12 }
+    {
+      "id": "V1",
+      "name": "Office Lobby & Takeaway",
+      "estimatedStoreCount": 10,
+      "cashFlowRole": "High weekday morning/lunch throughput with early evening close reducing shift count and labor ratio."
+    },
+    {
+      "id": "V2A",
+      "name": "Shophouse Tier A 2-Floor",
+      "estimatedStoreCount": 4,
+      "cashFlowRole": "Anchor neighborhood revenue drivers in premium residential compounds with larger dine-in ticket size."
+    },
+    {
+      "id": "V2B",
+      "name": "Shophouse Standard",
+      "estimatedStoreCount": 10,
+      "cashFlowRole": "Repeatable residential compound format balancing moderate rent against steady daily demand."
+    },
+    {
+      "id": "V3",
+      "name": "Townhouse Core & Flagship",
+      "estimatedStoreCount": 11,
+      "cashFlowRole": "Brand equity and all-day traffic hubs carrying higher fit-out CapEx and prime lease exposure."
+    },
+    {
+      "id": "V4",
+      "name": "Hospitality & New Kiosks",
+      "estimatedStoreCount": 12,
+      "cashFlowRole": "Low-CapEx partner/kiosk placements leveraging shared hotel infrastructure or compact takeaway footprints."
+    }
   ],
   "coreThesis": "Every Half solves the Specialty Coffee unit-economics paradox via Farm-to-Cup Vietnamese Fine Robusta/Arabica sourcing, hybrid real-estate portfolio avoiding expensive street corners, and chain SOP standardization.",
   "publicAnchors": [
@@ -41,6 +68,18 @@
       "metric": "Active Store Footprint",
       "value": "47 stores across Vietnam",
       "source": "https://everyhalf.vn"
+    }
+  ],
+  "correctionsLog": [
+    {
+      "topic": "Farm area actual vs. target",
+      "conflict": "Press headlines cite 50 ha sourcing target.",
+      "resolution": "Separated current ~18 ha direct partnership area (2026) from long-term 50 ha target."
+    },
+    {
+      "topic": "Schema normalization re-audit (Issue #1 Section 1)",
+      "conflict": "Original stage1-profile.json omitted correctionsLog, id, and cashFlowRole.",
+      "resolution": "Normalized to canonical stage1-profile-contract.json v1.0.0 without altering underlying Stage 2/3 financial assumptions."
     }
   ],
   "mediumGateMG01Passed": true
