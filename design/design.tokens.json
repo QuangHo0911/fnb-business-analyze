@@ -247,6 +247,23 @@
       "$type": "color",
       "$value": "#881337"
     },
+    "c-status-danger-bg": {
+      "$extensions": {
+        "design-os.custom-property": "--c-status-danger-bg",
+        "design-os.role": "destructive",
+        "design-os.role-position": "bg"
+      },
+      "$type": "color",
+      "$value": "#ffe4e6"
+    },
+    "c-status-danger-border": {
+      "$extensions": {
+        "design-os.custom-property": "--c-status-danger-border",
+        "design-os.role": "border"
+      },
+      "$type": "color",
+      "$value": "#fecdd3"
+    },
     "c-status-info": {
       "$extensions": {
         "design-os.custom-property": "--c-status-info",
@@ -263,6 +280,39 @@
       },
       "$type": "color",
       "$value": "{color.navy-50}"
+    },
+    "c-status-info-border": {
+      "$extensions": {
+        "design-os.custom-property": "--c-status-info-border",
+        "design-os.role": "border"
+      },
+      "$type": "color",
+      "$value": "{color.navy-200}"
+    },
+    "c-status-success": {
+      "$extensions": {
+        "design-os.custom-property": "--c-status-success",
+        "design-os.role": "success"
+      },
+      "$type": "color",
+      "$value": "#15803d"
+    },
+    "c-status-success-bg": {
+      "$extensions": {
+        "design-os.custom-property": "--c-status-success-bg",
+        "design-os.role": "success",
+        "design-os.role-position": "bg"
+      },
+      "$type": "color",
+      "$value": "#f0fdf4"
+    },
+    "c-status-success-border": {
+      "$extensions": {
+        "design-os.custom-property": "--c-status-success-border",
+        "design-os.role": "border"
+      },
+      "$type": "color",
+      "$value": "#bbf7d0"
     },
     "c-status-warn": {
       "$extensions": {
