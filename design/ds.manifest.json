@@ -1,0 +1,14 @@
+{
+  "changelog": [],
+  "compiledHash": "sha256--ta-YoJ9LG5hrzuLlCLGWzQHbywFcpFWePzlg3h9jcU",
+  "createdAt": "2026-12-28T10:34:16.283Z",
+  "generation": 1,
+  "intent": "imported from /var/folders/42/gjqxgn8956d6b8nrkxx3qbzw0000gn/T/quang-ds-7ddiah5a/ingested/tokens.json",
+  "name": "quang-design-system",
+  "persona": {
+    "family": "imported",
+    "slug": "imported"
+  },
+  "registryHash": "sha256-SSt6U5_2txSLRWCLIhVJ2XMsW2WODUBMKGFj44qhvZI",
+  "version": "1.0.0"
+}

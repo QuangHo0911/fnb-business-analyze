@@ -1,8 +1,8 @@
 /* ==========================================================================
-   Visual Essay Design System — tokens.css (v1.0)
-   Single Source of Truth for ALL visual essays (zero build step).
-   Governed by: ontology/rulings.json (R-001..R-009) & ontology/rules.json.
-   DO NOT override brand colors inside individual case studies (R-002).
+   Quang Design System — tokens.css (v1.0.0)
+   Single Source of Truth for web tokens (zero build step).
+   Core canvas: #faf7f2 (warm paper) | Primary accent: #000080 (Navy, AAA 14.98:1 on #faf7f2).
+   Synced to consumer repos via scripts/sync_to_repo.py.
    ========================================================================== */
 
 :root {
@@ -19,7 +19,7 @@
   --navy-900: #10149f;
   --navy-950: #06063b;
 
-  /* --- 2. Locked Brand Accent Role (R-006: #000080, AAA 15.21:1 on #f9f9f9) --- */
+  /* --- 2. Locked Brand Accent Role (R-006: #000080, AAA 14.98:1 on #faf7f2) --- */
   --c-brand-accent: #000080;
   --c-brand-hover: var(--navy-950);
   --c-brand-tint: var(--navy-50);
@@ -27,12 +27,12 @@
   --c-brand-border: var(--navy-200);
   --c-brand-focus: var(--navy-300);
 
-  /* --- 3. Neutral Surfaces, Paper & Ink (Tailwind neutral + locked #f9f9f9) --- */
-  --bg: #f9f9f9;
+  /* --- 3. Neutral Surfaces, Paper & Ink (Tailwind neutral + locked #faf7f2) --- */
+  --bg: #faf7f2;
   --surface: #ffffff;
   --surface-tint: #f5f5f5;
   --surface-overlay: rgba(255, 255, 255, 0.96);
-  --header-bg: rgba(249, 249, 249, 0.94);
+  --header-bg: rgba(250, 247, 242, 0.94);
 
   --paper-card: #fffcee;
   --paper-border: #d8ce78;
@@ -44,7 +44,7 @@
 
   --ink: #171717;
   --ink-soft: #404040;
-  --ink-muted: #525252; /* neutral-600: 7.42:1 on #f9f9f9 (AAA) */
+  --ink-muted: #525252; /* neutral-600: 7.31:1 on #faf7f2 (AAA) */
   --ink-on-accent: #ffffff;
 
   /* --- 4. Semantic Data Palette (R-008: Tailwind hues for CSS/SVG/JS charts) --- */

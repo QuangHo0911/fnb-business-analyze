@@ -141,7 +141,7 @@
       "id": "DS-R12",
       "scope": "system",
       "name": "Tương phản Navy #000080 đạt WCAG AAA",
-      "description": "Màu nhấn #000080 phải đạt tương phản >= 7.0:1 trên nền giấy #f9f9f9, nền thẻ #ffffff, nền chứng từ #fffcee và chữ trắng #ffffff trên nền #000080.",
+      "description": "Màu nhấn #000080 phải đạt tương phản >= 7.0:1 trên nền giấy #faf7f2, nền thẻ #ffffff, nền chứng từ #fffcee và chữ trắng #ffffff trên nền #000080.",
       "severity": "error",
       "status": "active",
       "since": "2026-12-21",

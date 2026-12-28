@@ -208,6 +208,19 @@
       "date": "2026-12-21",
       "owner": "repo-owner",
       "supersedes": null
+    },
+    {
+      "id": "R-017",
+      "title": "Đồng bộ nền #FAF7F2 + Navy #000080 từ repo chung ~/Products/design-system",
+      "decision": "Chuyển nền trang --bg từ #f9f9f9 sang #faf7f2 (--header-bg: rgba(250, 247, 242, 0.94)) và giữ nguyên màu nhấn chính Navy #000080 (tương phản 14.98:1 AAA trên #faf7f2, 16.01:1 trên #ffffff, 15.56:1 trên #fffcee; --ink-muted #525252 đạt 7.31:1 AAA trên #faf7f2). Dùng chung bộ tokens.css và design/ từ SSOT ~/Products/design-system (v1.0.0) với service-blueprint-brainstorm và social-video-create.",
+      "scope": [
+        "all-visual-essays",
+        "design-system"
+      ],
+      "status": "active",
+      "date": "2026-12-28",
+      "owner": "repo-owner",
+      "supersedes": null
     }
   ]
 }

@@ -202,13 +202,17 @@ def evaluate_slug(slug: str) -> dict:
 
     # DS-R12: Navy #000080 contrast >= 7.0:1 across key surfaces
     accent = DEFAULT_ACCENT
+    bg_color = "#faf7f2"
     if shared_tokens_css.exists():
         ttext = strip_css_comments(shared_tokens_css.read_text(encoding="utf-8"))
         m = re.search(r"--c-brand-accent\s*:\s*(#[0-9a-fA-F]{3,6})", ttext)
         if m:
             accent = m.group(1).lower()
+        mb = re.search(r"--bg\s*:\s*(#[0-9a-fA-F]{3,6})", ttext)
+        if mb:
+            bg_color = mb.group(1).lower()
     ratios = {
-        "accent_on_bg": round(contrast_ratio(accent, "#f9f9f9"), 2),
+        "accent_on_bg": round(contrast_ratio(accent, bg_color), 2),
         "accent_on_surface": round(contrast_ratio(accent, "#ffffff"), 2),
         "accent_on_paper": round(contrast_ratio(accent, "#fffcee"), 2),
         "white_on_accent": round(contrast_ratio("#ffffff", accent), 2),
