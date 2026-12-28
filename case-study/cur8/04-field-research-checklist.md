@@ -76,8 +76,8 @@
 - [ ] **18. Bao bì & Hao hụt (`Waste, Spoilage & Calibration`)**  
   - *Ghi chú / giả định kiểm chứng:* `%` hỏng đồ tươi & thất thoát rượu/test món = `____%`.
 - [~] **19. Biến động menu & kênh giao hàng**  
-  - *Đã biết:* `LEAVE ME ALONE` gạch ngang trên menu web; món `185k/100 ml` trong Znews; transcript báo vừa đổi **chỉ phần cocktail**.  
-  - *Điền sau field visit:* Lý do gạch ngang `LEAVE ME ALONE` = `________` · Có bán GrabFood / ShopeeFood không? (chênh giá `%`?) `________`.
+  - *Đã biết (đính chính 28/12/2026):* `LEAVE ME ALONE` dùng hiệu ứng gạch ngang theo phong cách thiết kế menu và **vẫn đang bán**; món `185k/100 ml` trong Znews; transcript báo vừa đổi **chỉ phần cocktail**; **cả 3 món Pizzetta và 4 món Pasta đều nhập loại đông lạnh từ Apero** *(đối chiếu giá tham khảo **Pizza 4P's đông lạnh** trong file `07`)*.  
+  - *Điền sau field visit:* Giá B2B thực tế Apero giao pizzetta/pasta = `________` · Có bán GrabFood / ShopeeFood không? (chênh giá `%`?) `________`.
 
 ---
 

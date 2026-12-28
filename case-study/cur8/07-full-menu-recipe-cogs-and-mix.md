@@ -1,11 +1,12 @@
 # Mô Hình Recipe & COGS Bottom-Up Toàn Bộ Menu + Tỷ Trọng Doanh Thu: CUR8 Saigon
 
-**Ngày tổng hợp:** 28/12/2026  
-**Dữ liệu CSV chuẩn hóa:** [`data/cur8-recipe-cogs.csv`](./data/cur8-recipe-cogs.csv) (**107 dòng** bao phủ toàn bộ 102 dòng trong [`data/cur8-menu-items.csv`](./data/cur8-menu-items.csv) — gộp trùng `Refreshing` trang 2 & 7, tách riêng `5` vị `Juice`, `3` vị `Junbucha`, và tách riêng `Hendrick's` / `Another Hendrick's`).
+**Ngày cập nhật:** 28/12/2026 *(v1.2 — đính chính `LEAVE ME ALONE` đang bán + cả **3 Pizzetta & 4 Pasta** đều là đồ **đông lạnh Apero**, tạm lấy giá tham khảo **Pizza 4P's đông lạnh**)*  
+**Dữ liệu CSV chuẩn hóa:** [`data/cur8-recipe-cogs.csv`](./data/cur8-recipe-cogs.csv) (**107 dòng active**, bao phủ toàn bộ 102 dòng trong [`data/cur8-menu-items.csv`](./data/cur8-menu-items.csv)).
 
-> **Cam kết chống chế số (Zero Fudging):**
-> - **100% định lượng công thức** lấy từ nguồn công bố thực tế: **IBA Official Cocktails** (`iba-world.com` cho 8 món Classic), định lượng **cà phê quán VN** (`18–20g` espresso/phin, `35g` sữa đặc, `220ml` sữa latte...), định lượng **món Ý** (`95g` pasta khô / `130g` pici tươi, `120g` bột pizza `20cm`), định lượng **bar bites chuẩn** (`125g` camembert, `150g` gyoza 5–6 miếng, `180g` popcorn chicken/edamame/sausage, `250g` fries) và **tỷ lệ thu hồi nước ép** (`0,5kg` cam, `0,65kg` táo, `0,375kg` dứa).
-> - **100% đơn giá nguyên liệu** lấy điểm giữa của giá thực tế trên web VN (rượu/vang từ bảng giá lẻ [`06-ingredient-inventory-and-market-prices.md`](./06-ingredient-inventory-and-market-prices.md); thực phẩm/cafe từ Kamereo, Nguyên Hà Food, đại lý B2B TP.HCM). **Không** chiết khấu ẩn để kéo COGS khớp lý thuyết `25%`. Mức **sỉ Horeca `-15%` riêng phần rượu/vang** và **stress test** (`+2 pp` hao hụt/bao bì, `+15 pp` markup bán thành phẩm Apero, `-10%` khuyến mãi) được tách riêng thành cột độc lập.
+> **Lịch sử đính chính & cam kết chống chế số (Zero Fudging):**
+> - **`v1.1` (28/12/2026):** `LEAVE ME ALONE` (`230k`) **vẫn đang bán** (gạch ngang là thiết kế menu) → đưa vào trung bình `Signature Cocktail` (**4 món**). 3 món `Pizzetta` chuyển sang giá bán lẻ **Pizza 4P's đông lạnh** (`Shopee Mall`: `130,68k` / `142,02k` / `176,04k`).
+> - **`v1.2` (28/12/2026):** Xác nhận **4 món `Pasta` cũng nhập đông lạnh từ Apero** → chuyển toàn bộ sang giá bán lẻ chính hãng **Pizza 4P's Bolognese đông lạnh (`365g = 143,10k`, `pizza4ps_officialstore`)**. *(Không tự cộng thêm cho `Truffle Pici`; lưu ý kênh siêu thị/đại lý dòng `Bolognese` bán `180–200k` và vị cua kem `230–260k` — độ nhạy B2B `-30%` & `-40%` tách riêng ở Mục 6.)*
+> - **Toàn bộ định lượng khác** lấy từ công thức thật (`iba-world.com` cho 8 Classic, cafe VN, chuẩn khẩu phần bar `125g` Camembert, `150g` gyoza, `180g` popcorn/edamame/sausage, `250g` fries, tỷ lệ thu hồi nước ép) × **giá thật thị trường VN**. Không chỉnh số để ép khớp `25%`.
 
 ---
 
@@ -22,20 +23,19 @@
 | Nước / Đá | `LaVie 500ml` / Đá viên & đá bar | `24×500ml`: `83–96k` (**`89,5k`**); đá bi **`1,5k/kg`**, đá bar vuông **`2,0k/kg`** | `lavie.com.vn`, `xuongnuocda.com` |
 | Café & Sữa | Blend rang mộc / `NSPM` / `Dalatmilk` / `Rich's 35%` | `180–210k/kg` (**`195k`**); `NSPM 1,284kg`: `~780k/12` (**`50,6k/kg`**); `Dalatmilk 220ml×48`: `~435k` (**`41,2k/L`**); `Rich's 1L`: **`130k`** | `arockacoffee.com`, `websosanh.vn`, `cuongquat.com` |
 | Syrup / Trà / Cacao / Dừa | `Monin 700ml` / `Cacao` / `Chaokoh 1L` / Trà túi lọc | `195–210k` (**`202,5k`**); `120–160k/kg` (**`140k`**); `~605k/12` (**`50,4k/L`**); `35–65k/25 túi` (**`2,0k/túi`**) | `cuongquat.com`, `shopee.vn`, `kamereo.vn` |
-| Thảo mộc / Trái cây / Ép | Chanh, tắc, cam, táo, dứa, vải lon, `Ocean Spray`, `Ceres`, `Lapsang`, `Hibiscus`, lòng trắng trứng thanh trùng | Chanh **`25k/kg`**, cam **`32,5k/kg`**, táo **`47,5k/kg`**, dứa **`14,5k/kg`**, xoài cắt **`95k/kg`**, vải `565g` **`43,5k`**, `Ocean Spray` **`102,5k/L`**, `Ceres` **`67,5k/L`**, `Lapsang` **`500k/kg`**, `Hibiscus` **`135k/kg`**, lòng trắng **`57,5k/kg`** | `kamereo.vn`, `atlasfinefood.com`, `lsplace.com.vn`, `amazingon.vn` |
-| Bếp Ý (`APERO`) | `Penne`, bột `Tipo 00`, `Passata Divella`, bò xay, bò nạm, `Mozzarella`, `Parmesan`, `EVOO`, `Truffle paste/oil`, `Pesto`, xúc xích Ý, nấm | `Penne` **`80k/kg`**, `Tipo 00` **`65k/kg`**, `Passata 680g` **`50k`**, bò xay **`200k/kg`**, bò nạm **`220k/kg`**, `Mozzarella` **`175k/kg`**, `Parmesan` **`465k/kg`**, `EVOO` **`275k/L`**, `Truffle paste 180g` **`350k`**, `Truffle oil 250ml` **`265k`**, `Pesto 195g` **`95k`**, xúc xích Ý **`185k/kg`**, nấm **`82,5k/kg`** | `kamereo.vn`, `nguyenhafood.vn`, `mrcaomart.vn` |
-| Bar Bites | `C.P. Popcorn`, xúc xích cocktail, `Gyoza Ajinomoto`, khoai tây, `Edamame`, `Tortilla`, `Bắp lon`, `Sốt phô mai`, `Camembert 125g`, `Ritz` | `Popcorn` **`80k/kg`**, XX cocktail **`135k/kg`**, `Gyoza 760g` **`199,5k`**, fries **`74k/kg`** (TB Farm Best/McCain), `Edamame` **`95k/kg`**, `Tortilla 450g` **`65k`**, bắp **`25k/400g`**, sốt phô mai **`100k/kg`**, `Camembert 125g` **`95k`** sỉ (`104–140k` lẻ), `Ritz 118g` **`29k`** | `kamereo.vn`, `nguyenhafood.vn`, `mrcaomart.vn`, `websosanh.vn` |
-| Bakery B2B TP.HCM | `Cookie`, `Miso Cookie`, `Croissant`, `Mushroom Pie` | `Cookie` **`16k`** *(NY cookie `25–40k`)*, `Miso Cookie` **`20k`**, `Croissant` **`23k`**, `Mushroom Pie` **`40k`** *(ước ~1/4 bánh pie lớn `160k`)* | `emberfoods.vn`, `teabreaksg247.com` |
-
-*Nguồn định lượng công thức:* `iba-world.com` (8 Classic), `mrrocoffee.vn` / `congthucphache.com` / `nhivinbar.vn` / `coffeestyle.info` (cà phê), `cafehailee.com` / `studocu.vn` / `cookidoo.international` (pasta & pizzetta), chuẩn khẩu phần bar (`125g/250g` Camembert, `5–6 pcs` Gyoza...). Riêng 4 món Signature & 3 Mocktail lấy đúng danh sách thành phần trên `menu-page-01/02.png` ghép tỷ lệ pha chế tiêu chuẩn quán cocktail.
+| Thảo mộc / Trái cây / Ép | Chanh, cam, táo, dứa, xoài, vải lon, `Ocean Spray`, `Ceres`, `Lapsang`, `Hibiscus`, lòng trắng trứng | Chanh **`25k/kg`**, cam **`32,5k/kg`**, táo **`47,5k/kg`**, dứa **`14,5k/kg`**, xoài cắt **`95k/kg`**, vải `565g` **`43,5k`**, `Ocean Spray` **`102,5k/L`**, `Ceres` **`67,5k/L`**, `Lapsang` **`500k/kg`**, `Hibiscus` **`135k/kg`**, lòng trắng **`57,5k/kg`** | `kamereo.vn`, `atlasfinefood.com`, `lsplace.com.vn`, `amazingon.vn` |
+| **Pizza đông lạnh (`APERO` proxy)** | **Pizza 4P's đông lạnh (`Shopee Mall`)** | `Margherita 267g`: **`130,68k`** · `Salami 285g`: **`142,02k`** · trần vị mặn/hải sản `285–315g`: **`176,04k`** *(nửa bánh `74–77k`)* | `shopee.vn` (`pizza4ps_officialstore`) |
+| **Pasta đông lạnh (`APERO` proxy)** | **Pizza 4P's Mì Ý đông lạnh (`Shopee Mall`)** | `Bolognese 365g`: **`143,10k`** *(kênh đại lý/siêu thị: Bolognese `180–200k`, kem cua `230–260k`)* | `shopee.vn` (`pizza4ps_officialstore`) |
+| Bar Bites | `C.P. Popcorn`, xúc xích cocktail, `Gyoza Ajinomoto`, khoai tây, `Edamame`, `Tortilla`, `Bắp lon`, `Sốt phô mai`, `Camembert 125g`, `Ritz` | `Popcorn` **`80k/kg`**, XX cocktail **`135k/kg`**, `Gyoza 760g` **`199,5k`**, fries **`74k/kg`**, `Edamame` **`95k/kg`**, `Tortilla 450g` **`65k`**, bắp **`25k/400g`**, sốt phô mai **`100k/kg`**, `Camembert 125g` **`95k`** sỉ (`104–140k` lẻ), `Ritz 118g` **`29k`** | `kamereo.vn`, `nguyenhafood.vn`, `mrcaomart.vn`, `websosanh.vn` |
+| Bakery B2B TP.HCM | `Cookie`, `Miso Cookie`, `Croissant`, `Mushroom Pie` | `Cookie` **`16k`** *(NY cookie `25–40k`)*, `Miso Cookie` **`20k`**, `Croissant` **`23k`**, `Mushroom Pie` **`40k`** | `emberfoods.vn`, `teabreaksg247.com` |
 
 ---
 
-## 2. Tổng Hợp COGS % Trung Bình Theo 16 Danh Mục (Chỉ Món `Active`)
+## 2. Tổng Hợp COGS % Trung Bình Theo 16 Danh Mục (`107/107` Món `Active`)
 
-| Danh mục | Số món | COGS TB *(giá web VN)* | Min – Max % | Nếu sỉ Horeca `-15%` rượu/vang |
+| Danh mục | Số món | COGS TB *(v1.2)* | Min – Max % | Nếu sỉ Horeca `-15%` rượu/vang & B2B `-30%` đồ đông lạnh Apero |
 | :--- | :---: | :---: | :---: | :---: |
-| **Signature Cocktail** | `3` | **`31,8%`** | `26,5% – 39,4%` | `27,3%` |
+| **Signature Cocktail** | `4` | **`29,3%`** | `21,8% – 39,4%` | `25,2%` |
 | **Classic Cocktail** | `8` | **`22,2%`** | `13,8% – 44,4%` | `19,1%` |
 | **Mocktail** | `3` | **`5,5%`** | `4,5% – 7,1%` | `5,5%` |
 | **Straight Pour** | `16` | **`23,7%`** | `12,8% – 52,6%` | `20,1%` |
@@ -44,15 +44,15 @@
 | **Wine & Bubbles (BTL)** | `10` | **`38,3%`** | `27,7% – 61,9%` | `32,5%` |
 | **RTD & Beer** | `4` | **`13,9%`** | `9,3% – 18,0%` | `13,3%` |
 | **Junbucha** | `3` | **`65,4%`** | `65,4% – 65,4%` | `65,4%` |
-| **Food (Apero Pasta)** | `4` | **`23,1%`** | `16,3% – 28,6%` | `22,9%` |
-| **Food (Apero Pizzetta)** | `3` | **`16,1%`** | `13,3% – 18,6%` | `16,0%` |
+| **Food (Apero Pasta)** | `4` | **`70,7%`** | `69,8% – 73,4%` | **`49,5%`** *(B2B `-30%`)* |
+| **Food (Apero Pizzetta)** | `3` | **`56,6%`** | `54,6% – 59,7%` | **`39,6%`** *(B2B `-30%`)* |
 | **Bar Bites & Fresh** | `8` | **`27,8%`** | `13,0% – 44,7%` | `27,8%` |
 | **Bakery** | `4` | **`35,2%`** | `32,0% – 40,0%` | `35,2%` |
 | **Juice** | `5` | **`24,4%`** | `4,8% – 47,7%` | `24,4%` |
 | **Coffee & Tea** | `12` | **`10,6%`** | `2,4% – 17,0%` | `10,6%` |
 | **Add-on** | `3` | **`33,2%`** | `23,2% – 38,6%` | `33,2%` |
 
-*Ghi chú `LEAVE ME ALONE` (bị gạch ngang trên menu):* giá bán `230k`, giá vốn ước `50,1k` (**`21,8%`**) — **đã loại** khỏi trung bình Signature Cocktail.
+*Nhận xét kinh tế học quan trọng:* Apero bán mì tươi tại quán ~`190k/phần`. Nếu CUR8 mua sỉ đông lạnh ở mức **chiết khấu `30%–40%` dưới giá lẻ Pizza 4P's** (`~86–100k` cho Pasta, `~91–123k` cho Pizzetta), thì COGS thực mảng Apero của CUR8 nằm khoảng **`40%–50%`** *(cao gấp đôi phương án tự nấu cũ `16–23%`, đổi lại chỉ cần 1 nhân sự bếp + 2 tủ đông + lò nướng)*.
 
 ---
 
@@ -63,7 +63,7 @@
 | Món | Giá bán *(k)* | Recipe / Định lượng | Giá vốn *(k)* | COGS % | Ghi chú |
 | :--- | :---: | :--- | :---: | :---: | :--- |
 | HONEY, I'M OFFLINE | `250` | 45ml Monkey Shoulder + 15ml ginger-honey shrub + 15ml cinn. blood orange syrup + 20ml lime (60g) + 2ml Lemon Bitter + dried chilli + 250g ice | `73,6` | **`29,4%`** | Menu p1 + bar ratio [T2/T3] |
-| LEAVE ME ALONE *(gạch ngang)* | `230` | 45ml Lunazul (2g Lapsang) + 20ml mandarin-jasmine cordial + 20ml apple juice + 20ml salted kumquat foam + 2ml Cherry Bitter + 15ml lime + ice | `50,1` | **`21,8%`** | Menu p1 (gạch ngang) + bar ratio [T2/T3] |
+| LEAVE ME ALONE | `230` | 45ml Lunazul (2g Lapsang) + 20ml mandarin-jasmine cordial + 20ml apple juice + 20ml salted kumquat foam + 2ml Cherry Bitter + 15ml lime + ice | `50,1` | **`21,8%`** | Menu p1 (design strikethrough; still active) + bar ratio [T2/T3] |
 | STONE FREE | `250` | 40ml Another Hendrick's + 15ml Mancino Bianco + 15ml Giffard Apricot + 20ml rambutan juice (Ceres proxy) + 15ml peach-sakura shrub + 15ml lime + kaffir + 60ml soda + ice | `98,5` | **`39,4%`** | Menu p1 + bar ratio [T2/T3] |
 | JAZZ AFTER DARK | `230` | 30ml Campari (1L) + 30ml Mancino Rosso (3g coffee infuse) + 15ml Disaronno Amaretto + 60ml carb. coconut-jasmine + 250g ice | `60,9` | **`26,5%`** | Menu p1 + bar ratio [T2/T3] |
 
@@ -175,18 +175,18 @@
 
 | Món | Giá bán *(k)* | Recipe / Định lượng | Giá vốn *(k)* | COGS % | Ghi chú |
 | :--- | :---: | :--- | :---: | :---: | :--- |
-| Bolognese | `195` | 95g dry pasta + 90g minced beef + 120g passata + 15g paste + 70g mirepoix + 15ml EVOO + 15g parm | `49,9` | **`25,6%`** | Italian 1-serving spec + Kamereo/Nguyên Hà [T2] |
-| Spicy Vodka | `205` | 95g penne + 30g tomato paste + 30ml vodka (Stoli) + 60ml heavy cream + 25g shallot/garlic + 2.5g chili + 15g parm + 10ml EVOO | `45,1` | **`22,0%`** | Spicy Vodka Penne spec + B2B VN [T2] |
-| Truffle Pici | `205` | 130g fresh pici (80g flour 00 + egg/water) + 60ml heavy cream + 15g truffle paste + 5ml truffle oil + 15g parm | `58,7` | **`28,6%`** | Fresh pici + truffle paste (Sabatino proxy) [T2] |
-| Pici Pesto | `205` | 130g fresh pici (80g flour 00 + 0.5 egg) + 35g basil pesto + 15g parm + 10ml EVOO | `33,5` | **`16,3%`** | Fresh pici + jarred pesto proxy [T2] |
+| Bolognese | `195` | Frozen pasta proxy: Pizza 4P's Shopee Mall Bolognese (365g = 143.100 đ) + hâm nóng | `143,1` | **`73,4%`** | Pizza 4P's frozen retail [T2] |
+| Spicy Vodka | `205` | Frozen pasta proxy: Pizza 4P's Shopee Mall Bolognese (365g = 143.100 đ) + hâm nóng | `143,1` | **`69,8%`** | Pizza 4P's frozen retail [T2] |
+| Truffle Pici | `205` | Frozen pasta proxy: Pizza 4P's Shopee Mall Bolognese (365g = 143.100 đ) + hâm nóng (lưu ý vị truffle có thể cao hơn) | `143,1` | **`69,8%`** | Pizza 4P's frozen retail [T2] |
+| Pici Pesto | `205` | Frozen pasta proxy: Pizza 4P's Shopee Mall Bolognese (365g = 143.100 đ) + hâm nóng | `143,1` | **`69,8%`** | Pizza 4P's frozen retail [T2] |
 
 ### 3.11. Food (Apero Pizzetta)
 
 | Món | Giá bán *(k)* | Recipe / Định lượng | Giá vốn *(k)* | COGS % | Ghi chú |
 | :--- | :---: | :--- | :---: | :---: | :--- |
-| Bò Kho | `295` | 120g flour 00 dough + 100g beef brisket/shank + 40g mushroom + 50g passata/spices + 60g mozzarella + 5ml EVOO | `48,9` | **`16,6%`** | Pizzetta 20cm spec + VN beef/cheese [T2] |
-| Margherita | `235` | 120g flour 00 dough + 60g passata + 90g mozzarella + 5g basil + 10ml EVOO | `31,2` | **`13,3%`** | Margherita 20cm spec + B2B VN [T2] |
-| Spicy Sausage | `260` | 120g flour 00 dough + 60g passata + 15ml vodka + 70g Italian sausage + 80g mozzarella + 3g chili + 3g basil + 5ml EVOO | `48,3` | **`18,6%`** | Pizzetta 20cm spec + Nguyên Hà/Kamereo [T2] |
+| Bò Kho | `295` | Frozen premium savory proxy: Pizza 4P's trần vị mặn/hải sản (285–315g = 176.040 đ) + nướng lại | `176,0` | **`59,7%`** | Pizza 4P's frozen retail [T2] |
+| Margherita | `235` | Frozen Margherita proxy: Pizza 4P's Shopee Mall (267g = 130.680 đ) + nướng lại | `130,7` | **`55,6%`** | Pizza 4P's frozen retail [T2] |
+| Spicy Sausage | `260` | Frozen Salami/Sausage proxy: Pizza 4P's Shopee Mall (285g = 142.020 đ) + nướng lại | `142,0` | **`54,6%`** | Pizza 4P's frozen retail [T2] |
 
 ### 3.12. Bar Bites & Fresh
 
@@ -247,28 +247,28 @@
 
 ---
 
-## 4. Top 8 Món Active Có COGS % Cao Nhất (Cần Soi Trong Menu Engineering)
+## 4. Top 10 Món Có COGS % Cao Nhất (`v1.2`)
 
 | Hạng | Món | Danh mục | Giá bán | Giá vốn | COGS % | Vấn đề chính |
 | :-: | :--- | :--- | :---: | :---: | :---: | :--- |
 | 1 | `Veuve Guillot Brut (GLS)` | Wine & Bubbles (GLS) | `170k` | `125,0k` | **`73,5%`** | Giá lẻ VN `570–680k/chai`; bán `170k/ly` 150ml -> nghi nhận giá Horeca sâu hoặc mồi đồng giá |
-| 2 | `Junbucha: Salted Apricots` | Junbucha | `120k` | `78,5k` | **`65,4%`** | Hộp 6 `Necta` `72–85k/chai 330ml`; cần kiểm tra giá sỉ Horeca hoặc dùng chai `750ml` |
-| 3 | `Junbucha: Kumquat Jasmine` | Junbucha | `120k` | `78,5k` | **`65,4%`** | Tương tự trên |
-| 4 | `Junbucha: Lychee Osmanthus` | Junbucha | `120k` | `78,5k` | **`65,4%`** | Cần xác nhận SKU vị `Lychee Osmanthus` có phải của Necta không |
-| 5 | `Veuve Guillot Brut (BTL)` | Wine & Bubbles (BTL) | `1010k` | `625,0k` | **`61,9%`** | Bán `1.010k` trong khi lẻ VN đã `570–680k` (biên rất mỏng so với vang trắng/đỏ `28–37%`) |
-| 6 | `Monkey 47` | Straight Pour | `300k` | `157,7k` | **`52,6%`** | Chai **`500ml`** (`1,5–2,0 tr`); nếu rót `30ml` thay vì `45ml` -> COGS hạ về **`35,0%`** |
-| 7 | `Botter Spumante Brut (BTL)` | Wine & Bubbles (BTL) | `1140k` | `575,0k` | **`50,4%`** | Bán `1.140k` trên nền giá lẻ VN `550–600k` |
-| 8 | `Apple Juice (fresh)` | Juice | `65k` | `31,0k` | **`47,7%`** | Ép tươi cần `~0,65kg` táo/ly; nếu dùng hộp `Ceres` `220ml` -> COGS tụt về **`22,9%`** |
+| 2 | `Bolognese` | Food (Apero Pasta) | `195k` | `143,1k` | **`73,4%`** | Tham chiếu 4P's Bolognese đông lạnh `143,10k` *(B2B `-30%`: `100,2k` = `51,4%`; `-40%`: `85,9k` = `44,0%`)* |
+| 3 | `Spicy Vodka` | Food (Apero Pasta) | `205k` | `143,1k` | **`69,8%`** | Tham chiếu 4P's Bolognese đông lạnh `143,10k` *(B2B `-30%`: `48,9%`)* |
+| 4 | `Truffle Pici` | Food (Apero Pasta) | `205k` | `143,1k` | **`69,8%`** | Tham chiếu 4P's `143,10k` — vị truffle thực tế có thể đắt hơn |
+| 5 | `Pici Pesto` | Food (Apero Pasta) | `205k` | `143,1k` | **`69,8%`** | Tham chiếu 4P's `143,10k` *(B2B `-30%`: `48,9%`)* |
+| 6 | `Junbucha: Salted Apricots` | Junbucha | `120k` | `78,5k` | **`65,4%`** | Hộp 6 `Necta` `72–85k/chai 330ml`; cần kiểm tra giá sỉ Horeca hoặc dùng chai `750ml` |
+| 7 | `Junbucha: Kumquat Jasmine` | Junbucha | `120k` | `78,5k` | **`65,4%`** | Tương tự trên |
+| 8 | `Junbucha: Lychee Osmanthus` | Junbucha | `120k` | `78,5k` | **`65,4%`** | Cần xác nhận SKU vị `Lychee Osmanthus` có phải của Necta không |
+| 9 | `Veuve Guillot Brut (BTL)` | Wine & Bubbles (BTL) | `1010k` | `625,0k` | **`61,9%`** | Bán `1.010k` trong khi lẻ VN đã `570–680k` |
+| 10 | `Bò Kho` | Food (Apero Pizzetta) | `295k` | `176,0k` | **`59,7%`** | Tham chiếu trần Pizza 4P's đông lạnh `176,04k` *(B2B `-30%`: `123,2k` = `41,8%`)* |
 
 ---
 
 ## 5. Ma Trận Tỷ Trọng Doanh Thu (`[T3: Assumption]` — 15 Danh Mục, Tổng = `100%`)
 
-*(Chưa có dữ liệu POS thật của CUR8; dựng 4 kịch bản để khoanh vùng COGS gộp thực tế và cho phép bạn thay số trực tiếp khi có báo cáo bán hàng.)*
-
-| Danh mục | COGS TB *(base)* | A. Cafe-Heavy | B. Balanced Hybrid | C. Night Bar-Heavy | D. Food & Apero-Strong |
+| Danh mục | COGS TB *(v1.2)* | A. Cafe-Heavy | B. Balanced Hybrid | C. Night Bar-Heavy | D. Food & Apero-Strong |
 | :--- | :---: | :---: | :---: | :---: | :---: |
-| Signature Cocktail | `31,8%` | `10%` | `12%` | `14%` | `9%` |
+| Signature Cocktail | `29,3%` | `10%` | `12%` | `14%` | `9%` |
 | Classic Cocktail | `22,2%` | `10%` | `13%` | `15%` | `9%` |
 | Mocktail | `5,5%` | `3%` | `3%` | `2%` | `2%` |
 | Straight Pour | `23,7%` | `4%` | `7%` | `10%` | `5%` |
@@ -277,33 +277,38 @@
 | Wine & Bubbles (BTL) | `38,3%` | `3%` | `4%` | `6%` | `7%` |
 | RTD & Beer | `13,9%` | `4%` | `4%` | `4%` | `3%` |
 | Junbucha | `65,4%` | `2%` | `2%` | `1%` | `1%` |
-| Food (Apero Pasta) | `23,1%` | `5%` | `6%` | `3%` | `12%` |
-| Food (Apero Pizzetta) | `16,1%` | `4%` | `4%` | `3%` | `8%` |
+| Food (Apero Pasta) | `70,7%` | `5%` | `6%` | `3%` | `12%` |
+| Food (Apero Pizzetta) | `56,6%` | `4%` | `4%` | `3%` | `8%` |
 | Bar Bites & Fresh | `27,8%` | `7%` | `8%` | `6%` | `12%` |
 | Bakery | `35,2%` | `8%` | `4%` | `2%` | `4%` |
 | Juice | `24,4%` | `6%` | `3%` | `2%` | `3%` |
 | Coffee & Tea | `10,6%` | `25%` | `14%` | `6%` | `12%` |
 | **Tổng tỷ trọng** | — | **`100%`** | **`100%`** | **`100%`** | **`100%`** |
 
-## 6. Kết Quả Blended COGS % & Ngưỡng Doanh Thu Cập Nhật Cho CUR8
+## 6. Kết Quả Blended COGS % & Ngưỡng Doanh Thu Cập Nhật Cho CUR8 (`v1.2`)
 
-*(Dùng định phí mới nhất từ [`05-breakeven-and-labor-analysis.md`](./05-breakeven-and-labor-analysis.md): tiền mặt **`227,96 tr/tháng`**, EBIT gồm khấu hao `2 tỷ / 36 th` **`283,52 tr/tháng`**, quỹ lương Loaded **`126,86 tr`** với Barista FT `6 tr`, mở **`26 ngày/tháng`**.)*
+*(Định phí từ [`05-breakeven-and-labor-analysis.md`](./05-breakeven-and-labor-analysis.md): tiền mặt **`227,96 tr/tháng`**, EBIT gồm khấu hao `2 tỷ / 36 th` **`283,52 tr/tháng`**, Loaded Labor **`126,86 tr`** với Barista FT `6 tr`, mở **`26 ngày/tháng`**.)*
 
-| Kịch bản | **COGS % thuần** *(web VN)* | Horeca `-15%` rượu/vang | **Stress** *(+2pp hao hụt/bao bì +15pp Apero)* | Hòa vốn tiền mặt *(EBITDA=0)* | **Hòa vốn EBIT** *(36 th, Base)* | DT/ngày *(EBIT=0)* | Prime Cost @ BE | Payback `24 th` | EBIT `10%` | EBIT `15%` |
+| Kịch bản | **COGS % `v1.2`** *(web VN + 4P's lẻ)* | Nếu Horeca `-15%` rượu & B2B `-30%` Apero | Hòa vốn tiền mặt *(EBITDA=0)* | **Hòa vốn EBIT** *(36 th, `v1.2`)* | Hòa vốn EBIT *(B2B)* | DT/ngày *(Base)* | Prime Cost @ BE *(Base)* | Payback `24 th` | EBIT `10%` | EBIT `15%` |
 | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| A. Cafe-Heavy *(ban ngày gánh)* | **`23,7%`** | `22,0%` | `27,0%` | `298,7 tr` | **`371,4 tr`** | `14,29 tr` | `57,8%` | `407,8 tr` | `427,4 tr` | `462,3 tr` |
-| B. Balanced Hybrid *(cân bằng ngày–đêm)* | **`25,7%`** | `23,3%` | `29,2%` | `306,7 tr` | **`381,4 tr`** | `14,67 tr` | `58,9%` | `418,8 tr` | `440,7 tr` | `477,8 tr` |
-| C. Night Bar-Heavy *(Sound Lab T6–T7 gánh)* | **`27,6%`** | `24,5%` | `30,5%` | `315,0 tr` | **`391,7 tr`** | `15,07 tr` | `60,0%` | `430,1 tr` | `454,5 tr` | `494,1 tr` |
-| D. Food & Apero-Strong *(tối ăn + uống)* | **`25,9%`** | `23,8%` | `30,9%` | `307,5 tr` | **`382,5 tr`** | `14,71 tr` | `59,0%` | `420,0 tr` | `442,2 tr` | `479,5 tr` |
+| A. Cafe-Heavy *(ban ngày gánh)* | **`27,4%`** | `24,1%` | `314,1 tr` | **`390,6 tr`** | `373,6 tr` | `15,02 tr` | `59,9%` | `428,9 tr` | `453,0 tr` | `492,4 tr` |
+| B. Balanced Hybrid *(cân bằng ngày–đêm)* | **`29,8%`** | `25,6%` | `324,9 tr` | **`404,1 tr`** | `381,2 tr` | `15,54 tr` | `61,2%` | `443,7 tr` | `471,2 tr` | `514,0 tr` |
+| C. Night Bar-Heavy *(Sound Lab T6–T7 gánh)* | **`29,9%`** | `25,7%` | `325,3 tr` | **`404,5 tr`** | `381,4 tr` | `15,56 tr` | `61,3%` | `444,2 tr` | `471,9 tr` | `514,7 tr` |
+| D. Food & Apero-Strong *(tối ăn + uống)* | **`34,6%`** | `28,7%` | `348,6 tr` | **`433,5 tr`** | `397,6 tr` | `16,67 tr` | `63,9%` | `476,0 tr` | `511,8 tr` | `562,5 tr` |
 
-### Kiểm tra nhanh tác động Stress & Khuyến mãi
-- **Ở kịch bản `B. Balanced Hybrid` — nếu bị chiết khấu bình quân `10%`** *(do `Happy Hour 17:00` / `Game Hour` mua 2 tặng 1)* mà định lượng nguyên liệu không đổi: `COGS %` vọt từ **`25,7%`** lên **`28,5%`**, kéo **Hòa vốn EBIT** từ **`381,4 tr`** lên **`396,6 tr`** (`15,25 tr/ngày`).
-- **Ở kịch bản `D. Food & Apero-Strong` — nếu CUR8 phải nhập bán thành phẩm từ Apero (`+15 pp` COGS đồ ăn) cộng `+2 pp` hao hụt/bao bì:** `COGS %` lên **`30,9%`**, kéo **Hòa vốn EBIT** lên **`410,2 tr/tháng`** (`15,78 tr/ngày`).
-- **So sánh với giả định cũ `COGS = 25%` trong file `05`:** Khi tính bottom-up **không chế số** từ công thức thật + giá VN công khai, 4 kịch bản đều rơi vào vùng **`23,7% – 27,6%`** *(chưa cộng markup Apero / hao hụt / khuyến mãi)*. Hai biến số có thể **phá vỡ** vùng `25%` mạnh nhất là **(1) cơ chế giá hợp tác với Apero** và **(2) mức giảm trừ doanh thu từ `Happy Hour` / `Game Hour`**, cộng thêm **cát-xê DJ/Live Band** chưa có trong `156,66 tr` fixed cost.
+### Đối chiếu qua 3 phiên bản (`v1.0` → `v1.1` → `v1.2`, kịch bản `B. Balanced Hybrid`)
+- `v1.0` *(Pizzetta + Pasta tự nấu)*: COGS `25,7%` → BE EBIT `381,4 tr`
+- `v1.1` *(Pizzetta đông lạnh 4P's, `LEAVE ME ALONE` active)*: COGS `27,0%` → BE EBIT `388,3 tr`
+- **`v1.2` *(cả Pizzetta & Pasta đông lạnh 4P's lẻ)*:** COGS **`29,8%`** → BE EBIT **`404,1 tr`** (`15,54 tr/ngày`)
+- **`v1.2` *(nếu Horeca `-15%` rượu + B2B `-30%` Apero)*:** COGS **`25,6%`** → BE EBIT **`381,2 tr`** (`14,66 tr/ngày`)
+- **Nếu thêm giảm giá bình quân `10%`** *(Happy Hour / Game Hour mua 2 tặng 1)*: Base **`33,2%`** (BE EBIT **`424,1 tr`**) · B2B **`28,5%`** (BE EBIT **`396,4 tr`**).
 
-## 7. Hạn Chế & 5 Câu Hỏi Field Check Quan Trọng Nhất Để Khóa Số Thật
-1. **Apero:** CUR8 tự nấu từ nguyên liệu thô (`~16–23%` COGS) hay nhập bán thành phẩm/chia doanh thu (`~35–50%+`)?
-2. **Định lượng rót thực tế:** Straight pour `30ml` / `45ml` / `50ml`? Wine `GLS` `120ml` / `150ml`? `Tonic` là `Schweppes` (`~7,4k`) hay `Fever-Tree` (`~46k`)?
+### Lưu ý chiến lược từ mô hình `v1.2`
+- **Mảng `APERO` đông lạnh (`57%–71%` giá lẻ / `40%–50%` ước B2B)** bản chất là **món giữ khách (*traffic/dwell-time retainer*: *"so you never, really, have to leave"*)**, **không phải món gánh biên lãi** — tiền lời thật đến từ **cocktail (`5–29%`), straight pour (`20–24%`), cafe sáng (`10,6%`) và bia/soft drink (`14%`)**. Nếu kịch bản **D (`Food & Apero-Strong`)** chiếm ưu thế mà không có chiết khấu B2B tốt, COGS toàn quán vọt lên **`34,6%`** (BE EBIT **`433,5 tr`**)!
+
+## 7. 5 Câu Hỏi Field Check Quan Trọng Nhất Để Khóa Số Thật
+1. **Giá nhập B2B chính xác từ Apero** cho 3 món `Pizzetta` & 4 món `Pasta` đông lạnh (đặc biệt `Truffle Pici`).
+2. **Định lượng rót thực tế:** Straight pour `30ml` / `45ml` / `50ml`? Wine `GLS` `120ml` / `150ml`? `Tonic` là `Schweppes` hay `Fever-Tree`?
 3. **Cà phê & sữa sáng:** Hạt rang `195k/kg` hay specialty `350–450k/kg`? Sữa mặc định là `Dalatmilk` hay `Meiji`?
 4. **Hóa đơn `Happy Hour` / `Game Hour` & `POS mix`:** Tỷ trọng thật giữa 15 danh mục + % giảm giá bình quân trên Net Sales.
-5. **Giá Horeca thực tế:** Mức chiết khấu của NPP rượu/vang (đặc biệt `Veuve Guillot`, `Botter`, `Monkey 47`, `Reyka`) và `Junbucha Necta`.
+5. **Giá Horeca thực tế:** Chiết khấu NPP rượu/vang (`Veuve Guillot`, `Botter`, `Monkey 47`, `Reyka`) và `Junbucha Necta`.

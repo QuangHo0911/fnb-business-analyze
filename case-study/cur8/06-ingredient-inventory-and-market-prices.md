@@ -72,14 +72,14 @@
 | :-: | :--- | :--- | :--- | :--- |
 | 1 | Liqueur/Bitter | `Amaretto` | `JAZZ AFTER DARK` | Chưa rõ hãng |
 | 2 | Liqueur/Bitter | `Lemon Bitter`, `Cherry Bitter` | `HONEY, I'M OFFLINE`, `LEAVE ME ALONE` | Chưa rõ hãng |
-| 3 | Trà & thảo mộc (Bar) | `Lapsang souchong` *(gạch ngang)*, `hibiscus`, `lemongrass`, `sakura`, `mint`, `thyme`, `kaffir lime`, `vanilla`, `dried chilli`, `ginger`, `cinnamon`, `salted kumquat` | Signature Cocktails & Mocktails | Chưa rõ tươi/khô, hãng |
+| 3 | Trà & thảo mộc (Bar) | `Lapsang souchong` *(đang bán)*, `hibiscus`, `lemongrass`, `sakura`, `mint`, `thyme`, `kaffir lime`, `vanilla`, `dried chilli`, `ginger`, `cinnamon`, `salted kumquat` | Signature Cocktails & Mocktails | Chưa rõ tươi/khô, hãng |
 | 4 | Trái cây / ép (Bar) | `lime juice`, `apple juice`, `rambutan juice`, `blood orange`, `mandarin`, `mango`, `pineapple`, `lychee`, `kumquat`, `coconut`, `honey`, `egg white`, `soda water` | Signature Cocktails & Mocktails | Chưa rõ tươi hay đóng hộp/purée |
 | 5 | Nền pha sẵn (Bar) | `ginger honey shrub`, `cinnamon blood orange syrup`, `mandarin jasmine cordial`, `peach sakura shrub`, `carbonated coconut jasmine` | Signature Cocktails | Chưa rõ tự làm hay mua sẵn |
 | 6 | Nước ép (Day) | `orange`, `apple`, `cranberry`, `pineapple`, `lemon` | Juices (`65k`) | Chưa rõ ép tươi hay hộp |
 | 7 | Trà nóng (Day) | `Earl Grey`, `Jasmine` | Coffee & Tea (`85k`) | Chưa rõ hãng trà |
 | 8 | Nền café (Day) | `coffee`, `chocolate`, `coconut`, `salt`, `chocolate syrup`, `caramel syrup`, `flavour syrup` | Coffee & Tea, Add-ons | Chưa rõ roaster, hãng syrup/cacao |
-| 9 | Pasta (`APERO`) | `beef`, `tomato sauce`, `penne`, `vodka sauce`, `handmade pici`, `cream truffle sauce`, `pesto sauce` + bản chay | 4 món Pasta | Chưa rõ bán thành phẩm hay tự nấu |
-| 10 | Pizzetta (`APERO`) | `beef stew (bò kho)`, `mushroom`, `tomato`, `basil`, `mozzarella`, `vodka`, `sausages`, `chilli` | 3 món Pizzetta | Chưa rõ đế bánh, loại phô mai/xúc xích |
+| 9 | Pasta (`APERO`) | Bánh/mì **đông lạnh nhập từ Apero** *(đính chính 28/12/2026)* — gồm `Bolognese`, `Spicy Vodka`, `Truffle Pici`, `Pici Pesto` | 4 món Pasta | Chưa có giá B2B Apero (tạm dùng giá bán lẻ **Pizza 4P's Bolognese đông lạnh `365g = 143,10k`** ở file `07`) |
+| 10 | Pizzetta (`APERO`) | Bánh **đông lạnh nhập từ Apero về nướng lại** *(đính chính 28/12/2026)* — gồm `Bò Kho`, `Margherita`, `Spicy Sausage` | 3 món Pizzetta | Chưa có giá B2B Apero (tạm dùng giá bán lẻ **Pizza 4P's đông lạnh** ở file `07`) |
 | 11 | NCC nội bộ | `Phương Hà`, `Nguyên Hà`, đá viên giao ngoài | Bar / Bếp *(từ transcript nội bộ)* | Chưa rõ SKU mua từ từng bên |
 
 ---

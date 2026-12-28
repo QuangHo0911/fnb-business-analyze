@@ -1,6 +1,6 @@
 page,section,item_name,serving_or_notes,price_vnd_k,status,source_file
 1,SOUNDLAB Signature Cocktails,"HONEY, I'M OFFLINE","Bold · Spiced · Warm | Monkey Shoulder Whisky / Ginger Honey shrub / Cinnamon Blood Orange Syrup / Dried Chilli / Lemon Bitter / Lime Juice",250,active,menu-page-01.png
-1,SOUNDLAB Signature Cocktails,"LEAVE ME ALONE","Smoky · Floral · Citrus | Lapsang souchong-infused Lunazul blanco Tequila / Mandarin Jasmine Cordial / Apple juice / Salted Kumquat Foam / Cherry bitter / Lime Juice",230,strikethrough_on_menu,menu-page-01.png
+1,SOUNDLAB Signature Cocktails,"LEAVE ME ALONE","Smoky · Floral · Citrus | Lapsang souchong-infused Lunazul blanco Tequila / Mandarin Jasmine Cordial / Apple juice / Salted Kumquat Foam / Cherry bitter / Lime Juice (strikethrough is design style; still sold)",230,active,menu-page-01.png
 1,SOUNDLAB Signature Cocktails,"STONE FREE","Fruity · Bright · Freshing | Hendrick's Another Gin / Mancino bianco vermouth / Giffard Apricot Liqueur / Rambutan Juice / Peach Sakura Shurb [sic] / Kaffir lime / Lime Juice / Soda Water",250,active,menu-page-01.png
 1,SOUNDLAB Signature Cocktails,"JAZZ AFTER DARK","Bitter · Nutty · Floral | Campari / coffee-infused Mancino rosso vermouth / Amaretto / Carbonated Coconut Jasmine",230,active,menu-page-01.png
 2,Classic Cocktails,"Old Fashioned","Classic (note: After something else? Ask our crew!)",220,active,menu-page-02.png
