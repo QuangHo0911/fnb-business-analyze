@@ -1,12 +1,12 @@
 # Cập Nhật Mô Hình Recipe COGS v2 (`50 ml` Pour, Happy Hour `450k++` & Game Hour `2+1`): CUR8 Saigon
 
 **Ngày cập nhật:** 28/12/2026 *(v2.0 — áp dụng đầy đủ các tham số chốt của người dùng trên nền [`06-ingredient-inventory-and-market-prices.md`](./06-ingredient-inventory-and-market-prices.md) và [`07-full-menu-recipe-cogs-and-mix.md`](./07-full-menu-recipe-cogs-and-mix.md))*  
-**Dữ liệu CSV v2:** [`data/cur8-recipe-cogs-v2.csv`](./data/cur8-recipe-cogs-v2.csv) (**107/107 dòng `active`**, 19 cột, `0` ô trống/`NaN`, `0` giá trị âm; giữ nguyên [`data/cur8-recipe-cogs.csv`](./data/cur8-recipe-cogs.csv) bản v1 để đối chiếu lịch sử).
+**Dữ liệu CSV v2:** [`data/cur8-recipe-cogs-v2.csv`](./data/cur8-recipe-cogs-v2.csv) (**107/107 dòng `active`**, 18 cột, `0` ô trống/`NaN`, `0` giá trị âm; giữ nguyên [`data/cur8-recipe-cogs.csv`](./data/cur8-recipe-cogs.csv) bản v1 để đối chiếu lịch sử).
 
 > **Tầng bằng chứng & phạm vi mô hình:**
 > - **`[T1: Fact]`**: Giá niêm yết trên 7 trang menu gốc (chưa VAT & SC), định lượng chuẩn IBA cho Classic Cocktail (`iba-world.com`), khung giờ & cơ chế khuyến mãi xác nhận từ người dùng (`Happy Hour 17:00–19:00` combo `450k++` Wine & Pizza; `Game Hour 20:00–22:00` mua 2 tặng 1 Classic & Signature mọi ngày mở cửa T3–CN).
 > - **`[T2: Proxy]`**: Giá bán lẻ/B2B thị trường Việt Nam đã kiểm chứng tại `06` và `07` (giữ nguyên giá bán lẻ đông lạnh **Pizza 4P's** cho Pizzetta/Pasta). Không mô hình hóa hay trích dẫn hóa đơn nhà cung cấp chưa kiểm chứng.
-> - **`[T3: Assumption]`**: Tỷ trọng doanh thu 15 danh mục (`A/B/C/D`), tỷ lệ thâm nhập khuyến mãi (`Moderate` / `Heavy`), chiết khấu sỉ `B2B` (`-15%` rượu/vang, `-30%` Apero đông lạnh) và phạm vi chi tiết của combo `450k++` (`2 ly` vs `1 chai`).
+> - **`[T3: Assumption]`**: Tỷ trọng doanh thu 15 danh mục (`A/B/C/D`), tỷ lệ thâm nhập khuyến mãi (`Moderate` / `Heavy`) và chiết khấu sỉ `B2B` (`-15%` rượu/vang, `-30%` Apero đông lạnh). *(Cập nhật 31/12/2026: đã chốt combo `450k++` là **Phương án A — `2 ly Wine + 1 Pizza`**.)*
 
 ---
 
@@ -62,13 +62,13 @@ Trong bản `v2.0 Base`, **8 Classic giữ đúng định lượng IBA** và **4
 
 ---
 
-## 3. CẢNH BÁO PHÁP Y (PROMO 1): Happy Hour `17:00 – 19:00` — Combo `450k++` Wine & Pizza
+## 3. Phân Tích Promo 1: Happy Hour `17:00 – 19:00` — Combo `450k++` Wine & Pizza *(Chốt Phương án A)*
 
 **Doanh thu thuần (Net Revenue) mỗi combo:** **`450,00k`** (chưa VAT & SC; ghi chú: ở mức giả định phổ biến Q.1 `5% SC + 8% VAT`, khách thực trả `450 × 1,05 × 1,08 = 510,30k`).
 
-Do chưa có ảnh tờ rơi xác nhận chữ `"Wine"` trong combo là **`2 ly` (`GLS`, `300 ml`)** hay **`1 chai` (`BTL`, `750 ml`)**, bảng dưới kiểm thử **đầy đủ cả 2 phương án** trên 3 dòng rượu nhà (`GLS = 170k`, `BTL = 1.010k`) và cả 3 loại `Pizzetta` (giá bán lẻ Pizza 4P's đông lạnh + cột độ nhạy `B2B`: `-15%` vang, `-30%` Apero).
+**Đã chốt (`31/12/2026`):** Combo `"Wine & Pizza"` `450k++` áp dụng **Phương án A — `2 ly Wine (150 ml × 2 = 300 ml)` + 1 Pizza** *(giá lẻ cộng lại `575–635k`, giảm **`21,7%–29,1%`**)*. Bảng dưới tính trên 3 dòng rượu nhà (`GLS = 170k`) và cả 3 loại `Pizzetta` (giá bán lẻ Pizza 4P's đông lạnh + cột độ nhạy `B2B`: `-15%` vang, `-30%` Apero).
 
-### 3.1. Phương án A — **`2 ly Wine (150 ml × 2 = 300 ml)` + 1 Pizza** *(giá lẻ cộng lại `575–635k`, giảm **`21,7%–29,1%`**)*
+### 3.1. Phương án A *(đã chốt)* — **`2 ly Wine (150 ml × 2 = 300 ml)` + 1 Pizza**
 
 | Tổ hợp Combo `450k++` | Giá niêm yết *(k)* | Giảm giá *(vs menu)* | COGS lẻ *(k)* | **COGS % *(lẻ)*** | Lãi gộp *(k)* | COGS `B2B` *(k)* | `B2B` COGS % |
 | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
@@ -81,22 +81,9 @@ Do chưa có ảnh tờ rơi xác nhận chữ `"Wine"` trong combo là **`2 ly`
 | *TB `2 GLS Torre Oria` + 1 Pizza TB* | *`603,3`* | *`25,4%`* | *`298,58`* | ***`66,35%`*** | *`+151,42`* | *`231,36`* | *`51,41%`* |
 | *TB `3 loại vang` + 1 Pizza TB* | *`603,3`* | *`25,4%`* | *`332,25`* | ***`73,83%`*** | *`+117,75`* | *`259,97`* | *`57,77%`* |
 
-### 3.2. Phương án B — **`1 chai Wine (750 ml)` + 1 Pizza** *(giá lẻ cộng lại `1.245–1.305k`, giảm **`63,9%–65,5%`**)*
-
-| Tổ hợp Combo `450k++` | Giá niêm yết *(k)* | Giảm giá *(vs menu)* | COGS lẻ *(k)* | **COGS % *(lẻ)*** | Lãi gộp *(k)* | COGS `B2B` *(k)* | `B2B` COGS % |
-| :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| `1 BTL Torre Oria SB/CS` + `Margherita` | `1.245` | `63,9%` | `503,18` | **`111,8%`** | **`-53,18`** | `408,10` | `90,7%` |
-| `1 BTL Torre Oria SB/CS` + `Spicy Sausage` | `1.270` | `64,6%` | `514,52` | **`114,3%`** | **`-64,52`** | `416,04` | `92,5%` |
-| `1 BTL Torre Oria SB/CS` + `Bò Kho` | `1.305` | `65,5%` | `548,54` | **`121,9%`** | **`-98,54`** | `439,85` | `97,7%` |
-| `1 BTL Veuve Guillot Brut` + `Margherita` | `1.245` | `63,9%` | `755,68` | **`167,9%`** | **`-305,68`** | `622,73` | `138,4%` |
-| `1 BTL Veuve Guillot Brut` + `Spicy Sausage` | `1.270` | `64,6%` | `767,02` | **`170,4%`** | **`-317,02`** | `630,66` | `140,1%` |
-| `1 BTL Veuve Guillot Brut` + `Bò Kho` | `1.305` | `65,5%` | `801,04` | **`178,0%`** | **`-351,04`** | `654,48` | `145,4%` |
-| *TB `1 BTL Torre Oria` + 1 Pizza TB* | *`1.273,3`* | *`64,7%`* | *`522,08`* | ***`116,02%`*** | ***`-72,08`*** | *`421,33`* | *`93,63%`* |
-| *TB `1 BTL Veuve Guillot` + 1 Pizza TB* | *`1.273,3`* | *`64,7%`* | *`774,58`* | ***`172,13%`*** | ***`-324,58`*** | *`635,96`* | *`141,32%`* |
-
-> **Phát hiện pháp y trọng yếu (`[T3: Assumption]` — bắt buộc kiểm tra tại quầy):**
-> - Nếu `450k++` thực sự là **`1 chai + 1 Pizza`**, quán **lỗ gộp ngay trên từng combo** (`-53k` đến `-351k`/combo theo giá lẻ; kể cả khi có chiết khấu `B2B`, `Torre Oria` vẫn ngốn **`90,7%–97,7%`** doanh thu — chỉ còn `10k–42k` gánh lương, điện, mặt bằng — còn `Veuve Guillot` lỗ **`-173k` đến `-204k`**). Thậm chí `Botter Spumante` (dù không bán theo ly) cộng `Margherita` cũng lên tới `705,68k` (`156,8%`).
-> - Với mức giảm hợp lý **`21,7%–29,1%`**, bản chất vận hành của `450k++` rất nhiều khả năng là **`2 ly house wine (Torre Oria) + 1 Pizzetta`** (`COGS 62,2%–72,2%` lẻ; `48,5%–55,5%` B2B), dùng để lấp đầy khung giờ chết `17:00–19:00`. Nếu quầy cho phép chọn `2 ly Veuve Guillot` hoặc `1 chai` nguyên, đây là **lỗ hổng biên lợi nhuận lớn nhất của toàn bộ menu CUR8**.
+> **Lưu ý quản trị biên lợi nhuận:**
+> - Với mức giảm **`21,7%–29,1%`**, combo `2 ly house wine (Torre Oria) + 1 Pizzetta` giữ được lãi gộp `+125k` đến `+170k`/combo (`COGS 62,2%–72,2%` lẻ; `48,5%–55,5%` B2B), phù hợp để lấp khung giờ `17:00–19:00`.
+> - Nếu quầy cho phép chọn **`2 ly Veuve Guillot Brut`**, biên lãi gộp co rất mạnh (chỉ còn `+24k` đến `+69k`/combo ở giá lẻ, `COGS 84,6%–94,7%`) — cần kiểm tra xem có loại trừ `Veuve Guillot` (và `Bò Kho`) khỏi combo hay không.
 
 ---
 
@@ -166,11 +153,8 @@ $$\text{Blended COGS\%} = (1 - h) \cdot \sum_{k=1}^{15} w_k \cdot c_k^{(g)} + h 
 | **No promo** *(sàn — `0% GH`, `0% HH`)* | **`27,52%`** | **`30,02%`** | **`30,18%`** | **`34,73%`** |
 | **Moderate — `HH 2 GLS Torre Oria`** *(`25% GH`, `5% HH`)* | **`30,08%`** | **`32,60%`** | **`32,87%`** | **`36,86%`** |
 | Moderate — `HH 2 GLS 3-wine avg` *(`25% GH`, `5% HH`)* | `30,45%` | `32,97%` | `33,24%` | `37,24%` |
-| Moderate — **`HH 1 BTL Torre Oria`** *(`25% GH`, `5% HH`)* | `32,56%` | `35,08%` | `35,35%` | `39,35%` |
 | **Heavy — `HH 2 GLS Torre Oria`** *(`45% GH`, `10% HH`)* | **`32,45%`** | **`34,95%`** | **`35,30%`** | **`38,83%`** |
 | Heavy — `HH 2 GLS 3-wine avg` *(`45% GH`, `10% HH`)* | `33,20%` | `35,70%` | `36,05%` | `39,58%` |
-| Heavy — **`HH 1 BTL Torre Oria`** *(`45% GH`, `10% HH`)* | **`37,42%`** | **`39,92%`** | **`40,27%`** | **`43,80%`** |
-| Heavy — **`HH 1 BTL Veuve Guillot`** *(`45% GH`, `10% HH`)* | `43,03%` | `45,53%` | `45,88%` | `49,41%` |
 
 *Biến thiên thuần `v1.2` → `v2.0` (chưa tính promo, do `Straight Pour 45 → 50 ml`):* `A`: `27,4% → 27,52%` (`+0,12 pp`); `B`: `29,8% → 30,02%` (`+0,22 pp`); `C`: `29,9% → 30,18%` (`+0,28 pp`); `D`: `34,6% → 34,73%` (`+0,13 pp`).
 
@@ -181,12 +165,8 @@ $$\text{Blended COGS\%} = (1 - h) \cdot \sum_{k=1}^{15} w_k \cdot c_k^{(g)} + h 
 | **No promo** *(`0% GH`, `0% HH`)* | `24,20%` | `25,78%` | `25,89%` | `28,80%` |
 | **Moderate — `HH 2 GLS Torre Oria`** *(`25% GH`, `5% HH`)* | `26,08%` | `27,72%` | `27,93%` | `30,41%` |
 | Moderate — `HH 2 GLS 3-wine avg` *(`25% GH`, `5% HH`)* | `26,40%` | `28,04%` | `28,24%` | `30,72%` |
-| Moderate — `HH 1 BTL Torre Oria` *(`25% GH`, `5% HH`)* | `28,19%` | `29,83%` | `30,04%` | `32,52%` |
-| Moderate — `HH 1 BTL Veuve Guillot` *(`25% GH`, `5% HH`)* | `30,58%` | `32,21%` | `32,42%` | `34,90%` |
 | **Heavy — `HH 2 GLS Torre Oria`** *(`45% GH`, `10% HH`)* | `27,82%` | `29,46%` | `29,74%` | `31,87%` |
 | Heavy — `HH 2 GLS 3-wine avg` *(`45% GH`, `10% HH`)* | `28,45%` | `30,10%` | `30,37%` | `32,51%` |
-| Heavy — `HH 1 BTL Torre Oria` *(`45% GH`, `10% HH`)* | `32,04%` | `33,68%` | `33,96%` | `36,09%` |
-| Heavy — `HH 1 BTL Veuve Guillot` *(`45% GH`, `10% HH`)* | `36,81%` | `38,45%` | `38,73%` | `40,86%` |
 
 ### 6.3. Độ nhạy phụ: Classic/Signature nền `50 ml` & quy đổi `GH` theo **số lượng ly**
 
@@ -202,18 +182,16 @@ $$\text{Blended COGS\%} = (1 - h) \cdot \sum_{k=1}^{15} w_k \cdot c_k^{(g)} + h 
 - Sàn **No Promo:** **`30,02%`**
 - Chỉ **Game Hour `2+1`** (`25%` DT cocktail): **`30,82%`** *(`+0,80 pp`)* · (`45%` DT cocktail): **`31,46%`** *(`+1,44 pp`)*
 - Chỉ **Happy Hour `450k++` (`2 GLS Torre`)** (`5%` DT): **`31,84%`** *(`+1,82 pp`)* · (`10%` DT): **`33,65%`** *(`+3,63 pp`)*
-- Chỉ **Happy Hour `450k++` (`1 BTL Torre`)** (`5%` DT): **`34,32%`** *(`+4,30 pp`)* · (`10%` DT): **`38,62%`** *(`+8,60 pp`)*
 
-*Nhận xét vận hành:* Trên tổng COGS quán, **cấu trúc combo Happy Hour `450k++` gây biến động mạnh gấp 2–3 lần Game Hour `2+1`**. Chỉ `10%` doanh thu rơi vào combo `1 BTL Torre Oria + Pizza` đủ đẩy COGS toàn quán vọt gần `+9 pp` (`30,0% → 38,6%`).
+*Nhận xét vận hành:* Trên tổng COGS quán, **tỷ trọng combo Happy Hour `450k++` (`2 GLS Torre Oria`) gây biến động mạnh hơn Game Hour `2+1`** (`+1,82 pp` ở `5%` DT và `+3,63 pp` ở `10%` DT, so với `+0,80 pp` / `+1,44 pp` của `GH`).
 
 ---
 
 ## 7. Đầu Vào Đề Xuất Cho Mô Hình Hòa Vốn Hợp Nhất (`08`) & Câu Hỏi Field Check
 
-1. **Bộ COGS % chuyển giao cho `@breakeven-model` (trên `B. Balanced Hybrid`):**
+1. **Bộ COGS % chuyển giao cho mô hình hòa vốn (trên `B. Balanced Hybrid`, đã chốt `HH 2 GLS`):**
    - **Sàn (No promo):** `30,02%` *(B2B: `25,78%`)*
    - **Khuyến nghị Base Case (`Moderate`, `2 GLS Torre Oria`):** **`32,60%`** *(B2B: `27,72%`)*
    - **Thận trọng (`Heavy`, `2 GLS Torre Oria`):** **`34,95%`** *(B2B: `29,46%`)*
-   - **Stress Test (`Heavy`, nếu thực tế là `1 BTL Torre Oria`):** **`39,92%`** *(B2B: `33,68%`)*
-2. **Kiểm tra thực địa ưu tiên số 1:** Xác minh điều kiện áp dụng chính xác của **`Happy Hour 450k++`** (`2 ly` hay `1 chai`, dòng vang nào được chọn, có loại trừ `Veuve Guillot` và `Bò Kho` không) và tỷ trọng đơn bán thực tế giữa `17:00–19:00` và `20:00–22:00` trên máy POS MISA CukCuk.
+2. **Kiểm tra thực địa ưu tiên số 1:** Xác minh **`Happy Hour 450k++` (`2 ly` + 1 Pizza)** có loại trừ **`Veuve Guillot Brut`** và **`Bò Kho`** không, cùng tỷ trọng đơn bán thực tế giữa `17:00–19:00` và `20:00–22:00` trên máy POS MISA CukCuk.
 3. **Kiểm tra thực địa ưu tiên số 2:** Xác nhận giá sỉ `B2B` của 7 món `APERO` đông lạnh và có giới hạn `Aperol Spritz` / `STONE FREE` trong chương trình Game Hour `2+1` hay không.
