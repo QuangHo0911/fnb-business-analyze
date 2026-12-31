@@ -1,0 +1,272 @@
+category,item_name,item_sell_price_k,ingredient_name,is_alcohol,qty,unit,base_pack_ref,unit_price_k,line_cogs_k,share_of_item_cogs_pct,evidence_tier,note
+Signature Cocktail,"HONEY, I'M OFFLINE",250,Monkey Shoulder,yes,45,ml,700ml = 950k,1.357143,61.07,83.0,[T2/T3],
+Signature Cocktail,"HONEY, I'M OFFLINE",250,Fee Brothers Bitter,yes,2,ml,150ml = 550k,3.666667,7.33,10.0,[T2/T3],Lemon Bitter proxy
+Signature Cocktail,"HONEY, I'M OFFLINE",250,Lime (chanh không hạt),no,60,g,1kg = 25k,0.025000,1.50,2.0,[T2],cho 20ml nước cốt
+Signature Cocktail,"HONEY, I'M OFFLINE",250,Đá viên (bar ice),no,250,g,"1kg = 1,5k–2k",0.001500,0.38,0.5,[T2],ước 250g đá
+Signature Cocktail,"HONEY, I'M OFFLINE",250,Phần phụ còn lại (15ml ginger-honey shrub + 15ml cinn. blood orange syrup + ớt khô + chênh lệch đá),no,1,lot,suy luận từ tổng COGS v2,3.340200,3.34,4.5,[T3: Residual],recipe_cogs_k trừ các dòng đã định giá rõ
+Signature Cocktail,LEAVE ME ALONE,230,Lunazul Blanco,yes,45,ml,750ml = 600k,0.800000,36.00,71.8,[T2/T3],
+Signature Cocktail,LEAVE ME ALONE,230,Fee Brothers Bitter,yes,2,ml,150ml = 550k,3.666667,7.33,14.6,[T2/T3],Cherry Bitter proxy
+Signature Cocktail,LEAVE ME ALONE,230,Trà Lapsang Souchong (infuse),no,2,g,1kg = 500k,0.500000,1.00,2.0,[T2],
+Signature Cocktail,LEAVE ME ALONE,230,Apple juice (Ceres proxy),no,20,ml,"1L = 67,5k",0.067500,1.35,2.7,[T2],
+Signature Cocktail,LEAVE ME ALONE,230,Lime (chanh không hạt),no,45,g,1kg = 25k,0.025000,1.12,2.2,[T2],ước cho 15ml nước cốt
+Signature Cocktail,LEAVE ME ALONE,230,Phần phụ còn lại (20ml mandarin-jasmine cordial + 20ml salted kumquat foam + đá),no,1,lot,suy luận từ tổng COGS v2,3.301700,3.30,6.6,[T3: Residual],recipe_cogs_k trừ các dòng đã định giá rõ
+Signature Cocktail,STONE FREE,250,Another Hendrick's,yes,40,ml,700ml = 1200k,1.714286,68.57,69.6,[T2/T3],
+Signature Cocktail,STONE FREE,250,Mancino Bianco,yes,15,ml,750ml = 700k,0.933333,14.00,14.2,[T2/T3],
+Signature Cocktail,STONE FREE,250,Giffard Apricot,yes,15,ml,700ml = 515k,0.735714,11.04,11.2,[T2/T3],
+Signature Cocktail,STONE FREE,250,Rambutan juice (Ceres proxy),no,20,ml,"1L = 67,5k",0.067500,1.35,1.4,[T2],
+Signature Cocktail,STONE FREE,250,Lime (chanh không hạt),no,45,g,1kg = 25k,0.025000,1.12,1.1,[T2],ước cho 15ml nước cốt
+Signature Cocktail,STONE FREE,250,Club Soda (Schweppes),no,60,ml,24×320ml = 180k,0.023438,1.41,1.4,[T2],
+Signature Cocktail,STONE FREE,250,Phần phụ còn lại (15ml peach-sakura shrub + lá chanh kaffir + đá),no,1,lot,suy luận từ tổng COGS v2,1.011600,1.01,1.0,[T3: Residual],recipe_cogs_k trừ các dòng đã định giá rõ
+Signature Cocktail,JAZZ AFTER DARK,230,Campari (1L),yes,30,ml,1000ml = 515k,0.515000,15.45,25.4,[T2/T3],
+Signature Cocktail,JAZZ AFTER DARK,230,Mancino Rosso,yes,30,ml,750ml = 675k,0.900000,27.00,44.3,[T2/T3],
+Signature Cocktail,JAZZ AFTER DARK,230,Disaronno Amaretto,yes,15,ml,700ml = 690k,0.985714,14.79,24.3,[T2/T3],
+Signature Cocktail,JAZZ AFTER DARK,230,Hạt cà phê (infuse),no,3,g,1kg = 195k,0.195000,0.58,1.0,[T2],
+Signature Cocktail,JAZZ AFTER DARK,230,Đá viên,no,250,g,"1kg = 1,5k",0.001500,0.38,0.6,[T2],
+Signature Cocktail,JAZZ AFTER DARK,230,Phần phụ còn lại (60ml carbonated coconut-jasmine),no,1,lot,suy luận từ tổng COGS v2,2.744300,2.74,4.5,[T3: Residual],recipe_cogs_k trừ các dòng đã định giá rõ
+Classic Cocktail,Old Fashioned,220,Evan Williams Bourbon,yes,45,ml,750ml = 435k,0.580000,26.10,84.2,[T1 IBA / T3 well],
+Classic Cocktail,Old Fashioned,220,Angostura Bitter,yes,2,ml,200ml = 400k,2.000000,4.00,12.9,[T1 IBA / T2],
+Classic Cocktail,Old Fashioned,220,Đá khối trong (clear ice),no,150,g,1kg = 2k,0.002000,0.30,1.0,[T2],
+Classic Cocktail,Old Fashioned,220,Phần phụ còn lại (1 viên đường 5g + vỏ cam twist),no,1,lot,suy luận từ tổng COGS v2,0.590000,0.59,1.9,[T3: Residual],recipe_cogs_k trừ các dòng đã định giá rõ
+Classic Cocktail,Espresso Martini,220,Stoli Premium,yes,50,ml,700ml = 340k,0.485714,24.29,49.6,[T1 IBA / T3 well],
+Classic Cocktail,Espresso Martini,220,Kahlúa,yes,30,ml,700ml = 480k,0.685714,20.57,42.0,[T1 IBA / T2],
+Classic Cocktail,Espresso Martini,220,Espresso (hạt cà phê),no,18,g,1kg = 195k,0.195000,3.51,7.2,[T2],
+Classic Cocktail,Espresso Martini,220,Đá viên,no,200,g,"1kg = 1,5k",0.001500,0.30,0.6,[T2],
+Classic Cocktail,Espresso Martini,220,Phần phụ còn lại (10ml sugar syrup + làm tròn),no,1,lot,suy luận từ tổng COGS v2,0.272900,0.27,0.6,[T3: Residual],recipe_cogs_k trừ các dòng đã định giá rõ
+Classic Cocktail,Caipirinha,220,Cachaça 51 (1L),yes,60,ml,1000ml = 540k,0.540000,32.40,93.5,[T1 IBA / T2],
+Classic Cocktail,Caipirinha,220,Lime (chanh không hạt),no,60,g,1kg = 25k,0.025000,1.50,4.3,[T2],~1 quả chanh
+Classic Cocktail,Caipirinha,220,Đá đập (cracked ice),no,200,g,"1kg = 1,5k",0.001500,0.30,0.9,[T2],
+Classic Cocktail,Caipirinha,220,Phần phụ còn lại (16g đường mía),no,1,lot,suy luận từ tổng COGS v2,0.440000,0.44,1.3,[T3: Residual],recipe_cogs_k trừ các dòng đã định giá rõ
+Classic Cocktail,Margarita,220,Lunazul Blanco,yes,50,ml,750ml = 600k,0.800000,40.00,70.7,[T1 IBA / T3 well],
+Classic Cocktail,Margarita,220,Cointreau,yes,20,ml,700ml = 525k,0.750000,15.00,26.5,[T1 IBA / T2],
+Classic Cocktail,Margarita,220,Lime (chanh không hạt),no,46,g,1kg = 25k,0.025000,1.15,2.0,[T2],cho 15ml nước cốt
+Classic Cocktail,Margarita,220,Đá viên,no,200,g,"1kg = 1,5k",0.001500,0.30,0.5,[T2],
+Classic Cocktail,Margarita,220,Phần phụ còn lại (muối viền ly + làm tròn),no,1,lot,suy luận từ tổng COGS v2,0.120000,0.12,0.2,[T3: Residual],recipe_cogs_k trừ các dòng đã định giá rõ
+Classic Cocktail,Whiskey Sour,220,Evan Williams Bourbon,yes,45,ml,750ml = 435k,0.580000,26.10,86.0,[T1 IBA / T3 well],
+Classic Cocktail,Whiskey Sour,220,Chanh tươi (80g cho 25ml),no,80,g,1kg = 25k,0.025000,2.00,6.6,[T2],07 dùng chung proxy chanh 25k/kg
+Classic Cocktail,Whiskey Sour,220,Lòng trắng trứng,no,15,g,"1kg = 57,5k",0.057500,0.86,2.8,[T2],ước ~15ml ≈ 15g
+Classic Cocktail,Whiskey Sour,220,Đá viên,no,200,g,"1kg = 1,5k",0.001500,0.30,1.0,[T2],
+Classic Cocktail,Whiskey Sour,220,Phần phụ còn lại (20ml đường syrup + lát cam),no,1,lot,suy luận từ tổng COGS v2,1.097500,1.10,3.6,[T3: Residual],recipe_cogs_k trừ các dòng đã định giá rõ
+Classic Cocktail,Mojito,220,Flor de Caña 4 YO,yes,45,ml,700ml = 405k,0.578571,26.04,83.1,[T1 IBA / T3 well],
+Classic Cocktail,Mojito,220,Lime (chanh không hạt),no,60,g,1kg = 25k,0.025000,1.50,4.8,[T2],cho 20ml nước cốt
+Classic Cocktail,Mojito,220,Club Soda (Schweppes),no,90,ml,24×320ml = 180k,0.023438,2.11,6.7,[T2],
+Classic Cocktail,Mojito,220,Đá viên,no,250,g,"1kg = 1,5k",0.001500,0.38,1.2,[T2],
+Classic Cocktail,Mojito,220,Phần phụ còn lại (10g lá bạc hà + 10g đường),no,1,lot,suy luận từ tổng COGS v2,1.299900,1.30,4.2,[T3: Residual],recipe_cogs_k trừ các dòng đã định giá rõ
+Classic Cocktail,Negroni,220,Greenall's,yes,30,ml,700ml = 402.5k,0.575000,17.25,28.4,[T1 IBA / T3 well],
+Classic Cocktail,Negroni,220,Campari (1L),yes,30,ml,1000ml = 515k,0.515000,15.45,25.5,[T1 IBA / T2],
+Classic Cocktail,Negroni,220,Mancino Rosso,yes,30,ml,750ml = 675k,0.900000,27.00,44.5,[T1 IBA / T2],
+Classic Cocktail,Negroni,220,Đá khối trong (clear ice),no,150,g,1kg = 2k,0.002000,0.30,0.5,[T2],
+Classic Cocktail,Negroni,220,Phần phụ còn lại (lát cam garnish),no,1,lot,suy luận từ tổng COGS v2,0.650000,0.65,1.1,[T3: Residual],recipe_cogs_k trừ các dòng đã định giá rõ
+Classic Cocktail,Aperol Spritz,250,Botter Spumante Brut,yes,90,ml,750ml = 575k,0.766667,69.00,62.2,[T1 IBA / T3 proxy],
+Classic Cocktail,Aperol Spritz,250,Aperol (1L),yes,60,ml,1000ml = 670k,0.670000,40.20,36.2,[T1 IBA / T2],
+Classic Cocktail,Aperol Spritz,250,Club Soda (Schweppes),no,30,ml,24×320ml = 180k,0.023438,0.70,0.6,[T2],
+Classic Cocktail,Aperol Spritz,250,Đá viên,no,200,g,"1kg = 1,5k",0.001500,0.30,0.3,[T2],
+Classic Cocktail,Aperol Spritz,250,Phần phụ còn lại (lát cam garnish),no,1,lot,suy luận từ tổng COGS v2,0.736900,0.74,0.7,[T3: Residual],recipe_cogs_k trừ các dòng đã định giá rõ
+Mocktail,Soft Signal,180,Xoài cắt sẵn,no,45,g,1kg = 95k,0.095000,4.28,33.5,[T2],
+Mocktail,Soft Signal,180,"Dứa tươi (0,08kg cho 45ml)",no,80,g,"1kg = 14,5k",0.014500,1.16,9.1,[T2],
+Mocktail,Soft Signal,180,Lime (chanh không hạt),no,46,g,1kg = 25k,0.025000,1.15,9.0,[T2],
+Mocktail,Soft Signal,180,Monin Vanilla Syrup,no,15,ml,"700ml = 202,5k",0.289286,4.34,34.0,[T2],
+Mocktail,Soft Signal,180,Club Soda (Schweppes),no,40,ml,24×320ml = 180k,0.023438,0.94,7.4,[T2],
+Mocktail,Soft Signal,180,Đá viên,no,200,g,"1kg = 1,5k",0.001500,0.30,2.4,[T2],
+Mocktail,Soft Signal,180,Phần phụ còn lại (5g lá bạc hà),no,1,lot,suy luận từ tổng COGS v2,0.588200,0.59,4.6,[T3: Residual],recipe_cogs_k trừ các dòng đã định giá rõ
+Mocktail,Rhythm Chaos,180,Hoa Hibiscus khô,no,5,g,1kg = 135k,0.135000,0.68,7.7,[T2],lưu ý mục 4.3 báo cáo 09
+Mocktail,Rhythm Chaos,180,Monin Sakura Syrup,no,15,ml,"700ml = 202,5k",0.289286,4.34,49.6,[T2],
+Mocktail,Rhythm Chaos,180,Lime (chanh không hạt),no,46,g,1kg = 25k,0.025000,1.15,13.1,[T2],
+Mocktail,Rhythm Chaos,180,Club Soda (Schweppes),no,60,ml,24×320ml = 180k,0.023438,1.41,16.1,[T2],
+Mocktail,Rhythm Chaos,180,Đá viên,no,200,g,"1kg = 1,5k",0.001500,0.30,3.4,[T2],
+Mocktail,Rhythm Chaos,180,Phần phụ còn lại (20ml lemongrass syrup),no,1,lot,suy luận từ tổng COGS v2,0.879500,0.88,10.1,[T3: Residual],recipe_cogs_k trừ các dòng đã định giá rõ
+Mocktail,Naughty Melody,180,Vải thiều đóng lon,no,45,g,"565g = 43,5k",0.076991,3.46,42.9,[T2],
+Mocktail,Naughty Melody,180,Lime (chanh không hạt),no,46,g,1kg = 25k,0.025000,1.15,14.3,[T2],
+Mocktail,Naughty Melody,180,Lòng trắng trứng,no,20,g,"1kg = 57,5k",0.057500,1.15,14.3,[T2],
+Mocktail,Naughty Melody,180,Đá viên,no,200,g,"1kg = 1,5k",0.001500,0.30,3.7,[T2],
+Mocktail,Naughty Melody,180,Phần phụ còn lại (60g tắc + 2g thyme),no,1,lot,suy luận từ tổng COGS v2,2.005400,2.01,24.9,[T3: Residual],recipe_cogs_k trừ các dòng đã định giá rõ
+Straight Pour,Stoli Premium,170,Stoli Premium,yes,50,ml,700ml = 340k,0.485714,24.29,99.2,[T2],chuẩn rót v2 = 50ml
+Straight Pour,Stoli Premium,170,Đá khối trong (bar ice),no,100,g,1kg = 2k,0.002000,0.20,0.8,[T2],
+Straight Pour,Reyka,190,Reyka,yes,50,ml,700ml = 1040k,1.485714,74.29,99.7,[T2],chuẩn rót v2 = 50ml
+Straight Pour,Reyka,190,Đá khối trong (bar ice),no,100,g,1kg = 2k,0.002000,0.20,0.3,[T2],
+Straight Pour,Lunazul Blanco,220,Lunazul Blanco,yes,50,ml,750ml = 600k,0.800000,40.00,99.5,[T2],chuẩn rót v2 = 50ml
+Straight Pour,Lunazul Blanco,220,Đá khối trong (bar ice),no,100,g,1kg = 2k,0.002000,0.20,0.5,[T2],
+Straight Pour,Patrón Reposado,365,Patrón Reposado,yes,50,ml,750ml = 1950k,2.600000,130.00,99.8,[T2],chuẩn rót v2 = 50ml
+Straight Pour,Patrón Reposado,365,Đá khối trong (bar ice),no,100,g,1kg = 2k,0.002000,0.20,0.2,[T2],
+Straight Pour,Greenall's,170,Greenall's,yes,50,ml,700ml = 402.5k,0.575000,28.75,99.3,[T2],chuẩn rót v2 = 50ml
+Straight Pour,Greenall's,170,Đá khối trong (bar ice),no,100,g,1kg = 2k,0.002000,0.20,0.7,[T2],
+Straight Pour,Hendrick's,270,Hendrick's,yes,50,ml,700ml = 1025k,1.464286,73.21,99.7,[T2],chuẩn rót v2 = 50ml
+Straight Pour,Hendrick's,270,Đá khối trong (bar ice),no,100,g,1kg = 2k,0.002000,0.20,0.3,[T2],
+Straight Pour,Another Hendrick's,270,Another Hendrick's,yes,50,ml,700ml = 1200k,1.714286,85.71,99.8,[T2],chuẩn rót v2 = 50ml
+Straight Pour,Another Hendrick's,270,Đá khối trong (bar ice),no,100,g,1kg = 2k,0.002000,0.20,0.2,[T2],
+Straight Pour,Monkey 47,300,Monkey 47,yes,50,ml,500ml = 1750k,3.500000,175.00,99.9,[T2],chuẩn rót v2 = 50ml
+Straight Pour,Monkey 47,300,Đá khối trong (bar ice),no,100,g,1kg = 2k,0.002000,0.20,0.1,[T2],
+Straight Pour,Grant's Triple Wood,190,Grant's Triple Wood,yes,50,ml,700ml = 375k,0.535714,26.79,99.2,[T2],chuẩn rót v2 = 50ml
+Straight Pour,Grant's Triple Wood,190,Đá khối trong (bar ice),no,100,g,1kg = 2k,0.002000,0.20,0.7,[T2],
+Straight Pour,Evan Williams Bourbon,200,Evan Williams Bourbon,yes,50,ml,750ml = 435k,0.580000,29.00,99.3,[T2],chuẩn rót v2 = 50ml
+Straight Pour,Evan Williams Bourbon,200,Đá khối trong (bar ice),no,100,g,1kg = 2k,0.002000,0.20,0.7,[T2],
+Straight Pour,Monkey Shoulder,260,Monkey Shoulder,yes,50,ml,700ml = 950k,1.357143,67.86,99.7,[T2],chuẩn rót v2 = 50ml
+Straight Pour,Monkey Shoulder,260,Đá khối trong (bar ice),no,100,g,1kg = 2k,0.002000,0.20,0.3,[T2],
+Straight Pour,Glenfiddich 12 YO,300,Glenfiddich 12 YO,yes,50,ml,700ml = 1100k,1.571429,78.57,99.7,[T2],chuẩn rót v2 = 50ml
+Straight Pour,Glenfiddich 12 YO,300,Đá khối trong (bar ice),no,100,g,1kg = 2k,0.002000,0.20,0.3,[T2],
+Straight Pour,The Balvenie 12 YO,370,The Balvenie 12 YO,yes,50,ml,700ml = 1850k,2.642857,132.14,99.9,[T2],chuẩn rót v2 = 50ml
+Straight Pour,The Balvenie 12 YO,370,Đá khối trong (bar ice),no,100,g,1kg = 2k,0.002000,0.20,0.2,[T2],
+Straight Pour,Flor de Caña 4 YO,170,Flor de Caña 4 YO,yes,50,ml,700ml = 405k,0.578571,28.93,99.3,[T2],chuẩn rót v2 = 50ml
+Straight Pour,Flor de Caña 4 YO,170,Đá khối trong (bar ice),no,100,g,1kg = 2k,0.002000,0.20,0.7,[T2],
+Straight Pour,Sailor Jerry Spiced,200,Sailor Jerry Spiced,yes,50,ml,700ml = 692.5k,0.989286,49.46,99.6,[T2],chuẩn rót v2 = 50ml
+Straight Pour,Sailor Jerry Spiced,200,Đá khối trong (bar ice),no,100,g,1kg = 2k,0.002000,0.20,0.4,[T2],
+Straight Pour,Flor de Caña 7 YO,240,Flor de Caña 7 YO,yes,50,ml,700ml = 670k,0.957143,47.86,99.6,[T2],chuẩn rót v2 = 50ml
+Straight Pour,Flor de Caña 7 YO,240,Đá khối trong (bar ice),no,100,g,1kg = 2k,0.002000,0.20,0.4,[T2],
+Bottle Service,Stoli Premium (BTL),1750,Stoli Premium,yes,700,ml,700ml = 340k,0.485714,340.00,90.5,[T2],1 chai 700ml
+Bottle Service,Stoli Premium (BTL),1750,4 mixers kèm chai (bình quân v1/v2),no,4,can,"tổng 4 lon = 33,54k",8.385000,33.54,8.9,[T2],"giữ bảo thủ 33,54k như 08d"
+Bottle Service,Stoli Premium (BTL),1750,Đá khối trong (bar ice),no,1000,g,1kg = 2k,0.002000,2.00,0.5,[T2],1kg đá xô/ly
+Bottle Service,Reyka (BTL),2310,Reyka,yes,700,ml,700ml = 1040k,1.485714,1040.00,96.7,[T2],1 chai 700ml
+Bottle Service,Reyka (BTL),2310,4 mixers kèm chai (bình quân v1/v2),no,4,can,"tổng 4 lon = 33,54k",8.385000,33.54,3.1,[T2],"giữ bảo thủ 33,54k như 08d"
+Bottle Service,Reyka (BTL),2310,Đá khối trong (bar ice),no,1000,g,1kg = 2k,0.002000,2.00,0.2,[T2],1kg đá xô/ly
+Bottle Service,Greenall's (BTL),1750,Greenall's,yes,700,ml,700ml = 402.5k,0.575000,402.50,91.9,[T2],1 chai 700ml
+Bottle Service,Greenall's (BTL),1750,4 mixers kèm chai (bình quân v1/v2),no,4,can,"tổng 4 lon = 33,54k",8.385000,33.54,7.7,[T2],"giữ bảo thủ 33,54k như 08d"
+Bottle Service,Greenall's (BTL),1750,Đá khối trong (bar ice),no,1000,g,1kg = 2k,0.002000,2.00,0.5,[T2],1kg đá xô/ly
+Bottle Service,Hendrick's (BTL),3700,Hendrick's,yes,700,ml,700ml = 1025k,1.464286,1025.00,96.6,[T2],1 chai 700ml
+Bottle Service,Hendrick's (BTL),3700,4 mixers kèm chai (bình quân v1/v2),no,4,can,"tổng 4 lon = 33,54k",8.385000,33.54,3.2,[T2],"giữ bảo thủ 33,54k như 08d"
+Bottle Service,Hendrick's (BTL),3700,Đá khối trong (bar ice),no,1000,g,1kg = 2k,0.002000,2.00,0.2,[T2],1kg đá xô/ly
+Bottle Service,Another Hendrick's (BTL),3700,Another Hendrick's,yes,700,ml,700ml = 1200k,1.714286,1200.00,97.1,[T2],1 chai 700ml
+Bottle Service,Another Hendrick's (BTL),3700,4 mixers kèm chai (bình quân v1/v2),no,4,can,"tổng 4 lon = 33,54k",8.385000,33.54,2.7,[T2],"giữ bảo thủ 33,54k như 08d"
+Bottle Service,Another Hendrick's (BTL),3700,Đá khối trong (bar ice),no,1000,g,1kg = 2k,0.002000,2.00,0.2,[T2],1kg đá xô/ly
+Bottle Service,Monkey 47 (BTL),5350,Monkey 47,yes,500,ml,500ml = 1750k,3.500000,1750.00,98.0,[T2],1 chai 500ml
+Bottle Service,Monkey 47 (BTL),5350,4 mixers kèm chai (bình quân v1/v2),no,4,can,"tổng 4 lon = 33,54k",8.385000,33.54,1.9,[T2],"giữ bảo thủ 33,54k như 08d"
+Bottle Service,Monkey 47 (BTL),5350,Đá khối trong (bar ice),no,1000,g,1kg = 2k,0.002000,2.00,0.1,[T2],1kg đá xô/ly
+Bottle Service,Flor de Caña 4 YO (BTL),1750,Flor de Caña 4 YO,yes,700,ml,700ml = 405k,0.578571,405.00,91.9,[T2],1 chai 700ml
+Bottle Service,Flor de Caña 4 YO (BTL),1750,4 mixers kèm chai (bình quân v1/v2),no,4,can,"tổng 4 lon = 33,54k",8.385000,33.54,7.6,[T2],"giữ bảo thủ 33,54k như 08d"
+Bottle Service,Flor de Caña 4 YO (BTL),1750,Đá khối trong (bar ice),no,1000,g,1kg = 2k,0.002000,2.00,0.5,[T2],1kg đá xô/ly
+Bottle Service,Sailor Jerry Spiced (BTL),1950,Sailor Jerry Spiced,yes,700,ml,700ml = 692.5k,0.989286,692.50,95.1,[T2],1 chai 700ml
+Bottle Service,Sailor Jerry Spiced (BTL),1950,4 mixers kèm chai (bình quân v1/v2),no,4,can,"tổng 4 lon = 33,54k",8.385000,33.54,4.6,[T2],"giữ bảo thủ 33,54k như 08d"
+Bottle Service,Sailor Jerry Spiced (BTL),1950,Đá khối trong (bar ice),no,1000,g,1kg = 2k,0.002000,2.00,0.3,[T2],1kg đá xô/ly
+Bottle Service,Flor de Caña 7 YO (BTL),2150,Flor de Caña 7 YO,yes,700,ml,700ml = 670k,0.957143,670.00,95.0,[T2],1 chai 700ml
+Bottle Service,Flor de Caña 7 YO (BTL),2150,4 mixers kèm chai (bình quân v1/v2),no,4,can,"tổng 4 lon = 33,54k",8.385000,33.54,4.8,[T2],"giữ bảo thủ 33,54k như 08d"
+Bottle Service,Flor de Caña 7 YO (BTL),2150,Đá khối trong (bar ice),no,1000,g,1kg = 2k,0.002000,2.00,0.3,[T2],1kg đá xô/ly
+Bottle Service,Grant's Triple Wood (BTL),1750,Grant's Triple Wood,yes,700,ml,700ml = 375k,0.535714,375.00,91.3,[T2],1 chai 700ml
+Bottle Service,Grant's Triple Wood (BTL),1750,4 mixers kèm chai (bình quân v1/v2),no,4,can,"tổng 4 lon = 33,54k",8.385000,33.54,8.2,[T2],"giữ bảo thủ 33,54k như 08d"
+Bottle Service,Grant's Triple Wood (BTL),1750,Đá khối trong (bar ice),no,1000,g,1kg = 2k,0.002000,2.00,0.5,[T2],1kg đá xô/ly
+Bottle Service,Evan Williams Bourbon (BTL),1850,Evan Williams Bourbon,yes,750,ml,750ml = 435k,0.580000,435.00,92.4,[T2],1 chai 750ml
+Bottle Service,Evan Williams Bourbon (BTL),1850,4 mixers kèm chai (bình quân v1/v2),no,4,can,"tổng 4 lon = 33,54k",8.385000,33.54,7.1,[T2],"giữ bảo thủ 33,54k như 08d"
+Bottle Service,Evan Williams Bourbon (BTL),1850,Đá khối trong (bar ice),no,1000,g,1kg = 2k,0.002000,2.00,0.4,[T2],1kg đá xô/ly
+Bottle Service,Naked Malt (BTL),2640,Naked Malt,yes,700,ml,700ml = 840k,1.200000,840.00,95.9,[T2],1 chai 700ml
+Bottle Service,Naked Malt (BTL),2640,4 mixers kèm chai (bình quân v1/v2),no,4,can,"tổng 4 lon = 33,54k",8.385000,33.54,3.8,[T2],"giữ bảo thủ 33,54k như 08d"
+Bottle Service,Naked Malt (BTL),2640,Đá khối trong (bar ice),no,1000,g,1kg = 2k,0.002000,2.00,0.2,[T2],1kg đá xô/ly
+Bottle Service,Monkey Shoulder (BTL),2860,Monkey Shoulder,yes,700,ml,700ml = 950k,1.357143,950.00,96.4,[T2],1 chai 700ml
+Bottle Service,Monkey Shoulder (BTL),2860,4 mixers kèm chai (bình quân v1/v2),no,4,can,"tổng 4 lon = 33,54k",8.385000,33.54,3.4,[T2],"giữ bảo thủ 33,54k như 08d"
+Bottle Service,Monkey Shoulder (BTL),2860,Đá khối trong (bar ice),no,1000,g,1kg = 2k,0.002000,2.00,0.2,[T2],1kg đá xô/ly
+Bottle Service,Glenfiddich 12 YO (BTL),3960,Glenfiddich 12 YO,yes,700,ml,700ml = 1100k,1.571429,1100.00,96.9,[T2],1 chai 700ml
+Bottle Service,Glenfiddich 12 YO (BTL),3960,4 mixers kèm chai (bình quân v1/v2),no,4,can,"tổng 4 lon = 33,54k",8.385000,33.54,3.0,[T2],"giữ bảo thủ 33,54k như 08d"
+Bottle Service,Glenfiddich 12 YO (BTL),3960,Đá khối trong (bar ice),no,1000,g,1kg = 2k,0.002000,2.00,0.2,[T2],1kg đá xô/ly
+Bottle Service,The Balvenie 12 YO (BTL),5550,The Balvenie 12 YO,yes,700,ml,700ml = 1850k,2.642857,1850.00,98.1,[T2],1 chai 700ml
+Bottle Service,The Balvenie 12 YO (BTL),5550,4 mixers kèm chai (bình quân v1/v2),no,4,can,"tổng 4 lon = 33,54k",8.385000,33.54,1.8,[T2],"giữ bảo thủ 33,54k như 08d"
+Bottle Service,The Balvenie 12 YO (BTL),5550,Đá khối trong (bar ice),no,1000,g,1kg = 2k,0.002000,2.00,0.1,[T2],1kg đá xô/ly
+Bottle Service,Lunazul Blanco (BTL),2150,Lunazul Blanco,yes,750,ml,750ml = 600k,0.800000,600.00,94.4,[T2],1 chai 750ml
+Bottle Service,Lunazul Blanco (BTL),2150,4 mixers kèm chai (bình quân v1/v2),no,4,can,"tổng 4 lon = 33,54k",8.385000,33.54,5.3,[T2],"giữ bảo thủ 33,54k như 08d"
+Bottle Service,Lunazul Blanco (BTL),2150,Đá khối trong (bar ice),no,1000,g,1kg = 2k,0.002000,2.00,0.3,[T2],1kg đá xô/ly
+Bottle Service,Patrón Reposado (BTL),5940,Patrón Reposado,yes,750,ml,750ml = 1950k,2.600000,1950.00,98.2,[T2],1 chai 750ml
+Bottle Service,Patrón Reposado (BTL),5940,4 mixers kèm chai (bình quân v1/v2),no,4,can,"tổng 4 lon = 33,54k",8.385000,33.54,1.7,[T2],"giữ bảo thủ 33,54k như 08d"
+Bottle Service,Patrón Reposado (BTL),5940,Đá khối trong (bar ice),no,1000,g,1kg = 2k,0.002000,2.00,0.1,[T2],1kg đá xô/ly
+Wine & Bubbles (GLS),Torre Oria Sauv Blanc (GLS),170,Torre Oria Sauv Blanc,yes,150,ml,750ml = 372.5k,0.496667,74.50,100.0,[T2],5 ly / chai 750ml
+Wine & Bubbles (GLS),Torre Oria Cab Sauv (GLS),170,Torre Oria Cab Sauv,yes,150,ml,750ml = 372.5k,0.496667,74.50,100.0,[T2],5 ly / chai 750ml
+Wine & Bubbles (GLS),Veuve Guillot Brut (GLS),170,Veuve Guillot Brut,yes,150,ml,750ml = 625k,0.833333,125.00,100.0,[T2],5 ly / chai 750ml
+Wine & Bubbles (BTL),Torre Oria Sauv Blanc (BTL),1010,Torre Oria Sauv Blanc,yes,750,ml,750ml = 372.5k,0.496667,372.50,100.0,[T2],1 chai 750ml
+Wine & Bubbles (BTL),De Bortoli Chardonnay (BTL),1500,De Bortoli Chardonnay,yes,750,ml,750ml = 425k,0.566667,425.00,100.0,[T2],1 chai 750ml
+Wine & Bubbles (BTL),Gunderloch Fritz Riesling (BTL),2010,Gunderloch Fritz Riesling,yes,750,ml,750ml = 600k,0.800000,600.00,100.0,[T2],1 chai 750ml
+Wine & Bubbles (BTL),Torre Oria Cab Sauv (BTL),1010,Torre Oria Cab Sauv,yes,750,ml,750ml = 372.5k,0.496667,372.50,100.0,[T2],1 chai 750ml
+Wine & Bubbles (BTL),Casillero del Diablo Merlot (BTL),1670,Casillero del Diablo Merlot,yes,750,ml,750ml = 462k,0.616000,462.00,100.0,[T2],1 chai 750ml
+Wine & Bubbles (BTL),L de Laroche Pinot Noir (BTL),1750,L de Laroche Pinot Noir,yes,750,ml,750ml = 610k,0.813333,610.00,100.0,[T2],1 chai 750ml
+Wine & Bubbles (BTL),Veuve Guillot Brut (BTL),1010,Veuve Guillot Brut,yes,750,ml,750ml = 625k,0.833333,625.00,100.0,[T2],1 chai 750ml
+Wine & Bubbles (BTL),Botter Spumante Brut (BTL),1140,Botter Spumante Brut,yes,750,ml,750ml = 575k,0.766667,575.00,100.0,[T2],1 chai 750ml
+Wine & Bubbles (BTL),Les Jamelles Limoux (BTL),2520,Les Jamelles Limoux,yes,750,ml,750ml = 890k,1.186667,890.00,100.0,[T2],1 chai 750ml
+Wine & Bubbles (BTL),Villa Conchi Brut Rosé (BTL),2400,Villa Conchi Brut Rosé,yes,750,ml,750ml = 970k,1.293333,970.00,100.0,[T2],1 chai 750ml
+RTD & Beer,Still Water (Lavie 500ml),40,LaVie 500ml,no,1,bottle,"24×500ml = 89,5k",3.729167,3.73,100.0,[T2],
+RTD & Beer,Coke / Sprite / Tonic / Ginger Ale,50,Lon nước ngọt/mixer TB (Coke/Sprite/Schweppes Tonic/Ginger Ale),no,1,can,"TB 4 lon 320ml = 7,92k",7.920000,7.92,100.0,[T2],"Coke 7,92k · Sprite 7,92k · Tonic 7,40k · Ginger Ale 8,44k"
+RTD & Beer,Singha Soda / Red Bull,70,Chai/lon TB (Singha 325ml & Red Bull 250ml),no,1,pcs,"TB = 8,85k",8.850000,8.85,100.0,[T2],"Singha ~8,96k · Red Bull ~8,75k"
+RTD & Beer,Saigon Special Beer,80,Bia Saigon Special lon 330ml,yes,1,can,24×330ml = 345k,14.375000,14.38,100.0,[T2],đồ uống có cồn
+RTD & Beer,Saigon Special Beer,80,Phần phụ còn lại / làm tròn từ 07,no,1,lot,suy luận từ tổng COGS v2,0.005000,0.01,0.0,[T3: Residual],recipe_cogs_k trừ các dòng đã định giá rõ
+Junbucha,Junbucha: Salted Apricots,120,Junbucha: Salted Apricots (Necta proxy 330ml),no,1,bottle,TB hộp 6 (72k) & lẻ (85k),78.500000,78.50,100.0,[T2],
+Junbucha,Junbucha: Kumquat Jasmine,120,Junbucha: Kumquat Jasmine (Necta proxy 330ml),no,1,bottle,TB hộp 6 (72k) & lẻ (85k),78.500000,78.50,100.0,[T2],
+Junbucha,Junbucha: Lychee Osmanthus,120,Junbucha: Lychee Osmanthus (Necta proxy 330ml),no,1,bottle,TB hộp 6 (72k) & lẻ (85k),78.500000,78.50,100.0,[T2],
+Food (Apero Pasta),Bolognese,195,Mì Ý đông lạnh Apero (Bolognese — proxy Pizza 4P's Bolognese 365g),no,1,portion,"1 hộp 365g = 143,10k",143.100000,143.10,100.0,[T2],"giá lẻ Shopee Mall; B2B -30% = 100,17k"
+Food (Apero Pasta),Spicy Vodka,205,Mì Ý đông lạnh Apero (Spicy Vodka — proxy Pizza 4P's Bolognese 365g),no,1,portion,"1 hộp 365g = 143,10k",143.100000,143.10,100.0,[T2],"giá lẻ Shopee Mall; B2B -30% = 100,17k"
+Food (Apero Pasta),Truffle Pici,205,Mì Ý đông lạnh Apero (Truffle Pici — proxy Pizza 4P's Bolognese 365g),no,1,portion,"1 hộp 365g = 143,10k",143.100000,143.10,100.0,[T2],"giá lẻ Shopee Mall; B2B -30% = 100,17k"
+Food (Apero Pasta),Pici Pesto,205,Mì Ý đông lạnh Apero (Pici Pesto — proxy Pizza 4P's Bolognese 365g),no,1,portion,"1 hộp 365g = 143,10k",143.100000,143.10,100.0,[T2],"giá lẻ Shopee Mall; B2B -30% = 100,17k"
+Food (Apero Pizzetta),Bò Kho,295,Pizzetta đông lạnh Apero Bò Kho (proxy 4P's 285–315g),no,1,portion,"1 bánh = 176,04k",176.040000,176.04,100.0,[T2],"giá lẻ Shopee Mall; B2B -30% = 123,23k"
+Food (Apero Pizzetta),Margherita,235,Pizzetta đông lạnh Apero Margherita (proxy 4P's 267g),no,1,portion,"1 bánh = 130,68k",130.680000,130.68,100.0,[T2],"giá lẻ Shopee Mall; B2B -30% = 91,48k"
+Food (Apero Pizzetta),Spicy Sausage,260,Pizzetta đông lạnh Apero Spicy Sausage (proxy 4P's Salami 285g),no,1,portion,"1 bánh = 142,02k",142.020000,142.02,100.0,[T2],"giá lẻ Shopee Mall; B2B -30% = 99,41k"
+Bar Bites & Fresh,Pop Chicken,95,C.P. Popcorn Chicken đông lạnh,no,180,g,1kg = 80k (mốc 07),0.080000,14.40,72.7,[T2],"cảnh báo live Kamereo 124k–133,9k/kg!"
+Bar Bites & Fresh,Pop Chicken,95,Sốt chấm,no,1,lot,ước 3k/phần,3.000000,3.00,15.2,[T2/T3],
+Bar Bites & Fresh,Pop Chicken,95,Phần phụ còn lại (20ml dầu chiên),no,1,lot,suy luận từ tổng COGS v2,2.400000,2.40,12.1,[T3: Residual],recipe_cogs_k trừ các dòng đã định giá rõ
+Bar Bites & Fresh,Sausage Bites,95,Xúc xích cocktail xông khói,no,180,g,"500g = 67,5k",0.135000,24.30,83.5,[T2],
+Bar Bites & Fresh,Sausage Bites,95,Sốt chấm,no,1,lot,ước 3k/phần,3.000000,3.00,10.3,[T2/T3],
+Bar Bites & Fresh,Sausage Bites,95,Phần phụ còn lại (15ml dầu chiên),no,1,lot,suy luận từ tổng COGS v2,1.800000,1.80,6.2,[T3: Residual],recipe_cogs_k trừ các dòng đã định giá rõ
+Bar Bites & Fresh,Gyoza,95,Gyoza Ajinomoto đông lạnh (5–6 cái),no,150,g,"760g = 199,5k (chưa VAT)",0.262500,39.38,95.2,[T2],
+Bar Bites & Fresh,Gyoza,95,Nước chấm tương-giấm,no,1,lot,ước 2k/phần,2.000000,2.00,4.8,[T2/T3],
+Bar Bites & Fresh,Gyoza,95,Phần phụ còn lại / làm tròn từ 07,no,1,lot,suy luận từ tổng COGS v2,0.005000,0.01,0.0,[T3: Residual],recipe_cogs_k trừ các dòng đã định giá rõ
+Bar Bites & Fresh,Potato Fries,95,Khoai tây cọng đông lạnh (TB Farm Best & McCain),no,250,g,1kg = 74k,0.074000,18.50,77.1,[T2],
+Bar Bites & Fresh,Potato Fries,95,Tương cà / Mayonnaise,no,1,lot,"ước 2,5k/phần",2.500000,2.50,10.4,[T2/T3],
+Bar Bites & Fresh,Potato Fries,95,Phần phụ còn lại (25ml dầu chiên),no,1,lot,suy luận từ tổng COGS v2,3.000000,3.00,12.5,[T3: Residual],recipe_cogs_k trừ các dòng đã định giá rõ
+Bar Bites & Fresh,Edamame,95,Edamame nguyên trái đông lạnh,no,180,g,1kg = 95k (chưa VAT),0.095000,17.10,99.8,[T2],
+Bar Bites & Fresh,Edamame,95,Phần phụ còn lại (3g muối biển),no,1,lot,suy luận từ tổng COGS v2,0.030000,0.03,0.2,[T3: Residual],recipe_cogs_k trừ các dòng đã định giá rõ
+Bar Bites & Fresh,Nachos with corn dip,185,Tortilla chips,no,180,g,450g = 65k,0.144444,26.00,53.6,[T2],
+Bar Bites & Fresh,Nachos with corn dip,185,Bắp ngọt đóng lon,no,120,g,400g = 25k,0.062500,7.50,15.5,[T2],
+Bar Bites & Fresh,Nachos with corn dip,185,Sốt phô mai (cheese sauce),no,80,g,1kg = 100k,0.100000,8.00,16.5,[T2],
+Bar Bites & Fresh,Nachos with corn dip,185,Phần phụ còn lại (40g phô mai Mozzarella),no,1,lot,suy luận từ tổng COGS v2,7.000000,7.00,14.4,[T3: Residual],recipe_cogs_k trừ các dòng đã định giá rõ
+Bar Bites & Fresh,Baked Camembert & Cracker,250,Phô mai Camembert (wheel 125g),no,125,g,125g = 95k,0.760000,95.00,85.0,[T2],
+Bar Bites & Fresh,Baked Camembert & Cracker,250,Bánh quy mặn Ritz,no,60,g,118g = 29k,0.245763,14.75,13.2,[T2],
+Bar Bites & Fresh,Baked Camembert & Cracker,250,Phần phụ còn lại (10ml mật ong + 2g thảo mộc),no,1,lot,suy luận từ tổng COGS v2,1.964200,1.96,1.8,[T3: Residual],recipe_cogs_k trừ các dòng đã định giá rõ
+Bar Bites & Fresh,Mixed Fruit Platter,185,Trái cây nhiệt đới hỗn hợp (cả vỏ),no,600,g,1kg = 40k proxy,0.040000,24.00,100.0,[T2/T3],~480g thịt ăn được
+Bakery,Chocolate Cookie,50,Chocolate Cookie B2B (1 cái),no,1,pcs,1 phần = 16k,16.000000,16.00,100.0,[T2/T3],
+Bakery,Miso Cookie,50,Miso Cookie artisan B2B (1 cái),no,1,pcs,1 phần = 20k,20.000000,20.00,100.0,[T2/T3],
+Bakery,Croissant,65,Plain butter croissant B2B (1 cái),no,1,pcs,1 phần = 23k,23.000000,23.00,100.0,[T2/T3],
+Bakery,Mushroom Pie,120,Mushroom Pie mặn B2B (1 phần ~1/4 bánh),no,1,pcs,1 phần = 40k,40.000000,40.00,100.0,[T2/T3],
+Juice,Orange Juice (fresh),65,Cam tươi (vắt ~210ml),no,500,g,"1kg = 32,5k",0.032500,16.25,97.8,[T2],
+Juice,Orange Juice (fresh),65,Đá viên,no,100,g,"1kg = 1,5k",0.001500,0.15,0.9,[T2],
+Juice,Orange Juice (fresh),65,Phần phụ còn lại (10g đường),no,1,lot,suy luận từ tổng COGS v2,0.210000,0.21,1.3,[T3: Residual],recipe_cogs_k trừ các dòng đã định giá rõ
+Juice,Apple Juice (fresh),65,Táo tươi (ép ~210ml),no,650,g,"1kg = 47,5k",0.047500,30.88,99.5,[T2],
+Juice,Apple Juice (fresh),65,Đá viên,no,100,g,"1kg = 1,5k",0.001500,0.15,0.5,[T2],
+Juice,Cranberry Juice (boxed),65,Ocean Spray Cranberry Juice,no,220,ml,"1L = 102,5k",0.102500,22.55,99.3,[T2],
+Juice,Cranberry Juice (boxed),65,Đá viên,no,100,g,"1kg = 1,5k",0.001500,0.15,0.7,[T2],
+Juice,Pineapple Juice (fresh),65,Dứa tươi (ép ~210ml),no,375,g,"1kg = 14,5k",0.014500,5.44,93.8,[T2],
+Juice,Pineapple Juice (fresh),65,Đá viên,no,100,g,"1kg = 1,5k",0.001500,0.15,2.6,[T2],
+Juice,Pineapple Juice (fresh),65,Phần phụ còn lại (10g đường),no,1,lot,suy luận từ tổng COGS v2,0.212500,0.21,3.7,[T3: Residual],recipe_cogs_k trừ các dòng đã định giá rõ
+Juice,Lemonade (fresh),65,Chanh tươi (vắt ~35ml),no,100,g,1kg = 25k,0.025000,2.50,79.4,[T2],
+Juice,Lemonade (fresh),65,Đá viên,no,150,g,"1kg = 1,5k",0.001500,0.23,7.1,[T2],
+Juice,Lemonade (fresh),65,Phần phụ còn lại (20g đường + nước lọc),no,1,lot,suy luận từ tổng COGS v2,0.425000,0.42,13.5,[T3: Residual],recipe_cogs_k trừ các dòng đã định giá rõ
+Coffee & Tea,Espresso,55,Hạt cà phê blend rang mộc (double shot),no,19,g,1kg = 195k,0.195000,3.71,99.9,[T2],
+Coffee & Tea,Espresso Tonic,85,Hạt cà phê blend rang mộc,no,19,g,1kg = 195k,0.195000,3.71,49.5,[T2],
+Coffee & Tea,Espresso Tonic,85,Schweppes Tonic,no,140,ml,"24×320ml = 177,5k",0.023112,3.24,43.2,[T2],
+Coffee & Tea,Espresso Tonic,85,Đá viên,no,150,g,"1kg = 1,5k",0.001500,0.23,3.0,[T2],
+Coffee & Tea,Espresso Tonic,85,Phần phụ còn lại (vỏ cam garnish),no,1,lot,suy luận từ tổng COGS v2,0.324300,0.32,4.3,[T3: Residual],recipe_cogs_k trừ các dòng đã định giá rõ
+Coffee & Tea,Long Black,55,Hạt cà phê blend rang mộc,no,19,g,1kg = 195k,0.195000,3.71,94.3,[T2],
+Coffee & Tea,Long Black,55,Đá viên (nếu đá),no,150,g,"1kg = 1,5k",0.001500,0.23,5.7,[T2],
+Coffee & Tea,Cà Phê Sữa,65,Hạt cà phê blend rang mộc,no,20,g,1kg = 195k,0.195000,3.90,65.3,[T2],
+Coffee & Tea,Cà Phê Sữa,65,Sữa đặc NSPM,no,35,g,"12×1,284kg = 780k",0.050623,1.77,29.7,[T2],
+Coffee & Tea,Cà Phê Sữa,65,Đá viên,no,200,g,"1kg = 1,5k",0.001500,0.30,5.0,[T2],
+Coffee & Tea,Bạc Xỉu,70,Hạt cà phê blend rang mộc,no,15,g,1kg = 195k,0.195000,2.93,39.7,[T2],
+Coffee & Tea,Bạc Xỉu,70,Sữa đặc NSPM,no,45,g,"12×1,284kg = 780k",0.050623,2.28,31.0,[T2],
+Coffee & Tea,Bạc Xỉu,70,Sữa tươi Dalatmilk,no,45,ml,48×220ml = 435k,0.041193,1.85,25.2,[T2],
+Coffee & Tea,Bạc Xỉu,70,Đá viên,no,200,g,"1kg = 1,5k",0.001500,0.30,4.1,[T2],
+Coffee & Tea,Latte,75,Hạt cà phê blend rang mộc,no,19,g,1kg = 195k,0.195000,3.71,29.0,[T2],
+Coffee & Tea,Latte,75,Sữa tươi Dalatmilk,no,220,ml,48×220ml = 435k,0.041193,9.06,71.0,[T2],
+Coffee & Tea,Mocha,85,Hạt cà phê blend rang mộc,no,19,g,1kg = 195k,0.195000,3.71,26.5,[T2],
+Coffee & Tea,Mocha,85,Bột Cacao,no,25,g,1kg = 140k,0.140000,3.50,25.0,[T2],
+Coffee & Tea,Mocha,85,Sữa tươi Dalatmilk,no,165,ml,48×220ml = 435k,0.041193,6.80,48.5,[T2],
+Coffee & Tea,Chocolate,75,Bột Cacao,no,22.5,g,1kg = 140k,0.140000,3.15,28.7,[T2],
+Coffee & Tea,Chocolate,75,Sữa tươi Dalatmilk,no,190,ml,48×220ml = 435k,0.041193,7.83,71.3,[T2],
+Coffee & Tea,Coconut Coffee,85,Hạt cà phê blend rang mộc,no,19,g,1kg = 195k,0.195000,3.71,46.5,[T2],
+Coffee & Tea,Coconut Coffee,85,Nước cốt dừa Chaokoh,no,25,ml,12×1L = 605k,0.050417,1.26,15.8,[T2],
+Coffee & Tea,Coconut Coffee,85,Sữa đặc NSPM,no,25,g,"12×1,284kg = 780k",0.050623,1.27,15.9,[T2],
+Coffee & Tea,Coconut Coffee,85,Sữa tươi Dalatmilk,no,35,ml,48×220ml = 435k,0.041193,1.44,18.1,[T2],
+Coffee & Tea,Coconut Coffee,85,Đá viên,no,200,g,"1kg = 1,5k",0.001500,0.30,3.8,[T2],
+Coffee & Tea,Coconut Chocolate,85,Bột Cacao,no,22,g,1kg = 140k,0.140000,3.08,27.7,[T2],
+Coffee & Tea,Coconut Chocolate,85,Nước cốt dừa Chaokoh,no,30,ml,12×1L = 605k,0.050417,1.51,13.6,[T2],
+Coffee & Tea,Coconut Chocolate,85,Sữa đặc NSPM,no,25,g,"12×1,284kg = 780k",0.050623,1.27,11.4,[T2],
+Coffee & Tea,Coconut Chocolate,85,Sữa tươi Dalatmilk,no,120,ml,48×220ml = 435k,0.041193,4.94,44.5,[T2],
+Coffee & Tea,Coconut Chocolate,85,Đá viên,no,200,g,"1kg = 1,5k",0.001500,0.30,2.7,[T2],
+Coffee & Tea,Salted Coffee,85,Hạt cà phê blend rang mộc,no,20,g,1kg = 195k,0.195000,3.90,38.3,[T2],
+Coffee & Tea,Salted Coffee,85,Sữa đặc NSPM,no,30,g,"12×1,284kg = 780k",0.050623,1.52,14.9,[T2],
+Coffee & Tea,Salted Coffee,85,Sữa tươi Dalatmilk,no,20,ml,48×220ml = 435k,0.041193,0.82,8.1,[T2],
+Coffee & Tea,Salted Coffee,85,Kem sữa Rich's 35%,no,28,ml,1L = 130k,0.130000,3.64,35.7,[T2],
+Coffee & Tea,Salted Coffee,85,Đá viên,no,200,g,"1kg = 1,5k",0.001500,0.30,2.9,[T2],
+Coffee & Tea,Salted Coffee,85,Phần phụ còn lại (1g muối biển + làm tròn),no,1,lot,suy luận từ tổng COGS v2,0.007400,0.01,0.1,[T3: Residual],recipe_cogs_k trừ các dòng đã định giá rõ
+Coffee & Tea,Earl Grey / Jasmine (HOT),85,Trà túi lọc (Dilmah / Twinings proxy),no,1,bag,25 túi = 50k TB,2.000000,2.00,100.0,[T2],
+Add-on,+ Meiji Milk,25,"Sữa tươi Meiji 3,9% thanh trùng",no,180,ml,12×946ml = 597k,0.052590,9.47,100.0,[T2],
+Add-on,+ Chocolate / Caramel Syrup,15,Monin Syrup,no,20,ml,"700ml = 202,5k",0.289286,5.79,99.9,[T2],
+Add-on,+ Flavour Syrup,25,Monin Syrup,no,20,ml,"700ml = 202,5k",0.289286,5.79,99.9,[T2],
