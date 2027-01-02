@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Design System & Visual Essay Ontology Gate Validator (DS-R01 .. DS-R16).
+Design System & Visual Essay Ontology Gate Validator (DS-R01 .. DS-R18).
 
 Evaluates case-study/<slug>/ against case-study/_design-system/ontology/rules.json
 and rulings.json. Works both BEFORE migration (to record an objective baseline)
@@ -42,6 +42,52 @@ FORBIDDEN_BRAND_VARS = {
     "--c-amber",
 }
 HEX_RE = re.compile(r"#[0-9a-fA-F]{3,8}\b")
+LOCKED_FS_TOKENS = frozenset({
+    "--fs-xs",
+    "--fs-base",
+    "--fs-ui",
+    "--fs-lead",
+    "--fs-h3",
+    "--fs-h2",
+    "--fs-h1",
+    "--fs-display",
+})
+MIN_FONT_PX_EXCLUSIVE = 12.0
+FS_TOKEN_USE_RE = re.compile(r"(?:var\(\s*(--fs-[a-z0-9-]+)|(--fs-[a-z0-9-]+)\s*:)", re.I)
+LEN_UNIT_RE = re.compile(r"^(-?\d+(?:\.\d+)?)(px|rem|em|pt)?$", re.I)
+
+
+def css_len_to_px(raw: str, allow_unitless: bool = False) -> float | None:
+    s = re.sub(r"\s*!important\s*$", "", raw.strip(), flags=re.I)
+    m = LEN_UNIT_RE.match(s)
+    if not m:
+        return None
+    val = float(m.group(1))
+    unit = (m.group(2) or "").lower()
+    if unit == "px":
+        return val
+    if unit in ("rem", "em"):
+        return val * 16.0
+    if unit == "pt":
+        return val * (4.0 / 3.0)
+    if unit == "" and allow_unitless:
+        return val
+    return None
+
+
+def resolve_fs_var(name: str, var_map: dict[str, str], depth: int = 0) -> float | None:
+    if depth > 6 or name not in var_map:
+        return None
+    raw = var_map[name].strip()
+    vm = re.match(r"^var\(\s*(--[\w-]+)\s*(?:,\s*([^)]+))?\)$", raw)
+    if vm:
+        resolved = resolve_fs_var(vm.group(1), var_map, depth + 1)
+        if resolved is not None:
+            return resolved
+        if vm.group(2):
+            return css_len_to_px(vm.group(2))
+        return None
+    return css_len_to_px(raw)
 
 
 def luminance(hex_color: str) -> float:
@@ -296,6 +342,102 @@ def evaluate_slug(slug: str) -> dict:
                 unhidden_svgs.append(tag[:48])
     ds_r16_pass = len(arrow_hits) == 0 and len(unhidden_svgs) == 0
 
+    # DS-R17: Locked typography token set (no new --fs-* tokens) & strict font-size > 12px (R-018)
+    html_no_comments = re.sub(r"<!--.*?-->", "", html, flags=re.S)
+    tokens_vars = {}
+    for m in re.finditer(r"(--[\w-]+)\s*:\s*([^;}]+);", tokens_text):
+        tokens_vars[m.group(1).strip()] = m.group(2).strip()
+    all_vars_map = dict(tokens_vars)
+    all_vars_map.update(local_vars)
+
+    unauthorized_fs_tokens = []
+    for label, src in [
+        ("tokens.css", tokens_text),
+        ("essay.css", shared_essay_text),
+        ("components.css", comp_css_text),
+        ("local", css),
+        ("app.js", js),
+    ]:
+        for m in FS_TOKEN_USE_RE.finditer(src):
+            tok = (m.group(1) or m.group(2)).lower()
+            if tok not in LOCKED_FS_TOKENS:
+                unauthorized_fs_tokens.append(f"{label}:{tok}")
+    for m in FS_TOKEN_USE_RE.finditer(html_no_comments):
+        tok = (m.group(1) or m.group(2)).lower()
+        if tok not in LOCKED_FS_TOKENS:
+            unauthorized_fs_tokens.append(f"index.html:{tok}")
+    unauthorized_fs_tokens = sorted(set(unauthorized_fs_tokens))
+
+    small_fs_hits = []
+    # Check resolved --fs-* declarations in tokens.css & local :root
+    for vname, raw in sorted(all_vars_map.items()):
+        if vname.lower().startswith("--fs-"):
+            px = resolve_fs_var(vname, all_vars_map)
+            if px is not None and px <= MIN_FONT_PX_EXCLUSIVE:
+                small_fs_hits.append(f"{vname}={raw}({px:g}px)")
+
+    def scan_css_font_sizes(label: str, src: str) -> None:
+        for m in re.finditer(r"font-size\s*:\s*([^;}]+)", src, flags=re.I):
+            val = m.group(1).strip()
+            vm = re.match(r"^var\(\s*(--[\w-]+)", val)
+            if vm:
+                px = resolve_fs_var(vm.group(1), all_vars_map)
+            elif val.lower().startswith("clamp("):
+                cm = re.match(r"^clamp\(\s*([^,]+),", val, flags=re.I)
+                px = css_len_to_px(cm.group(1)) if cm else None
+            else:
+                px = css_len_to_px(val)
+            if px is not None and px <= MIN_FONT_PX_EXCLUSIVE:
+                small_fs_hits.append(f"{label}:{val}({px:g}px)")
+
+    for label, src in [
+        ("essay.css", shared_essay_text),
+        ("components.css", comp_css_text),
+        ("local", css),
+    ]:
+        scan_css_font_sizes(label, src)
+
+    for m in re.finditer(r"<style\b[^>]*>(.*?)</style>", html_no_comments, flags=re.S | re.I):
+        scan_css_font_sizes("index.html:<style>", strip_css_comments(m.group(1)))
+    for m in re.finditer(r'\bstyle=["\']([^"\']*)["\']', html_no_comments, flags=re.I):
+        scan_css_font_sizes("index.html:inline", m.group(1))
+    for m in re.finditer(r'\bfont-size\s*=\s*["\']?([0-9.]+(?:px|rem|em|pt)?)["\']?', html_no_comments, flags=re.I):
+        val = m.group(1).strip()
+        px = css_len_to_px(val, allow_unitless=True)
+        if px is not None and px <= MIN_FONT_PX_EXCLUSIVE:
+            small_fs_hits.append(f"index.html:svg({val}={px:g}px)")
+
+    # JS fontSize assignments / setAttribute / CSS text
+    js_fs_patterns = [
+        re.compile(r"\.fontSize\s*=\s*[\"']([^\"']+)[\"']", re.I),
+        re.compile(r"set(?:Attribute|Property)\(\s*[\"']font-size[\"']\s*,\s*[\"']?([0-9.]+(?:px|rem|em|pt)?)[\"']?", re.I),
+        re.compile(r"[\"']font-size[\"']\s*:\s*[\"']?([0-9.]+(?:px|rem|em|pt)?)[\"']?", re.I),
+        re.compile(r"font-size\s*:\s*([0-9.]+(?:px|rem|em|pt))", re.I),
+    ]
+    for pat in js_fs_patterns:
+        for m in pat.finditer(js):
+            val = m.group(1).strip()
+            px = css_len_to_px(val, allow_unitless=True)
+            if px is not None and px <= MIN_FONT_PX_EXCLUSIVE:
+                small_fs_hits.append(f"app.js:{val}({px:g}px)")
+
+    small_fs_hits = sorted(set(small_fs_hits))
+    ds_r17_pass = len(unauthorized_fs_tokens) == 0 and len(small_fs_hits) == 0
+
+    # DS-R18: No meaningless UI noise, internal IDs, or dead menu icons (R-019)
+    ui_noise_hits = []
+    noise_patterns = [
+        ("internal_id_literal", re.compile(r"\banon_[0-9a-f]{6,}\b", re.I)),
+        ("internal_id_render", re.compile(r"""textContent\s*=\s*[\w.]*\.id\b|el\([^)]*,\s*[\w.]*\.id\s*\)""")),
+        ("empty_photo_text", re.compile(r"(không đính kèm ảnh|ảnh đính kèm đã ẩn|no photo attached|image(?:s)? hidden)", re.I)),
+        ("dead_menu_icon", re.compile(r"\b(?:g-menu-icon|ellipsis-vertical)\b")),
+    ]
+    for label, src in [("index.html", html_no_comments), ("local.css", css), ("app.js", js)]:
+        for kind, pat in noise_patterns:
+            for m in pat.finditer(src):
+                ui_noise_hits.append(f"{label}:{kind}({m.group(0)[:36]})")
+    ds_r18_pass = len(ui_noise_hits) == 0
+
     results = {
         "DS-R01": {"pass": ds_r01_pass, "value": f"tokens={has_tokens_link}, essay={has_essay_link}"},
         "DS-R02": {"pass": ds_r02_pass, "value": len(brand_overrides), "detail": brand_overrides[:8]},
@@ -313,6 +455,8 @@ def evaluate_slug(slug: str) -> dict:
         "DS-R14": {"pass": ds_r14_pass, "value": f"inter={loads_inter}, forbidden={len(font_hits)}", "detail": font_hits},
         "DS-R15": {"pass": ds_r15_pass, "value": f"undef_vars={len(undefined_vars)}, dup_core={len(dup_hits)}", "detail": (undefined_vars + dup_hits)[:8]},
         "DS-R16": {"pass": ds_r16_pass, "value": f"arrows={len(arrow_hits)}, unhidden_svg={len(unhidden_svgs)}", "detail": (arrow_hits + unhidden_svgs)[:8]},
+        "DS-R17": {"pass": ds_r17_pass, "value": f"new_fs_tokens={len(unauthorized_fs_tokens)}, fs_le_12px={len(small_fs_hits)}", "detail": (unauthorized_fs_tokens + small_fs_hits)[:8]},
+        "DS-R18": {"pass": ds_r18_pass, "value": len(ui_noise_hits), "detail": ui_noise_hits[:8]},
     }
 
     passed = sum(1 for r in results.values() if r["pass"])
@@ -392,7 +536,7 @@ def main():
     if args.json:
         print(json.dumps(payload, indent=2, ensure_ascii=False))
     else:
-        print("=== DESIGN SYSTEM SCORECARD (DS-R01..DS-R16) ===")
+        print("=== DESIGN SYSTEM SCORECARD (DS-R01..DS-R18) ===")
         for rep in reports:
             prev = compare_data["essays"].get(rep["slug"]) if compare_data else None
             delta = f" (was {prev['passed']}/{prev['total']})" if prev else ""

@@ -201,6 +201,32 @@
       "ruling_id": "R-016",
       "enforced_by": "gate",
       "pass_criteria": "deprecated_arrow_hits == 0 && raw_triangle_glyphs == 0 && unhidden_ui_svgs == 0"
+    },
+    {
+      "id": "DS-R17",
+      "scope": "system",
+      "name": "Khóa danh mục typo token (--fs-*) & cấm font-size <= 12px",
+      "description": "Thực thi tự động R-018: cấm khai báo hoặc tham chiếu bất kỳ typo token --fs-* mới nào ngoài 8 token đã khóa (--fs-xs, --fs-base, --fs-ui, --fs-lead, --fs-h3, --fs-h2, --fs-h1, --fs-display); đồng thời cấm mọi font-size <= 12px (<= 0.75rem / <= 9pt / SVG <= 12) trong tokens.css, essay.css, components.css, CSS bài, HTML/SVG và JS.",
+      "severity": "error",
+      "status": "active",
+      "since": "2027-01-02",
+      "owner": "repo-owner",
+      "ruling_id": "R-018",
+      "enforced_by": "gate",
+      "pass_criteria": "unauthorized_fs_tokens == 0 && font_size_le_12_hits == 0"
+    },
+    {
+      "id": "DS-R18",
+      "scope": "system",
+      "name": "Cấm hiển thị thông tin vô nghĩa, mã nội bộ & icon menu giả trên UI",
+      "description": "Thực thi tự động R-019 trên HTML/CSS/JS hiển thị cho người đọc: cấm render mã ẩn danh/kỹ thuật nội bộ (anon_*, r.id), cấm dòng chữ vô giá trị kiểu 'Không đính kèm ảnh' / 'ảnh đính kèm đã ẩn', và cấm icon menu trang trí không tương tác (g-menu-icon / ellipsis-vertical rời).",
+      "severity": "error",
+      "status": "active",
+      "since": "2027-01-03",
+      "owner": "repo-owner",
+      "ruling_id": "R-019",
+      "enforced_by": "gate",
+      "pass_criteria": "ui_noise_hits == 0"
     }
   ]
 }

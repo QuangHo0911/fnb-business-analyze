@@ -5,20 +5,20 @@
       "kind": "set-role",
       "path": "color.c-status-info-border",
       "to": "border",
-      "ts": "2026-12-28T13:24:07.386Z"
+      "ts": "2027-01-02T17:00:41.227Z"
     },
     {
       "by": "ui ds set-role",
       "kind": "set-role",
       "path": "color.c-status-success-border",
       "to": "border",
-      "ts": "2026-12-28T13:24:07.388Z"
+      "ts": "2027-01-02T17:00:41.230Z"
     }
   ],
-  "compiledHash": "sha256-K8GSX_MqAr6oiOG3raU34_MVto1LaidzLojzyCpruG8",
-  "createdAt": "2026-12-28T13:24:07.381Z",
+  "compiledHash": "sha256-1FTRB1JIlaOKtuXW-gozto2cq1xIb1MCV_qdK9g2yEk",
+  "createdAt": "2027-01-02T17:00:41.221Z",
   "generation": 3,
-  "intent": "imported from /var/folders/42/gjqxgn8956d6b8nrkxx3qbzw0000gn/T/quang-ds-c1odubsx/ingested/tokens.json",
+  "intent": "imported from /var/folders/42/gjqxgn8956d6b8nrkxx3qbzw0000gn/T/quang-ds-tdeuulr_/ingested/tokens.json",
   "name": "quang-design-system",
   "persona": {
     "family": "imported",

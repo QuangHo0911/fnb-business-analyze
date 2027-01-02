@@ -150,7 +150,7 @@
         "DS-R07"
       ],
       "ruling_id": "R-004",
-      "notes": "Dòng thông tin repo / liên kết bài khác, dùng Inter 12px tabular-nums."
+      "notes": "Dòng thông tin repo / liên kết bài khác, dùng Inter 14px (--fs-xs) tabular-nums."
     }
   ]
 }

@@ -737,7 +737,7 @@
         "design-os.custom-property": "--fs-xs"
       },
       "$type": "dimension",
-      "$value": "0.75rem"
+      "$value": "0.875rem"
     },
     "header-height": {
       "$extensions": {

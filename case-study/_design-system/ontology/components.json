@@ -568,7 +568,7 @@
       ],
       "prohibited": [
         "single-side accent stripe (R-010)",
-        "font-size < 12px"
+        "font-size <= 12px"
       ],
       "tier": "T1-core"
     },

@@ -264,6 +264,38 @@ def main():
                         exercise_visible_controls()
 
                     page.wait_for_timeout(200)
+                    # Runtime font-size floor check (R-018 / DS-R17: strictly > 12px)
+                    small_text = page.evaluate("""() => {
+                        const bad = [];
+                        const skipTags = new Set(['SCRIPT', 'STYLE', 'NOSCRIPT', 'TEMPLATE', 'TITLE', 'OPTION']);
+                        const all = document.querySelectorAll('*');
+                        for (const el of all) {
+                            if (skipTags.has(el.tagName)) continue;
+                            let hasDirectText = false;
+                            for (const n of el.childNodes) {
+                                if (n.nodeType === 3 && n.textContent.trim().length > 0) {
+                                    hasDirectText = true;
+                                    break;
+                                }
+                            }
+                            if (!hasDirectText) continue;
+                            const cs = getComputedStyle(el);
+                            if (cs.display === 'none' || cs.visibility === 'hidden' || parseFloat(cs.opacity) === 0) continue;
+                            const r = el.getBoundingClientRect();
+                            if (r.width === 0 || r.height === 0) continue;
+                            const fs = parseFloat(cs.fontSize);
+                            if (Number.isFinite(fs) && fs <= 12.0) {
+                                bad.push(`${el.tagName.toLowerCase()}.${(el.className && typeof el.className === 'string' ? el.className.split(' ')[0] : '')} (${fs.toFixed(1)}px): "${el.textContent.trim().slice(0, 28)}"`);
+                                if (bad.length >= 8) break;
+                            }
+                        }
+                        return bad;
+                    }""")
+                    check(
+                        len(small_text) == 0,
+                        "HG-09",
+                        f"Rendered font-size <= 12px detected (violates R-018 / DS-R17): {'; '.join(small_text)}",
+                    )
                     check(len(page_errors) == 0, "HG-09", f"Desktop/interactive pageerror(s): {page_errors}")
                     check(len(console_errors) == 0, "HG-09", f"Desktop/interactive console.error(s): {console_errors}")
                     check(interactions_tested >= 1, "HG-11", "No interactive controls (.receipt-tab, .annot-btn, .ui-select-menu__trigger, .madlib-select, .control-select, .ui-slider, .scale-range) found to smoke-test.")

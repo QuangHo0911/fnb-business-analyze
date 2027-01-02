@@ -86,7 +86,7 @@
   --font-sans: 'Inter', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
 
   /* --- 6. Inter Type Scale (Half-Golden Ratio sqrt(phi), rounded to 4px) --- */
-  --fs-xs: 0.75rem;       /* 12px — caption, label, tag, table th floor */
+  --fs-xs: 0.875rem;      /* 14px — caption, label, tag, table th floor (> 12px, R-018) */
   --fs-base: 1rem;        /* 16px — prose body, numeric cells, input floor */
   --fs-ui: 1rem;          /* 16px — buttons, tabs, nav links, controls */
   --fs-lead: 1.25rem;     /* 20px — hero deck, H4 */

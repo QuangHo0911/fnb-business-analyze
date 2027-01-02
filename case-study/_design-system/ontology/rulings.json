@@ -221,6 +221,32 @@
       "date": "2026-12-28",
       "owner": "repo-owner",
       "supersedes": null
+    },
+    {
+      "id": "R-018",
+      "title": "Nâng --fs-xs lên 14px, khóa danh mục typo token & cấm font-size <= 12px",
+      "decision": "Đổi --fs-xs từ 0.75rem (12px) lên 0.875rem (14px) trực tiếp trên token hiện có (không thêm token --fs-* mới). Khóa cứng danh mục 8 typography token (--fs-xs, --fs-base, --fs-ui, --fs-lead, --fs-h3, --fs-h2, --fs-h1, --fs-display) và nghiêm cấm mọi font-size <= 12px trong CSS, HTML, SVG, JS lẫn giá trị computed trên trình duyệt (thực thi bởi Hard Gate DS-R17 và HG-09).",
+      "scope": [
+        "all-visual-essays",
+        "design-system"
+      ],
+      "status": "active",
+      "date": "2027-01-02",
+      "owner": "repo-owner",
+      "supersedes": null
+    },
+    {
+      "id": "R-019",
+      "title": "Cấm hiển thị thông tin vô nghĩa, mã kỹ thuật nội bộ & nút trang trí giả trên UI",
+      "decision": "Giao diện dành cho người đọc không được hiển thị: (1) mã kỹ thuật/định danh nội bộ (như anon_*, review_id, r.id), (2) dòng chữ thông báo trống/ẩn ảnh vô giá trị (như 'Không đính kèm ảnh', 'N ảnh đính kèm đã ẩn' — có ảnh thì hiện ảnh, không có thì bỏ hẳn), (3) icon menu/điều khiển giả không có hành động (như dấu 3 chấm trang trí). Thực thi tự động bởi Hard Gate DS-R18.",
+      "scope": [
+        "all-visual-essays",
+        "design-system"
+      ],
+      "status": "active",
+      "date": "2027-01-03",
+      "owner": "repo-owner",
+      "supersedes": null
     }
   ]
 }

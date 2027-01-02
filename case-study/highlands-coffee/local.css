@@ -117,12 +117,33 @@
   .viz-tile {
     top: var(--header-height);
     min-height: calc(100svh - var(--header-height));
-    padding: var(--sp-4) var(--sp-6);
+    padding: var(--sp-1) var(--sp-6);
   }
 
   .viz-stage {
-    max-height: calc(100svh - var(--header-height) - var(--sp-6));
+    max-height: calc(100svh - var(--header-height) - var(--sp-2));
     overflow-y: auto;
+    gap: var(--sp-1);
+  }
+
+  .viz-stage .chart-card {
+    padding: var(--sp-2) var(--sp-4);
+  }
+
+  .viz-stage .controls-row,
+  .viz-stage .unit-grid,
+  .viz-stage .unit-legend,
+  .viz-stage .unit-inspector {
+    margin-bottom: var(--sp-1);
+  }
+
+  .viz-stage .unit-inspector,
+  .viz-stage .sim-panel {
+    padding: var(--sp-2) var(--sp-3);
+  }
+
+  .viz-stage .chart-source {
+    margin: var(--sp-1) 0 0;
   }
 
   .text-column {

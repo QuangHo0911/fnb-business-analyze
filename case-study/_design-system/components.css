@@ -232,7 +232,7 @@ samp {
   background-color: var(--primary);
   color: var(--primary-foreground);
   font-family: var(--font-sans);
-  font-size: var(--fs-xs);       /* text-xs = 12px */
+  font-size: var(--fs-xs);       /* text-xs = 14px (R-018) */
   font-weight: var(--fw-medium); /* 500 */
   line-height: var(--lh-ui);     /* 1.50 (vi-VN safe) */
   white-space: nowrap;

@@ -1,6 +1,6 @@
 {
   "contractVersion": "1.0.0",
-  "updatedAt": "2026-12-21",
+  "updatedAt": "2027-01-02",
   "fontFamily": "Inter",
   "fontToken": "--font-sans",
   "scaleFormula": "Half-Golden Ratio (sqrt(phi) ~= 1.272) rounded to multiples of 4px",
@@ -77,8 +77,8 @@
       "role": "Image captions, metadata, badges, table column headers",
       "html": ["figcaption", "th", ".ui-badge", ".hero__meta", ".site-footer"],
       "tokens": { "font": "--font-sans", "size": "--fs-xs", "lineHeight": "--lh-ui", "letterSpacing": "--ls-body", "weight": "--fw-medium" },
-      "resolved": { "sizePx": 12, "lineHeight": 1.5, "letterSpacing": "0em", "weight": 500, "tabularNums": true },
-      "vietnameseFloor": "12px absolute minimum floor; tabular-nums on tags/headers"
+      "resolved": { "sizePx": 14, "lineHeight": 1.5, "letterSpacing": "0em", "weight": 500, "tabularNums": true },
+      "vietnameseFloor": "Strictly > 12px (14px floor via --fs-xs; no new --fs-* tokens allowed per R-018)"
     },
     {
       "id": "num-hero",

@@ -104,8 +104,7 @@
   .receipt-stage,
   .sunburst-stage,
   .unit-stage,
-  .roastery-stage,
-  .bp-stage {
+  .roastery-stage {
     max-height: calc(100svh - var(--header-height) - var(--sp-4));
     overflow-y: auto;
     padding: var(--sp-3) var(--sp-4);
@@ -129,12 +128,29 @@
     margin-top: var(--sp-1);
   }
 
+  .bp-stage {
+    max-height: calc(100svh - var(--header-height) - var(--sp-2));
+    overflow-y: auto;
+    padding: var(--sp-2) var(--sp-4);
+  }
+
   .bp-stage .receipt-tabs {
-    margin: 0 0 var(--sp-2);
+    margin: 0 0 var(--sp-1);
+    gap: var(--sp-1);
+  }
+
+  .bp-stage .receipt-tab {
+    min-height: 34px;
+    padding: var(--sp-1) var(--sp-3);
   }
 
   .bp-stage .bp-card-live {
     padding: var(--sp-2) var(--sp-3);
+  }
+
+  .bp-stage .bp-slice__meta {
+    margin-bottom: var(--sp-1);
+    padding-bottom: var(--sp-1);
   }
 
   .bp-stage .bp-lanes {
@@ -145,8 +161,20 @@
     padding: var(--sp-1) var(--sp-3);
   }
 
+  .bp-stage .bp-lane__label {
+    margin-bottom: 0;
+  }
+
+  .bp-stage .bp-lane p {
+    line-height: var(--lh-h3);
+  }
+
+  .bp-stage .bp-divider {
+    line-height: var(--lh-display);
+  }
+
   .bp-stage .bp-card__foot {
-    margin-top: var(--sp-2);
+    margin-top: var(--sp-1);
     padding-top: var(--sp-1);
   }
 
