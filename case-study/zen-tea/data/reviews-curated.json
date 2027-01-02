@@ -1,0 +1,866 @@
+{
+  "meta": {
+    "totalReviews": 2831,
+    "textReviews": 1531,
+    "exportDate": "31/12/2026",
+    "liveCheckDate": "02/01/2027",
+    "burstDaysNote": "Đã kiểm tra loại 6 ngày có lượt đánh giá 5 sao tăng bất thường năm 2026: tỷ lệ khen chỉ chênh 0,5% ở trà sữa và 0,4% ở trân châu."
+  },
+  "timeline": [
+    {
+      "slug": "bobapop",
+      "name": "Bobapop",
+      "category": "Trà sữa",
+      "displayDate": "12/2014",
+      "fullDate": "27/12/2014",
+      "gap": "Trước ~2 năm",
+      "side": "bottom",
+      "pos": 1,
+      "isHero": false,
+      "logo": "",
+      "monogram": "BP",
+      "hasLogo": false
+    },
+    {
+      "slug": "highlands",
+      "name": "Highlands Coffee",
+      "category": "Cà phê",
+      "displayDate": "08/2015",
+      "subDate": "có mặt ~2009",
+      "fullDate": "28/08/2015 (Vincom)",
+      "gap": "Trước",
+      "side": "top",
+      "pos": 2,
+      "isHero": false,
+      "logo": "assets/logos/highlands.svg",
+      "monogram": "HL",
+      "hasLogo": true
+    },
+    {
+      "slug": "zen-tea",
+      "name": "ZEN Tea",
+      "category": "Mốc so sánh",
+      "displayDate": "03/2016–05/2017",
+      "subDate": "Fanpage 03/2016 · Chi nhánh đầu 11/2016 · Võ Thị Sáu 05/2017",
+      "fullDate": "Fanpage 05/03/2016 · Chi nhánh đầu 22/11/2016 · Võ Thị Sáu 26/05/2017",
+      "gap": "Mốc so sánh",
+      "side": "bottom",
+      "pos": 3,
+      "isHero": true,
+      "logo": "assets/logos/zen-tea.png",
+      "monogram": "ZT",
+      "hasLogo": true
+    },
+    {
+      "slug": "ding-tea",
+      "name": "Ding Tea",
+      "category": "Trà sữa",
+      "displayDate": "01/2018",
+      "fullDate": "01/2018",
+      "gap": "Sau ~1,5 năm",
+      "side": "top",
+      "pos": 4,
+      "isHero": false,
+      "logo": "assets/logos/ding-tea.png",
+      "monogram": "DT",
+      "hasLogo": true
+    },
+    {
+      "slug": "gong-cha",
+      "name": "Gong Cha",
+      "category": "Trà sữa",
+      "displayDate": "02/2018",
+      "fullDate": "09/02/2018",
+      "gap": "Sau ~2 năm",
+      "side": "bottom",
+      "pos": 4.25,
+      "isHero": false,
+      "logo": "assets/logos/gong-cha.png",
+      "monogram": "GC",
+      "hasLogo": true
+    },
+    {
+      "slug": "katinat",
+      "name": "Katinat",
+      "category": "Cà phê & trà",
+      "displayDate": "02/2021",
+      "fullDate": "06/02/2021",
+      "gap": "Sau ~5 năm",
+      "side": "top",
+      "pos": 5.5,
+      "isHero": false,
+      "logo": "assets/logos/katinat.png",
+      "monogram": "KN",
+      "hasLogo": true
+    },
+    {
+      "slug": "phuc-long",
+      "name": "Phúc Long",
+      "category": "Trà & cà phê",
+      "displayDate": "05–06/2021",
+      "fullDate": "05–06/2021",
+      "gap": "Sau ~5 năm",
+      "side": "bottom",
+      "pos": 5.75,
+      "isHero": false,
+      "logo": "assets/logos/phuc-long.png",
+      "monogram": "PL",
+      "hasLogo": true
+    },
+    {
+      "slug": "koi-the",
+      "name": "KOI Thé",
+      "category": "Trà sữa",
+      "displayDate": "09/2024",
+      "fullDate": "09/2024",
+      "gap": "Sau ~8 năm",
+      "side": "top",
+      "pos": 7,
+      "isHero": false,
+      "logo": "assets/logos/koi-the.svg",
+      "monogram": "KT",
+      "hasLogo": true
+    },
+    {
+      "slug": "phe-la",
+      "name": "Phê La",
+      "category": "Trà ô long",
+      "displayDate": "09/2024",
+      "fullDate": "11/09/2024",
+      "gap": "Sau ~8 năm",
+      "side": "bottom",
+      "pos": 7.25,
+      "isHero": false,
+      "logo": "assets/logos/phe-la.png",
+      "monogram": "PLa",
+      "hasLogo": true
+    }
+  ],
+  "pieCharts": {
+    "tra-sua": {
+      "label": "Trà sữa",
+      "total": 263,
+      "ratioText": "7,0 : 1",
+      "ratioLabel": "Tỷ lệ chỉ khen so với chỉ chê (195 : 28)",
+      "slices": [
+        {
+          "id": "pos",
+          "label": "Chỉ khen",
+          "count": 195,
+          "pct": 74.1,
+          "colorToken": "--c-data-labor",
+          "pillToken": "--c-data-labor-pill",
+          "denomNote": "Tính trên 206 bình luận khen (195 chỉ khen và 11 vừa khen vừa chê). Một bình luận có thể nhắc nhiều ý.",
+          "sample": "Trà sữa đậm trà ngon, vị thơm rõ. Không gian rộng, nhiều bàn. Trân châu tươi ngon.",
+          "reasons": [
+            {
+              "label": "Ngon / hợp vị / đỉnh",
+              "count": 178,
+              "pct": 86.4
+            },
+            {
+              "label": "Đậm vị trà / vị trà rõ",
+              "count": 54,
+              "pct": 26.2
+            },
+            {
+              "label": "Thơm chung",
+              "count": 27,
+              "pct": 13.1
+            },
+            {
+              "label": "Không quá ngọt / dịu",
+              "count": 17,
+              "pct": 8.3
+            },
+            {
+              "label": "Béo vừa / hợp kem",
+              "count": 17,
+              "pct": 8.3
+            },
+            {
+              "label": "Ổn định / giữ vị xưa",
+              "count": 12,
+              "pct": 5.8
+            }
+          ]
+        },
+        {
+          "id": "mixed",
+          "label": "Vừa khen vừa chê",
+          "count": 11,
+          "pct": 4.2,
+          "colorToken": "--c-data-warn",
+          "pillToken": "--c-data-warn-pill",
+          "denomNote": "Bình luận chứa cả ý khen lẫn ý chê trên cùng món. Các ý con đã gộp chung vào nhóm 206 bình luận khen và 39 bình luận chê.",
+          "sample": "Trà sữa thơm ngon nhưng giảm đường rồi vẫn hơi ngọt, lúc cao điểm phải đợi lâu.",
+          "reasons": []
+        },
+        {
+          "id": "neg",
+          "label": "Chỉ chê",
+          "count": 28,
+          "pct": 10.6,
+          "colorToken": "--c-data-rent",
+          "pillToken": "--c-data-rent-pill",
+          "denomNote": "Tính trên 39 bình luận chê (28 chỉ chê và 11 vừa khen vừa chê). Một bình luận có thể nhắc nhiều ý.",
+          "sample": "Trà sữa giảm đường vẫn ngọt, lượng nước ít so với đá nên uống hơi hụt hẫng.",
+          "reasons": [
+            {
+              "label": "Ít nước / không đầy ly",
+              "count": 10,
+              "pct": 25.6
+            },
+            {
+              "label": "Không ngon / \"dở\" / khét",
+              "count": 10,
+              "pct": 25.6
+            },
+            {
+              "label": "Nhạt / mất vị trà",
+              "count": 7,
+              "pct": 17.9
+            },
+            {
+              "label": "Bình thường / không như review",
+              "count": 7,
+              "pct": 17.9
+            },
+            {
+              "label": "Quá ngọt / giảm đường vẫn ngọt",
+              "count": 7,
+              "pct": 17.9
+            },
+            {
+              "label": "Quá nhiều đá",
+              "count": 6,
+              "pct": 15.4
+            },
+            {
+              "label": "Bông kem tan / kém cũ",
+              "count": 2,
+              "pct": 5.1
+            },
+            {
+              "label": "Thiếu trân châu",
+              "count": 2,
+              "pct": 5.1
+            },
+            {
+              "label": "Lỗi lẻ khác (6 ý)",
+              "count": 6,
+              "pct": 15.4
+            }
+          ]
+        },
+        {
+          "id": "neu",
+          "label": "Trung lập",
+          "count": 29,
+          "pct": 11.0,
+          "colorToken": "--c-data-da",
+          "pillToken": "--c-data-da-pill",
+          "denomNote": "Chỉ nhắc tên món, mô tả menu hoặc đánh giá dịch vụ mà không nhận xét hương vị nước.",
+          "sample": "Đánh giá nhắc tên món trà sữa trong menu hoặc trải nghiệm dịch vụ tại quầy.",
+          "reasons": []
+        }
+      ]
+    },
+    "tran-chau": {
+      "label": "Trân châu",
+      "total": 76,
+      "ratioText": "6,2 : 1",
+      "ratioLabel": "Tỷ lệ khen so với lỗi pha chế và giao món (56 : 9)",
+      "slices": [
+        {
+          "id": "pos",
+          "label": "Khen rõ",
+          "count": 56,
+          "pct": 73.7,
+          "colorToken": "--c-data-labor",
+          "pillToken": "--c-data-labor-pill",
+          "denomNote": "Tính trên 56 bình luận khen trân châu. Một bình luận có thể nhắc nhiều ý.",
+          "sample": "Trân châu tươi dai ngon, viên to đặc trưng, rất đáng thử cùng trà sữa truyền thống.",
+          "reasons": [
+            {
+              "label": "Ngon / đỉnh / thích",
+              "count": 44,
+              "pct": 78.6
+            },
+            {
+              "label": "Tươi / tự làm / nấu mới",
+              "count": 27,
+              "pct": 48.2
+            },
+            {
+              "label": "Dẻo / dai / mềm",
+              "count": 19,
+              "pct": 33.9
+            },
+            {
+              "label": "Viên to / bự đặc trưng",
+              "count": 9,
+              "pct": 16.1
+            },
+            {
+              "label": "Lạ miệng / đặc trưng riêng",
+              "count": 7,
+              "pct": 12.5
+            }
+          ]
+        },
+        {
+          "id": "neg",
+          "label": "Lỗi pha chế và giao món",
+          "count": 9,
+          "pct": 11.8,
+          "colorToken": "--c-data-rent",
+          "pillToken": "--c-data-rent-pill",
+          "denomNote": "Không có lượt nào (0,0%) chê vị hay độ dai mềm của trân châu. Cả 9 trường hợp đều là lỗi pha chế, giao món hoặc cảm nhận giá khẩu phần.",
+          "sample": "Trên ly có ghi trân châu tươi nhưng uống tới nửa ly mới thấy bị quên bỏ topping.",
+          "reasons": [
+            {
+              "label": "Quên bỏ / thiếu trân châu",
+              "count": 4,
+              "pct": 44.4
+            },
+            {
+              "label": "Giao nhầm loại",
+              "count": 1,
+              "pct": 11.1
+            },
+            {
+              "label": "Dính cục không hút được",
+              "count": 1,
+              "pct": 11.1
+            },
+            {
+              "label": "Để chung bị nở",
+              "count": 1,
+              "pct": 11.1
+            },
+            {
+              "label": "Thiếu đường đen (sữa tươi trân châu đường đen)",
+              "count": 1,
+              "pct": 11.1
+            },
+            {
+              "label": "Giá 14.000 ₫ ít",
+              "count": 1,
+              "pct": 11.1
+            },
+            {
+              "label": "Chê vị / độ dai mềm",
+              "count": 0,
+              "pct": 0.0
+            }
+          ]
+        },
+        {
+          "id": "neu",
+          "label": "Trung lập",
+          "count": 11,
+          "pct": 14.5,
+          "colorToken": "--c-data-da",
+          "pillToken": "--c-data-da-pill",
+          "denomNote": "Nhắc khuyến mãi, giá bán hoặc gợi ý gọi kèm mà không đánh giá chất lượng.",
+          "sample": "Đánh giá chỉ nhắc khuyến mãi hoặc gợi ý gọi kèm trân châu mà không chấm hương vị.",
+          "reasons": []
+        }
+      ]
+    }
+  },
+  "reviews": [
+    {
+      "id": "anon_7aa9fa95115d4d00",
+      "branch": "PVT / Just Quality",
+      "date": "21/04/2018",
+      "dateIso": "2018-04-21",
+      "rating": 4,
+      "isLocalGuide": true,
+      "authorReviewCount": 180,
+      "photoCount": 3,
+      "originalLanguage": "vi",
+      "groups": [
+        "discovery"
+      ],
+      "text": "Trà sữa ngon nghe đồn là nhất Biên Hoà. Nhân viên phục vụ tốt, tuy nhiên do đông khách nên giữ xe và chỗ ngồi có phần chưa được nhanh."
+    },
+    {
+      "id": "anon_73ae74e8b80d2160",
+      "branch": "Võ Thị Sáu",
+      "date": "29/07/2020",
+      "dateIso": "2020-07-29",
+      "rating": 2,
+      "isLocalGuide": true,
+      "authorReviewCount": 64,
+      "photoCount": 0,
+      "originalLanguage": "vi",
+      "groups": [
+        "pos"
+      ],
+      "text": "Không biết do khách dễ tính hay sao mà 1 hàng khách dài chỉ có 1 nhân viên tính tiền. Ko thấy cải thiện vấn đề này dù đã lâu"
+    },
+    {
+      "id": "anon_f78b2c2cc2e1fdb3",
+      "branch": "Võ Thị Sáu",
+      "date": "12/08/2020",
+      "dateIso": "2020-08-12",
+      "rating": 4,
+      "isLocalGuide": true,
+      "authorReviewCount": 166,
+      "photoCount": 1,
+      "originalLanguage": "vi",
+      "groups": [
+        "pos",
+        "abandon"
+      ],
+      "text": "Xếp hàng là tốt cơ mà có cần phải thế k ?\nanh chủ k muốn nâng cấp thêm quầy oder hay đó là phong cách... đôi khi muốn ghé mà chợt có 1 tiếng lại ngại"
+    },
+    {
+      "id": "anon_c3a1ab702a7b00d4",
+      "branch": "Võ Thị Sáu",
+      "date": "14/11/2020",
+      "dateIso": "2020-11-14",
+      "rating": 4,
+      "isLocalGuide": true,
+      "authorReviewCount": 283,
+      "photoCount": 3,
+      "originalLanguage": "vi",
+      "groups": [
+        "pos"
+      ],
+      "text": "Trà sữa thơm. Ngon. Độ ngọt đa dạng. Chỉ có 1 máy tính tiền. Order lâu. Bánh ngon, sạch sẽ"
+    },
+    {
+      "id": "anon_df5c76c210e556a4",
+      "branch": "PVT / Just Quality",
+      "date": "18/04/2021",
+      "dateIso": "2021-04-18",
+      "rating": 3,
+      "isLocalGuide": true,
+      "authorReviewCount": 42,
+      "photoCount": 1,
+      "originalLanguage": "vi",
+      "groups": [
+        "discovery"
+      ],
+      "text": "Nước ở đây cũng tạm thôi mà ko hiểu sao rất đông nha mọi ng ơi. Nhân viên cũng nhiều mà od hơi lâu. Nói chung đáng để uống thử thôi nha còn lại tuỳ khẩu vị nè. Kế bên có pizza the company nha."
+    },
+    {
+      "id": "anon_52275dcf17198a5c",
+      "branch": "Võ Thị Sáu",
+      "date": "03/07/2022",
+      "dateIso": "2022-07-03",
+      "rating": 5,
+      "isLocalGuide": true,
+      "authorReviewCount": 13,
+      "photoCount": 2,
+      "originalLanguage": "vi",
+      "groups": [
+        "abandon"
+      ],
+      "text": "Không gian thoáng mát,đồ uống ngon, nhân viên phục vụ nhiệt tình ( có 1 điểm trừ nhỏ là chờ quá lâu nếu đi vào buổi tối )"
+    },
+    {
+      "id": "anon_b3556cac6a2249a5",
+      "branch": "Võ Thị Sáu",
+      "date": "10/07/2022",
+      "dateIso": "2022-07-10",
+      "rating": 5,
+      "isLocalGuide": true,
+      "authorReviewCount": 52,
+      "photoCount": 1,
+      "originalLanguage": "vi",
+      "groups": [
+        "discovery"
+      ],
+      "text": "Đông lắm nha đi trễ là ko có chỗ ngồi đâu nhất là chủ nhật"
+    },
+    {
+      "id": "anon_e33b90977116d28d",
+      "branch": "Võ Thị Sáu",
+      "date": "19/03/2023",
+      "dateIso": "2023-03-19",
+      "rating": 1,
+      "isLocalGuide": true,
+      "authorReviewCount": 1651,
+      "photoCount": 9,
+      "originalLanguage": "vi",
+      "groups": [
+        "pos"
+      ],
+      "text": "Sau 2 năm quay lại: quầy gọi món chỉ có 1 hàng, gọi món lâu, không gian rộng, đông và ồn ào. Toilet vẫn chật, dơ và có mùi, quán lớn, nước từ 60k mà tệ quá. Vô đây phí tiền.\n----\nRộng, đẹp, nước cũng ok. Nhưng toilet nên vệ sinh sạch sẽ hơn chút."
+    },
+    {
+      "id": "anon_4d69d25578592c6a",
+      "branch": "PVT / Just Quality",
+      "date": "19/07/2023",
+      "dateIso": "2023-07-19",
+      "rating": 1,
+      "isLocalGuide": true,
+      "authorReviewCount": 4,
+      "photoCount": 0,
+      "originalLanguage": "vi",
+      "groups": [
+        "discovery"
+      ],
+      "text": "Thấy đông vào uống thử thì có 1 trải nghiệm rất tệ, đông nhưng ko tăng số lượng nhân viên pha chế để khách xếp hàng đợi rất lâu mới có nước, wifi thì ko có, để khách tự phục vụ, tự phải dọn những bàn khách cũ ngồi. Nước uống thì bình thường và khá là mắc. Lần đầu cũng là lầm cuối"
+    },
+    {
+      "id": "anon_cbd83714e92541f0",
+      "branch": "Võ Thị Sáu",
+      "date": "30/07/2023",
+      "dateIso": "2023-07-30",
+      "rating": 4,
+      "isLocalGuide": true,
+      "authorReviewCount": 207,
+      "photoCount": 5,
+      "originalLanguage": "vi",
+      "groups": [
+        "discovery"
+      ],
+      "text": "Zen là thương hiệu trà sữa quen thuộc, với các món trà sữa ngọt ngào, thơm ngon khiến bạn mê mẩn ngay từ lần thử đầu tiên. Chi nhánh này của Zen có không gian vừa phải không quá rộng, nằm ngay ngã tư nên có view nhìn ra rất đẹp.\n\nĐến đây bạn phải gọi những món nước để thưởng thức như: Trà sữa trân châu , sữa tươi trân châu đường đen, lục trà sữa thạch dừa trân châu,...\n\nQuán này nổi tiếng ở Biên Hòa ! Dân miền núi xuống uống thử ! Ngon thiệt !"
+    },
+    {
+      "id": "anon_41f8334964530fb8",
+      "branch": "PVT / Just Quality",
+      "date": "25/09/2023",
+      "dateIso": "2023-09-25",
+      "rating": 3,
+      "isLocalGuide": true,
+      "authorReviewCount": 69,
+      "photoCount": 0,
+      "originalLanguage": "vi",
+      "groups": [
+        "pos"
+      ],
+      "text": "Ngon, nhưng giá cao và xếp hàng lâu, góp ý nôn mở thêm quầy thanh toán bào giờ cao điểm"
+    },
+    {
+      "id": "anon_92ae0fa53b2c1cd3",
+      "branch": "PVT / Just Quality",
+      "date": "24/10/2023",
+      "dateIso": "2023-10-24",
+      "rating": 3,
+      "isLocalGuide": true,
+      "authorReviewCount": 22,
+      "photoCount": 0,
+      "originalLanguage": "vi",
+      "groups": [
+        "discovery"
+      ],
+      "text": "Tiện việc xuống Biên Hoà nên mình ghé thử do nghe danh cũng lâu là trà sữa ngon nhất BH á. Không gian quán mình đi thiết lế làm mình liên tưởng đến Highlands với Phúc Long nhưng làm chưa tới (cĩu heritage á) với lại chắc do quán mở cũng lâu rồi nên nhìn khá cũ sàn nhà có vài chỗ bị lật lên (nói chung là cần trùng tu). Về nhân viên thì cũng bình thường không ấn tượng lắm, không nhiệt tình cũng không xấc láo (nói chung là làm tròn bổn phận giới thiệu món cho khách á). Còn về chất lượng món uống thì chắc do gu mình là gu đậm trà, thanh nên mình không hảo lắm với vị nước ít trà nhiều sữa như bên này í do đó, mình đánh giá nước ở đâu bình thường"
+    },
+    {
+      "id": "anon_6d0535090466d0ec",
+      "branch": "Võ Thị Sáu",
+      "date": "09/12/2023",
+      "dateIso": "2023-12-09",
+      "rating": 4,
+      "isLocalGuide": true,
+      "authorReviewCount": 7,
+      "photoCount": 1,
+      "originalLanguage": "vi",
+      "groups": [
+        "pos"
+      ],
+      "text": "Quán nên thêm quầy oder, một quán lớn vậy mà bắt khách đứng xếp hàng dài. Mình bầu bì đứng đau chân lắm luôn"
+    },
+    {
+      "id": "anon_06e08922acba7d5a",
+      "branch": "Võ Thị Sáu",
+      "date": "09/02/2024",
+      "dateIso": "2024-02-09",
+      "rating": 4,
+      "isLocalGuide": true,
+      "authorReviewCount": 131,
+      "photoCount": 1,
+      "originalLanguage": "vi",
+      "groups": [
+        "discovery"
+      ],
+      "text": "Mình dẫn bạn mình ở SG xuống uống thử trà sữa ở đây. Bạn mình khen trà ngon. Còn mình thì thấy ở mức ổn thôi, không quá xuất sắc. Gia cao so với mặt bằng chung ở BH."
+    },
+    {
+      "id": "anon_2e23213b21797170",
+      "branch": "Võ Thị Sáu",
+      "date": "25/06/2024",
+      "dateIso": "2024-06-25",
+      "rating": 5,
+      "isLocalGuide": true,
+      "authorReviewCount": 66,
+      "photoCount": 1,
+      "originalLanguage": "vi",
+      "groups": [
+        "discovery"
+      ],
+      "text": "Ngonnnnnnm.\nLần nào xuống chơi cũng ghé đây uống nước cả bởi vì các bạn phục vụ rất nhanh và nước thì ngon lắm miễn chê. Lần nào ghé cũng thấy đông khách cả kể cả trời mưa thì cũng hiểu chất lượng nước ở đây như thế nào rồi."
+    },
+    {
+      "id": "anon_c039399780ad88c7",
+      "branch": "Võ Thị Sáu",
+      "date": "07/07/2024",
+      "dateIso": "2024-07-07",
+      "rating": 1,
+      "isLocalGuide": false,
+      "authorReviewCount": 9,
+      "photoCount": 0,
+      "originalLanguage": "vi",
+      "groups": [
+        "pos"
+      ],
+      "text": "Khách đông mà có đúng 1 quầy counter."
+    },
+    {
+      "id": "anon_055c9afbb521f748",
+      "branch": "Võ Thị Sáu",
+      "date": "14/08/2024",
+      "dateIso": "2024-08-14",
+      "rating": 3,
+      "isLocalGuide": false,
+      "authorReviewCount": 5,
+      "photoCount": 0,
+      "originalLanguage": "vi",
+      "groups": [
+        "pos"
+      ],
+      "text": "Order quá lâu, đề nghị cho 2 cái máy order"
+    },
+    {
+      "id": "anon_2ae0f04ac2df6181",
+      "branch": "Võ Thị Sáu",
+      "date": "27/10/2024",
+      "dateIso": "2024-10-27",
+      "rating": 3,
+      "isLocalGuide": true,
+      "authorReviewCount": 14,
+      "photoCount": 0,
+      "originalLanguage": "vi",
+      "groups": [
+        "discovery"
+      ],
+      "text": "Cũng bth trà sữa không ngon như review, làm cũng đu đòi chạy từ SG xuống nói chung 30k là mua được 1 ly đậm vị trà, béo rồi. nhưng kh biết sao lại rất đông. Chắc do thiết kế"
+    },
+    {
+      "id": "anon_6f2dc1164eebbe60",
+      "branch": "Võ Thị Sáu",
+      "date": "31/12/2024",
+      "dateIso": "2024-12-31",
+      "rating": 4,
+      "isLocalGuide": true,
+      "authorReviewCount": 51,
+      "photoCount": 0,
+      "originalLanguage": "vi",
+      "groups": [
+        "discovery"
+      ],
+      "text": "Mình từ SG qua BH chơi và nghe review có ghé thử thì vị cũng bình thường (trà sữa kem thốt nốt)\nÍt ổ điện\nCó không gian ngoài trời và máy lạnh"
+    },
+    {
+      "id": "anon_a87f6c1dd8127c1e",
+      "branch": "Võ Thị Sáu",
+      "date": "09/02/2025",
+      "dateIso": "2025-02-09",
+      "rating": 2,
+      "isLocalGuide": true,
+      "authorReviewCount": 94,
+      "photoCount": 2,
+      "originalLanguage": "vi",
+      "groups": [
+        "discovery"
+      ],
+      "text": "77k Trà sữa Zen Size L, size L 49k, trân châu 14k rất ít, cheese ball 3 viê 14k.\n\nTóm lại quá mắc, uống rất rất bình thường. Mỗi lần đi ngang thấy xếp hàng dài, thêm trên tik tok review bảo ngon nên nay thấy vắng vô mua thử.\n\nNước làm rất lâu.\n\nnhạc trong quán quá to nên nhân viên order cứ hỏi đi hỏi lại.\n\nKhông hề nhắc gì đến vụ tích điểm, nay đọc đánh giá gg mới biết có tích điểm.\nView quán rất bình thường, dc cái ly size L đẹp thoi chứ mua size ly trong bình thường nha.\n\nMình đã hỏi trước trà olong với Zen tea nào đậm trà hơn thì nhân viên bảo Zen tea, mà nói thật mua xog uống rất thất vọng luôn, mùi trà đen ik như của Trà sữa bên Ngô Gia.\n\nTrân châu 14k mắc gấp đôi giá topping mấy chỗ khác mà cho ít xịu kiểu ko đáng tiền.\n\nCheese ball 3 viên 14k ăn ngon mà chung quy cũng mắc.\n\nThiết nghĩ giá bán ngang Phúc Long chắc sẽ ngon ai ngờ uống vô thất vọng ngay ngụm đầu tiên.\n\nMình là ng thích uống đậm và thơm trà, nên cá nhân đánh giá bên đây uống ko tệ mà ko ngon, rất là bình thường luôn.\n\nKhuyên thật bạn nào gu đậm trà như mình thì đừng thử vì rất mắc và uổn tiền, mua xong là thấy tiếc.\n\nNếu giống gu mình mấy bạn nên chọn Lasimi, 40k 1 ly ôlong sữa + trân châu trà xanh luôn. Rất ngon, rất đậm, rất xứng đáng.\n\nKhông hiểu mn xếp hàng vì cái gì chứ mình thấy ko ngon mà rất mắc, này là chả có đậm trà như quán quảng cáo đâu.\n\nUống 1 lần trải nghiệm rồi thôi, ko quay lại nữa."
+    },
+    {
+      "id": "anon_21acae66d8ed5843",
+      "branch": "241 Đ. 30/4",
+      "date": "28/05/2025",
+      "dateIso": "2025-05-28",
+      "rating": 5,
+      "isLocalGuide": true,
+      "authorReviewCount": 55,
+      "photoCount": 3,
+      "originalLanguage": "vi",
+      "groups": [
+        "discovery"
+      ],
+      "text": "Mình từ SG đi Biên Hòa chơi, ban đầu tính đi quán khác nhưng đi ngang thấy quán này decor cũng xinh nên ghé thử. Đồ uống ngon nha. Có mấy cái ly xinh quá mình tưởng order món nào cũng đựng ly đó mà không phải. Chắc là nói vs nhân viên hoặc mua riêng hay sao k biết nữa."
+    },
+    {
+      "id": "anon_88728fdccc04365b",
+      "branch": "Võ Thị Sáu",
+      "date": "09/06/2025",
+      "dateIso": "2025-06-09",
+      "rating": 3,
+      "isLocalGuide": true,
+      "authorReviewCount": 102,
+      "photoCount": 1,
+      "originalLanguage": "vi",
+      "groups": [
+        "discovery"
+      ],
+      "text": "Ny bảo trà sữa này hot lắm nên cũng mong chờ lắm, quán nằm trong list phải ghé của mình khi đến Biên Hoà, mà trải nghiệm thất vọng quá trời, giá cao chưa phù hợp với chất lượng, trà sữa giảm đường rồi mà vẫn ngọt lắm luôn, đậm vị trà, chân châu thì ổn, mãng cầu chanh dây ngọt đến mức tan hết đã vẫn còn ngọt mình mang đi về ghé mua thêm ly đá không đổ vào chờ tan thêm nữa mới uống vừa vị nha, chỗ mình ngồi không thấy ổ cắm điện, không gian rộng từ trà sữa đến bánh đến dimsum mà hình như có 1 wc à; mình ghé 5 lần mà không lần nào vào được wc cả, wc cho cả khách và nv, dimsum còn có lầu nhưng mình thấy nv chỉ khách trên lầu đi wc dưới này, ồ wow luôn á"
+    },
+    {
+      "id": "anon_7a1254f17408f064",
+      "branch": "PVT / Just Quality",
+      "date": "12/01/2026",
+      "dateIso": "2026-01-12",
+      "rating": 1,
+      "isLocalGuide": true,
+      "authorReviewCount": 17,
+      "photoCount": 4,
+      "originalLanguage": "vi",
+      "groups": [
+        "discovery"
+      ],
+      "text": "Có dịp ghé Biên hoà nên uống thử (tại có nghe brand này nổi ở Biên Hoà) và nhận được trải nghiệm khá tệ. Đầu tiên là giá tiền, mắc cỡ những brand trà sữa lớn ở trên sg mà trong khi chất lượng kém hơn nhiều. Trà sữa chắc uống được 2 hơi là hết, còn đâu là toàn đá với đá. Tiếp theo là dơ, cái muỗng nhân viên đưa nhìn thì có vẻ là mới nhưng lại giống như muỗng cũ rửa đi rồi seal cái bao mới lại vậy. Rờ thì thấy bụi bụi dính dính, mình có ngửi thì thấy mùi hôi kinh khủng, nhìn lại cái bao thì thấy giống như tự seal lại vậy. 50-60k như vầy thà uống koi với phê la còn ngon hơn gấp bội."
+    },
+    {
+      "id": "anon_16c4ee6d12c6095f",
+      "branch": "Võ Thị Sáu",
+      "date": "23/01/2026",
+      "dateIso": "2026-01-23",
+      "rating": 5,
+      "isLocalGuide": false,
+      "authorReviewCount": 3,
+      "photoCount": 1,
+      "originalLanguage": "vi",
+      "groups": [
+        "abandon"
+      ],
+      "text": "Trơi ơi nước ngon mà lúc nào cũng xếp hàng dài xỉu, bù lại có trai đẹp. Thôi cũm cũm di hẹ hẹ"
+    },
+    {
+      "id": "anon_7c700eed3f6e237d",
+      "branch": "Võ Thị Sáu",
+      "date": "25/01/2026",
+      "dateIso": "2026-01-25",
+      "rating": 4,
+      "isLocalGuide": true,
+      "authorReviewCount": 247,
+      "photoCount": 6,
+      "originalLanguage": "vi",
+      "groups": [
+        "discovery"
+      ],
+      "text": "Mình đến BH được mọi ng giới thiệu về khu Zen khá nhiều nên mình đến thử.\nMô hình vừa có trà sữa, vừa có dim sum, bánh ngọt…\nMình quyết định thử các món dimsum trước, nhóm 4 ng nên gọi 4 món là cơm chiên hải sản, dimsum, chân gà, cải xào. Tính ra mỗi ng tầm 200k á\nMình thấy cơm khá tơi, cũng đc, mà chưa đặc sắc lắm.\nChân gà mềm, cải xào thì ko bị quá dầu.\nĐặc biệt mọi ng nên thêm vào sate tôm, ngon nhe.\nCòn về trà sữa thì mình nghe mọi ng khen nhiều mà cảm nhận cá nhân thì cũng cũng , giá có vẻ cao. Trân châu thì khá ngon, dẻo dẻo. Cũng đc thui, mình kêu tsua truyền thống thêm trân châu là 51k/ly."
+    },
+    {
+      "id": "anon_c567bdb2e49a110e",
+      "branch": "Võ Thị Sáu",
+      "date": "22/02/2026",
+      "dateIso": "2026-02-22",
+      "rating": 2,
+      "isLocalGuide": true,
+      "authorReviewCount": 70,
+      "photoCount": 0,
+      "originalLanguage": "vi",
+      "groups": [
+        "pos"
+      ],
+      "text": "Đây là 1 quán cực kỳ, cực kỳ, cực kỳ sôi động, náo nhiệt (cái gì quan trọng nói 3 lần). Vào trong đây các bạn sẽ bắt gặp vô số, vô số, vô số các thiên thần nhí. Các bạn cũng sẽ bắt gặp vô số cung bậc cảm xúc của các thiên thần nhí từ vui vẻ cười đùa, hân hoan, quá khích, phấn khích, cho đến hỉ nộ ái ố :))))\n\nNước thì không được ngon lắm, bánh thì cực dở; bày trí khu vực tính tiền, khu vực lấy nước thì cực ngu.\n\nQuán chỉ có 1 quầy tính tiền, nên xếp hàng hơi dài"
+    },
+    {
+      "id": "anon_9099b5ce43ef98fe",
+      "branch": "Võ Thị Sáu",
+      "date": "05/03/2026",
+      "dateIso": "2026-03-05",
+      "rating": 5,
+      "isLocalGuide": false,
+      "authorReviewCount": 7,
+      "photoCount": 0,
+      "originalLanguage": "vi",
+      "groups": [
+        "abandon"
+      ],
+      "text": "Quán rất đông, khong phù hợp với người ngại xếp hàng"
+    },
+    {
+      "id": "anon_898a95176c10bcb0",
+      "branch": "Võ Thị Sáu",
+      "date": "07/05/2026",
+      "dateIso": "2026-05-07",
+      "rating": 3,
+      "isLocalGuide": true,
+      "authorReviewCount": 161,
+      "photoCount": 2,
+      "originalLanguage": "vi",
+      "groups": [
+        "pos",
+        "abandon"
+      ],
+      "text": "Nằm gần tòa Pegasut, một trong những mặt tiền đẹp đắt đỏ ở Biên Hòa\n*Không gian phòng lạnh bên trong, khu ngoài troờ toố ngồi rộng rãi thoáng mát.\n*Menu nước giá tầm trung, có bán các loại bánh kèm\nLà dân địa phương đôi khi hay tới nhưng thực sự có nhiều cái thấy cần cải thiện.\n-Về không gian trong bàn ghế , không gian về gỗ quá xuống cấp, ghế ngồi rách da ko fix, thậm chí có những vị trí ngồi có mùi ko tốt lắm.\n-Wifi yếu\n-Order lâu. Quán thường đông vào tối nhưng chỉ 1 quầy order nhiều lúc muốn vào nhưng thường thấy xếp hàng dài nên đành thôi. Ngay cả gần đây đi vào ban ngày order rất là chậm chạp, ko có linh hoạt nhanh nhạy dù chỉ có 1,2 khách đứng trước."
+    },
+    {
+      "id": "anon_e9b72c08568ccd6d",
+      "branch": "Võ Thị Sáu",
+      "date": "11/06/2026",
+      "dateIso": "2026-06-11",
+      "rating": 1,
+      "isLocalGuide": false,
+      "authorReviewCount": 4,
+      "photoCount": 0,
+      "originalLanguage": "vi",
+      "groups": [
+        "discovery"
+      ],
+      "text": "Tối 11/6 mình có ghé qua uống thử vì thấy quán rất là hot ở BH và mình đi từ Sg tới để thử thì trải nghiệm thật sự là không tốt lắm.\nBuổi tối quán rất đông và việc vệ sinh khu vực khách ngồi bên trong máy lạnh thật sự là chưa tốt (sàn và bàn vẫn còn bẩn). WC rất rất bẩn luôn. Quán cho mang cả đồ chiên vào phòng lạnh và thú cưng cũng vào nốt \nMình sẽ không nói tới đồ uống vì khẩu vị mỗi người mỗi khác nhau. Cá nhân mình thì nước tạm ổn"
+    },
+    {
+      "id": "anon_aef1f4db3086717e",
+      "branch": "Võ Thị Sáu",
+      "date": "08/12/2026",
+      "dateIso": "2026-12-08",
+      "rating": 5,
+      "isLocalGuide": true,
+      "authorReviewCount": 66,
+      "photoCount": 8,
+      "originalLanguage": "vi",
+      "groups": [
+        "discovery"
+      ],
+      "text": "Zen Tea ở Biên Hoà đông dean giá thì cao!\nSao thấy ai cũng khen?\nTrân châu tươi đỉnh thiệt! Trà sữa đậm thơm 9-10 so vs PL, dịch vụ thì ưng nhất mấy chú giữ xe!!!!\nMấy bạn thấy sao????\nZen đường 5 mới đông nha, siêu bự luônggggg\nGiá hơi chat nhưng trà ở đây thì đậm ngon đi ngang tối đông dean"
+    }
+  ],
+  "allTimeStars": {
+    "total": 2831,
+    "avg": 4.09,
+    "fourFiveCount": 2200,
+    "fourFivePct": 77.7,
+    "vtsFourFivePct": 79.1,
+    "bars": [
+      {
+        "label": "5 sao",
+        "count": 1592,
+        "pct": 56.2,
+        "colorToken": "--c-data-labor"
+      },
+      {
+        "label": "4 sao",
+        "count": 608,
+        "pct": 21.5,
+        "colorToken": "--c-data-opex"
+      },
+      {
+        "label": "3 sao",
+        "count": 232,
+        "pct": 8.2,
+        "colorToken": "--c-data-da"
+      },
+      {
+        "label": "2 sao",
+        "count": 90,
+        "pct": 3.2,
+        "colorToken": "--c-data-warn"
+      },
+      {
+        "label": "1 sao",
+        "count": 309,
+        "pct": 10.9,
+        "colorToken": "--c-data-rent"
+      }
+    ]
+  }
+}
